@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="LexiSeal Logo">
+  <!-- Outer Notary Seal Ring -->
+  <circle cx="64" cy="64" r="58" fill="#1E3A5F" stroke="#D97706" stroke-width="5"/>
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#F8FAFC" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+
+  <!-- Open Lexicon / Book -->
+  <path d="M26 42 C26 38 30 36 35 37 L61 42 L61 88 L33 82 C29 81 26 78 26 74 Z" fill="#F8FAFC"/>
+  <path d="M102 42 C102 38 98 36 93 37 L67 42 L67 88 L95 82 C99 81 102 78 102 74 Z" fill="#F8FAFC" fill-opacity="0.92"/>
+  <rect x="61.5" y="42" width="5" height="46" rx="2" fill="#D97706"/>
+
+  <!-- Lexicon Text Lines -->
+  <line x1="34" y1="51" x2="54" y2="54" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="61" x2="54" y2="64" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round" stroke-opacity="0.65"/>
+  <line x1="34" y1="71" x2="50" y2="73" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round" stroke-opacity="0.45"/>
+
+  <line x1="94" y1="51" x2="74" y2="54" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round"/>
+  <line x1="94" y1="61" x2="74" y2="64" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round" stroke-opacity="0.65"/>
+  <line x1="94" y1="71" x2="78" y2="73" stroke="#1E3A5F" stroke-width="3" stroke-linecap="round" stroke-opacity="0.45"/>
+
+  <!-- Bidirectional Seal Badge (↔) -->
+  <circle cx="64" cy="96" r="17" fill="#D97706" stroke="#1E3A5F" stroke-width="3"/>
+  <path d="M53 96 L60 90 M53 96 L60 102 M53 96 L75 96 M75 96 L68 90 M75 96 L68 102" fill="none" stroke="#F8FAFC" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

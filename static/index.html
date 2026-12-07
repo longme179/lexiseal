@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LexiSeal — Từ điển Pháp lý &amp; Hộ tịch Anh ↔ Việt</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #faf8f3;
+      --border: #dfd9cc;
+      --text: #1f2421;
+      --muted: #5f6660;
+      --primary: #1b4d3e;
+      --primary-hover: #143b2f;
+      --primary-soft: #e7f0ec;
+      --accent: #9a6b21;
+      --accent-soft: #fbf4e6;
+      --danger: #a62b2b;
+      --danger-soft: #fbeaea;
+      --serif: "Times New Roman", Times, Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius: 10px;
+      --shadow: 0 2px 10px rgba(20, 30, 24, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 18px 24px;
+      border-bottom: 3px solid var(--accent);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      letter-spacing: 0.2px;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 0.86rem;
+      opacity: 0.86;
+    }
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 20px auto 48px;
+      padding: 0 16px;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn:hover { background: var(--surface-alt); }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-header {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.28);
+      color: #fff;
+    }
+    .btn-header:hover { background: rgba(255, 255, 255, 0.24); }
+    .btn-sm { padding: 5px 10px; font-size: 0.8rem; }
+    .btn-danger {
+      color: var(--danger);
+      border-color: #ebc8c8;
+      background: var(--danger-soft);
+    }
+    .btn-danger:hover { background: #f6dada; }
+
+    .search-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .dir-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .seg-group {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .seg-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .search-box {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .search-input-wrap {
+      position: relative;
+      flex: 1;
+    }
+    .search-input-wrap input {
+      width: 100%;
+      padding: 12px 38px 12px 14px;
+      font-size: 1rem;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      outline: none;
+      font-family: var(--sans);
+    }
+    .search-input-wrap input:focus { border-color: var(--primary); }
+    .clear-btn {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: none;
+    }
+    .clear-btn.visible { display: block; }
+
+    .filters-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      align-items: end;
+    }
+    .filter-field label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .filter-field select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      font-size: 0.88rem;
+    }
+    .group-toggle {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+      padding-bottom: 6px;
+      cursor: pointer;
+    }
+
+    .quick-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .chip:hover { border-color: var(--primary); color: var(--primary); }
+
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 16px 2px 10px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .results-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .group-card, .entry-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .group-header {
+      background: var(--surface-alt);
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .group-source {
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .group-count {
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .variant-row {
+      padding: 14px 16px;
+      border-bottom: 1px solid #efece4;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .variant-row:last-child { border-bottom: none; }
+
+    .pair-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+    @media (max-width: 700px) {
+      .pair-grid { grid-template-columns: 1fr; }
+    }
+    .lang-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+      margin-bottom: 2px;
+    }
+    .phrase-text {
+      font-family: var(--serif);
+      font-size: 1.06rem;
+      word-break: break-word;
+    }
+    .target-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--surface-alt);
+      border: 1px solid #eae5d9;
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .badge {
+      font-size: 0.74rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: #f3f1eb;
+      color: var(--text);
+    }
+    .badge-definitive { background: #e3f2eb; border-color: #b7dcc9; color: #145338; }
+    .badge-verified_sample { background: #e8eff8; border-color: #c2d4ec; color: #1b4375; }
+    .badge-session_verified { background: var(--accent-soft); border-color: #ead3a4; color: #744c0d; }
+    .badge-corpus { background: #f2f1ed; border-color: #dedbd2; color: #4f5450; }
+    .badge-dt { background: #fff; border-color: var(--primary); color: var(--primary); }
+
+    .notes-line {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+    .row-actions {
+      display: flex;
+      gap: 6px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 22, 18, 0.5);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border-radius: var(--radius);
+      width: 100%;
+      max-width: 620px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+    }
+    .modal h2 {
+      margin: 0 0 14px;
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
+    .form-full { grid-column: 1 / -1; }
+    .field label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--muted);
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+    }
+    .field textarea { min-height: 70px; resize: vertical; }
+    .modal-footer {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .msg-banner {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      margin-top: 10px;
+      display: none;
+    }
+    .msg-banner.ok { display: block; background: #e3f2eb; color: #145338; }
+    .msg-banner.err { display: block; background: var(--danger-soft); color: var(--danger); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand" style="display:flex;align-items:center;gap:12px;">
+        <img src="/assets/logo.svg" alt="LexiSeal" style="width:42px;height:42px;flex-shrink:0;" />
+        <div>
+          <h1>LexiSeal</h1>
+          <p id="statsLine">Từ điển Thuật ngữ Pháp lý &amp; Hộ tịch Song ngữ Anh ↔ Việt</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-header" id="btnAddEntry">+ Thêm mục từ</button>
+        <button class="btn btn-header" id="btnOpenIO">Import / Export</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-panel">
+      <div class="dir-row">
+        <div class="seg-group" role="group" aria-label="Chiều tra cứu">
+          <button class="seg-btn active" data-dir="auto">Tự động</button>
+          <button class="seg-btn" data-dir="vi-en">Việt → Anh</button>
+          <button class="seg-btn" data-dir="en-vi">Anh → Việt</button>
+        </div>
+        <label class="group-toggle">
+          <input type="checkbox" id="chkGroup" checked />
+          Nhóm biến thể theo cụm nguồn
+        </label>
+      </div>
+
+      <div class="search-box">
+        <div class="search-input-wrap">
+          <input id="searchInput" type="text" placeholder="Nhập cụm tiếng Việt (có hoặc không dấu, vd: giay khai sinh) hoặc tiếng Anh (vd: Hometown)..." autocomplete="off" />
+          <button class="clear-btn" id="btnClear" title="Xoá">✕</button>
+        </div>
+        <button class="btn btn-primary" id="btnSearch">Tra cứu</button>
+      </div>
+
+      <div class="filters-row">
+        <div class="filter-field">
+          <label for="filterDocType">Loại văn bản</label>
+          <select id="filterDocType"><option value="">Tất cả loại văn bản</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="filterPack">Gói dữ liệu (Pack)</label>
+          <select id="filterPack"><option value="">Tất cả gói</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="filterStatus">Trạng thái</label>
+          <select id="filterStatus"><option value="">Tất cả trạng thái</option></select>
+        </div>
+      </div>
+
+      <div class="quick-chips">
+        <span>Tra nhanh:</span>
+        <button class="chip" data-q="Họ và tên">Họ và tên</button>
+        <button class="chip" data-q="Quê quán">Quê quán</button>
+        <button class="chip" data-q="giay khai sinh">giay khai sinh</button>
+        <button class="chip" data-q="Trạm y tế xã">Trạm y tế xã</button>
+        <button class="chip" data-q="Hometown">Hometown</button>
+        <button class="chip" data-q="RE-REGISTRATION">RE-REGISTRATION</button>
+      </div>
+    </section>
+
+    <div class="status-bar">
+      <span id="resultSummary">Đang tải...</span>
+      <span>Phím tắt: <code>/</code> để tìm</span>
+    </div>
+
+    <div id="resultsContainer" class="results-list"></div>
+  </main>
+
+  <!-- Entry Modal -->
+  <div class="modal-backdrop" id="entryModal">
+    <div class="modal">
+      <h2 id="entryModalTitle">Thêm mục từ mới</h2>
+      <form id="entryForm">
+        <input type="hidden" id="fMode" value="create" />
+        <div class="form-grid">
+          <div class="field">
+            <label for="fPack">Gói dữ liệu *</label>
+            <select id="fPack" required></select>
+          </div>
+          <div class="field">
+            <label for="fId">ID (bỏ trống để tự tạo)</label>
+            <input id="fId" type="text" placeholder="vd: bc-que-quan-hometown" />
+          </div>
+          <div class="field form-full">
+            <label for="fVi">Tiếng Việt *</label>
+            <input id="fVi" type="text" required />
+          </div>
+          <div class="field form-full">
+            <label for="fEn">Tiếng Anh *</label>
+            <input id="fEn" type="text" required />
+          </div>
+          <div class="field">
+            <label for="fDocTypes">Loại văn bản (cách nhau bởi dấu phẩy)</label>
+            <input id="fDocTypes" type="text" placeholder="BC, BS, TLKS" />
+          </div>
+          <div class="field">
+            <label for="fVariant">Biến thể biểu mẫu (Form variant)</label>
+            <input id="fVariant" type="text" placeholder="vd: Form mới / TP/HT6 (1997)" />
+          </div>
+          <div class="field">
+            <label for="fDir">Hướng gốc</label>
+            <select id="fDir">
+              <option value="vi->en">vi-&gt;en</option>
+              <option value="en->vi">en-&gt;vi</option>
+              <option value="bidirectional">bidirectional</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fStatus">Trạng thái</label>
+            <select id="fStatus">
+              <option value="definitive">definitive</option>
+              <option value="verified_sample">verified_sample</option>
+              <option value="session_verified">session_verified</option>
+              <option value="corpus" selected>corpus</option>
+            </select>
+          </div>
+          <div class="field form-full">
+            <label for="fSource">Nguồn (Source)</label>
+            <input id="fSource" type="text" placeholder="vd: translation_algorithm.md" />
+          </div>
+          <div class="field form-full">
+            <label for="fNotes">Ghi chú</label>
+            <textarea id="fNotes"></textarea>
+          </div>
+        </div>
+        <div id="entryMsg" class="msg-banner"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn" id="btnCancelEntry">Huỷ</button>
+          <button type="submit" class="btn btn-primary">Lưu mục từ</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Import / Export Modal -->
+  <div class="modal-backdrop" id="ioModal">
+    <div class="modal">
+      <h2>Import / Export Gói dữ liệu</h2>
+      <div class="form-grid">
+        <div class="field form-full">
+          <label for="ioPack">Chọn gói (Export hoặc đích Import CSV/Single-Pack)</label>
+          <select id="ioPack"><option value="all">Tất cả các gói (Bundle)</option></select>
+        </div>
+        <div class="field form-full" style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary" id="btnExportJson">Export JSON</button>
+          <button type="button" class="btn" id="btnExportCsv">Export CSV (Excel UTF-8 BOM)</button>
+        </div>
+        <hr class="form-full" style="width:100%; border:none; border-top:1px solid var(--border); margin:6px 0;" />
+        <div class="field">
+          <label for="ioFormat">Định dạng Import</label>
+          <select id="ioFormat">
+            <option value="json">JSON (Pack hoặc Bundle)</option>
+            <option value="csv">CSV (UTF-8 / Excel)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="ioMode">Chế độ Import</label>
+          <select id="ioMode">
+            <option value="merge">Gộp / Cập nhật (merge)</option>
+            <option value="replace">Thay thế gói (replace)</option>
+          </select>
+        </div>
+        <div class="field form-full">
+          <label for="ioFile">Chọn tệp (.json hoặc .csv)</label>
+          <input id="ioFile" type="file" accept=".json,.csv,application/json,text/csv" />
+        </div>
+      </div>
+      <div id="ioMsg" class="msg-banner"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn" id="btnCloseIO">Đóng</button>
+        <button type="button" class="btn btn-primary" id="btnDoImport">Thực hiện Import</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      dir: "auto",
+      meta: null,
+      results: [],
+      debounceTimer: null,
+    };
+
+    const STATUS_LABELS = {
+      definitive: "Bản chuẩn (Definitive)",
+      verified_sample: "Mẫu đã kiểm (Verified)",
+      session_verified: "Kiểm chứng phiên",
+      corpus: "Corpus",
+    };
+
+    const el = (id) => document.getElementById(id);
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    async function api(url, opts = {}) {
+      const res = await fetch(url, opts);
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      return data;
+    }
+
+    async function loadMeta() {
+      const meta = await api("/api/meta");
+      state.meta = meta;
+      el("statsLine").textContent = `${meta.total_entries} mục từ · ${meta.packs.length} gói dữ liệu · ${meta.doc_types.length} loại văn bản`;
+
+      const fillSelect = (selectEl, firstLabel, items, getVal, getLabel) => {
+        const prev = selectEl.value;
+        selectEl.innerHTML = firstLabel ? `<option value="">${firstLabel}</option>` : "";
+        items.forEach((item) => {
+          const opt = document.createElement("option");
+          opt.value = getVal(item);
+          opt.textContent = getLabel(item);
+          selectEl.appendChild(opt);
+        });
+        if (prev) selectEl.value = prev;
+      };
+
+      fillSelect(el("filterDocType"), "Tất cả loại văn bản", meta.doc_types, (d) => d, (d) => d);
+      fillSelect(el("filterPack"), "Tất cả gói", meta.packs, (p) => p.id, (p) => `${p.name} (${p.count})`);
+      fillSelect(el("filterStatus"), "Tất cả trạng thái", meta.statuses, (s) => s, (s) => STATUS_LABELS[s] || s);
+      fillSelect(el("fPack"), null, meta.packs, (p) => p.id, (p) => p.name);
+      fillSelect(el("ioPack"), "Tất cả các gói (Bundle)", meta.packs, (p) => p.id, (p) => `${p.name} (${p.count})`);
+      if (el("ioPack").options[0]) el("ioPack").options[0].value = "all";
+    }
+
+    async function runSearch() {
+      const q = el("searchInput").value.trim();
+      el("btnClear").classList.toggle("visible", q.length > 0);
+      const params = new URLSearchParams({
+        q,
+        dir: state.dir,
+        doc_type: el("filterDocType").value,
+        pack: el("filterPack").value,
+        status: el("filterStatus").value,
+        limit: "250",
+      });
+      const data = await api(`/api/search?${params.toString()}`);
+      state.results = data.results;
+      const shown = data.results.length;
+      el("resultSummary").textContent = q
+        ? `Tìm thấy ${data.total} kết quả cho "${q}"${data.total > shown ? ` (hiển thị ${shown})` : ""}`
+        : `Hiển thị ${shown} / ${data.total} mục từ`;
+      renderResults();
+    }
+
+    function renderVariantRow(item) {
+      const isEnSource = item.matched_side === "en";
+      const srcLabel = isEnSource ? "Tiếng Anh (Nguồn)" : "Tiếng Việt (Nguồn)";
+      const dstLabel = isEnSource ? "Tiếng Việt (Đích)" : "Tiếng Anh (Đích)";
+      const srcText = isEnSource ? item.en : item.vi;
+      const dstText = isEnSource ? item.vi : item.en;
+      const dtBadges = (item.doc_types || [])
+        .map((d) => `<span class="badge badge-dt">${escapeHtml(d)}</span>`)
+        .join("");
+      const statusBadge = `<span class="badge badge-${escapeHtml(item.status)}">${escapeHtml(STATUS_LABELS[item.status] || item.status)}</span>`;
+      const variantBadge = item.form_variant
+        ? `<span class="badge">${escapeHtml(item.form_variant)}</span>`
+        : "";
+      const packBadge = `<span class="badge">${escapeHtml(item.pack_name || item.pack_id)}</span>`;
+
+      return `
+        <div class="variant-row">
+          <div class="pair-grid">
+            <div>
+              <div class="lang-label">${srcLabel}</div>
+              <div class="phrase-text">${escapeHtml(srcText)}</div>
+            </div>
+            <div>
+              <div class="lang-label">${dstLabel}</div>
+              <div class="target-box">
+                <span class="phrase-text">${escapeHtml(dstText)}</span>
+                <button class="btn btn-sm copy-btn" data-copy="${escapeHtml(dstText)}">Copy</button>
+              </div>
+            </div>
+          </div>
+          ${item.notes || item.source ? `<div class="notes-line">${item.notes ? escapeHtml(item.notes) : ""}${item.notes && item.source ? " · " : ""}${item.source ? `Nguồn: ${escapeHtml(item.source)}` : ""}</div>` : ""}
+          <div class="meta-row">
+            <div class="badges">${statusBadge}${variantBadge}${dtBadges}${packBadge}</div>
+            <div class="row-actions">
+              <button class="btn btn-sm edit-btn" data-id="${escapeHtml(item.id)}">Sửa</button>
+              <button class="btn btn-sm btn-danger del-btn" data-id="${escapeHtml(item.id)}">Xoá</button>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function renderResults() {
+      const container = el("resultsContainer");
+      if (!state.results.length) {
+        container.innerHTML = `<div class="empty-state">Không tìm thấy mục từ phù hợp. Thử bỏ dấu hoặc đổi bộ lọc.</div>`;
+        return;
+      }
+
+      if (!el("chkGroup").checked) {
+        container.innerHTML = state.results
+          .map((item) => `<div class="entry-card">${renderVariantRow(item)}</div>`)
+          .join("");
+        return;
+      }
+
+      const groups = new Map();
+      state.results.forEach((item) => {
+        const keyText = item.matched_side === "en" ? item.en : item.vi;
+        const normKey = keyText.trim().toLowerCase();
+        if (!groups.has(normKey)) {
+          groups.set(normKey, { label: keyText, items: [] });
+        }
+        groups.get(normKey).items.push(item);
+      });
+
+      container.innerHTML = Array.from(groups.values())
+        .map(
+          (g) => `
+          <div class="group-card">
+            <div class="group-header">
+              <span class="group-source">${escapeHtml(g.label)}</span>
+              <span class="group-count">${g.items.length} biến thể</span>
+            </div>
+            ${g.items.map(renderVariantRow).join("")}
+          </div>`
+        )
+        .join("");
+    }
+
+    function openEntryModal(mode, item = null) {
+      el("fMode").value = mode;
+      el("entryModalTitle").textContent = mode === "edit" ? "Chỉnh sửa mục từ" : "Thêm mục từ mới";
+      el("fId").disabled = mode === "edit";
+      el("entryMsg").className = "msg-banner";
+      if (item) {
+        el("fPack").value = item.pack_id;
+        el("fId").value = item.id;
+        el("fVi").value = item.vi;
+        el("fEn").value = item.en;
+        el("fDocTypes").value = (item.doc_types || []).join(", ");
+        el("fVariant").value = item.form_variant || "";
+        el("fDir").value = item.direction_origin || "vi->en";
+        el("fStatus").value = item.status || "corpus";
+        el("fSource").value = item.source || "";
+        el("fNotes").value = item.notes || "";
+      } else {
+        el("entryForm").reset();
+        if (el("filterPack").value) el("fPack").value = el("filterPack").value;
+        el("fStatus").value = "corpus";
+      }
+      el("entryModal").classList.add("open");
+    }
+
+    // Event bindings
+    document.querySelectorAll(".seg-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.dir = btn.dataset.dir;
+        runSearch();
+      });
+    });
+
+    el("searchInput").addEventListener("input", () => {
+      clearTimeout(state.debounceTimer);
+      state.debounceTimer = setTimeout(runSearch, 120);
+    });
+    el("searchInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        clearTimeout(state.debounceTimer);
+        runSearch();
+      }
+    });
+    el("btnSearch").addEventListener("click", runSearch);
+    el("btnClear").addEventListener("click", () => {
+      el("searchInput").value = "";
+      el("searchInput").focus();
+      runSearch();
+    });
+
+    ["filterDocType", "filterPack", "filterStatus"].forEach((id) => {
+      el(id).addEventListener("change", runSearch);
+    });
+    el("chkGroup").addEventListener("change", renderResults);
+
+    document.querySelectorAll(".chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        el("searchInput").value = chip.dataset.q;
+        runSearch();
+      });
+    });
+
+    el("resultsContainer").addEventListener("click", async (e) => {
+      const copyBtn = e.target.closest(".copy-btn");
+      if (copyBtn) {
+        const text = copyBtn.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(text);
+          const orig = copyBtn.textContent;
+          copyBtn.textContent = "Đã chép!";
+          setTimeout(() => (copyBtn.textContent = orig), 1200);
+        } catch {
+          prompt("Sao chép cụm từ:", text);
+        }
+        return;
+      }
+
+      const editBtn = e.target.closest(".edit-btn");
+      if (editBtn) {
+        const item = state.results.find((r) => r.id === editBtn.dataset.id);
+        if (item) openEntryModal("edit", item);
+        return;
+      }
+
+      const delBtn = e.target.closest(".del-btn");
+      if (delBtn) {
+        const id = delBtn.dataset.id;
+        if (!confirm(`Xoá mục từ "${id}"?`)) return;
+        try {
+          await api(`/api/entries/${encodeURIComponent(id)}`, { method: "DELETE" });
+          await loadMeta();
+          await runSearch();
+        } catch (err) {
+          alert(err.message);
+        }
+      }
+    });
+
+    el("btnAddEntry").addEventListener("click", () => openEntryModal("create"));
+    el("btnCancelEntry").addEventListener("click", () => el("entryModal").classList.remove("open"));
+
+    el("entryForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const mode = el("fMode").value;
+      const payload = {
+        pack_id: el("fPack").value,
+        id: el("fId").value.trim(),
+        vi: el("fVi").value.trim(),
+        en: el("fEn").value.trim(),
+        doc_types: el("fDocTypes").value.split(",").map((s) => s.trim()).filter(Boolean),
+        form_variant: el("fVariant").value.trim(),
+        direction_origin: el("fDir").value,
+        status: el("fStatus").value,
+        source: el("fSource").value.trim(),
+        notes: el("fNotes").value.trim(),
+      };
+      try {
+        if (mode === "edit") {
+          await api(`/api/entries/${encodeURIComponent(payload.id)}`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+        } else {
+          await api("/api/entries", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+          });
+        }
+        el("entryModal").classList.remove("open");
+        await loadMeta();
+        await runSearch();
+      } catch (err) {
+        el("entryMsg").textContent = err.message;
+        el("entryMsg").className = "msg-banner err";
+      }
+    });
+
+    // Import / Export Modal
+    el("btnOpenIO").addEventListener("click", () => {
+      el("ioMsg").className = "msg-banner";
+      el("ioModal").classList.add("open");
+    });
+    el("btnCloseIO").addEventListener("click", () => el("ioModal").classList.remove("open"));
+    el("btnExportJson").addEventListener("click", () => {
+      const pack = el("ioPack").value || "all";
+      window.location.href = `/api/export?format=json&pack=${encodeURIComponent(pack)}`;
+    });
+    el("btnExportCsv").addEventListener("click", () => {
+      const pack = el("ioPack").value || "all";
+      window.location.href = `/api/export?format=csv&pack=${encodeURIComponent(pack)}`;
+    });
+    el("btnDoImport").addEventListener("click", async () => {
+      const file = el("ioFile").files[0];
+      if (!file) {
+        el("ioMsg").textContent = "Vui lòng chọn tệp JSON hoặc CSV.";
+        el("ioMsg").className = "msg-banner err";
+        return;
+      }
+      try {
+        const content = await file.text();
+        const packVal = el("ioPack").value;
+        const res = await api("/api/import", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            format: el("ioFormat").value,
+            mode: el("ioMode").value,
+            pack_id: packVal === "all" ? "" : packVal,
+            content,
+          }),
+        });
+        el("ioMsg").textContent = `Import thành công: +${res.added} mới, ${res.updated} cập nhật (tổng ${res.total_entries} mục từ).`;
+        el("ioMsg").className = "msg-banner ok";
+        await loadMeta();
+        await runSearch();
+      } catch (err) {
+        el("ioMsg").textContent = err.message;
+        el("ioMsg").className = "msg-banner err";
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
+        e.preventDefault();
+        el("searchInput").focus();
+      }
+    });
+
+    // Init
+    (async () => {
+      await loadMeta();
+      await runSearch();
+    })();
+  </script>
+</body>
+</html>

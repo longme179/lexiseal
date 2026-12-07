@@ -1,0 +1,434 @@
+{
+  "pack_id": "us_legal_and_medical",
+  "name": "Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE)",
+  "entries": [
+    {
+      "id": "usmed-ban-sao-chung-thuc-ho-so-ket-hon-certified-copy-of-ma",
+      "vi": "Bản sao Chứng thực Hồ sơ Kết hôn",
+      "en": "Certified Copy of Marriage Record",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "form_variant": "Maryland Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "Tiêu đề hồ sơ kết hôn bang Maryland",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-giay-phep-va-giay-chung-nhan-ket-hon-marriage-license-and",
+      "vi": "Giấy phép và Giấy chứng nhận Kết hôn",
+      "en": "Marriage License and Certificate",
+      "doc_types": [
+        "US_MARRIAGE_UT"
+      ],
+      "form_variant": "Utah Marriage Certificate",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "Tiêu đề giấy kết hôn bang Utah",
+      "source": "session:utah_marriage"
+    },
+    {
+      "id": "usmed-so-ho-so-ket-hon-marriage-record-numb",
+      "vi": "Số Hồ sơ Kết hôn",
+      "en": "Marriage Record Number",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "form_variant": "Maryland Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-tieu-bang-state",
+      "vi": "Tiểu bang",
+      "en": "State",
+      "doc_types": [
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT",
+        "US_COURT_TX"
+      ],
+      "form_variant": "US State",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:us_forms"
+    },
+    {
+      "id": "usmed-hat-county",
+      "vi": "Hạt",
+      "en": "County",
+      "doc_types": [
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT",
+        "US_COURT_TX"
+      ],
+      "form_variant": "US County",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:us_forms"
+    },
+    {
+      "id": "usmed-toa-an-luu-dong-circuit-court",
+      "vi": "Tòa án Lưu động",
+      "en": "Circuit Court",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "form_variant": "Maryland Circuit Court",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-pho-thu-ky-deputy-clerk",
+      "vi": "Phó Thư ký",
+      "en": "Deputy Clerk",
+      "doc_types": [
+        "US_MARRIAGE_MD",
+        "US_COURT_TX"
+      ],
+      "form_variant": "US Court Clerk",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-thu-ky-toa-an-luu-dong-clerk-of-the-circuit",
+      "vi": "Thư ký Tòa án Lưu động",
+      "en": "Clerk Of The Circuit Court",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "form_variant": "Maryland Circuit Court",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-thu-ky-hat-county-clerk",
+      "vi": "Thư ký Hạt",
+      "en": "County Clerk",
+      "doc_types": [
+        "US_MARRIAGE_UT"
+      ],
+      "form_variant": "Utah County Clerk",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:utah_marriage"
+    },
+    {
+      "id": "usmed-nguoi-chu-hon-officiant",
+      "vi": "Người chủ hôn",
+      "en": "Officiant",
+      "doc_types": [
+        "US_MARRIAGE_UT"
+      ],
+      "form_variant": "Utah Marriage Certificate",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:utah_marriage"
+    },
+    {
+      "id": "usmed-nhan-chung-witness",
+      "vi": "Nhân chứng",
+      "en": "Witness",
+      "doc_types": [
+        "US_MARRIAGE_UT"
+      ],
+      "form_variant": "Utah Marriage Certificate",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:utah_marriage"
+    },
+    {
+      "id": "usmed-tinh-trang-hon-nhan-marital-status",
+      "vi": "Tình trạng hôn nhân",
+      "en": "Marital Status",
+      "doc_types": [
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT"
+      ],
+      "form_variant": "US Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-doc-than-single",
+      "vi": "ĐỘC THÂN",
+      "en": "SINGLE",
+      "doc_types": [
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT"
+      ],
+      "form_variant": "US Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-quan-he-huyet-thong-hoac-hon-nhan-giua-cac-ben-k-relationship-of-the-",
+      "vi": "Quan hệ huyết thống hoặc hôn nhân giữa các bên: KHÔNG CÓ",
+      "en": "Relationship of the parties by blood or marriage: NONE",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "form_variant": "Maryland Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-ho-ten-vien-chuc-co-tham-quyen-name-of-authorized-o",
+      "vi": "Họ tên Viên chức có thẩm quyền",
+      "en": "Name of Authorized Official",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "form_variant": "Maryland Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-dong-dau-noi-embossed-seal",
+      "vi": "(Đóng dấu nổi)",
+      "en": "(Embossed Seal)",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "form_variant": "Dấu nổi góc trái dưới",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-don-xin-doi-ten-cua-nguoi-thanh-nien-petition-to-change-t",
+      "vi": "Đơn xin Đổi tên của Người thành niên",
+      "en": "Petition to Change the Name of an Adult",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Texas Court Form",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "Bỏ dòng tiếng Tây Ban Nha trùng lặp",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-nguoi-nop-don-petitioner",
+      "vi": "Người nộp đơn",
+      "en": "Petitioner",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Texas Court Form",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-thu-ky-toa-an-khu-vuc-district-clerk",
+      "vi": "Thư ký Tòa án Khu vực",
+      "en": "District Clerk",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Texas District Court",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-toa-an-khu-vuc-so-131-131st-district-court",
+      "vi": "Tòa án Khu vực số 131",
+      "en": "131st District Court",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Bexar County, Texas",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-toi-nhe-loai-a-hoac-b-hoac-trong-toi-class-a-or-b-misdeme",
+      "vi": "tội nhẹ loại A hoặc B hoặc trọng tội",
+      "en": "Class A or B misdemeanor or a felony",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Texas Criminal History",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-co-quan-tu-phap-hinh-su-texas-tdcj-texas-department-of-",
+      "vi": "Cơ quan Tư pháp Hình sự Texas (TDCJ)",
+      "en": "Texas Department of Criminal Justice (TDCJ)",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Texas Court Form",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-cong-chung-vien-tieu-bang-texas-notary-public-state-",
+      "vi": "Công chứng viên Tiểu bang Texas",
+      "en": "Notary Public, State of Texas",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Texas Notary Block",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-phu-luc-a-b-c-exhibit-a-b-c",
+      "vi": "Phụ lục A / B / C",
+      "en": "Exhibit A / B / C",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "Texas Court Attachments",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-the-lan-dau-van-tay-fingerprint-card",
+      "vi": "Thẻ lăn dấu vân tay",
+      "en": "Fingerprint Card",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "FBI Applicant Card",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-ly-do-lan-dau-van-tay-doi-ten-reason-fingerprinted",
+      "vi": "Lý do lăn dấu vân tay: ĐỔI TÊN",
+      "en": "Reason Fingerprinted: NAME CHANGE",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "FBI Applicant Card",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-so-an-sinh-xa-hoi-social-security-numb",
+      "vi": "Số An sinh Xã hội",
+      "en": "Social Security Number",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "US SSN",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-chu-ky-cua-vien-chuc-lay-dau-van-tay-signature-of-officia",
+      "vi": "Chữ ký của Viên chức lấy dấu vân tay",
+      "en": "Signature of Official Taking Fingerprints",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "FBI Applicant Card",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-bon-ngon-tay-trai-phai-lan-dong-thoi-left-right-four-fing",
+      "vi": "Bốn ngón tay trái / phải lăn đồng thời",
+      "en": "Left / Right Four Fingers Taken Simultaneously",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "form_variant": "FBI Applicant Card",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-tram-y-te-xa-commune-health-stati",
+      "vi": "Trạm y tế xã",
+      "en": "Commune Health Station",
+      "doc_types": [
+        "HEALTH_FACILITY",
+        "BC",
+        "TLKS"
+      ],
+      "form_variant": "Chuẩn Bộ Y tế (TT 33/2015 & 43/2025/TT-BYT)",
+      "direction_origin": "bidirectional",
+      "status": "session_verified",
+      "notes": "Tuyến y tế cơ sở xã/phường; phân biệt với Trung tâm Y tế (Health Center)",
+      "source": "session:medical_research"
+    },
+    {
+      "id": "usmed-tram-y-te-xa-tam-phu-tam-phu-commune-heal",
+      "vi": "Trạm y tế xã Tam Phú",
+      "en": "Tam Phu Commune Health Station",
+      "doc_types": [
+        "HEALTH_FACILITY",
+        "BC"
+      ],
+      "form_variant": "Chuẩn Nơi sinh Hộ tịch + Bộ Y tế",
+      "direction_origin": "bidirectional",
+      "status": "session_verified",
+      "notes": "Trật tự từ chuẩn: [Tên xã] Commune Health Station",
+      "source": "session:medical_research"
+    },
+    {
+      "id": "usmed-benh-vien-da-khoa-general-hospital",
+      "vi": "Bệnh viện Đa khoa",
+      "en": "General Hospital",
+      "doc_types": [
+        "HEALTH_FACILITY",
+        "BC",
+        "GKSDĐ"
+      ],
+      "form_variant": "Theo mẫu Vạn Hạnh / Cái Nước trong corpus",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "notes": "VD: Van Hanh General Hospital, Cai Nuoc District General Hospital",
+      "source": "corpus:civil_status"
+    }
+  ]
+}

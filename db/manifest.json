@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "packs": [
+    {
+      "id": "birth_certificates",
+      "name": "Giấy khai sinh & Trích lục",
+      "description": "Biểu mẫu khai sinh bản chính/bản sao, trích lục, định danh và mẫu 1993/2008.",
+      "file": "packs/birth_certificates.json",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "BTP/HT-2006-KS.1",
+        "GCKH",
+        "GKSDĐ",
+        "LLTP2",
+        "TLKS",
+        "TP/HT 3"
+      ]
+    },
+    {
+      "id": "marriage_certificates",
+      "name": "Giấy chứng nhận Kết hôn",
+      "description": "Giấy chứng nhận kết hôn, đăng ký kết hôn các thời kỳ (TP/HT6, TP/HT-2010, mẫu mới).",
+      "file": "packs/marriage_certificates.json",
+      "doc_types": [
+        "DKKH",
+        "GCKH",
+        "TP/HT6"
+      ]
+    },
+    {
+      "id": "civil_status_corrections",
+      "name": "Cải chính Hộ tịch",
+      "description": "Quyết định cải chính và Trích lục cải chính hộ tịch.",
+      "file": "packs/civil_status_corrections.json",
+      "doc_types": [
+        "QDCC",
+        "TLCC"
+      ]
+    },
+    {
+      "id": "police_checks",
+      "name": "Lý lịch Tư pháp số 2",
+      "description": "Phiếu Lý lịch Tư pháp số 2 (Police Check # 2 - Mẫu 2026).",
+      "file": "packs/police_checks.json",
+      "doc_types": [
+        "LLTP2"
+      ]
+    },
+    {
+      "id": "education_military_finance_land",
+      "name": "Giáo dục, Quân đội, Tài chính & Đất đai",
+      "description": "Bằng THPT, Quyết định xuất ngũ, Giấy báo có, Bản tường trình, QSDĐ.",
+      "file": "packs/education_military_finance_land.json",
+      "doc_types": [
+        "BANG",
+        "BTT",
+        "GBCO",
+        "QDXN",
+        "QSDĐ"
+      ]
+    },
+    {
+      "id": "us_legal_and_medical",
+      "name": "Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE)",
+      "description": "Hồ sơ kết hôn Maryland/Utah, Tòa án & Thẻ vân tay Texas, và chuẩn cơ sở y tế Bộ Y tế.",
+      "file": "packs/us_legal_and_medical.json",
+      "doc_types": [
+        "BC",
+        "GKSDĐ",
+        "HEALTH_FACILITY",
+        "TLKS",
+        "US_COURT_TX",
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT"
+      ]
+    }
+  ]
+}

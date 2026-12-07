@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""Comprehensive unit and live HTTP smoke tests for LexiSeal."""
+
+from __future__ import annotations
+
+import csv
+import io
+import json
+import sys
+import tempfile
+import threading
+import unittest
+import unicodedata
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import quote
+from urllib.request import ProxyHandler, Request, build_opener
+
+_DIRECT_OPENER = build_opener(ProxyHandler({}))
+
+APP_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(APP_ROOT))
+
+import app  # noqa: E402
+
+
+def seed_temp_db(db_dir: Path) -> None:
+    """Create a minimal modular DB in a temporary directory for isolated mutation tests."""
+    packs_dir = db_dir / "packs"
+    packs_dir.mkdir(parents=True, exist_ok=True)
+    manifest = {
+        "schema_version": "1.0",
+        "packs": [
+            {
+                "id": "birth_certificates",
+                "name": "Birth Certificates",
+                "description": "Birth certificate terms",
+                "file": "packs/birth_certificates.json",
+                "doc_types": ["BC", "BS", "TLKS"],
+            },
+            {
+                "id": "us_legal_and_medical",
+                "name": "US Legal & Medical",
+                "description": "US legal and medical terms",
+                "file": "packs/us_legal_and_medical.json",
+                "doc_types": ["US_COURT_TX", "HEALTH_FACILITY"],
+            },
+        ],
+    }
+    app.atomic_write_json(db_dir / "manifest.json", manifest)
+    app.atomic_write_json(
+        packs_dir / "birth_certificates.json",
+        {
+            "pack_id": "birth_certificates",
+            "name": "Birth Certificates",
+            "entries": [
+                {
+                    "id": "bc-giay-khai-sinh",
+                    "vi": "GIẤY KHAI SINH",
+                    "en": "BIRTH CERTIFICATE",
+                    "doc_types": ["BC", "BS"],
+                    "form_variant": "BTP/HT-2006",
+                    "direction_origin": "vi-en",
+                    "status": "definitive",
+                    "notes": "Standard title",
+                    "source": "translation_algorithm.md",
+                },
+                {
+                    "id": "bc-que-quan-origin",
+                    "vi": "Quê quán",
+                    "en": "Place of origin",
+                    "doc_types": ["BC"],
+                    "form_variant": "Form cũ",
+                    "direction_origin": "vi-en",
+                    "status": "corpus",
+                    "notes": "",
+                    "source": "translation_algorithm.md",
+                },
+                {
+                    "id": "tlks-que-quan-homeland",
+                    "vi": "Quê quán",
+                    "en": "Homeland",
+                    "doc_types": ["TLKS"],
+                    "form_variant": "Form mới",
+                    "direction_origin": "vi-en",
+                    "status": "definitive",
+                    "notes": "Definitive TLKS",
+                    "source": "TRICH LUC KHAI SINH_definitive sample.docx",
+                },
+                {
+                    "id": "bc-nguoi-di-khai-sinh",
+                    "vi": "Người đi khai sinh",
+                    "en": "Full name of the Birth Declarant",
+                    "doc_types": ["BC"],
+                    "form_variant": "Form cũ",
+                    "direction_origin": "vi-en",
+                    "status": "verified_sample",
+                    "notes": "",
+                    "source": "translation_algorithm.md",
+                },
+                {
+                    "id": "bc-dang-ky-lai",
+                    "vi": "ĐĂNG KÝ LẠI",
+                    "en": "RE-REGISTRATION",
+                    "doc_types": ["BTP/HT-2006-KS.1"],
+                    "form_variant": "2008 Re-registration",
+                    "direction_origin": "vi-en",
+                    "status": "verified_sample",
+                    "notes": "",
+                    "source": "media_1796625275145_55851458.docx",
+                },
+            ],
+        },
+    )
+    app.atomic_write_json(
+        packs_dir / "us_legal_and_medical.json",
+        {
+            "pack_id": "us_legal_and_medical",
+            "name": "US Legal & Medical",
+            "entries": [
+                {
+                    "id": "med-tram-y-te-xa",
+                    "vi": "Trạm y tế xã",
+                    "en": "Commune Health Station",
+                    "doc_types": ["HEALTH_FACILITY"],
+                    "form_variant": "Medical",
+                    "direction_origin": "vi-en",
+                    "status": "session_verified",
+                    "notes": "Confirmed official term",
+                    "source": "session",
+                }
+            ],
+        },
+    )
+
+
+class TestDictStoreIsolated(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.db_dir = Path(self.tmp.name) / "db"
+        seed_temp_db(self.db_dir)
+        self.store = app.DictStore(self.db_dir)
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def test_diacritic_and_d_bar_folding(self) -> None:
+        res1 = self.store.search("giay khai sinh", direction="vi-en")
+        self.assertEqual(res1["total"], 1)
+        self.assertEqual(res1["results"][0]["en"], "BIRTH CERTIFICATE")
+
+        # đ / Đ -> d folding
+        res2 = self.store.search("di khai sinh", direction="vi-en")
+        self.assertEqual(res2["total"], 1)
+        self.assertEqual(res2["results"][0]["id"], "bc-nguoi-di-khai-sinh")
+
+        res3 = self.store.search("dang ky lai", direction="vi-en")
+        self.assertEqual(res3["total"], 1)
+        self.assertEqual(res3["results"][0]["en"], "RE-REGISTRATION")
+
+    def test_strict_two_way_and_ranking(self) -> None:
+        # vi-en should NOT match English-only query "RE-REGISTRATION"
+        vi_only = self.store.search("RE-REGISTRATION", direction="vi-en")
+        self.assertEqual(vi_only["total"], 0)
+
+        # en-vi matches English and returns matched_side="en"
+        en_only = self.store.search("RE-REGISTRATION", direction="en-vi")
+        self.assertEqual(en_only["total"], 1)
+        self.assertEqual(en_only["results"][0]["matched_side"], "en")
+
+        # Variant ranking: Quê quán definitive (Homeland) ranks before corpus (Place of origin)
+        variants = self.store.search("que quan", direction="auto")
+        self.assertEqual(variants["total"], 2)
+        self.assertEqual(variants["results"][0]["en"], "Homeland")
+        self.assertEqual(variants["results"][1]["en"], "Place of origin")
+
+    def test_atomic_crud_and_nfc_normalization(self) -> None:
+        # NFD input should be stored as NFC
+        nfd_vi = unicodedata.normalize("NFD", "Họ và tên")
+        created = self.store.create_entry(
+            {
+                "pack_id": "birth_certificates",
+                "vi": nfd_vi,
+                "en": "Full name",
+                "doc_types": ["BC"],
+                "form_variant": "Form cũ",
+                "status": "definitive",
+            }
+        )
+        self.assertEqual(created["vi"], unicodedata.normalize("NFC", "Họ và tên"))
+        self.assertTrue(unicodedata.is_normalized("NFC", created["vi"]))
+
+        # Reload from disk to verify persistence
+        reloaded = app.DictStore(self.db_dir)
+        found = reloaded.search("Ho va ten", direction="vi-en")
+        self.assertEqual(found["total"], 1)
+
+        # Update & move pack
+        updated = reloaded.update_entry(
+            created["id"],
+            {"en": "Full Name", "pack_id": "us_legal_and_medical", "status": "verified_sample"},
+        )
+        self.assertEqual(updated["pack_id"], "us_legal_and_medical")
+        self.assertEqual(updated["en"], "Full Name")
+
+        # Delete
+        deleted = reloaded.delete_entry(created["id"])
+        self.assertEqual(deleted["deleted"], created["id"])
+        self.assertEqual(app.DictStore(self.db_dir).search("Ho va ten")["total"], 0)
+
+    def test_path_traversal_protection(self) -> None:
+        for bad_id in ["../evil", "../../etc/passwd", "packs/evil", "BadUpper", "", "a/b"]:
+            with self.assertRaises(app.ValidationError):
+                self.store.validate_pack_id(bad_id)
+            with self.assertRaises(app.ValidationError):
+                self.store.export_json(bad_id if bad_id else "../x")
+
+    def test_json_and_csv_bom_round_trip(self) -> None:
+        # Export CSV and verify UTF-8 BOM
+        csv_bytes = self.store.export_csv("birth_certificates")
+        self.assertTrue(csv_bytes.startswith(b"\xef\xbb\xbf"))
+
+        rows = list(csv.DictReader(io.StringIO(csv_bytes.decode("utf-8-sig"))))
+        self.assertEqual(len(rows), 5)
+
+        # Import into a new pack via CSV
+        new_csv = (
+            "\ufeffid,pack_id,vi,en,doc_types,form_variant,direction_origin,status,notes,source\r\n"
+            'custom-1,custom_pack,"Giấy xác nhận, bản chính","Confirmation Letter, Original","CUSTOM|CERT",2026,vi-en,session_verified,"Ghi chú tiếng Việt",manual\r\n'
+        )
+        summary = self.store.import_data("csv", new_csv.encode("utf-8"), mode="merge")
+        self.assertEqual(summary["added"], 1)
+        self.assertIn("custom_pack", summary["packs"])
+
+        # Export bundle JSON and re-import in replace mode
+        bundle = self.store.export_json("all")
+        self.assertEqual(len(bundle["packs"]), 3)
+        rep = self.store.import_data("json", json.dumps(bundle, ensure_ascii=False), mode="replace")
+        self.assertEqual(rep["total_entries"], 7)
+
+
+class TestLiveHttpAndLiveDb(unittest.TestCase):
+    """Live HTTP smoke tests against the real db/ built by @style-researcher."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.live_db = APP_ROOT / "db"
+        if not (cls.live_db / "manifest.json").exists():
+            raise unittest.SkipTest("Live db/manifest.json not present yet.")
+        cls.server = app.create_server("127.0.0.1", 0, cls.live_db)
+        cls.port = cls.server.server_address[1]
+        cls.base_url = f"http://127.0.0.1:{cls.port}"
+        cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        if hasattr(cls, "server"):
+            cls.server.shutdown()
+            cls.server.server_close()
+
+    def _get_json(self, path: str) -> tuple[int, dict]:
+        with _DIRECT_OPENER.open(f"{self.base_url}{path}") as resp:
+            return resp.status, json.loads(resp.read().decode("utf-8"))
+
+    def test_ui_and_meta(self) -> None:
+        with _DIRECT_OPENER.open(f"{self.base_url}/") as resp:
+            self.assertEqual(resp.status, 200)
+            html = resp.read().decode("utf-8")
+            self.assertIn("LexiSeal", html)
+
+        with _DIRECT_OPENER.open(f"{self.base_url}/assets/logo.svg") as resp:
+            self.assertEqual(resp.status, 200)
+            self.assertIn("image/svg+xml", resp.headers.get("Content-Type", ""))
+            svg = resp.read().decode("utf-8")
+            self.assertIn("<svg", svg)
+
+        status, meta = self._get_json("/api/meta")
+        self.assertEqual(status, 200)
+        self.assertGreaterEqual(meta["total_entries"], 300)
+        self.assertEqual(len(meta["packs"]), 6)
+
+    def test_required_live_queries(self) -> None:
+        vi_queries = [
+            "Họ và tên",
+            "Quê quán",
+            "Chứng nhận sao y bản chính",
+            "Trạm y tế xã",
+        ]
+        for q in vi_queries:
+            status, data = self._get_json(f"/api/search?q={quote(q)}&dir=vi-en")
+            self.assertEqual(status, 200)
+            self.assertGreater(data["total"], 0, f"Expected VI->EN results for {q}")
+
+        en_queries = [
+            "Hometown",
+            "RE-REGISTRATION",
+            "Certified Copy of Marriage Record",
+            "Petition to Change the Name of an Adult",
+        ]
+        for q in en_queries:
+            status, data = self._get_json(f"/api/search?q={quote(q)}&dir=en-vi")
+            self.assertEqual(status, 200)
+            self.assertGreater(data["total"], 0, f"Expected EN->VI results for {q}")
+
+    def test_live_export_and_path_traversal_http(self) -> None:
+        with _DIRECT_OPENER.open(f"{self.base_url}/api/export?format=csv&pack=all") as resp:
+            self.assertEqual(resp.status, 200)
+            raw = resp.read()
+            self.assertTrue(raw.startswith(b"\xef\xbb\xbf"))
+
+        req = Request(f"{self.base_url}/api/export?format=json&pack=../../etc")
+        with self.assertRaises(HTTPError) as ctx:
+            _DIRECT_OPENER.open(req)
+        self.assertEqual(ctx.exception.code, 400)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

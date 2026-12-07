@@ -1,0 +1,538 @@
+{
+  "pack_id": "marriage_certificates",
+  "name": "Giấy chứng nhận Kết hôn",
+  "entries": [
+    {
+      "id": "gckh-giay-chung-nhan-ket-hon-marriage-certificate",
+      "vi": "GIẤY CHỨNG NHẬN KẾT HÔN",
+      "en": "MARRIAGE CERTIFICATE",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ban-chinh-the-original",
+      "vi": "(BẢN CHÍNH)",
+      "en": "(THE ORIGINAL)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-so-no",
+      "vi": "Số: ...",
+      "en": "No.: ...",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-quyen-so-book-no",
+      "vi": "Quyển số: ...",
+      "en": "Book No.: ...",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-noi-dang-ky-ket-hon-place-of-marriage-re",
+      "vi": "Nơi đăng ký kết hôn",
+      "en": "Place of marriage registration",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ngay-dang-ky-date-of-registration",
+      "vi": "Ngày đăng ký",
+      "en": "Date of registration",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ho-va-ten-chong-surname-middle-name-",
+      "vi": "Họ và tên chồng",
+      "en": "Surname, middle name, and first name of the Husband",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ngay-sinh-chong-date-of-birth",
+      "vi": "Ngày sinh (chồng)",
+      "en": "Date of birth",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-dan-toc-chong-ethnic-group",
+      "vi": "Dân tộc (chồng)",
+      "en": "Ethnic group",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-quoc-tich-chong-nationality",
+      "vi": "Quốc tịch (chồng)",
+      "en": "Nationality",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-noi-cu-tru-chong-place-of-residence",
+      "vi": "Nơi cư trú (chồng)",
+      "en": "Place of residence",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-so-cmnd-cccd-chong-personal-identity-do",
+      "vi": "Số CMND/CCCD (chồng)",
+      "en": "Personal identity document",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ho-va-ten-vo-surname-middle-name-",
+      "vi": "Họ và tên vợ",
+      "en": "Surname, middle name, and first name of the Wife",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-chong-ky-ghi-ro-ho-ten-husband-signature-su",
+      "vi": "Chồng (Ký, ghi rõ họ tên)",
+      "en": "Husband (Signature, surname, middle name, and first name)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-da-ky-signed",
+      "vi": "(Đã ký)",
+      "en": "(Signed)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-vo-ky-ghi-ro-ho-ten-wife-signature-surna",
+      "vi": "Vợ (Ký, ghi rõ họ tên)",
+      "en": "Wife (Signature, surname, middle name, and first name)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-noi-dang-ky-uy-ban-nhan-dan-place-of-registratio",
+      "vi": "Nơi đăng ký: Ủy ban nhân dân ...",
+      "en": "Place of registration: People's Committee of ...",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ngay-dang-ky-date-of-registration-2",
+      "vi": "Ngày đăng ký: ...",
+      "en": "Date of registration: ...",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ghi-chu-note",
+      "vi": "Ghi chú",
+      "en": "Note",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-nguoi-lap-ky-ghi-ro-ho-ten-made-by-signature-an",
+      "vi": "Người lập (Ký, ghi rõ họ tên)",
+      "en": "Made by (Signature and full name)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-nguoi-ky-giay-chung-nhan-ket-hon-the-marriage-certifi",
+      "vi": "Người ký giấy chứng nhận kết hôn",
+      "en": "THE MARRIAGE CERTIFICATE IS SIGNED BY",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-signature-surname-mi",
+      "vi": "(Ký, ghi rõ họ tên, chức vụ và đóng dấu)",
+      "en": "(Signature, surname, middle name, first name, position, and seal)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-pho-chu-tich-vice-chairperson",
+      "vi": "PHÓ CHỦ TỊCH",
+      "en": "VICE-CHAIRPERSON",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-pp-chu-tich-p-p-chairperson",
+      "vi": "PP. CHỦ TỊCH",
+      "en": "P.P. CHAIRPERSON",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-da-ky-va-dong-dau-signed-and-sealed",
+      "vi": "(Đã ký và đóng dấu)",
+      "en": "(Signed and sealed)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-form-tp-ht-2010-kh-2-form-tp-ht-2010-kh-2",
+      "vi": "Form TP/HT-2010 – KH.2",
+      "en": "Form TP/HT-2010 – KH.2 (giữ nguyên)",
+      "doc_types": [
+        "GCKH",
+        "DKKH"
+      ],
+      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tpht6-chung-nhan-ket-hon-marriage-certificate",
+      "vi": "CHỨNG NHẬN KẾT HÔN",
+      "en": "MARRIAGE CERTIFICATE",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mẫu chứng nhận kết hôn 1997",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-mau-tp-ht6-form-tp-ht6",
+      "vi": "Mẫu TP/HT6",
+      "en": "Form: TP/HT6",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-ho-ten-vo-full-name-of-the-wif",
+      "vi": "Họ tên vợ",
+      "en": "Full Name of the Wife",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-ho-ten-chong-full-name-of-the-hus",
+      "vi": "Họ tên chồng",
+      "en": "Full Name of the Husband",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-sinh-ngay-date-of-birth",
+      "vi": "Sinh ngày",
+      "en": "Date of birth",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-que-quan-hometown",
+      "vi": "Quê quán",
+      "en": "Hometown",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Dùng Hometown tương tự mẫu 2008",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-noi-thuong-tru-permanent-residence",
+      "vi": "Nơi thường trú",
+      "en": "Permanent Residence",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-nghe-nghiep-occupation",
+      "vi": "Nghề nghiệp",
+      "en": "Occupation",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-lam-vuon-gardener",
+      "vi": "Làm vườn",
+      "en": "Gardener",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-so-cmnd-hoac-ho-chieu-id-card-or-passport-",
+      "vi": "Số CMND hoặc Hộ chiếu",
+      "en": "ID Card or Passport No.",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-chu-ky-nguoi-vo-signature-of-the-wif",
+      "vi": "Chữ ký người vợ",
+      "en": "Signature of the Wife",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-chu-ky-nguoi-chong-signature-of-the-hus",
+      "vi": "Chữ ký người chồng",
+      "en": "Signature of the Husband",
+      "doc_types": [
+        "GCKH",
+        "TP/HT6"
+      ],
+      "form_variant": "TP/HT6 (1997)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx"
+    }
+  ]
+}
