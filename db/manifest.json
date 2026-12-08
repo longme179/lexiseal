@@ -13,7 +13,9 @@
         "BTP/HT-2006-KS.1",
         "GCKH",
         "GKSDĐ",
+        "HEALTH_FACILITY",
         "LLTP2",
+        "TLKH",
         "TLKS",
         "TP/HT 3"
       ]
@@ -26,6 +28,7 @@
       "doc_types": [
         "DKKH",
         "GCKH",
+        "TLKH",
         "TP/HT6"
       ]
     },
@@ -74,6 +77,17 @@
         "US_COURT_TX",
         "US_MARRIAGE_MD",
         "US_MARRIAGE_UT"
+      ]
+    },
+    {
+      "id": "cards_and_certificates",
+      "name": "Thẻ & Giấy chứng nhận (BHYT, Học sinh)",
+      "description": "Thẻ Bảo hiểm Y tế (BHYT), Thẻ học sinh (THE_HS) và Giấy chứng nhận học sinh (GCN).",
+      "file": "packs/cards_and_certificates.json",
+      "doc_types": [
+        "BHYT",
+        "GCN",
+        "THE_HS"
       ]
     }
   ]

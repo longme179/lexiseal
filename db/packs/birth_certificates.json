@@ -14,7 +14,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-ban-sao-the-copy",
@@ -28,7 +30,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-ban-chinh-the-original",
@@ -42,7 +46,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-ho-va-ten-full-name",
@@ -56,7 +62,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-gioi-tinh-gender",
@@ -70,7 +78,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-ngay-thang-nam-sinh-date-of-birth",
@@ -84,7 +94,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-viet-bang-chu-written-in-words",
@@ -98,7 +110,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-noi-sinh-place-of-birth",
@@ -112,7 +126,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-dan-toc-ethnic-group",
@@ -126,7 +142,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-quoc-tich-nationality",
@@ -140,7 +158,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-que-quan-place-of-origin",
@@ -154,7 +174,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-ho-va-ten-cha-full-name-of-the-fat",
@@ -168,7 +190,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-dan-toc-cha-ethnic-group",
@@ -182,7 +206,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-quoc-tich-cha-nationality",
@@ -196,7 +222,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-ho-va-ten-me-full-name-of-the-mot",
@@ -210,7 +238,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-ho-va-ten-nguoi-di-khai-sinh-full-name-of-the-bir",
@@ -224,7 +254,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-quan-he-voi-nguoi-duoc-khai-sinh-relationship-with-th",
@@ -238,7 +270,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-dang-ky-ngay-thang-nam-registered-on",
@@ -252,7 +286,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-can-bo-tu-phap-ho-tich-judicial-civil-statu",
@@ -266,7 +302,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-da-ky-signed",
@@ -280,7 +318,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
@@ -294,7 +334,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-chu-tich-pho-chu-tich-vice-chairperson",
@@ -308,7 +350,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-da-ky-va-dong-dau-signed-and-sealed",
@@ -322,7 +366,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-sao-tu-so-dang-ky-khai-sinh-copied-from-the-birt",
@@ -336,7 +382,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-uy-ban-nhan-dan-xa-phuong-people-s-committee",
@@ -350,7 +398,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-commune-ward-commune-ward",
@@ -364,7 +414,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-rural-district-urban-district-rural-district-urban",
@@ -378,7 +430,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "bc-province-city-province-city",
@@ -392,7 +446,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
     },
     {
       "id": "tlks-trich-luc-khai-sinh-extract-from-birth-c",
@@ -405,7 +461,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-ban-sao-the-copy",
@@ -418,7 +476,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-ho-va-ten-surname-middle-name-",
@@ -431,7 +491,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-ngay-thang-nam-sinh-date-of-birth",
@@ -444,7 +506,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-viet-bang-chu-written-in-words",
@@ -457,7 +521,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-gioi-tinh-sex",
@@ -470,7 +536,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-dan-toc-ethnic-group",
@@ -483,7 +551,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-quoc-tich-nationality",
@@ -496,7 +566,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-noi-sinh-place-of-birth",
@@ -509,7 +581,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-que-quan-homeland",
@@ -522,7 +596,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-so-dinh-danh-ca-nhan-personal-identificat",
@@ -535,7 +611,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-ho-va-ten-me-surname-middle-name-",
@@ -548,7 +626,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-nam-sinh-me-year-of-birth",
@@ -561,7 +641,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-noi-cu-tru-me-residence-place",
@@ -574,7 +656,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-ho-va-ten-cha-surname-middle-name-",
@@ -587,7 +671,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-noi-dang-ky-khai-sinh-place-of-birth-regis",
@@ -600,7 +686,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-so-ngay-no-date",
@@ -613,7 +701,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-ghi-chu-trich-sao-tu-so-khai-sinh-note-making-the-extr",
@@ -626,7 +716,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-uy-ban-nhan-dan-ten-tinh-huyen-xa-pe",
@@ -639,7 +731,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-so-tlks-bs-no-tlks-bs",
@@ -652,7 +746,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-ngay-date",
@@ -665,7 +761,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-trich-luc-do-ky-the-extract-is-signe",
@@ -678,7 +776,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-pp-chu-tich-pp-chairperson",
@@ -691,7 +791,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-pho-chu-tich-vice-chairperson",
@@ -704,7 +806,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "tlks-da-ky-va-dong-dau-signed-and-sealed",
@@ -717,7 +821,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "gksdđ-giay-khai-sinh-dinh-danh-birth-certificate",
@@ -730,7 +836,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ban-chinh-the-original",
@@ -743,7 +851,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ban-sao-the-copy",
@@ -756,7 +866,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ho-chu-dem-ten-surname-middle-name-",
@@ -769,7 +881,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ngay-thang-nam-sinh-date-of-birth",
@@ -782,7 +896,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ghi-bang-chu-viet-bang-chu-written-in-words",
@@ -795,7 +911,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-gioi-tinh-sex",
@@ -808,7 +926,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-dan-toc-ethnic-group",
@@ -821,7 +941,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-quoc-tich-nationality",
@@ -834,7 +956,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-noi-sinh-place-of-birth",
@@ -847,7 +971,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-que-quan-homeland",
@@ -860,7 +986,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-so-dinh-danh-ca-nhan-personal-identificat",
@@ -873,7 +1001,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ho-chu-dem-ten-nguoi-me-surname-middle-name-",
@@ -886,7 +1016,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-nam-sinh-me-year-of-birth",
@@ -899,7 +1031,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-noi-cu-tru-me-residence-place",
@@ -912,7 +1046,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ho-chu-dem-ten-nguoi-cha-surname-middle-name-",
@@ -925,7 +1061,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-nguoi-di-khai-sinh-surname-middle-name-",
@@ -938,7 +1076,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-giay-to-tuy-than-personal-identity-do",
@@ -951,7 +1091,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-giay-to-tuy-than-ghi-chi-tiet-personal-identity-do",
@@ -964,7 +1106,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-noi-dang-ky-khai-sinh-place-of-birth-regis",
@@ -977,7 +1121,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ngay-thang-nam-dang-ky-date-of-registration",
@@ -990,7 +1136,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ghi-chu-note",
@@ -1003,7 +1151,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-sao-tu-so-dang-ky-khai-sinh-copied-from-the-birt",
@@ -1016,7 +1166,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-uy-ban-nhan-dan-people-s-committee-o",
@@ -1029,7 +1181,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-so-quyen-so-no-book-no",
@@ -1042,7 +1196,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-trich-sao-copied-extracted",
@@ -1055,7 +1211,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-uy-ban-nhan-dan-ky-the-birth-certificat",
@@ -1068,7 +1226,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-signature-surname-mi",
@@ -1081,7 +1241,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-definitive--signature-full-name-",
@@ -1094,7 +1256,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-chu-tich-pho-chu-tich-chairperson-vice-cha",
@@ -1107,7 +1271,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "gksdđ-da-ky-va-dong-dau-signed-and-sealed",
@@ -1120,7 +1286,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "bc-cong-hoa-xa-hoi-chu-nghia-viet-nam-socialist-republic-o",
@@ -1139,7 +1307,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "bc-doc-lap-tu-do-hanh-phuc-independence-freedom",
@@ -1158,7 +1328,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS"
     },
     {
       "id": "bc-quoc-huy-national-emblem",
@@ -1174,7 +1346,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md",
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)"
     },
     {
       "id": "tpht3-nam-hay-nu-male-or-female",
@@ -1188,7 +1362,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Biến thể giới tính mẫu 1993",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-phan-khai-ve-cha-me-parents-records",
@@ -1202,7 +1378,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Tiêu đề bảng cha mẹ",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-nguoi-me-mother",
@@ -1216,7 +1394,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Cột bảng cha mẹ",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-nguoi-cha-father",
@@ -1230,7 +1410,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Cột bảng cha mẹ",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-tuoi-age",
@@ -1244,7 +1426,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-nghe-nghiep-occupation",
@@ -1258,7 +1442,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-lam-vuon-gardener",
@@ -1272,7 +1458,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Nghề nghiệp nông thôn",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-noi-thuong-tru-permanent-residence",
@@ -1286,7 +1474,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-cu-full-name-age-perman",
@@ -1300,7 +1490,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-cha-dung-khai-father-as-the-declar",
@@ -1314,7 +1506,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-nguoi-dung-khai-ky-birth-declarant",
@@ -1328,7 +1522,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Kèm (Signed)",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-chung-nhan-sao-y-ban-chinh-certified-true-copy-",
@@ -1342,7 +1538,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Cụm chứng thực sao y bản chính",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-t-m-ubnd-ky-ten-dong-dau-on-behalf-of-people-",
@@ -1356,7 +1554,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-t-l-chu-tich-pp-chairperson",
@@ -1370,7 +1570,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Thừa lệnh Chủ tịch",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "tpht3-chanh-van-phong-chief-of-office",
@@ -1384,7 +1586,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Chức danh ký chứng thực",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx",
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3"
     },
     {
       "id": "ks08-dang-ky-lai-re-registration",
@@ -1398,7 +1602,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Dấu đỏ đăng ký lại khai sinh",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx",
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1"
     },
     {
       "id": "ks08-que-quan-hometown",
@@ -1412,7 +1618,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Biến thể mới bên cạnh Place of origin và Homeland",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx",
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1"
     },
     {
       "id": "ks08-quan-he-voi-nguoi-duoc-khai-sinh-relation-with-the-pe",
@@ -1426,7 +1634,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Biến thể của Relationship with...",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx",
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1"
     },
     {
       "id": "ks08-chu-ky-cua-nguoi-di-khai-sinh-birth-declarant-s-si",
@@ -1440,7 +1650,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx",
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1"
     },
     {
       "id": "ks08-can-bo-tu-phap-ho-tich-judicial-civil-statu",
@@ -1454,7 +1666,9 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx",
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1"
     },
     {
       "id": "ks08-giay-khai-sinh-nay-phai-duoc-giu-gin-can-than-ng-the-birth-certificat",
@@ -1468,7 +1682,238 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "notes": "Ghi chú cuối biểu mẫu",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx",
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1"
+    },
+    {
+      "id": "bc2-sao-tu-co-so-du-lieu-ho-tich-dien-tu-copied-from-the-elec",
+      "vi": "Sao từ Cơ sở dữ liệu hộ tịch điện tử",
+      "en": "Copied from the Electronic Civil Status Database",
+      "doc_types": [
+        "BC",
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao điện tử 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Căn cứ cấp bản sao từ Cơ sở dữ liệu hộ tịch điện tử (Thông tư 04/2020/TT-BTP, mẫu 2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-ghi-theo-so-trong-so-dang-ky-khai-sinh-enter-the-number-rec",
+      "vi": "Ghi theo số trong Sổ đăng ký khai sinh.",
+      "en": "Enter the number recorded in the Birth Registration Book.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chú thích (1) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-ghi-ten-co-quan-cap-ban-sao-giay-khai-sinh-enter-the-name-of-th",
+      "vi": "Ghi tên cơ quan cấp bản sao Giấy khai sinh.",
+      "en": "Enter the name of the authority issuing the copy of the Birth Certificate.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chú thích (2) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-ghi-theo-so-trong-so-theo-doi-viec-cap-ban-sao-c-enter-the-number-rec",
+      "vi": "Ghi theo số trong Sổ theo dõi việc cấp bản sao của cơ quan cấp bản sao Trích lục hộ tịch.",
+      "en": "Enter the number recorded in the Register for Monitoring the Issuance of Copies maintained by the authority issuing the Extract of Civil Status Records.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chú thích (3) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-tuy-theo-cach-thuc-thuc-hien-ghi-ro-can-cu-cap-b-depending-on-the-met",
+      "vi": "Tuỳ theo cách thức thực hiện, ghi rõ căn cứ cấp bản sao từ: “Sổ đăng ký khai sinh” hoặc “Cơ sở dữ liệu hộ tịch điện tử”.",
+      "en": "Depending on the method used, specify the source from which the copy is issued: the “Birth Registration Book” or the “Electronic Civil Status Database”.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chú thích (4) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-benh-vien-nhan-dan-gia-dinh-gia-dinh-people-s-ho",
+      "vi": "Bệnh viện nhân dân Gia Định",
+      "en": "Gia Dinh People's Hospital",
+      "doc_types": [
+        "BC",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên bệnh viện trong mục Nơi sinh trên Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-benh-vien-tu-du-tu-du-hospital",
+      "vi": "Bệnh viện Từ Dũ",
+      "en": "Tu Du Hospital",
+      "doc_types": [
+        "BC",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2022",
+      "form_code": "GKS-BS (2015/2022)",
+      "form_variant": "Giấy khai sinh (Bản sao 2022)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên bệnh viện trong mục Nơi sinh trên Giấy khai sinh bản sao (đăng ký 2015, sao 2022).",
+      "source": "sample:gks_bs_2022"
+    },
+    {
+      "id": "bc2-kt-chu-tich-pp-chairperson",
+      "vi": "KT. CHỦ TỊCH",
+      "en": "PP. CHAIRPERSON",
+      "doc_types": [
+        "BC",
+        "TLKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TLKH-BS",
+      "form_variant": "Giấy khai sinh & Trích lục kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ký thay Chủ tịch trên bản sao Giấy khai sinh và Trích lục kết hôn (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-ghi-bang-chu-written-in-words",
+      "vi": "Ghi bằng chữ:",
+      "en": "Written in words:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Biến thể cụm ngày sinh bằng chữ trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-noi-cu-tru-residence-place",
+      "vi": "Nơi cư trú:",
+      "en": "Residence place:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn nơi cư trú của cha/mẹ trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-da-chet-deceased",
+      "vi": "Đã chết",
+      "en": "Deceased",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ghi chú tình trạng trong mục nơi cư trú của cha trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-nguoi-ky-giay-khai-sinh-the-birth-certificat",
+      "vi": "NGƯỜI KÝ GIẤY KHAI SINH",
+      "en": "THE BIRTH CERTIFICATE IS SIGNED BY",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề người ký bản chính trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-nguoi-ky-signatory",
+      "vi": "NGƯỜI KÝ",
+      "en": "SIGNATORY",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề người ký cấp bản sao trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-tuq-chu-tich-pp-chairperson",
+      "vi": "TUQ. CHỦ TỊCH",
+      "en": "PP. CHAIRPERSON",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Thừa ủy quyền Chủ tịch trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-truong-phong-tu-phap-head-of-justice-divi",
+      "vi": "TRƯỞNG PHÒNG TƯ PHÁP",
+      "en": "HEAD OF JUSTICE DIVISION",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh Trưởng phòng Tư pháp ký cấp bản sao Giấy khai sinh (1994/2025).",
+      "source": "sample:gks_dung"
     }
   ]
 }

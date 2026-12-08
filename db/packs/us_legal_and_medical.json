@@ -13,7 +13,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "Tiêu đề hồ sơ kết hôn bang Maryland",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-giay-phep-va-giay-chung-nhan-ket-hon-marriage-license-and",
@@ -26,7 +28,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "Tiêu đề giấy kết hôn bang Utah",
-      "source": "session:utah_marriage"
+      "source": "session:utah_marriage",
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate"
     },
     {
       "id": "usmed-so-ho-so-ket-hon-marriage-record-numb",
@@ -39,7 +43,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-tieu-bang-state",
@@ -54,7 +60,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:us_forms"
+      "source": "session:us_forms",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-hat-county",
@@ -69,7 +77,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:us_forms"
+      "source": "session:us_forms",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-toa-an-luu-dong-circuit-court",
@@ -82,7 +92,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-pho-thu-ky-deputy-clerk",
@@ -96,7 +108,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-thu-ky-toa-an-luu-dong-clerk-of-the-circuit",
@@ -109,7 +123,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-thu-ky-hat-county-clerk",
@@ -122,7 +138,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:utah_marriage"
+      "source": "session:utah_marriage",
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate"
     },
     {
       "id": "usmed-nguoi-chu-hon-officiant",
@@ -135,7 +153,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:utah_marriage"
+      "source": "session:utah_marriage",
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate"
     },
     {
       "id": "usmed-nhan-chung-witness",
@@ -148,7 +168,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:utah_marriage"
+      "source": "session:utah_marriage",
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate"
     },
     {
       "id": "usmed-tinh-trang-hon-nhan-marital-status",
@@ -162,7 +184,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-doc-than-single",
@@ -176,7 +200,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-quan-he-huyet-thong-hoac-hon-nhan-giua-cac-ben-k-relationship-of-the-",
@@ -189,7 +215,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-ho-ten-vien-chuc-co-tham-quyen-name-of-authorized-o",
@@ -202,7 +230,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-dong-dau-noi-embossed-seal",
@@ -215,7 +245,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage"
+      "source": "session:maryland_marriage",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record"
     },
     {
       "id": "usmed-don-xin-doi-ten-cua-nguoi-thanh-nien-petition-to-change-t",
@@ -228,7 +260,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "Bỏ dòng tiếng Tây Ban Nha trùng lặp",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-nguoi-nop-don-petitioner",
@@ -241,7 +275,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-thu-ky-toa-an-khu-vuc-district-clerk",
@@ -254,7 +290,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-toa-an-khu-vuc-so-131-131st-district-court",
@@ -267,7 +305,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-toi-nhe-loai-a-hoac-b-hoac-trong-toi-class-a-or-b-misdeme",
@@ -280,7 +320,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-co-quan-tu-phap-hinh-su-texas-tdcj-texas-department-of-",
@@ -293,7 +335,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-cong-chung-vien-tieu-bang-texas-notary-public-state-",
@@ -306,7 +350,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-phu-luc-a-b-c-exhibit-a-b-c",
@@ -319,7 +365,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-the-lan-dau-van-tay-fingerprint-card",
@@ -332,7 +380,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-ly-do-lan-dau-van-tay-doi-ten-reason-fingerprinted",
@@ -345,7 +395,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-so-an-sinh-xa-hoi-social-security-numb",
@@ -358,7 +410,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-chu-ky-cua-vien-chuc-lay-dau-van-tay-signature-of-officia",
@@ -371,7 +425,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-bon-ngon-tay-trai-phai-lan-dong-thoi-left-right-four-fing",
@@ -384,7 +440,9 @@
       "direction_origin": "en->vi",
       "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change"
+      "source": "session:texas_name_change",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258"
     },
     {
       "id": "usmed-tram-y-te-xa-commune-health-stati",
@@ -399,7 +457,9 @@
       "direction_origin": "bidirectional",
       "status": "session_verified",
       "notes": "Tuyến y tế cơ sở xã/phường; phân biệt với Trung tâm Y tế (Health Center)",
-      "source": "session:medical_research"
+      "source": "session:medical_research",
+      "doc_year": "2025",
+      "form_code": "TT 33/2015/TT-BYT & TT 43/2025/TT-BYT"
     },
     {
       "id": "usmed-tram-y-te-xa-tam-phu-tam-phu-commune-heal",
@@ -413,7 +473,9 @@
       "direction_origin": "bidirectional",
       "status": "session_verified",
       "notes": "Trật tự từ chuẩn: [Tên xã] Commune Health Station",
-      "source": "session:medical_research"
+      "source": "session:medical_research",
+      "doc_year": "2020",
+      "form_code": "Mẫu Nơi sinh (Bệnh viện)"
     },
     {
       "id": "usmed-benh-vien-da-khoa-general-hospital",
@@ -428,7 +490,9 @@
       "direction_origin": "vi->en",
       "status": "corpus",
       "notes": "VD: Van Hanh General Hospital, Cai Nuoc District General Hospital",
-      "source": "corpus:civil_status"
+      "source": "corpus:civil_status",
+      "doc_year": "2020",
+      "form_code": "Mẫu Nơi sinh (Bệnh viện)"
     }
   ]
 }

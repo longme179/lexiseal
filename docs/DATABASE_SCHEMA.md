@@ -54,6 +54,8 @@ All dictionary data lives under `db/` as UTF-8 **NFC**-normalized JSON files.
 | `en` | `string` | Yes | Non-empty, UTF-8 NFC |
 | `doc_types` | `string[]` | Yes | Non-empty array of document-type tags |
 | `form_variant` | `string` | No | Form code or edition label (UTF-8 NFC) |
+| `doc_year` | `string` | No | Document year provenance (e.g. `"2024"`, UTF-8 NFC) |
+| `form_code` | `string` | No | Official form code (e.g. `"Mẫu BTP/HT-2006-KS.1"`, UTF-8 NFC) |
 | `direction_origin` | `string` | Yes | Enum: `"vi->en"`, `"en->vi"`, `"bidirectional"` |
 | `status` | `string` | Yes | Enum: `"definitive"`, `"verified_sample"`, `"session_verified"`, `"corpus"` |
 | `notes` | `string` | No | Usage or disambiguation notes |
@@ -62,7 +64,8 @@ All dictionary data lives under `db/` as UTF-8 **NFC**-normalized JSON files.
 ## 3. CSV Import / Export Contract
 
 - **Encoding**: Exported with **UTF-8 BOM** (`utf-8-sig`) for seamless Microsoft Excel opening; imported with BOM stripping.
-- **Columns** (exact order): `id,pack_id,vi,en,doc_types,form_variant,direction_origin,status,notes,source`
+- **Columns** (exact order): `id,pack_id,vi,en,doc_types,form_variant,doc_year,form_code,direction_origin,status,notes,source`
+- **Backwards compatibility**: Older JSON/CSV imports omitting `doc_year` or `form_code` default to `""`.
 - **`doc_types` encoding**: Pipe-delimited (`|`), e.g. `BC|GCKH`.
 
 ## 4. Validation & Generation Scripts

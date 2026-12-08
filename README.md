@@ -55,7 +55,7 @@ python3 app.py --host 127.0.0.1 --port 8765
 
 ## Modular Database (`db/`)
 
-`db/manifest.json` (`schema_version: "1.0"`) indexes **6 packs** (**374 entries**):
+`db/manifest.json` (`schema_version: "1.0"`) indexes **7 packs** (**427 entries**) with `doc_year` and `form_code` provenance:
 
 | Pack ID | Name | Document Types |
 |---|---|---|

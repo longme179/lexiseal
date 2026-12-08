@@ -347,6 +347,8 @@
     .badge-session_verified { background: var(--accent-soft); border-color: #ead3a4; color: #744c0d; }
     .badge-corpus { background: #f2f1ed; border-color: #dedbd2; color: #4f5450; }
     .badge-dt { background: #fff; border-color: var(--primary); color: var(--primary); }
+    .badge-code { background: #eef2ff; border-color: #c7d2fe; color: #1e3a8a; }
+    .badge-year { background: #f0fdf4; border-color: #bbf7d0; color: #166534; }
 
     .notes-line {
       font-size: 0.83rem;
@@ -539,6 +541,14 @@
             <input id="fVariant" type="text" placeholder="vd: Form mới / TP/HT6 (1997)" />
           </div>
           <div class="field">
+            <label for="fFormCode">Mã biểu mẫu (form_code)</label>
+            <input id="fFormCode" type="text" placeholder="vd: Mẫu BTP/HT-2006-KS.1" />
+          </div>
+          <div class="field">
+            <label for="fDocYear">Năm tài liệu (doc_year)</label>
+            <input id="fDocYear" type="text" placeholder="vd: 2024" />
+          </div>
+          <div class="field">
             <label for="fDir">Hướng gốc</label>
             <select id="fDir">
               <option value="vi->en">vi-&gt;en</option>
@@ -705,6 +715,12 @@
       const variantBadge = item.form_variant
         ? `<span class="badge">${escapeHtml(item.form_variant)}</span>`
         : "";
+      const codeBadge = item.form_code
+        ? `<span class="badge badge-code">Mã: ${escapeHtml(item.form_code)}</span>`
+        : "";
+      const yearBadge = item.doc_year
+        ? `<span class="badge badge-year">Năm: ${escapeHtml(item.doc_year)}</span>`
+        : "";
       const packBadge = `<span class="badge">${escapeHtml(item.pack_name || item.pack_id)}</span>`;
 
       return `
@@ -724,7 +740,7 @@
           </div>
           ${item.notes || item.source ? `<div class="notes-line">${item.notes ? escapeHtml(item.notes) : ""}${item.notes && item.source ? " · " : ""}${item.source ? `Nguồn: ${escapeHtml(item.source)}` : ""}</div>` : ""}
           <div class="meta-row">
-            <div class="badges">${statusBadge}${variantBadge}${dtBadges}${packBadge}</div>
+            <div class="badges">${statusBadge}${variantBadge}${codeBadge}${yearBadge}${dtBadges}${packBadge}</div>
             <div class="row-actions">
               <button class="btn btn-sm edit-btn" data-id="${escapeHtml(item.id)}">Sửa</button>
               <button class="btn btn-sm btn-danger del-btn" data-id="${escapeHtml(item.id)}">Xoá</button>
@@ -783,6 +799,8 @@
         el("fEn").value = item.en;
         el("fDocTypes").value = (item.doc_types || []).join(", ");
         el("fVariant").value = item.form_variant || "";
+        el("fFormCode").value = item.form_code || "";
+        el("fDocYear").value = item.doc_year || "";
         el("fDir").value = item.direction_origin || "vi->en";
         el("fStatus").value = item.status || "corpus";
         el("fSource").value = item.source || "";
@@ -883,6 +901,8 @@
         en: el("fEn").value.trim(),
         doc_types: el("fDocTypes").value.split(",").map((s) => s.trim()).filter(Boolean),
         form_variant: el("fVariant").value.trim(),
+        form_code: el("fFormCode").value.trim(),
+        doc_year: el("fDocYear").value.trim(),
         direction_origin: el("fDir").value,
         status: el("fStatus").value,
         source: el("fSource").value.trim(),

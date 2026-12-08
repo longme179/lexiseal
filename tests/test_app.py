@@ -175,7 +175,7 @@ class TestDictStoreIsolated(unittest.TestCase):
         self.assertEqual(variants["results"][1]["en"], "Place of origin")
 
     def test_atomic_crud_and_nfc_normalization(self) -> None:
-        # NFD input should be stored as NFC
+        # NFD input should be stored as NFC (including doc_year & form_code)
         nfd_vi = unicodedata.normalize("NFD", "Họ và tên")
         created = self.store.create_entry(
             {
@@ -184,11 +184,15 @@ class TestDictStoreIsolated(unittest.TestCase):
                 "en": "Full name",
                 "doc_types": ["BC"],
                 "form_variant": "Form cũ",
+                "doc_year": "2008",
+                "form_code": unicodedata.normalize("NFD", "Mẫu BTP/HT-2006"),
                 "status": "definitive",
             }
         )
         self.assertEqual(created["vi"], unicodedata.normalize("NFC", "Họ và tên"))
         self.assertTrue(unicodedata.is_normalized("NFC", created["vi"]))
+        self.assertEqual(created["doc_year"], "2008")
+        self.assertEqual(created["form_code"], unicodedata.normalize("NFC", "Mẫu BTP/HT-2006"))
 
         # Reload from disk to verify persistence
         reloaded = app.DictStore(self.db_dir)
@@ -198,10 +202,18 @@ class TestDictStoreIsolated(unittest.TestCase):
         # Update & move pack
         updated = reloaded.update_entry(
             created["id"],
-            {"en": "Full Name", "pack_id": "us_legal_and_medical", "status": "verified_sample"},
+            {
+                "en": "Full Name",
+                "pack_id": "us_legal_and_medical",
+                "status": "verified_sample",
+                "doc_year": "2024",
+                "form_code": "Mẫu 01-TT",
+            },
         )
         self.assertEqual(updated["pack_id"], "us_legal_and_medical")
         self.assertEqual(updated["en"], "Full Name")
+        self.assertEqual(updated["doc_year"], "2024")
+        self.assertEqual(updated["form_code"], "Mẫu 01-TT")
 
         # Delete
         deleted = reloaded.delete_entry(created["id"])
@@ -223,20 +235,28 @@ class TestDictStoreIsolated(unittest.TestCase):
         rows = list(csv.DictReader(io.StringIO(csv_bytes.decode("utf-8-sig"))))
         self.assertEqual(len(rows), 5)
 
-        # Import into a new pack via CSV
+        # Import into a new pack via CSV (with doc_year & form_code)
         new_csv = (
-            "\ufeffid,pack_id,vi,en,doc_types,form_variant,direction_origin,status,notes,source\r\n"
-            'custom-1,custom_pack,"Giấy xác nhận, bản chính","Confirmation Letter, Original","CUSTOM|CERT",2026,vi-en,session_verified,"Ghi chú tiếng Việt",manual\r\n'
+            "\ufeffid,pack_id,vi,en,doc_types,form_variant,doc_year,form_code,direction_origin,status,notes,source\r\n"
+            'custom-1,custom_pack,"Giấy xác nhận, bản chính","Confirmation Letter, Original","CUSTOM|CERT",2026,2026,"Mẫu 01",vi-en,session_verified,"Ghi chú tiếng Việt",manual\r\n'
         )
         summary = self.store.import_data("csv", new_csv.encode("utf-8"), mode="merge")
         self.assertEqual(summary["added"], 1)
         self.assertIn("custom_pack", summary["packs"])
 
+        # Backwards-compatible CSV import without doc_year/form_code columns
+        legacy_csv = (
+            "id,pack_id,vi,en,doc_types,form_variant,direction_origin,status,notes,source\r\n"
+            'custom-legacy,custom_pack,"Giấy cũ","Legacy Letter","CUSTOM",2008,vi-en,corpus,"",legacy\r\n'
+        )
+        summary_legacy = self.store.import_data("csv", legacy_csv.encode("utf-8"), mode="merge")
+        self.assertEqual(summary_legacy["added"], 1)
+
         # Export bundle JSON and re-import in replace mode
         bundle = self.store.export_json("all")
         self.assertEqual(len(bundle["packs"]), 3)
         rep = self.store.import_data("json", json.dumps(bundle, ensure_ascii=False), mode="replace")
-        self.assertEqual(rep["total_entries"], 7)
+        self.assertEqual(rep["total_entries"], 8)
 
 
 class TestLiveHttpAndLiveDb(unittest.TestCase):
@@ -277,8 +297,8 @@ class TestLiveHttpAndLiveDb(unittest.TestCase):
 
         status, meta = self._get_json("/api/meta")
         self.assertEqual(status, 200)
-        self.assertGreaterEqual(meta["total_entries"], 300)
-        self.assertEqual(len(meta["packs"]), 6)
+        self.assertGreaterEqual(meta["total_entries"], 427)
+        self.assertEqual(len(meta["packs"]), 7)
 
     def test_required_live_queries(self) -> None:
         vi_queries = [

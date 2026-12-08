@@ -37,7 +37,7 @@ var (
 	}
 	csvColumns = []string{
 		"id", "pack_id", "vi", "en", "doc_types",
-		"form_variant", "direction_origin", "status", "notes", "source",
+		"form_variant", "doc_year", "form_code", "direction_origin", "status", "notes", "source",
 	}
 )
 
@@ -59,6 +59,8 @@ type Entry struct {
 	EN              string   `json:"en"`
 	DocTypes        []string `json:"doc_types"`
 	FormVariant     string   `json:"form_variant"`
+	DocYear         string   `json:"doc_year"`
+	FormCode        string   `json:"form_code"`
 	DirectionOrigin string   `json:"direction_origin"`
 	Status          string   `json:"status"`
 	Notes           string   `json:"notes"`
@@ -300,6 +302,8 @@ func normalizeEntry(raw Entry, packID string, existingIDs map[string]struct{}) (
 		EN:              en,
 		DocTypes:        normalizeDocTypes(raw.DocTypes),
 		FormVariant:     NormalizeNFC(raw.FormVariant),
+		DocYear:         NormalizeNFC(raw.DocYear),
+		FormCode:        NormalizeNFC(raw.FormCode),
 		DirectionOrigin: dir,
 		Status:          status,
 		Notes:           NormalizeNFC(raw.Notes),
@@ -709,6 +713,8 @@ type EntryPayload struct {
 	EN              string   `json:"en"`
 	DocTypes        []string `json:"doc_types"`
 	FormVariant     string   `json:"form_variant"`
+	DocYear         string   `json:"doc_year"`
+	FormCode        string   `json:"form_code"`
 	DirectionOrigin string   `json:"direction_origin"`
 	Status          string   `json:"status"`
 	Notes           string   `json:"notes"`
@@ -738,6 +744,8 @@ func (s *DictStore) CreateEntry(payload EntryPayload) (SearchResult, error) {
 		EN:              payload.EN,
 		DocTypes:        payload.DocTypes,
 		FormVariant:     payload.FormVariant,
+		DocYear:         payload.DocYear,
+		FormCode:        payload.FormCode,
 		DirectionOrigin: payload.DirectionOrigin,
 		Status:          payload.Status,
 		Notes:           payload.Notes,
@@ -806,6 +814,12 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 	}
 	if raw, ok := rawMap["form_variant"]; ok {
 		_ = json.Unmarshal(raw, &merged.FormVariant)
+	}
+	if raw, ok := rawMap["doc_year"]; ok {
+		_ = json.Unmarshal(raw, &merged.DocYear)
+	}
+	if raw, ok := rawMap["form_code"]; ok {
+		_ = json.Unmarshal(raw, &merged.FormCode)
 	}
 	if raw, ok := rawMap["direction_origin"]; ok {
 		_ = json.Unmarshal(raw, &merged.DirectionOrigin)
@@ -969,6 +983,8 @@ func (s *DictStore) ExportCSV(packID string) ([]byte, error) {
 				e.EN,
 				strings.Join(e.DocTypes, "|"),
 				e.FormVariant,
+				e.DocYear,
+				e.FormCode,
 				dir,
 				st,
 				e.Notes,
@@ -1111,6 +1127,8 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 				EN:              getCol(row, "en"),
 				DocTypes:        parseDocTypesString(getCol(row, "doc_types")),
 				FormVariant:     getCol(row, "form_variant"),
+				DocYear:         getCol(row, "doc_year"),
+				FormCode:        getCol(row, "form_code"),
 				DirectionOrigin: getCol(row, "direction_origin"),
 				Status:          getCol(row, "status"),
 				Notes:           getCol(row, "notes"),

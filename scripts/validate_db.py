@@ -64,6 +64,13 @@ def validate_db(db_dir: Path) -> int:
                 errors.append(f"Entry {eid}: invalid status {e.get('status')!r}")
             if e.get("direction_origin") not in VALID_DIR:
                 errors.append(f"Entry {eid}: invalid direction_origin {e.get('direction_origin')!r}")
+            for opt_field in ("doc_year", "form_code"):
+                if opt_field in e and e[opt_field] is not None:
+                    oval = e[opt_field]
+                    if not isinstance(oval, str):
+                        errors.append(f"Entry {eid}: {opt_field} must be a string")
+                    elif unicodedata.normalize("NFC", oval) != oval:
+                        errors.append(f"Entry {eid}: {opt_field} is not NFC normalized")
             total_entries += 1
 
     if errors:

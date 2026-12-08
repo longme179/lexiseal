@@ -1,0 +1,323 @@
+{
+  "pack_id": "cards_and_certificates",
+  "name": "Thẻ & Giấy chứng nhận (BHYT, Học sinh)",
+  "entries": [
+    {
+      "id": "card-giay-chung-nhan-certificate",
+      "vi": "GIẤY CHỨNG NHẬN",
+      "en": "CERTIFICATE",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Giấy chứng nhận học sinh Trường Trung học Thực hành Sài Gòn (2026, Số 12/GCN-THSG).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-truong-trung-hoc-thuc-hanh-sai-gon-saigon-practical-hig",
+      "vi": "Trường Trung học Thực hành Sài Gòn",
+      "en": "Saigon Practical High School",
+      "doc_types": [
+        "GCN",
+        "THE_HS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận & Thẻ học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên trường trực thuộc Đại học Sài Gòn trên Giấy chứng nhận & Thẻ học sinh (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-ban-giam-hieu-the-school-administr",
+      "vi": "Ban giám hiệu",
+      "en": "The School Administration",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chủ thể xác nhận trên Giấy chứng nhận học sinh (2026, Số 12/GCN-THSG).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-hoc-sinh-student",
+      "vi": "Học sinh:",
+      "en": "Student:",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn trường thông tin học sinh trên Giấy chứng nhận (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-la-hoc-sinh-lop-class",
+      "vi": "Là học sinh lớp:",
+      "en": "Class:",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn lớp học trên Giấy chứng nhận học sinh (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-nam-hoc-academic-year",
+      "vi": "Năm học:",
+      "en": "Academic Year:",
+      "doc_types": [
+        "GCN",
+        "THE_HS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận & Thẻ học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn năm học trên Giấy chứng nhận và Thẻ học sinh (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-ly-do-xin-cap-purpose-of-issuance",
+      "vi": "Lý do xin cấp:",
+      "en": "Purpose of Issuance:",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn lý do xin cấp trên Giấy chứng nhận học sinh (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-bo-sung-ho-so-xin-visa-du-lich-o-canada-to-supplement-the-ap",
+      "vi": "Bổ sung hồ sơ xin visa du lịch ở Canada.",
+      "en": "To supplement the application documents for a Canadian tourist visa.",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cụm lý do xin cấp visa du lịch trên Giấy chứng nhận học sinh (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-pho-hieu-truong-vice-principal",
+      "vi": "PHÓ HIỆU TRƯỞNG",
+      "en": "VICE – PRINCIPAL",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh người ký Giấy chứng nhận học sinh (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-giay-chung-nhan-nay-co-gia-tri-this-certificate-is-",
+      "vi": "Giấy chứng nhận này có giá trị:",
+      "en": "This certificate is valid",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Dòng thời hạn hiệu lực trên Giấy chứng nhận học sinh (2026).",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "card-the-hoc-sinh-student-card",
+      "vi": "THẺ HỌC SINH",
+      "en": "STUDENT CARD",
+      "doc_types": [
+        "THE_HS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Thẻ học sinh THSG (2026)",
+      "form_variant": "Thẻ học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Thẻ học sinh Trường Trung học Thực hành Sài Gòn (2026).",
+      "source": "sample:the_hs_2026"
+    },
+    {
+      "id": "card-ho-ten-hoc-sinh-full-name",
+      "vi": "Họ tên học sinh:",
+      "en": "FULL NAME:",
+      "doc_types": [
+        "THE_HS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Thẻ học sinh THSG (2026)",
+      "form_variant": "Thẻ học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn họ tên học sinh trên Thẻ học sinh (2026).",
+      "source": "sample:the_hs_2026"
+    },
+    {
+      "id": "card-hieu-truong-principal",
+      "vi": "Hiệu trưởng",
+      "en": "PRINCIPAL",
+      "doc_types": [
+        "THE_HS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Thẻ học sinh THSG (2026)",
+      "form_variant": "Thẻ học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh người ký trên Thẻ học sinh (2026).",
+      "source": "sample:the_hs_2026"
+    },
+    {
+      "id": "card-bao-hiem-xa-hoi-viet-nam-vietnam-social-secur",
+      "vi": "BẢO HIỂM XÃ HỘI VIỆT NAM",
+      "en": "VIETNAM SOCIAL SECURITY",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cơ quan phát hành Thẻ Bảo hiểm Y tế (2019).",
+      "source": "sample:bhyt_2019"
+    },
+    {
+      "id": "card-the-bao-hiem-y-te-health-insurance-car",
+      "vi": "THẺ BẢO HIỂM Y TẾ",
+      "en": "HEALTH INSURANCE CARD",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Thẻ Bảo hiểm Y tế (2019).",
+      "source": "sample:bhyt_2019"
+    },
+    {
+      "id": "card-ma-so-no",
+      "vi": "Mã số:",
+      "en": "No.:",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn mã số thẻ BHYT (2019).",
+      "source": "sample:bhyt_2019"
+    },
+    {
+      "id": "card-noi-dk-kcb-bd-place-of-first-exami",
+      "vi": "Nơi ĐK KCB BĐ:",
+      "en": "Place of first examination & treatment registration:",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nơi đăng ký khám chữa bệnh ban đầu trên Thẻ BHYT (2019).",
+      "source": "sample:bhyt_2019"
+    },
+    {
+      "id": "card-ma-code",
+      "vi": "Mã:",
+      "en": "Code:",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mã cơ sở khám chữa bệnh ban đầu trên Thẻ BHYT (2019).",
+      "source": "sample:bhyt_2019"
+    },
+    {
+      "id": "card-gia-tri-su-dung-tu-ngay-valid-from",
+      "vi": "Giá trị sử dụng: từ ngày",
+      "en": "Valid from:",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Thời hạn bắt đầu hiệu lực của Thẻ BHYT (2019).",
+      "source": "sample:bhyt_2019"
+    },
+    {
+      "id": "card-thoi-diem-du-05-nam-lien-tuc-tu-time-of-enough-05-co",
+      "vi": "Thời điểm đủ 05 năm liên tục: từ",
+      "en": "Time of enough 05 consecutive years: from",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mốc thời gian tham gia BHYT đủ 5 năm liên tục (2019).",
+      "source": "sample:bhyt_2019"
+    },
+    {
+      "id": "card-giam-doc-bhxh-tp-ho-chi-minh-director-of-the-soci",
+      "vi": "GIÁM ĐỐC BHXH TP HỒ CHÍ MINH",
+      "en": "DIRECTOR OF THE SOCIAL SECURITY AGENCY OF HO CHI MINH CITY",
+      "doc_types": [
+        "BHYT"
+      ],
+      "doc_year": "2019",
+      "form_code": "Thẻ BHYT (BHXH VN)",
+      "form_variant": "Thẻ Bảo hiểm Y tế (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh người ký cấp Thẻ BHYT TP.HCM (2019).",
+      "source": "sample:bhyt_2019"
+    }
+  ]
+}

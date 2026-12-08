@@ -43,6 +43,8 @@ CSV_COLUMNS = [
     "en",
     "doc_types",
     "form_variant",
+    "doc_year",
+    "form_code",
     "direction_origin",
     "status",
     "notes",
@@ -219,6 +221,8 @@ class DictStore:
 
         doc_types = normalize_doc_types(raw.get("doc_types"))
         form_variant = nfc(raw.get("form_variant"))
+        doc_year = nfc(raw.get("doc_year"))
+        form_code = nfc(raw.get("form_code"))
         notes = nfc(raw.get("notes"))
         source = nfc(raw.get("source"))
 
@@ -228,6 +232,8 @@ class DictStore:
             "en": en,
             "doc_types": doc_types,
             "form_variant": form_variant,
+            "doc_year": doc_year,
+            "form_code": form_code,
             "direction_origin": direction,
             "status": status,
             "notes": notes,
@@ -590,7 +596,9 @@ class DictStore:
                             "en": entry["en"],
                             "doc_types": "|".join(entry.get("doc_types", [])),
                             "form_variant": entry.get("form_variant", ""),
-                            "direction_origin": entry.get("direction_origin", "vi-en"),
+                            "doc_year": entry.get("doc_year", ""),
+                            "form_code": entry.get("form_code", ""),
+                            "direction_origin": entry.get("direction_origin", "vi->en"),
                             "status": entry.get("status", "corpus"),
                             "notes": entry.get("notes", ""),
                             "source": entry.get("source", ""),

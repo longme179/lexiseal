@@ -53,11 +53,11 @@ func TestAutoSeedingAndStoreParity(t *testing.T) {
 	}
 
 	meta := store.GetMeta()
-	if len(meta.Packs) != 6 {
-		t.Fatalf("expected 6 seeded packs, got %d", len(meta.Packs))
+	if len(meta.Packs) != 7 {
+		t.Fatalf("expected 7 seeded packs, got %d", len(meta.Packs))
 	}
-	if meta.TotalEntries < 374 {
-		t.Fatalf("expected >= 374 seeded entries, got %d", meta.TotalEntries)
+	if meta.TotalEntries < 427 {
+		t.Fatalf("expected >= 427 seeded entries, got %d", meta.TotalEntries)
 	}
 
 	// 2-way search & diacritic folding
@@ -104,13 +104,15 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 		}
 	}
 
-	// Create with NFD input -> stored as NFC
+	// Create with NFD input -> stored as NFC (including doc_year & form_code)
 	created, err := store.CreateEntry(EntryPayload{
 		PackID:      "birth_certificates",
 		VI:          "Giâ\u0301y xa\u0301c nhâ\u0323n",
 		EN:          "Confirmation Certificate",
 		DocTypes:    []string{"BC"},
 		FormVariant: "Test",
+		DocYear:     "2024",
+		FormCode:    "Mâ\u0303u 01-TT",
 		Status:      "session_verified",
 	})
 	if err != nil {
@@ -119,16 +121,21 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 	if created.VI != "Giấy xác nhận" {
 		t.Fatalf("expected NFC VI, got %q", created.VI)
 	}
+	if created.DocYear != "2024" || created.FormCode != "Mẫu 01-TT" {
+		t.Fatalf("expected DocYear='2024' & NFC FormCode='Mẫu 01-TT', got %q %q", created.DocYear, created.FormCode)
+	}
 
 	// Update & move pack
 	updated, err := store.UpdateEntry(created.ID, map[string]json.RawMessage{
-		"pack_id": json.RawMessage(`"us_legal_and_medical"`),
-		"en":      json.RawMessage(`"Updated Confirmation"`),
+		"pack_id":   json.RawMessage(`"us_legal_and_medical"`),
+		"en":        json.RawMessage(`"Updated Confirmation"`),
+		"doc_year":  json.RawMessage(`"2025"`),
+		"form_code": json.RawMessage(`"Mẫu 02-TT"`),
 	})
 	if err != nil {
 		t.Fatalf("UpdateEntry failed: %v", err)
 	}
-	if updated.PackID != "us_legal_and_medical" || updated.EN != "Updated Confirmation" {
+	if updated.PackID != "us_legal_and_medical" || updated.EN != "Updated Confirmation" || updated.DocYear != "2025" || updated.FormCode != "Mẫu 02-TT" {
 		t.Fatalf("unexpected updated entry: %+v", updated)
 	}
 
@@ -161,11 +168,19 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 		t.Fatalf("CSV parse failed: %v", err)
 	}
 
-	customCSV := "\xEF\xBB\xBFid,pack_id,vi,en,doc_types,form_variant,direction_origin,status,notes,source\r\n" +
-		"custom-1,custom_pack,\"Giấy mới\",\"New Document\",\"CUSTOM|DOC\",2026,vi->en,session_verified,\"Ghi chú\",test\r\n"
+	customCSV := "\xEF\xBB\xBFid,pack_id,vi,en,doc_types,form_variant,doc_year,form_code,direction_origin,status,notes,source\r\n" +
+		"custom-1,custom_pack,\"Giấy mới\",\"New Document\",\"CUSTOM|DOC\",2026,2026,\"Mẫu 01\",vi->en,session_verified,\"Ghi chú\",test\r\n"
 	summary, err := reloaded.ImportData("csv", []byte(customCSV), "merge", "")
 	if err != nil || summary.Added != 1 {
 		t.Fatalf("CSV ImportData failed: summary=%+v err=%v", summary, err)
+	}
+
+	// Backwards-compatible CSV import without doc_year/form_code columns
+	legacyCSV := "id,pack_id,vi,en,doc_types,form_variant,direction_origin,status,notes,source\r\n" +
+		"custom-legacy,custom_pack,\"Giấy cũ\",\"Legacy Document\",\"CUSTOM\",2008,vi->en,corpus,\"\",legacy\r\n"
+	summaryLegacy, err := reloaded.ImportData("csv", []byte(legacyCSV), "merge", "")
+	if err != nil || summaryLegacy.Added != 1 {
+		t.Fatalf("Legacy CSV ImportData failed: summary=%+v err=%v", summaryLegacy, err)
 	}
 
 	// JSON bundle export & replace import
@@ -175,7 +190,7 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 	}
 	bundleBytes, _ := json.Marshal(bundle)
 	rep, err := reloaded.ImportData("json", bundleBytes, "replace", "")
-	if err != nil || rep.TotalEntries != summary.TotalEntries {
+	if err != nil || rep.TotalEntries != summaryLegacy.TotalEntries {
 		t.Fatalf("JSON replace round-trip failed: rep=%+v err=%v", rep, err)
 	}
 }
@@ -220,7 +235,7 @@ func TestHTTPEndpoints(t *testing.T) {
 	var meta MetaResponse
 	_ = json.NewDecoder(resp.Body).Decode(&meta)
 	_ = resp.Body.Close()
-	if len(meta.Packs) != 6 || meta.TotalEntries < 374 {
+	if len(meta.Packs) != 7 || meta.TotalEntries < 427 {
 		t.Fatalf("unexpected meta: %+v", meta)
 	}
 
