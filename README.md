@@ -6,7 +6,8 @@
 
 <p align="center">
   <strong>Bilingual Vietnamese ↔ English Legal &amp; Civil Status Dictionary</strong><br>
-  <em>Từ điển Tra cứu Thuật ngữ Pháp lý &amp; Hộ tịch Song ngữ Việt ↔ Anh</em>
+  <em>Từ điển Tra cứu Thuật ngữ Pháp lý &amp; Hộ tịch Song ngữ Việt ↔ Anh</em><br><br>
+  <strong>Live Web App:</strong> <a href="https://lexiseal.vercel.app">https://lexiseal.vercel.app</a>
 </p>
 
 ---
