@@ -3,6 +3,105 @@
   "name": "Giấy khai sinh & Trích lục",
   "entries": [
     {
+      "id": "bc-1-ghi-theo-so-cua-so-dang-ky-khai-sinh-1-state-based-on-the",
+      "vi": "(1) Ghi theo số của Sổ đăng ký khai sinh.",
+      "en": "(1) State based on the number of the Birth Register.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side note 1."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side note 1.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-2-ghi-ten-co-quan-cap-ban-sao-giay-khai-sinh-2-state-the-name-of-",
+      "vi": "(2) Ghi tên cơ quan cấp bản sao Giấy khai sinh.",
+      "en": "(2) State the name of the Issuing Authority of the copy of the Birth Certificate.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side note 2."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side note 2.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-3-tuy-theo-hinh-thuc-thuc-hien-ghi-ro-can-cu-cap-3-depending-on-the-m",
+      "vi": "(3) Tùy theo hình thức thực hiện, ghi rõ căn cứ cấp bản sao từ Sổ đăng ký khai sinh hoặc Cơ sở dữ liệu hộ tịch điện tử.",
+      "en": "(3) Depending on the method of implementation, specify the grounds for issuing the copy from the Birth Register or the Electronic Civil Status Database.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side note 3."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side note 3.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "bc-can-bo-tu-phap-ho-tich-judicial-civil-statu",
       "vi": "Cán bộ Tư pháp hộ tịch",
       "en": "Judicial – Civil Status Registrar",
@@ -102,51 +201,6 @@
       "source": "translation_algorithm.md"
     },
     {
-      "id": "bc-cong-hoa-xa-hoi-chu-nghia-viet-nam-socialist-republic-o",
-      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
-      "en": "SOCIALIST REPUBLIC OF VIETNAM",
-      "doc_types": [
-        "BANG",
-        "BC",
-        "BS",
-        "GCKH",
-        "GKSDĐ",
-        "LLTP2",
-        "TLKS"
-      ],
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS",
-      "form_variant": "Quốc hiệu chuẩn",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "tags": [
-        "address",
-        "education",
-        "header"
-      ],
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANG",
-            "BC",
-            "BS",
-            "GCKH",
-            "GKSDĐ",
-            "LLTP2",
-            "TLKS"
-          ],
-          "form_variant": "Quốc hiệu chuẩn",
-          "form_code": "Mẫu TLKS-BS",
-          "doc_year": "2020",
-          "status": "definitive",
-          "source": "translation_algorithm.md",
-          "notes": ""
-        }
-      ],
-      "notes": "",
-      "source": "translation_algorithm.md"
-    },
-    {
       "id": "bc-dan-toc-cha-ethnic-group",
       "vi": "Dân tộc (cha)",
       "en": "Ethnic group",
@@ -214,6 +268,39 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bc-ghi-chu-notes",
+      "vi": "Ghi chú:",
+      "en": "Notes:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side notes heading."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Back-side notes heading.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "bc-giay-khai-sinh-birth-certificate",
       "vi": "GIẤY KHAI SINH",
       "en": "BIRTH CERTIFICATE",
@@ -221,13 +308,15 @@
         "BC",
         "BS"
       ],
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "doc_year": "2006, 2026",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a | BTP/KS/20920",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "definitive",
       "tags": [
-        "civil-status"
+        "birth",
+        "civil-status",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -241,10 +330,186 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Document title."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Document title.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
+    },
+    {
+      "id": "bc-gioi-tinh-sex",
+      "vi": "Giới tính:",
+      "en": "Sex:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Sex label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Sex label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-ho-chu-dem-ten-nguoi-cha-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên người cha:",
+      "en": "Surname, middle name, first name of the Father:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Father full name label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Father full name label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-ho-chu-dem-ten-nguoi-di-khai-sinh-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên người đi khai sinh:",
+      "en": "Surname, middle name, first name of the Birth Declarant:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Birth declarant full name label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Birth declarant full name label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-ho-chu-dem-ten-nguoi-me-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên người mẹ:",
+      "en": "Surname, middle name, first name of the Mother:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Mother full name label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Mother full name label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-ho-chu-dem-ten-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên:",
+      "en": "Surname, middle name, first name:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Child full name label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Child full name label.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "bc-ho-va-ten-cha-full-name-of-the-fat",
@@ -349,6 +614,138 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bc-ky-ghi-ro-ho-chu-dem-ten-chuc-vu-va-dong-dau-signature-full-name-",
+      "vi": "(Ký, ghi rõ họ, chữ đệm, tên, chức vụ, và đóng dấu)",
+      "en": "(Signature, full name, position, and seal)",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Birth certificate signatory instruction."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Birth certificate signatory instruction.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-nam-sinh-year-of-birth",
+      "vi": "Năm sinh:",
+      "en": "Year of birth:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent year/date of birth label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent year/date of birth label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-noi-dang-ky-khai-sinh-place-of-birth-regis",
+      "vi": "Nơi đăng ký khai sinh:",
+      "en": "Place of birth registration:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Place of birth registration label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Place of birth registration label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-noi-sinh-place-of-birth",
+      "vi": "Nơi sinh:",
+      "en": "Place of birth:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Place of birth label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Place of birth label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "bc-province-city-province-city",
       "vi": "Province/City: ...",
       "en": "Province/City: ...",
@@ -413,6 +810,39 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-que-quan-homeland",
+      "vi": "Quê quán:",
+      "en": "Homeland:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Homeland label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Homeland label.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "bc-que-quan-place-of-origin",
@@ -587,6 +1017,39 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bc-so-dinh-danh-ca-nhan-personal-identificat",
+      "vi": "Số định danh cá nhân:",
+      "en": "Personal identification no.:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Personal identification number label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Personal identification number label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "bc-uy-ban-nhan-dan-xa-phuong-people-s-committee",
       "vi": "Ủy ban nhân dân (xã/phường)",
       "en": "PEOPLE'S COMMITTEE",
@@ -758,30 +1221,33 @@
       "doc_types": [
         "BC"
       ],
-      "doc_year": "2025",
-      "form_code": "038/1994 / 21/GKS-BS",
-      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "doc_year": "2026",
+      "form_code": "BTP/KS/20920",
+      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
+      "status": "definitive",
       "tags": [
+        "birth",
+        "civil-status",
         "date-time",
-        "education"
+        "education",
+        "print-ready"
       ],
       "occurrences": [
         {
           "doc_types": [
             "BC"
           ],
-          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
-          "form_code": "038/1994 / 21/GKS-BS",
-          "doc_year": "2025",
-          "status": "verified_sample",
-          "source": "sample:gks_dung",
-          "notes": "Biến thể cụm ngày sinh bằng chữ trên Giấy khai sinh bản sao (1994/2025)."
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Date of birth in words label."
         }
       ],
-      "notes": "Biến thể cụm ngày sinh bằng chữ trên Giấy khai sinh bản sao (1994/2025).",
-      "source": "sample:gks_dung"
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Date of birth in words label.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "bc2-ghi-ten-co-quan-cap-ban-sao-giay-khai-sinh-enter-the-name-of-th",
@@ -878,52 +1344,21 @@
       "source": "sample:gks_bs_2026"
     },
     {
-      "id": "bc2-kt-chu-tich-pp-chairperson",
-      "vi": "KT. CHỦ TỊCH",
-      "en": "PP. CHAIRPERSON",
-      "doc_types": [
-        "BC",
-        "TLKH"
-      ],
-      "doc_year": "2026",
-      "form_code": "GKS-BS / TLKH-BS",
-      "form_variant": "Giấy khai sinh & Trích lục kết hôn (2026)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "tags": [
-        "signature"
-      ],
-      "occurrences": [
-        {
-          "doc_types": [
-            "BC",
-            "TLKH"
-          ],
-          "form_variant": "Giấy khai sinh & Trích lục kết hôn (2026)",
-          "form_code": "GKS-BS / TLKH-BS",
-          "doc_year": "2026",
-          "status": "verified_sample",
-          "source": "sample:gks_bs_2026",
-          "notes": "Ký thay Chủ tịch trên bản sao Giấy khai sinh và Trích lục kết hôn (2026)."
-        }
-      ],
-      "notes": "Ký thay Chủ tịch trên bản sao Giấy khai sinh và Trích lục kết hôn (2026).",
-      "source": "sample:gks_bs_2026"
-    },
-    {
       "id": "bc2-nguoi-ky-giay-khai-sinh-the-birth-certificat",
       "vi": "NGƯỜI KÝ GIẤY KHAI SINH",
       "en": "THE BIRTH CERTIFICATE IS SIGNED BY",
       "doc_types": [
         "BC"
       ],
-      "doc_year": "2025",
-      "form_code": "038/1994 / 21/GKS-BS",
-      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "doc_year": "2025, 2026",
+      "form_code": "038/1994 / 21/GKS-BS | BTP/KS/20920",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
+      "status": "definitive",
       "tags": [
+        "birth",
         "civil-status",
+        "print-ready",
         "signature"
       ],
       "occurrences": [
@@ -937,10 +1372,21 @@
           "status": "verified_sample",
           "source": "sample:gks_dung",
           "notes": "Tiêu đề người ký bản chính trên Giấy khai sinh bản sao (1994/2025)."
+        },
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Issuing signatory heading."
         }
       ],
-      "notes": "Tiêu đề người ký bản chính trên Giấy khai sinh bản sao (1994/2025).",
-      "source": "sample:gks_dung"
+      "notes": "Tiêu đề người ký bản chính trên Giấy khai sinh bản sao (1994/2025). | Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Issuing signatory heading.",
+      "source": "sample:gks_dung; sample:ic_print_ready"
     },
     {
       "id": "bc2-nguoi-ky-signatory",

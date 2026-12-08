@@ -3,6 +3,426 @@
   "name": "Giấy chứng nhận Kết hôn",
   "entries": [
     {
+      "id": "dkkh-chong-husband",
+      "vi": "Chồng",
+      "en": "Husband",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Signature block label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Signature block label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-dan-toc-ethnic-group",
+      "vi": "Dân tộc:",
+      "en": "Ethnic group:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Ethnic group label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Ethnic group label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-giay-to-tuy-than-personal-identity-do",
+      "vi": "Giấy tờ tùy thân:",
+      "en": "Personal identity document:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Personal identity document label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Personal identity document label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-ho-chu-dem-ten-chong-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên chồng:",
+      "en": "Surname, middle name, and first name of the Husband:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Husband full name label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Husband full name label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-ho-chu-dem-ten-vo-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên vợ:",
+      "en": "Surname, middle name, and first name of the Wife:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Wife full name label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Wife full name label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-ky-ghi-ro-ho-chu-dem-ten-signature-surname-mi",
+      "vi": "(Ký, ghi rõ họ, chữ đệm, tên)",
+      "en": "(Signature, surname, middle name, and first name)",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Spouse signature instruction."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Spouse signature instruction.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-ngay-thang-nam-dang-ky-date-of-registration",
+      "vi": "Ngày, tháng, năm đăng ký:",
+      "en": "Date of registration:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Date of registration label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Date of registration label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-ngay-thang-nam-sinh-date-of-birth",
+      "vi": "Ngày, tháng, năm sinh:",
+      "en": "Date of birth:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Date of birth label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Date of birth label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-noi-cu-tru-place-of-residence",
+      "vi": "Nơi cư trú:",
+      "en": "Place of residence:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of residence label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of residence label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-noi-dang-ky-ket-hon-place-of-marriage-re",
+      "vi": "Nơi đăng ký kết hôn:",
+      "en": "Place of marriage registration:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of marriage registration label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of marriage registration label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-quoc-tich-nationality",
+      "vi": "Quốc tịch:",
+      "en": "Nationality:",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Nationality label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Nationality label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "dkkh-vo-wife",
+      "vi": "Vợ",
+      "en": "Wife",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Signature block label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Signature block label.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "gckh-chong-ky-ghi-ro-ho-ten-husband-signature-su",
       "vi": "Chồng (Ký, ghi rõ họ tên)",
       "en": "Husband (Signature, surname, middle name, and first name)",
@@ -112,14 +532,16 @@
         "DKKH",
         "GCKH"
       ],
-      "doc_year": "2018",
-      "form_code": "Mẫu TP/HT-2010-KH.2",
-      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "doc_year": "2018, 2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | GCKH-2026",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
         "civil-status",
-        "legal-basis"
+        "legal-basis",
+        "marriage",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -133,10 +555,22 @@
           "status": "definitive",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Document title."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Document title.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
       "id": "gckh-ho-va-ten-chong-surname-middle-name-",
@@ -314,14 +748,16 @@
         "DKKH",
         "GCKH"
       ],
-      "doc_year": "2018",
-      "form_code": "Mẫu TP/HT-2010-KH.2",
-      "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+      "doc_year": "2026",
+      "form_code": "GCKH-2026",
+      "form_variant": "Giấy chứng nhận kết hôn (2026)",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
         "civil-status",
         "legal-basis",
+        "marriage",
+        "print-ready",
         "signature"
       ],
       "occurrences": [
@@ -330,16 +766,16 @@
             "DKKH",
             "GCKH"
           ],
-          "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
-          "form_code": "Mẫu TP/HT-2010-KH.2",
-          "doc_year": "2018",
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
           "status": "definitive",
-          "source": "translation_algorithm.md",
-          "notes": ""
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Issuing signatory heading."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Issuing signatory heading.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "gckh-nguoi-lap-ky-ghi-ro-ho-ten-made-by-signature-an",
@@ -777,15 +1213,20 @@
       "vi": "(Ký, ghi rõ họ, chữ đệm, tên, chức vụ, đóng dấu)",
       "en": "(Signature, surname, middle name, first name, position, and seal)",
       "doc_types": [
+        "DKKH",
+        "GCKH",
         "TLKH"
       ],
       "doc_year": "2026",
-      "form_code": "TLKH-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Trích lục kết hôn (Bản sao 2026)",
+      "form_code": "TLKH-BS / TT 04/2020/TT-BTP | GCKH-2026",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
+      "status": "definitive",
       "tags": [
+        "civil-status",
+        "marriage",
         "personal-info",
+        "print-ready",
         "seal",
         "signature"
       ],
@@ -800,10 +1241,22 @@
           "status": "verified_sample",
           "source": "sample:tlkh_2026",
           "notes": "Hướng dẫn ký và đóng dấu trên Trích lục kết hôn (2026)."
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Signatory instruction."
         }
       ],
-      "notes": "Hướng dẫn ký và đóng dấu trên Trích lục kết hôn (2026).",
-      "source": "sample:tlkh_2026"
+      "notes": "Hướng dẫn ký và đóng dấu trên Trích lục kết hôn (2026). | Print-ready IC(1) Marriage Certificate (2026): Signatory instruction.",
+      "source": "sample:tlkh_2026; sample:ic_print_ready"
     },
     {
       "id": "tlkh-nguoi-ky-trich-luc-the-extract-is-signe",

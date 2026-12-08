@@ -179,6 +179,68 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bc-cong-hoa-xa-hoi-chu-nghia-viet-nam-socialist-republic-o",
+      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "en": "SOCIALIST REPUBLIC OF VIETNAM",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "DKKH",
+        "GCKH",
+        "GKSDĐ",
+        "LLTP2",
+        "TLKS"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu TLKS-BS | GCKH-2026",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "civil-status",
+        "common",
+        "education",
+        "header",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG",
+            "BC",
+            "BS",
+            "GCKH",
+            "GKSDĐ",
+            "LLTP2",
+            "TLKS"
+          ],
+          "form_variant": "Quốc hiệu chuẩn",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): National header."
+        }
+      ],
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): National header.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
+    },
+    {
       "id": "bc-doc-lap-tu-do-hanh-phuc-independence-freedom",
       "vi": "Độc lập - Tự do - Hạnh phúc",
       "en": "Independence – Freedom – Happiness",
@@ -186,20 +248,24 @@
         "BANG",
         "BC",
         "BS",
+        "DKKH",
         "GCKH",
         "GKSDĐ",
         "LLTP2",
         "TLKS"
       ],
       "doc_year": "2015, 2020, 2026",
-      "form_code": "Mẫu TLKS-BS | Mẫu LLTP2 (TT 101/2026/TT-BCA) | Bằng THPT (GDTX)",
-      "form_variant": "Dùng chung 3 biểu mẫu",
+      "form_code": "Mẫu TLKS-BS | Mẫu LLTP2 (TT 101/2026/TT-BCA) | Bằng THPT (GDTX) | GCKH-2026",
+      "form_variant": "Dùng chung 4 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "civil-status",
         "common",
         "education",
-        "header"
+        "header",
+        "marriage",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -240,10 +306,22 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): National motto."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): National motto.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
       "id": "bc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
@@ -293,6 +371,57 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bc2-kt-chu-tich-pp-chairperson",
+      "vi": "KT. CHỦ TỊCH",
+      "en": "PP. CHAIRPERSON",
+      "doc_types": [
+        "BC",
+        "DKKH",
+        "GCKH",
+        "TLKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TLKH-BS | GCKH-2026",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "marriage",
+        "print-ready",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "TLKH"
+          ],
+          "form_variant": "Giấy khai sinh & Trích lục kết hôn (2026)",
+          "form_code": "GKS-BS / TLKH-BS",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Ký thay Chủ tịch trên bản sao Giấy khai sinh và Trích lục kết hôn (2026)."
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Delegated signatory title."
+        }
+      ],
+      "notes": "Ký thay Chủ tịch trên bản sao Giấy khai sinh và Trích lục kết hôn (2026). | Print-ready IC(1) Marriage Certificate (2026): Delegated signatory title.",
+      "source": "sample:gks_bs_2026; sample:ic_print_ready"
+    },
+    {
       "id": "bc2-noi-cu-tru-residence-place",
       "vi": "Nơi cư trú:",
       "en": "Residence place:",
@@ -301,13 +430,16 @@
         "TLKH"
       ],
       "doc_year": "2025, 2026",
-      "form_code": "038/1994 / 21/GKS-BS | TLKH-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Dùng chung 2 biểu mẫu",
+      "form_code": "038/1994 / 21/GKS-BS | TLKH-BS / TT 04/2020/TT-BTP | BTP/KS/20920",
+      "form_variant": "Dùng chung 3 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
+      "status": "definitive",
       "tags": [
         "address",
-        "common"
+        "birth",
+        "civil-status",
+        "common",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -331,10 +463,163 @@
           "status": "verified_sample",
           "source": "sample:tlkh_2026",
           "notes": "Nhãn nơi cư trú trên Trích lục kết hôn (2026)."
+        },
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent residence label on Birth Certificate."
         }
       ],
-      "notes": "Nhãn nơi cư trú của cha/mẹ trên Giấy khai sinh bản sao (1994/2025). | Nhãn nơi cư trú trên Trích lục kết hôn (2026).",
-      "source": "sample:gks_dung; sample:tlkh_2026"
+      "notes": "Nhãn nơi cư trú của cha/mẹ trên Giấy khai sinh bản sao (1994/2025). | Nhãn nơi cư trú trên Trích lục kết hôn (2026). | Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent residence label on Birth Certificate.",
+      "source": "sample:gks_dung; sample:tlkh_2026; sample:ic_print_ready"
+    },
+    {
+      "id": "gbco-giam-doc-director",
+      "vi": "Giám đốc",
+      "en": "Director",
+      "doc_types": [
+        "BCTC",
+        "GBCO"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | B 01-DN / B 02-DN / B 03-DN",
+      "form_variant": "Dùng chung 3 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "common",
+        "credit-note",
+        "finance",
+        "signature",
+        "tt200-2014"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 5."
+        },
+        {
+          "doc_types": [
+            "BCTC"
+          ],
+          "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC)",
+          "form_code": "B 01-DN / B 02-DN / B 03-DN",
+          "doc_year": "2024, 2025",
+          "status": "verified_sample",
+          "source": "sample:bctc_2024_2025",
+          "notes": "Chức danh giám đốc ký và đóng dấu BCTC."
+        }
+      ],
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 5. | Chức danh giám đốc ký và đóng dấu BCTC.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026; sample:bctc_2024_2025"
+    },
+    {
+      "id": "gbco-ke-toan-truong-chief-accountant",
+      "vi": "Kế toán trưởng",
+      "en": "Chief Accountant",
+      "doc_types": [
+        "BCTC",
+        "GBCO",
+        "THUE_MON_BAI",
+        "THUE_TNDN"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | B 01-DN / B 02-DN / B 03-DN | C1-02/NS",
+      "form_variant": "Dùng chung 5 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "common",
+        "credit-note",
+        "finance",
+        "signature",
+        "tt200-2014"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 4."
+        },
+        {
+          "doc_types": [
+            "BCTC"
+          ],
+          "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC)",
+          "form_code": "B 01-DN / B 02-DN / B 03-DN",
+          "doc_year": "2024, 2025",
+          "status": "verified_sample",
+          "source": "sample:bctc_2024_2025",
+          "notes": "Chức danh kế toán trưởng ký BCTC."
+        },
+        {
+          "doc_types": [
+            "THUE_TNDN"
+          ],
+          "form_variant": "Giấy nộp tiền vào NSNN - Thuế TNDN (2025-2026)",
+          "form_code": "C1-02/NS",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:thue_tndn_2025_2026",
+          "notes": "Mẫu C1-02/NS (TT 84/2016/TT-BTC)."
+        },
+        {
+          "doc_types": [
+            "THUE_MON_BAI"
+          ],
+          "form_variant": "Giấy nộp tiền vào NSNN - Lệ phí môn bài (2025)",
+          "form_code": "C1-02/NS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:thue_mon_bai_2025",
+          "notes": "Mẫu C1-02/NS (TT 84/2016/TT-BTC)."
+        }
+      ],
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 4. | Chức danh kế toán trưởng ký BCTC. | Mẫu C1-02/NS (TT 84/2016/TT-BTC).",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026; sample:bctc_2024_2025; sample:thue_tndn_2025_2026; sample:thue_mon_bai_2025"
     },
     {
       "id": "gckh-ban-chinh-the-original",
@@ -409,14 +694,20 @@
         "GCKH"
       ],
       "doc_year": "2006, 2018, 2025, 2026",
-      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu BTP/HT-2006-KS.1.a | Bản tường trình | Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Dùng chung 4 biểu mẫu",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu BTP/HT-2006-KS.1.a | Bản tường trình | Mẫu số 01-TT / TT 200/2014/TT-BTC | GCKH-2026",
+      "form_variant": "Dùng chung 6 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "accounting",
+        "civil-status",
         "common",
+        "credit-note",
         "finance",
-        "signature"
+        "marriage",
+        "print-ready",
+        "signature",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -464,10 +755,33 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Signed annotation."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signed annotation."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Signed annotation. | Verified sample GBCO (2026, Mẫu số 01-TT): Signed annotation.",
+      "source": "translation_algorithm.md; sample:ic_print_ready; sample:gbco_2025_2026"
     },
     {
       "id": "gckh-da-ky-va-dong-dau-signed-and-sealed",
@@ -486,14 +800,17 @@
         "TLKS"
       ],
       "doc_year": "2006, 2015, 2018, 2020, 2026",
-      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu GKS (Định danh 2026) | Mẫu LLTP2 (TT 101/2026/TT-BCA) | Mẫu TLKS-BS | Bằng THPT (GDTX) | Mẫu BTP/HT-2006-KS.1.a | QĐ Xuất ngũ | Mẫu TLCCHT",
-      "form_variant": "Dùng chung 9 biểu mẫu",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu GKS (Định danh 2026) | Mẫu LLTP2 (TT 101/2026/TT-BCA) | Mẫu TLKS-BS | Bằng THPT (GDTX) | Mẫu BTP/HT-2006-KS.1.a | QĐ Xuất ngũ | Mẫu TLCCHT | GCKH-2026",
+      "form_variant": "Dùng chung 10 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "civil-status",
         "common",
         "court",
         "education",
+        "marriage",
+        "print-ready",
         "seal",
         "signature"
       ],
@@ -598,10 +915,22 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Signed and sealed annotation."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Signed and sealed annotation.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
       "id": "gckh-ghi-chu-note",
@@ -706,13 +1035,16 @@
         "TLCC",
         "TLKS"
       ],
-      "doc_year": "2018, 2020",
-      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu TLKS-BS | Mẫu TLCCHT",
-      "form_variant": "Dùng chung 3 biểu mẫu",
+      "doc_year": "2018, 2020, 2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu TLKS-BS | Mẫu TLCCHT | GCKH-2026",
+      "form_variant": "Dùng chung 4 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "civil-status",
         "common",
+        "marriage",
+        "print-ready",
         "signature"
       ],
       "occurrences": [
@@ -749,10 +1081,22 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2026)",
+          "form_code": "GCKH-2026",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Marriage Certificate (2026): Vice-Chairperson title."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Vice-Chairperson title.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
       "id": "gksdđ-ban-sao-the-copy",

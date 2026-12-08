@@ -1,6 +1,6 @@
 {
   "pack_id": "cards_and_certificates",
-  "name": "Thẻ & Giấy chứng nhận (BHYT, Học sinh)",
+  "name": "Thẻ, Chứng nhận & Học bạ",
   "entries": [
     {
       "id": "card-ban-giam-hieu-the-school-administr",
@@ -674,6 +674,1962 @@
       ],
       "notes": "Tên trường trực thuộc Đại học Sài Gòn trên Giấy chứng nhận & Thẻ học sinh (2026).",
       "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "gcn-truong-dai-hoc-sai-gon-saigon-university",
+      "vi": "TRƯỜNG ĐẠI HỌC SÀI GÒN",
+      "en": "SAIGON UNIVERSITY",
+      "doc_types": [
+        "GCN",
+        "THE_HS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Số 12/GCN-THSG",
+      "form_variant": "Giấy chứng nhận & Thẻ học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCN",
+            "THE_HS"
+          ],
+          "form_variant": "Giấy chứng nhận & Thẻ học sinh (2026)",
+          "form_code": "Số 12/GCN-THSG",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gcn_hs_2026",
+          "notes": "Cơ quan chủ quản của Trường TH Thực hành Sài Gòn."
+        }
+      ],
+      "notes": "Cơ quan chủ quản của Trường TH Thực hành Sài Gòn.",
+      "source": "sample:gcn_hs_2026"
+    },
+    {
+      "id": "hoc-ba-t-ca-nam-whole-year",
+      "vi": "Cả năm",
+      "en": "Whole year",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột/dòng Cả năm."
+        }
+      ],
+      "notes": "Cột/dòng Cả năm.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-cho-o-hien-tai-permanent-residence",
+      "vi": "Chỗ ở hiện tại:",
+      "en": "Permanent residence:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Nhãn địa chỉ cư trú trên Học bạ THCS."
+        }
+      ],
+      "notes": "Nhãn địa chỉ cư trú trên Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-chung-chi-neu-co-certificate-if-any",
+      "vi": "- Chứng chỉ (nếu có):",
+      "en": "- Certificate (if any):",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục chứng chỉ trên trang tổng kết."
+        }
+      ],
+      "notes": "Mục chứng chỉ trên trang tổng kết.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-cong-nghe-technology",
+      "vi": "Công nghệ",
+      "en": "Technology",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Công nghệ (Học bạ THCS)."
+        }
+      ],
+      "notes": "Môn học Công nghệ (Học bạ THCS).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-dat-passed",
+      "vi": "Đạt",
+      "en": "Passed",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mức đánh giá Đạt cho môn nhận xét."
+        }
+      ],
+      "notes": "Mức đánh giá Đạt cho môn nhận xét.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-diem-trung-binh-mon-hoc-hoac-muc-danh-gia-grade-point-average-",
+      "vi": "Điểm trung bình môn học hoặc mức đánh giá",
+      "en": "Grade Point Average of Subjects or Grade Level",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Nhóm cột điểm trung bình hoặc mức đánh giá."
+        }
+      ],
+      "notes": "Nhóm cột điểm trung bình hoặc mức đánh giá.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-diem-trung-binh-mon-hoc-hoac-muc-danh-gia-sau-da-grade-point-averages",
+      "vi": "Điểm trung bình môn học hoặc mức đánh giá sau đánh giá lại, rèn luyện thêm trong kì nghỉ hè (nếu có)",
+      "en": "Grade Point Averages of Subjects or Grades after taking a retest and further training in the summer term (if any)",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột điểm sau đánh giá lại trong kì nghỉ hè."
+        }
+      ],
+      "notes": "Cột điểm sau đánh giá lại trong kì nghỉ hè.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-doi-tuong-con-liet-si-con-thuong-binh-subject-child-of-mar",
+      "vi": "Đối tượng: (Con liệt sĩ, con thương binh...)",
+      "en": "Subject (Child of martyrs, war invalids, etc.):",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục đối tượng ưu tiên trên Học bạ THCS."
+        }
+      ],
+      "notes": "Mục đối tượng ưu tiên trên Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-dong-y-voi-nhan-xet-cua-giao-vien-chu-nhiem-agrees-with-the-comm",
+      "vi": "Đồng ý với nhận xét của giáo viên chủ nhiệm",
+      "en": "Agrees with the comments of the Head Teacher",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Xác nhận đồng ý của Hiệu trưởng/Phó Hiệu trưởng."
+        }
+      ],
+      "notes": "Xác nhận đồng ý của Hiệu trưởng/Phó Hiệu trưởng.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-duoc-len-lop-be-admitted-to-the-u",
+      "vi": "- Được lên lớp:",
+      "en": "- Be admitted to the upper class:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục xác nhận lên lớp."
+        }
+      ],
+      "notes": "Mục xác nhận lên lớp.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ghi-nhan-xet-ve-su-tien-bo-uu-diem-noi-bat-han-c-comments-on-the-leve",
+      "vi": "(Ghi nhận xét về sự tiến bộ, ưu điểm nổi bật, hạn chế chủ yếu và những biểu hiện nổi bật của học sinh về kết quả rèn luyện và học tập; những vấn đề cần quan tâm giúp đỡ thêm trong rèn luyện và học tập)",
+      "en": "(Comments on the level of the progress, remarkable strengths, key weaknesses and outstanding signs of the student regarding the conduct result and academic performance; issues that need to be paid attention to in practice and learning)",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Hướng dẫn ghi nhận xét của giáo viên chủ nhiệm."
+        }
+      ],
+      "notes": "Hướng dẫn ghi nhận xét của giáo viên chủ nhiệm.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-giao-duc-cong-dan-civics",
+      "vi": "Giáo dục công dân",
+      "en": "Civics",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Giáo dục công dân (Học bạ THCS)."
+        }
+      ],
+      "notes": "Môn học Giáo dục công dân (Học bạ THCS).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-giao-duc-the-chat-physical-education",
+      "vi": "Giáo dục thể chất",
+      "en": "Physical Education",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Giáo dục thể chất (Học bạ THCS)."
+        }
+      ],
+      "notes": "Môn học Giáo dục thể chất (Học bạ THCS).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-hieu-truong-principal",
+      "vi": "HIỆU TRƯỞNG",
+      "en": "PRINCIPAL",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Chức danh Hiệu trưởng ký và đóng dấu Học bạ."
+        }
+      ],
+      "notes": "Chức danh Hiệu trưởng ký và đóng dấu Học bạ.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ho-va-ten-cha-full-name-of-father",
+      "vi": "Họ và tên cha:",
+      "en": "Full name of Father:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Thông tin phụ huynh trên Học bạ THCS."
+        }
+      ],
+      "notes": "Thông tin phụ huynh trên Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ho-va-ten-hoc-sinh-full-name-of-the-stu",
+      "vi": "Họ và tên học sinh",
+      "en": "Full name of the Student",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Nhãn họ tên học sinh trên bìa Học bạ THCS."
+        }
+      ],
+      "notes": "Nhãn họ tên học sinh trên bìa Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ho-va-ten-me-full-name-of-mother",
+      "vi": "Họ và tên mẹ:",
+      "en": "Full name of Mother:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Thông tin phụ huynh trên Học bạ THCS."
+        }
+      ],
+      "notes": "Thông tin phụ huynh trên Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ho-va-ten-nguoi-giam-ho-full-name-of-sponsor",
+      "vi": "Họ và tên người giám hộ:",
+      "en": "Full name of Sponsor:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Thông tin người giám hộ trên Học bạ THCS."
+        }
+      ],
+      "notes": "Thông tin người giám hộ trên Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-hoat-dong-trai-nghiem-huong-nghiep-experiential-and-car",
+      "vi": "Hoạt động trải nghiệm, hướng nghiệp",
+      "en": "Experiential and Career Orientation Activities",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Hoạt động giáo dục bắt buộc (CT GDPT 2018)."
+        }
+      ],
+      "notes": "Hoạt động giáo dục bắt buộc (CT GDPT 2018).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-hoc-ba-trung-hoc-co-so-school-report-second",
+      "vi": "HỌC BẠ TRUNG HỌC CƠ SỞ",
+      "en": "SCHOOL REPORT SECONDARY SCHOOL",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Tiêu đề chính Học bạ THCS."
+        }
+      ],
+      "notes": "Tiêu đề chính Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-hoc-ki-i-semester-i",
+      "vi": "Học kì I",
+      "en": "Semester I",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột/dòng Học kì I."
+        }
+      ],
+      "notes": "Cột/dòng Học kì I.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-hoc-ki-ii-semester-ii",
+      "vi": "Học kì II",
+      "en": "Semester II",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột/dòng Học kì II."
+        }
+      ],
+      "notes": "Cột/dòng Học kì II.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-hoc-sinh-xuat-sac-excellent-student",
+      "vi": "Học sinh Xuất sắc",
+      "en": "Excellent Student",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Danh hiệu khen thưởng cuối năm học."
+        }
+      ],
+      "notes": "Danh hiệu khen thưởng cuối năm học.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ket-qua-hoc-tap-academic-performance",
+      "vi": "Kết quả học tập",
+      "en": "Academic performance",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột kết quả học tập (học lực)."
+        }
+      ],
+      "notes": "Cột kết quả học tập (học lực).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ket-qua-ren-luyen-conduct-result",
+      "vi": "Kết quả rèn luyện",
+      "en": "Conduct result",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột kết quả rèn luyện (hạnh kiểm)."
+        }
+      ],
+      "notes": "Cột kết quả rèn luyện (hạnh kiểm).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ket-qua-ren-luyen-trong-ki-nghi-he-neu-co-conduct-results-in-t",
+      "vi": "KẾT QUẢ RÈN LUYỆN TRONG KÌ NGHỈ HÈ (Nếu có)",
+      "en": "CONDUCT RESULTS IN THE SUMMER TERM (If any)",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục kết quả rèn luyện trong kì nghỉ hè."
+        }
+      ],
+      "notes": "Mục kết quả rèn luyện trong kì nghỉ hè.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ket-qua-tham-gia-cac-cuoc-thi-neu-co-results-of-participa",
+      "vi": "- Kết quả tham gia các cuộc thi (nếu có):",
+      "en": "- Results of participating in contests (if any):",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục kết quả thi trên trang tổng kết."
+        }
+      ],
+      "notes": "Mục kết quả thi trên trang tổng kết.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-khen-thuong-neu-co-reward-if-any",
+      "vi": "- Khen thưởng (nếu có):",
+      "en": "- Reward (if any):",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục khen thưởng trên trang tổng kết."
+        }
+      ],
+      "notes": "Mục khen thưởng trên trang tổng kết.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-khoa-hoc-tu-nhien-natural-science",
+      "vi": "Khoa học tự nhiên",
+      "en": "Natural Science",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Khoa học tự nhiên (CT GDPT 2018)."
+        }
+      ],
+      "notes": "Môn học Khoa học tự nhiên (CT GDPT 2018).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-khong-duoc-len-lop-not-be-admitted-to-t",
+      "vi": "- Không được lên lớp:",
+      "en": "- Not be admitted to the upper class:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục xác nhận không được lên lớp."
+        }
+      ],
+      "notes": "Mục xác nhận không được lên lớp.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-lich-su-va-dia-li-history-and-geograph",
+      "vi": "Lịch sử và Địa lí",
+      "en": "History and Geography",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Lịch sử và Địa lí (CT GDPT 2018)."
+        }
+      ],
+      "notes": "Môn học Lịch sử và Địa lí (CT GDPT 2018).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-lop-class",
+      "vi": "Lớp",
+      "en": "Class",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột lớp trong bảng quá trình học tập."
+        }
+      ],
+      "notes": "Cột lớp trong bảng quá trình học tập.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-mau-ban-hanh-kem-theo-thong-tu-so-22-2021-tt-bgd-the-form-has-been-pr",
+      "vi": "(Mẫu ban hành kèm theo Thông tư số: 22/2021/TT-BGDĐT ngày 20 tháng 7 năm 2021)",
+      "en": "(The Form has been promulgated with Circular No.: 22/2021/TT-BGDDT dated July 20th, 2021)",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Căn cứ pháp lý ban hành mẫu Học bạ THCS."
+        }
+      ],
+      "notes": "Căn cứ pháp lý ban hành mẫu Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-mon-hoc-hoat-dong-giao-duc-subjects-educational",
+      "vi": "Môn học/Hoạt động giáo dục",
+      "en": "Subjects/ Educational subjects",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Tiêu đề cột môn học/hoạt động giáo dục."
+        }
+      ],
+      "notes": "Tiêu đề cột môn học/hoạt động giáo dục.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-muc-danh-gia-grade-level",
+      "vi": "Mức đánh giá",
+      "en": "Grade Level",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Nhóm cột mức đánh giá cuối kỳ/cả năm."
+        }
+      ],
+      "notes": "Nhóm cột mức đánh giá cuối kỳ/cả năm.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-muc-danh-gia-sau-danh-gia-lai-mon-hoc-hoac-ren-l-grade-level-after-th",
+      "vi": "Mức đánh giá sau đánh giá lại môn học hoặc rèn luyện trong kì nghỉ hè (nếu có)",
+      "en": "Grade level after the re-evaluation of subjects or conduct in the summer term (if any)",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột đánh giá lại sau kì nghỉ hè."
+        }
+      ],
+      "notes": "Cột đánh giá lại sau kì nghỉ hè.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-nam-hoc-school-year",
+      "vi": "Năm học",
+      "en": "School year",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột năm học trong bảng quá trình học tập."
+        }
+      ],
+      "notes": "Cột năm học trong bảng quá trình học tập.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-neu-la-lop-cuoi-cap-thi-ghi-hoan-thanh-hay-khong-if-the-student-is-st",
+      "vi": "Nếu là lớp cuối cấp thì ghi Hoàn thành hay không hoàn thành chương trình trung học cơ sở:",
+      "en": "If the student is studying in the last class of the educational level, please note “Completed” or “Not completed” for the Secondary School Program:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Ghi chú xét hoàn thành chương trình THCS ở lớp cuối cấp."
+        }
+      ],
+      "notes": "Ghi chú xét hoàn thành chương trình THCS ở lớp cuối cấp.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-nghe-nghiep-occupation",
+      "vi": "Nghề nghiệp:",
+      "en": "Occupation:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Nhãn nghề nghiệp phụ huynh trên Học bạ THCS."
+        }
+      ],
+      "notes": "Nhãn nghề nghiệp phụ huynh trên Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-nghe-thuat-fine-arts",
+      "vi": "Nghệ thuật",
+      "en": "Fine Arts",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Nghệ thuật (CT GDPT 2018)."
+        }
+      ],
+      "notes": "Môn học Nghệ thuật (CT GDPT 2018).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ngoai-ngu-1-tieng-anh-1st-foreign-language",
+      "vi": "Ngoại ngữ 1 (Tiếng Anh)",
+      "en": "1st Foreign Language (English)",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Ngoại ngữ 1 (Học bạ THCS)."
+        }
+      ],
+      "notes": "Môn học Ngoại ngữ 1 (Học bạ THCS).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ngoai-ngu-2-2nd-foreign-language",
+      "vi": "Ngoại ngữ 2",
+      "en": "2nd Foreign Language",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học tự chọn Ngoại ngữ 2."
+        }
+      ],
+      "notes": "Môn học tự chọn Ngoại ngữ 2.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ngu-van-literature",
+      "vi": "Ngữ văn",
+      "en": "Literature",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Ngữ văn (Học bạ THCS)."
+        }
+      ],
+      "notes": "Môn học Ngữ văn (Học bạ THCS).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-nhan-xet-cua-giao-vien-chu-nhiem-comments-of-the-head",
+      "vi": "NHẬN XÉT CỦA GIÁO VIÊN CHỦ NHIỆM",
+      "en": "COMMENTS OF THE HEAD TEACHER",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Tiêu đề mục nhận xét của giáo viên chủ nhiệm."
+        }
+      ],
+      "notes": "Tiêu đề mục nhận xét của giáo viên chủ nhiệm.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-nhan-xet-su-tien-bo-uu-diem-noi-bat-han-che-chu--comments-on-the-leve",
+      "vi": "Nhận xét sự tiến bộ, ưu điểm nổi bật, hạn chế chủ yếu (nếu có) và chữ kí của giáo viên môn học",
+      "en": "Comments on the level of the progress, remarkable strengths, key weaknesses (if any), and signatures of subject teachers",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột nhận xét và chữ ký giáo viên bộ môn."
+        }
+      ],
+      "notes": "Cột nhận xét và chữ ký giáo viên bộ môn.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-noi-dung-giao-duc-cua-dia-phuong-localized-educationa",
+      "vi": "Nội dung giáo dục của địa phương",
+      "en": "Localized Educational Program",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Nội dung giáo dục địa phương (CT GDPT 2018)."
+        }
+      ],
+      "notes": "Nội dung giáo dục địa phương (CT GDPT 2018).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-pho-hieu-truong-vice-principal",
+      "vi": "PHÓ HIỆU TRƯỞNG",
+      "en": "VICE-PRINCIPAL",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Chức danh Phó Hiệu trưởng ký và đóng dấu Học bạ."
+        }
+      ],
+      "notes": "Chức danh Phó Hiệu trưởng ký và đóng dấu Học bạ.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-qua-trinh-hoc-tap-academic-background",
+      "vi": "QUÁ TRÌNH HỌC TẬP",
+      "en": "ACADEMIC BACKGROUND",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Bảng quá trình học tập qua các năm học."
+        }
+      ],
+      "notes": "Bảng quá trình học tập qua các năm học.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-so-dang-bo-pcgd-reg-no-in-the-educat",
+      "vi": "Số đăng bộ PCGD:",
+      "en": "Reg. No. in the Education Generalization:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Số đăng bộ phổ cập giáo dục trên bìa Học bạ THCS."
+        }
+      ],
+      "notes": "Số đăng bộ phổ cập giáo dục trên bìa Học bạ THCS.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-ten-truong-huyen-quan-thi-xa-thanh-pho-tinh-than-name-of-school-provi",
+      "vi": "Tên trường, huyện (quận, thị xã, thành phố), tỉnh (thành phố)",
+      "en": "Name of School, Province/City",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột tên trường và địa bàn trong bảng quá trình học tập."
+        }
+      ],
+      "notes": "Cột tên trường và địa bàn trong bảng quá trình học tập.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-tieng-dan-toc-thieu-so-ethnic-language",
+      "vi": "Tiếng dân tộc thiểu số",
+      "en": "Ethnic Language",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học tự chọn Tiếng dân tộc thiểu số."
+        }
+      ],
+      "notes": "Môn học tự chọn Tiếng dân tộc thiểu số.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-tin-hoc-informatics",
+      "vi": "Tin học",
+      "en": "Informatics",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Tin học (Học bạ THCS)."
+        }
+      ],
+      "notes": "Môn học Tin học (Học bạ THCS).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-toan-mathematics",
+      "vi": "Toán",
+      "en": "Mathematics",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Môn học Toán (Học bạ THCS)."
+        }
+      ],
+      "notes": "Môn học Toán (Học bạ THCS).",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-tong-so-buoi-nghi-hoc-ca-nam-total-absent-days-of",
+      "vi": "Tổng số buổi nghỉ học cả năm",
+      "en": "Total absent days of the whole year",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Cột tổng số buổi nghỉ học cả năm."
+        }
+      ],
+      "notes": "Cột tổng số buổi nghỉ học cả năm.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-tot-good",
+      "vi": "Tốt",
+      "en": "Good",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mức xếp loại Tốt về rèn luyện/học tập/nhận xét."
+        }
+      ],
+      "notes": "Mức xếp loại Tốt về rèn luyện/học tập/nhận xét.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-trong-trang-nay-co-sua-chua-o-cho-thuoc-mon-hoc--there-are-no-correct",
+      "vi": "Trong trang này có sửa chữa ở ... chỗ, thuộc môn học, hoạt động giáo dục:",
+      "en": "There are no corrections of the subject or educational activities:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Dòng xác nhận không có sửa chữa trên trang điểm."
+        }
+      ],
+      "notes": "Dòng xác nhận không có sửa chữa trên trang điểm.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-truong-thcs-secondary-school",
+      "vi": "TRƯỜNG THCS:",
+      "en": "SECONDARY SCHOOL:",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Nhãn tên trường THCS trên bìa Học bạ."
+        }
+      ],
+      "notes": "Nhãn tên trường THCS trên bìa Học bạ.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-xac-nhan-cua-giao-vien-chu-nhiem-confirmation-of-the-",
+      "vi": "Xác nhận của giáo viên chủ nhiệm",
+      "en": "Confirmation of the Head Teacher",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục xác nhận của giáo viên chủ nhiệm."
+        }
+      ],
+      "notes": "Mục xác nhận của giáo viên chủ nhiệm.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-xac-nhan-cua-hieu-truong-confirmation-of-the-",
+      "vi": "Xác nhận của Hiệu trưởng",
+      "en": "Confirmation of the Principal",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục xác nhận của Hiệu trưởng."
+        }
+      ],
+      "notes": "Mục xác nhận của Hiệu trưởng.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "hoc-ba-t-xac-nhan-cua-pho-hieu-truong-confirmation-of-the-",
+      "vi": "Xác nhận của Phó Hiệu trưởng",
+      "en": "Confirmation of the Vice-Principal",
+      "doc_types": [
+        "HOC_BA_THCS"
+      ],
+      "doc_year": "2024, 2025, 2026",
+      "form_code": "Thông tư 22/2021/TT-BGDĐT",
+      "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HOC_BA_THCS"
+          ],
+          "form_variant": "Học bạ Trung học cơ sở (2024-2027)",
+          "form_code": "Thông tư 22/2021/TT-BGDĐT",
+          "doc_year": "2024, 2025, 2026",
+          "status": "verified_sample",
+          "source": "sample:hoc_ba_thcs_2024_2027",
+          "notes": "Mục xác nhận của Phó Hiệu trưởng."
+        }
+      ],
+      "notes": "Mục xác nhận của Phó Hiệu trưởng.",
+      "source": "sample:hoc_ba_thcs_2024_2027"
+    },
+    {
+      "id": "the-hs-anh-da-dong-dau-photo-sealed",
+      "vi": "Ảnh (Đã đóng dấu)",
+      "en": "Photo (Sealed)",
+      "doc_types": [
+        "THE_HS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Thẻ học sinh (2026)",
+      "form_variant": "Thẻ học sinh (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "seal"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "THE_HS"
+          ],
+          "form_variant": "Thẻ học sinh (2026)",
+          "form_code": "Thẻ học sinh (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:the_hs_2026",
+          "notes": "Khung ảnh có đóng dấu giáp lai trên Thẻ học sinh."
+        }
+      ],
+      "notes": "Khung ảnh có đóng dấu giáp lai trên Thẻ học sinh.",
+      "source": "sample:the_hs_2026"
     }
   ]
 }

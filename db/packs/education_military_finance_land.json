@@ -758,36 +758,38 @@
       "source": "translation_algorithm.md"
     },
     {
-      "id": "gbco-giam-doc-director",
-      "vi": "Giám đốc",
-      "en": "Director",
+      "id": "gbco-dia-chi-address-2",
+      "vi": "Địa chỉ:",
+      "en": "Address:",
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
+        "accounting",
+        "credit-note",
         "finance",
-        "signature"
+        "tt200-2014"
       ],
       "occurrences": [
         {
           "doc_types": [
             "GBCO"
           ],
-          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
           "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-          "doc_year": "2025",
-          "status": "corpus",
-          "source": "translation_algorithm.md",
-          "notes": ""
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Address label."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Address label.",
+      "source": "sample:gbco_2025_2026"
     },
     {
       "id": "gbco-giay-bao-co-credit-note",
@@ -796,13 +798,16 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -815,10 +820,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Document title."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Document title.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
       "id": "gbco-ho-va-ten-nguoi-giao-dich-full-name-of-the-ind",
@@ -853,35 +869,38 @@
       "source": "translation_algorithm.md"
     },
     {
-      "id": "gbco-ke-toan-truong-chief-accountant",
-      "vi": "Kế toán trưởng",
-      "en": "Chief Accountant",
+      "id": "gbco-ho-va-ten-nguoi-giao-dich-full-name-of-the-ind-2",
+      "vi": "Họ và tên người giao dịch:",
+      "en": "Full name of the Individual who makes the transaction:",
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
           "doc_types": [
             "GBCO"
           ],
-          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
           "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-          "doc_year": "2025",
-          "status": "corpus",
-          "source": "translation_algorithm.md",
-          "notes": ""
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Transactor name label."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Transactor name label.",
+      "source": "sample:gbco_2025_2026"
     },
     {
       "id": "gbco-kem-theo-chung-tu-goc-attached-documents-o",
@@ -915,22 +934,59 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "gbco-kem-theo-chung-tu-goc-attached-documents-o-2",
+      "vi": "Kèm theo chứng từ gốc.",
+      "en": "Attached documents: original documents.",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Attached documents note."
+        }
+      ],
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Attached documents note.",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
       "id": "gbco-ky-ghi-ro-ho-ten-dong-dau-signature-full-name-",
       "vi": "(Ký, ghi rõ họ tên, đóng dấu)",
       "en": "(Signature, full name, and seal)",
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
+        "accounting",
+        "credit-note",
         "finance",
         "personal-info",
         "seal",
-        "signature"
+        "signature",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -943,10 +999,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Director signature & seal instruction."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Director signature & seal instruction.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
       "id": "gbco-ky-ghi-ro-ho-ten-signature-and-full-n",
@@ -955,15 +1022,18 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
+        "accounting",
+        "credit-note",
         "finance",
         "personal-info",
-        "signature"
+        "signature",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -976,10 +1046,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature instruction."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature instruction.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
       "id": "gbco-ly-do-nop-reasons-for-payment",
@@ -1013,20 +1094,57 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "gbco-ly-do-nop-reasons-for-payment-2",
+      "vi": "Lý do nộp:",
+      "en": "Reasons for payment:",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason label."
+        }
+      ],
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason label.",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
       "id": "gbco-mau-so-01-tt-form-no-01-tt",
       "vi": "Mẫu số 01-TT",
       "en": "Form No. 01-TT",
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
+        "accounting",
+        "credit-note",
         "finance",
-        "header"
+        "header",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1039,10 +1157,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Form code."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Form code.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
       "id": "gbco-ngay-thang-nam-date",
@@ -1109,19 +1238,56 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "gbco-ngay-thang-nam-date-month-year-2",
+      "vi": "Ngày...tháng...năm....",
+      "en": "Date...month...year....",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Date placeholder."
+        }
+      ],
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Date placeholder.",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
       "id": "gbco-nguoi-giao-dich-transactor",
       "vi": "Người giao dịch",
       "en": "Transactor",
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1134,10 +1300,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 1."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 1.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
       "id": "gbco-nguoi-lap-phieu-made-by",
@@ -1146,14 +1323,17 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
+        "accounting",
+        "credit-note",
         "finance",
-        "signature"
+        "signature",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1166,10 +1346,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 2."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 2.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
       "id": "gbco-no-co-debit-credit",
@@ -1274,13 +1465,16 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1293,10 +1487,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 3."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 3.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
       "id": "gbco2-ban-hanh-kem-theo-thong-tu-so-200-2014-tt-btc-ng-promulgated-under-ci",
@@ -1305,16 +1510,19 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2014",
+      "doc_year": "2014, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
+        "accounting",
+        "credit-note",
         "date-time",
         "finance",
         "header",
-        "legal-basis"
+        "legal-basis",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1327,9 +1535,20 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Dòng căn cứ pháp lý ban hành Giấy báo có Mẫu 01-TT (TT 200/2014/TT-BTC, dùng trên mẫu 2025–2026)."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Circular promulgation header."
         }
       ],
-      "notes": "Dòng căn cứ pháp lý ban hành Giấy báo có Mẫu 01-TT (TT 200/2014/TT-BTC, dùng trên mẫu 2025–2026).",
+      "notes": "Dòng căn cứ pháp lý ban hành Giấy báo có Mẫu 01-TT (TT 200/2014/TT-BTC, dùng trên mẫu 2025–2026). | Verified sample GBCO (2026, Mẫu số 01-TT): Circular promulgation header.",
       "source": "sample:gbco_2025_2026"
     },
     {
@@ -1339,13 +1558,16 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1358,9 +1580,20 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Lý do nộp bổ sung phí dịch vụ đợt 1 trên GBCO-00006 (2025)."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00145)."
         }
       ],
-      "notes": "Lý do nộp bổ sung phí dịch vụ đợt 1 trên GBCO-00006 (2025).",
+      "notes": "Lý do nộp bổ sung phí dịch vụ đợt 1 trên GBCO-00006 (2025). | Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00145).",
       "source": "sample:gbco_2025_2026"
     },
     {
@@ -1376,7 +1609,10 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1407,7 +1643,10 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1438,7 +1677,10 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1469,7 +1711,10 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1500,7 +1745,10 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1525,13 +1773,16 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
+      "doc_year": "2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "finance"
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {
@@ -1544,9 +1795,20 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Lý do nộp phí thẩm định hồ sơ trên GBCO-00181 (2025)."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00112)."
         }
       ],
-      "notes": "Lý do nộp phí thẩm định hồ sơ trên GBCO-00181 (2025).",
+      "notes": "Lý do nộp phí thẩm định hồ sơ trên GBCO-00181 (2025). | Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00112).",
       "source": "sample:gbco_2025_2026"
     },
     {
@@ -1562,9 +1824,12 @@
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
+        "accounting",
+        "credit-note",
         "date-time",
         "education",
-        "finance"
+        "finance",
+        "tt200-2014"
       ],
       "occurrences": [
         {

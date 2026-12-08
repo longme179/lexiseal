@@ -87,7 +87,7 @@ All dictionary data lives as UTF-8 **NFC**-normalized JSON files under immutable
 
 ## 5. Validation & Generation Scripts
 
-- **Validate** any `db/` directory:
+- **Validate** any `db/` directory (currently **9 packs**, **719 unique entries**):
   ```bash
   python3 scripts/validate_db.py db
   ```

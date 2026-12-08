@@ -34,6 +34,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-1-ho-va-ten-1-full-name-2",
+      "vi": "1. Họ và tên*:",
+      "en": "1. Full name*:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 1."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 1.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-10-noi-tam-tru-10-temporary-residen",
       "vi": "10. Nơi tạm trú",
       "en": "10. Temporary residence",
@@ -65,6 +99,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-10-noi-tam-tru-10-temporary-residen-2",
+      "vi": "10. Nơi tạm trú:",
+      "en": "10. Temporary residence:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 10."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 10.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-11-noi-o-hien-nay-11-current-residence",
       "vi": "11. Nơi ở hiện nay",
       "en": "11. Current residence",
@@ -94,6 +162,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-11-noi-o-hien-nay-11-current-residence-2",
+      "vi": "11. Nơi ở hiện nay:",
+      "en": "11. Current residence:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 11."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 11.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-12-ho-va-ten-cha-12-full-name-of-fath",
@@ -128,6 +230,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-12-ho-va-ten-cha-12-full-name-of-fath-2",
+      "vi": "12. Họ và tên cha:",
+      "en": "12. Full name of Father:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 12."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 12.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-13-ho-va-ten-me-13-full-name-of-moth",
       "vi": "13. Họ và tên mẹ",
       "en": "13. Full name of Mother",
@@ -158,6 +294,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-13-ho-va-ten-me-13-full-name-of-moth-2",
+      "vi": "13. Họ và tên mẹ:",
+      "en": "13. Full name of Mother:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 13."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 13.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-14-ho-va-ten-vo-chong-14-full-name-of-spou",
@@ -192,6 +362,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-14-ho-va-ten-vo-chong-14-full-name-of-spou-2",
+      "vi": "14. Họ và tên vợ/chồng:",
+      "en": "14. Full name of Spouse:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 14."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 14.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-15-tinh-trang-an-tich-15-situation-of-prev",
       "vi": "15. Tình trạng án tích*",
       "en": "15. Situation of previous criminal convictions*",
@@ -221,6 +425,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-15-tinh-trang-an-tich-15-situation-of-prev-2",
+      "vi": "15. Tình trạng án tích*:",
+      "en": "15. Situation of previous criminal convictions*:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 15."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 15.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-16-thong-tin-ve-cam-dam-nhiem-chuc-vu-thanh-lap--16-information-of-ho",
@@ -255,6 +493,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-16-thong-tin-ve-cam-dam-nhiem-chuc-vu-thanh-lap--16-information-of-ho-2",
+      "vi": "16. Thông tin về cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã:",
+      "en": "16. Information of holding the positions, establishing, managing the enterprise, cooperative prohibited:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 16."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 16.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-2-ten-goi-khac-2-other-name",
       "vi": "2. Tên gọi khác",
       "en": "2. Other name",
@@ -286,6 +558,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-2-ten-goi-khac-2-other-name-2",
+      "vi": "2. Tên gọi khác:",
+      "en": "2. Other name:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 2."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 2.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-3-gioi-tinh-3-sex",
       "vi": "3. Giới tính*",
       "en": "3. Sex*",
@@ -315,6 +621,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-3-gioi-tinh-3-sex-2",
+      "vi": "3. Giới tính*:",
+      "en": "3. Sex*:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 3."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 3.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-4-ngay-thang-nam-sinh-4-date-of-birth",
@@ -349,6 +689,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-4-ngay-thang-nam-sinh-4-date-of-birth-2",
+      "vi": "4. Ngày, tháng, năm sinh*:",
+      "en": "4. Date of birth*:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 4."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 4.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-5-noi-dang-ky-khai-sinh-5-place-of-birth-reg",
       "vi": "5. Nơi đăng ký khai sinh*",
       "en": "5. Place of birth registration*",
@@ -378,6 +752,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-5-noi-dang-ky-khai-sinh-5-place-of-birth-reg-2",
+      "vi": "5. Nơi đăng ký khai sinh*:",
+      "en": "5. Place of birth registration*:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 5."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 5.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-6-quoc-tich-6-nationality",
@@ -411,6 +819,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-6-quoc-tich-6-nationality-2",
+      "vi": "6. Quốc tịch:",
+      "en": "6. Nationality:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 6."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 6.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-7-dan-toc-7-ethnic-group",
       "vi": "7. Dân tộc",
       "en": "7. Ethnic group",
@@ -440,6 +882,74 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-7-dan-toc-7-ethnic-group-2",
+      "vi": "7. Dân tộc:",
+      "en": "7. Ethnic group:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 7."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 7.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "lltp2-8-cccd-cc-chung-nhan-can-cuoc-ho-chieu-8-citizen-id-card-id",
+      "vi": "8. CCCD/ CC/ Chứng nhận căn cước/ Hộ chiếu*:",
+      "en": "8. Citizen ID Card/ Identity Card/ Certificate of Identity Card/ Passport*:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 8."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 8.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-8-so-cmnd-cccd-ho-chieu-8-citizen-id-card-id",
@@ -504,6 +1014,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-9-noi-thuong-tru-9-permanent-residenc-2",
+      "vi": "9. Nơi thường trú:",
+      "en": "9. Permanent residence:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 9."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Field 9.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-bo-cong-an-ministry-of-public-s",
       "vi": "BỘ CÔNG AN",
       "en": "MINISTRY OF PUBLIC SECURITY",
@@ -511,12 +1055,16 @@
         "LLTP2"
       ],
       "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA) | Mẫu số 07/2026/LLTP",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
-        "header"
+        "criminal-record",
+        "header",
+        "mps-2026",
+        "police-check",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -529,10 +1077,21 @@
           "status": "definitive",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Issuing ministry (2026 transfer to MPS)."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Issuing ministry (2026 transfer to MPS).",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
       "id": "lltp2-by-uy-quyen-giam-doc-authorized-by-the-di",
@@ -566,6 +1125,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-can-cu-luat-ly-lich-tu-phap-so-28-2009-qh12-da-d-pursuant-to-the-law-",
+      "vi": "Căn cứ Luật Lý lịch tư pháp số 28/2009/QH12 đã được sửa đổi, bổ sung một số điều bởi Luật số 68/2020/QH14 và Luật số 107/2025/QH15;",
+      "en": "Pursuant to the Law on Judicial Records No. 28/2009/QH12, with a number of articles were amended and supplemented by Law No. 68/2020/QH14 and Law No. 107/2025/QH15;",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 1 (Law on Judicial Records + 2020/2025 amendments)."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 1 (Law on Judicial Records + 2020/2025 amendments).",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-can-cu-luat-ly-lich-tu-phap-so-28-2009-qh12-pursuant-to-the-law-",
       "vi": "Căn cứ Luật Lý lịch tư pháp số 28/2009/QH12 ...",
       "en": "Pursuant to the Law on Judicial Records No. 28/2009/QH12, with a number of articles were amended and supplemented by Law No. 68/2020/QH14 and Law No. 107/2025/QH15;",
@@ -595,6 +1188,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-can-cu-nghi-dinh-so-216-2026-nd-cp-cua-chinh-phu-pursuant-to-decree-n",
+      "vi": "Căn cứ Nghị định số 216/2026/NĐ-CP của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Lý lịch tư pháp;",
+      "en": "Pursuant to Decree No. 216/2026/ND-CP of the Government detailing and guiding the implementation of a number of articles of the Law on Judicial Records;",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 2 (Decree 216/2026/ND-CP)."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 2 (Decree 216/2026/ND-CP).",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-can-cu-nghi-dinh-so-216-2026-nd-cp-pursuant-to-decree-n",
@@ -628,6 +1255,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-can-cu-thong-tu-so-101-2026-tt-bca-cua-bo-truong-pursuant-to-circular",
+      "vi": "Căn cứ Thông tư số 101/2026/TT-BCA của Bộ trưởng Bộ Công an quy định quản lý, sử dụng, khai thác cơ sở dữ liệu lý lịch tư pháp, trình tự, thủ tục cấp Phiếu lý lịch tư pháp, cung cấp thông tin lý lịch tư pháp và sử dụng biểu mẫu lý lịch tư pháp;",
+      "en": "Pursuant to Circular No. 101/2026/TT-BCA of the Minister of Public Security stipulating the management, use, and exploitation of the police check database, the order, procedures for issuance of Police Check Certificates, the provision of police check information, and the use of Forms of Police Check;",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 3 (Circular 101/2026/TT-BCA)."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 3 (Circular 101/2026/TT-BCA).",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-can-cu-thong-tu-so-101-2026-tt-bca-pursuant-to-circular",
       "vi": "Căn cứ Thông tư số 101/2026/TT-BCA",
       "en": "Pursuant to Circular No. 101/2026/TT-BCA of the Minister of Public Security stipulating the management, use, and exploitation of the police check database, the order, procedures for issuance of Police Check Certificates, the provision of police check information, and the use of Forms of Police Check;",
@@ -657,6 +1318,74 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-can-cuoc-cong-dan-citizen-id-card",
+      "vi": "Căn cước công dân",
+      "en": "Citizen ID Card",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): ID document type."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): ID document type.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "lltp2-cap-ngay-date-of-issue",
+      "vi": "Cấp ngày",
+      "en": "Date of issue:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Date of issue label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Date of issue label.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-chung-nhan-hereby-certifies",
@@ -719,6 +1448,74 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-cong-an-tp-ho-chi-minh-public-security-of-h",
+      "vi": "CÔNG AN TP. HỒ CHÍ MINH",
+      "en": "PUBLIC SECURITY OF HO CHI MINH CITY",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Issuing provincial police authority."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Issuing provincial police authority.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "lltp2-cuc-canh-sat-quan-ly-hanh-chinh-ve-trat-tu-xa-ho-police-department-fo",
+      "vi": "Cục Cảnh sát quản lý hành chính về trật tự xã hội",
+      "en": "Police Department for Administrative Management of Social Order",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): ID issuing authority (C06)."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): ID issuing authority (C06).",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-dia-danh-ngay-thang-nam-city-month-ddth-yyyy",
@@ -784,6 +1581,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "lltp2-khong-bi-cam-dam-nhiem-chuc-vu-thanh-lap-quan-ly-be-not-prohibited-fr",
+      "vi": "Không bị cấm đảm nhiệm chức vụ, thành lập, quản lý doanh nghiệp, hợp tác xã.",
+      "en": "Be not prohibited from holding the positions, establishing, managing the enterprise, cooperative.",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): No prohibition statement."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): No prohibition statement.",
+      "source": "sample:ic_print_ready"
+    },
+    {
       "id": "lltp2-khong-co-an-tich-no-criminal-convicti",
       "vi": "Không có án tích",
       "en": "No criminal conviction is found",
@@ -791,12 +1622,16 @@
         "LLTP2"
       ],
       "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA) | Mẫu số 07/2026/LLTP",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
-        "legal-basis"
+        "criminal-record",
+        "legal-basis",
+        "mps-2026",
+        "police-check",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -809,10 +1644,21 @@
           "status": "definitive",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Clean criminal record statement."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Clean criminal record statement.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
       "id": "lltp2-ma-qr-qr-code",
@@ -844,6 +1690,74 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-mau-so-07-2026-lltp-form-no-07-2026-lltp",
+      "vi": "Mẫu số 07/2026/LLTP",
+      "en": "Form No. 07/2026/LLTP",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Form code footer."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Form code footer.",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "lltp2-noi-cap-place-of-issue",
+      "vi": "Nơi cấp:",
+      "en": "Place of issue:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Place of issue label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Place of issue label.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-o-trong-item",
@@ -884,12 +1798,16 @@
         "LLTP2"
       ],
       "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA) | Mẫu số 07/2026/LLTP",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
-        "legal-basis"
+        "criminal-record",
+        "legal-basis",
+        "mps-2026",
+        "police-check",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -902,10 +1820,21 @@
           "status": "definitive",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Document title."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Document title.",
+      "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
       "id": "lltp2-so-0155674-lltp-hsnv-no-0155674-lltp-hsnv",
@@ -999,6 +1928,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-so-no",
+      "vi": "Số*:",
+      "en": "No.*:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): ID number label."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): ID number label.",
+      "source": "sample:ic_print_ready"
     },
     {
       "id": "lltp2-thuong-ta-nguyen-van-tan-col-nguyen-van-tan",
@@ -1123,6 +2086,108 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-truong-phong-ho-so-nghiep-vu-head-of-the-division",
+      "vi": "TRƯỞNG PHÒNG HỒ SƠ NGHIỆP VỤ",
+      "en": "HEAD OF THE DIVISION OF PROFESSIONAL RECORDS",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Division head title (PV06)."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Division head title (PV06).",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "lltp2-tuq-giam-doc-authorized-by-the-di",
+      "vi": "TUQ. GIÁM ĐỐC",
+      "en": "AUTHORIZED BY THE DIRECTOR",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Delegated signatory title (MPS)."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Delegated signatory title (MPS).",
+      "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "lltp2-xac-nhan-hereby-certifies",
+      "vi": "XÁC NHẬN:",
+      "en": "HEREBY CERTIFIES:",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "criminal-record",
+        "mps-2026",
+        "police-check",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "Phiếu lý lịch tư pháp số 2 (Bộ Công an 2026, Mẫu số 07/2026/LLTP)",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Certification heading."
+        }
+      ],
+      "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Certification heading.",
+      "source": "sample:ic_print_ready"
     }
   ]
 }

@@ -71,6 +71,10 @@ bash scripts/build_release.sh
 ## 5. Common Playbooks
 
 - **Add a new default translation pack**: Create `db/packs/<pack_id>.json` (NFC UTF-8, unique `id`s, `doc_year` & `form_code`), register it in `db/manifest.json`, and run `python3 scripts/validate_db.py db`, `go test -v ./...`, and `python3 scripts/build_web.py`.
+- **Conflict-Hold Database Update Policy (Batch Ingestion)**:
+  - **Exact `(NFC(vi), NFC(en))` match**: Merge `doc_types`, `occurrences[]`, `tags[]`, `doc_year`, `form_code`, highest `status`, and deduplicated `notes` into 1 canonical slot (promoting to `shared_core.json` if spanning 2+ packs).
+  - **Authoritative print-ready overwrite (`priority: "overwrite"`)**: Overwrite `en` (setting `status: "definitive"`) ONLY for overlapping `doc_type`s (splitting cleanly if the existing entry covers unrelated `doc_type`s), and log to `ic_overwrites_applied.json`.
+  - **Standard conflict (`priority: "standard"`, same normalized `vi` + overlapping `doc_type`, different `en`)**: **Hold back** from `db/packs/*.json` without overwriting or duplicating, and log to `pending_conflicts_review.json` for human review. (Different `doc_type`s with no overlap, e.g. `BCTC` vs `BC`, are valid domain-specific variants, not conflicts.)
 - **Add or modify an API endpoint**: Update `newRouter` in `main.go` and `DictHandler` in `app.py`, update `static/index.html` if used by the UI, update `docs/ARCHITECTURE.md`, and add parity tests in `main_test.go` and `tests/test_app.py`.
 - **Update the UI**: Edit `static/index.html` only; verify both Local API mode and Static Web mode (`web_dist/`), plus JS syntax (`node --check`).
 - **Cut a release**: Run all verification commands + `bash scripts/build_release.sh`, verify magic headers and `SHA256SUMS.txt`, then push a `v*` tag to trigger `.github/workflows/release.yml`.

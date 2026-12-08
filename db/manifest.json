@@ -9,6 +9,7 @@
       "doc_types": [
         "BANG",
         "BC",
+        "BCTC",
         "BS",
         "BTP/HT-2006-KS.1",
         "BTT",
@@ -20,6 +21,8 @@
         "QDCC",
         "QDXN",
         "QSDĐ",
+        "THUE_MON_BAI",
+        "THUE_TNDN",
         "TLCC",
         "TLKH",
         "TLKS",
@@ -33,15 +36,12 @@
       "description": "Biểu mẫu khai sinh bản chính/bản sao, trích lục, định danh và mẫu 1993/2008.",
       "file": "packs/birth_certificates.json",
       "doc_types": [
-        "BANG",
         "BC",
         "BS",
         "BTP/HT-2006-KS.1",
         "GCKH",
         "GKSDĐ",
         "HEALTH_FACILITY",
-        "LLTP2",
-        "TLKH",
         "TLKS",
         "TP/HT 3"
       ]
@@ -91,6 +91,29 @@
       ]
     },
     {
+      "id": "financial_statements_and_tax",
+      "name": "Báo cáo Tài chính & Thuế",
+      "description": "Báo cáo tài chính (TT 200/2014/TT-BTC, TT 133/2016/TT-BTC), Biên lai nộp thuế TNDN & Thuế môn bài.",
+      "file": "packs/financial_statements_and_tax.json",
+      "doc_types": [
+        "BCTC",
+        "THUE_MON_BAI",
+        "THUE_TNDN"
+      ]
+    },
+    {
+      "id": "cards_and_certificates",
+      "name": "Thẻ, Chứng nhận & Học bạ",
+      "description": "Thẻ Bảo hiểm Y tế (BHYT), Thẻ học sinh (THE_HS), Giấy chứng nhận (GCN) và Học bạ THCS (HOC_BA_THCS).",
+      "file": "packs/cards_and_certificates.json",
+      "doc_types": [
+        "BHYT",
+        "GCN",
+        "HOC_BA_THCS",
+        "THE_HS"
+      ]
+    },
+    {
       "id": "us_legal_and_medical",
       "name": "Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE)",
       "description": "Hồ sơ kết hôn Maryland/Utah, Tòa án & Thẻ vân tay Texas, và chuẩn cơ sở y tế Bộ Y tế.",
@@ -103,17 +126,6 @@
         "US_COURT_TX",
         "US_MARRIAGE_MD",
         "US_MARRIAGE_UT"
-      ]
-    },
-    {
-      "id": "cards_and_certificates",
-      "name": "Thẻ & Giấy chứng nhận (BHYT, Học sinh)",
-      "description": "Thẻ Bảo hiểm Y tế (BHYT), Thẻ học sinh (THE_HS) và Giấy chứng nhận học sinh (GCN).",
-      "file": "packs/cards_and_certificates.json",
-      "doc_types": [
-        "BHYT",
-        "GCN",
-        "THE_HS"
       ]
     }
   ]
