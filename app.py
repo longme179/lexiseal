@@ -9,6 +9,7 @@ import io
 import json
 import os
 import re
+import sys
 import tempfile
 import threading
 import unicodedata
@@ -16,7 +17,12 @@ from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, unquote, urlparse
+
+ORIGIN_REPO_DEFAULT = "repo_default"
+ORIGIN_USER = "user"
+DEFAULT_USER_PACK_ID = "user_custom"
+DEFAULT_USER_PACK_NAME = "Mục từ người dùng (User Custom)"
 
 APP_DIR = Path(__file__).resolve().parent
 STATIC_DIR = APP_DIR / "static"
@@ -158,36 +164,49 @@ class ConflictError(ValueError):
 class DictStore:
     """Thread-safe modular pack dictionary store backed by db/manifest.json and db/packs/*.json."""
 
-    def __init__(self, db_dir: Path) -> None:
+    def __init__(self, db_dir: Path, user_dir: Path | None = None) -> None:
         self.db_dir = db_dir.resolve()
         self.manifest_path = self.db_dir / "manifest.json"
         self.packs_dir = self.db_dir / "packs"
+        self.user_dir = (user_dir.resolve() if user_dir is not None else (self.db_dir / "user-data").resolve())
+        self.user_manifest_path = self.user_dir / "manifest.json"
+        self.user_packs_dir = self.user_dir / "packs"
+        self.overrides_path = self.user_dir / "overrides.json"
         self._lock = threading.RLock()
-        self._manifest: dict[str, Any] = {"schema_version": "1.0", "packs": []}
+        self._repo_manifest: dict[str, Any] = {"schema_version": "1.0", "packs": []}
+        self._user_manifest: dict[str, Any] = {"schema_version": "1.0", "packs": []}
         self._packs: dict[str, dict[str, Any]] = {}
-        self._entries_by_id: dict[str, tuple[str, dict[str, Any]]] = {}
+        self._pack_origin: dict[str, str] = {}
+        self._repo_pack_ids: set[str] = set()
+        self._entries_by_id: dict[str, tuple[str, str, dict[str, Any]]] = {}
+        self._disabled_defaults: set[str] = set()
+        self._disabled_default_packs: set[str] = set()
         self.reload()
 
-    def validate_pack_id(self, pack_id: str) -> Path:
-        """Validate pack_id format and ensure resolved path stays inside packs_dir."""
+    def _validate_pack_id_in_dir(self, packs_dir: Path, pack_id: str) -> Path:
         pid = nfc(pack_id)
         if not PACK_ID_RE.match(pid):
             raise ValidationError(
                 f"Invalid pack_id '{pack_id}'. Must match ^[a-z0-9][a-z0-9_-]{{0,63}}$."
             )
-        candidate = (self.packs_dir / f"{pid}.json").resolve()
-        if not candidate.is_relative_to(self.packs_dir.resolve()):
+        candidate = (packs_dir / f"{pid}.json").resolve()
+        if not candidate.is_relative_to(packs_dir.resolve()):
             raise ValidationError(f"Unsafe pack path for '{pack_id}'.")
         return candidate
 
-    def _resolve_manifest_pack_file(self, pack_id: str, rel_file: str) -> Path:
-        """Validate both pack_id and manifest relative file path against path traversal."""
-        self.validate_pack_id(pack_id)
+    def validate_pack_id(self, pack_id: str) -> Path:
+        """Validate pack_id format and ensure resolved path stays inside packs_dir."""
+        return self._validate_pack_id_in_dir(self.packs_dir, pack_id)
+
+    def _resolve_manifest_pack_file_in_dir(
+        self, base_dir: Path, packs_dir: Path, pack_id: str, rel_file: str
+    ) -> Path:
+        self._validate_pack_id_in_dir(packs_dir, pack_id)
         rel = nfc(rel_file).replace("\\", "/")
         if not rel or rel.startswith("/") or ".." in Path(rel).parts:
             raise ValidationError(f"Unsafe pack file path '{rel_file}'.")
-        candidate = (self.db_dir / rel).resolve()
-        if not candidate.is_relative_to(self.packs_dir.resolve()):
+        candidate = (base_dir / rel).resolve()
+        if not candidate.is_relative_to(packs_dir.resolve()):
             raise ValidationError(f"Pack file '{rel_file}' escapes packs directory.")
         return candidate
 
@@ -240,58 +259,104 @@ class DictStore:
             "source": source,
         }
 
-    def reload(self) -> None:
-        """Load manifest and all packs from disk under lock."""
-        with self._lock:
-            self.packs_dir.mkdir(parents=True, exist_ok=True)
-            if not self.manifest_path.exists():
-                self._manifest = {"schema_version": "1.0", "packs": []}
-                self._packs = {}
-                self._entries_by_id = {}
-                return
-
-            with self.manifest_path.open("r", encoding="utf-8") as fh:
-                manifest = json.load(fh)
-
-            packs_meta = manifest.get("packs", [])
-            loaded_packs: dict[str, dict[str, Any]] = {}
-            entries_by_id: dict[str, tuple[str, dict[str, Any]]] = {}
-
-            for pmeta in packs_meta:
-                pid = nfc(pmeta.get("id"))
-                pack_path = self._resolve_manifest_pack_file(pid, pmeta.get("file", f"packs/{pid}.json"))
-                if not pack_path.exists():
-                    loaded_packs[pid] = {
-                        "pack_id": pid,
-                        "name": nfc(pmeta.get("name")) or pid,
-                        "entries": [],
-                    }
-                    continue
-                with pack_path.open("r", encoding="utf-8") as pfh:
-                    pack_data = json.load(pfh)
-                norm_entries: list[dict[str, Any]] = []
-                for raw_entry in pack_data.get("entries", []):
-                    entry = self._normalize_entry(raw_entry, pid)
-                    if entry["id"] in entries_by_id:
-                        raise ValidationError(f"Duplicate entry id '{entry['id']}' across packs.")
-                    entries_by_id[entry["id"]] = (pid, entry)
-                    norm_entries.append(entry)
+    def _load_layer(
+        self,
+        manifest_path: Path,
+        base_dir: Path,
+        packs_dir: Path,
+        origin: str,
+        loaded_packs: dict[str, dict[str, Any]],
+        pack_origin: dict[str, str],
+        entries_by_id: dict[str, tuple[str, str, dict[str, Any]]],
+    ) -> dict[str, Any]:
+        if not manifest_path.exists():
+            return {"schema_version": "1.0", "packs": []}
+        with manifest_path.open("r", encoding="utf-8") as fh:
+            manifest = json.load(fh)
+        packs_meta = manifest.get("packs", [])
+        for pmeta in packs_meta:
+            pid = nfc(pmeta.get("id"))
+            pack_path = self._resolve_manifest_pack_file_in_dir(
+                base_dir, packs_dir, pid, pmeta.get("file", f"packs/{pid}.json")
+            )
+            if pid in loaded_packs:
+                continue
+            pack_origin[pid] = origin
+            if not pack_path.exists():
                 loaded_packs[pid] = {
                     "pack_id": pid,
-                    "name": nfc(pack_data.get("name")) or nfc(pmeta.get("name")) or pid,
-                    "entries": norm_entries,
+                    "name": nfc(pmeta.get("name")) or pid,
+                    "entries": [],
                 }
-
-            self._manifest = {
-                "schema_version": nfc(manifest.get("schema_version")) or "1.0",
-                "packs": packs_meta,
+                continue
+            with pack_path.open("r", encoding="utf-8") as pfh:
+                pack_data = json.load(pfh)
+            norm_entries: list[dict[str, Any]] = []
+            for raw_entry in pack_data.get("entries", []):
+                entry = self._normalize_entry(raw_entry, pid)
+                if entry["id"] in entries_by_id:
+                    raise ValidationError(f"Duplicate entry id '{entry['id']}' across packs.")
+                entries_by_id[entry["id"]] = (pid, origin, entry)
+                norm_entries.append(entry)
+            loaded_packs[pid] = {
+                "pack_id": pid,
+                "name": nfc(pack_data.get("name")) or nfc(pmeta.get("name")) or pid,
+                "entries": norm_entries,
             }
-            self._packs = loaded_packs
-            self._entries_by_id = entries_by_id
+        return {
+            "schema_version": nfc(manifest.get("schema_version")) or "1.0",
+            "packs": packs_meta,
+        }
 
-    def _save_pack(self, pack_id: str) -> None:
-        """Persist a single pack atomically."""
-        pack_path = self.validate_pack_id(pack_id)
+    def reload(self) -> None:
+        """Load immutable repo packs and mutable user-data packs + overrides under lock."""
+        with self._lock:
+            loaded_packs: dict[str, dict[str, Any]] = {}
+            pack_origin: dict[str, str] = {}
+            entries_by_id: dict[str, tuple[str, str, dict[str, Any]]] = {}
+
+            repo_manifest = self._load_layer(
+                self.manifest_path,
+                self.db_dir,
+                self.packs_dir,
+                ORIGIN_REPO_DEFAULT,
+                loaded_packs,
+                pack_origin,
+                entries_by_id,
+            )
+            repo_pack_ids = set(loaded_packs.keys())
+            user_manifest = self._load_layer(
+                self.user_manifest_path,
+                self.user_dir,
+                self.user_packs_dir,
+                ORIGIN_USER,
+                loaded_packs,
+                pack_origin,
+                entries_by_id,
+            )
+
+            disabled_defaults: set[str] = set()
+            disabled_default_packs: set[str] = set()
+            if self.overrides_path.exists():
+                with self.overrides_path.open("r", encoding="utf-8") as ofh:
+                    ov = json.load(ofh)
+                disabled_defaults = {nfc(x) for x in ov.get("disabled_defaults", []) if nfc(x)}
+                disabled_default_packs = {nfc(x) for x in ov.get("disabled_default_packs", []) if nfc(x)}
+
+            self._repo_manifest = repo_manifest
+            self._user_manifest = user_manifest
+            self._packs = loaded_packs
+            self._pack_origin = pack_origin
+            self._repo_pack_ids = repo_pack_ids
+            self._entries_by_id = entries_by_id
+            self._disabled_defaults = disabled_defaults
+            self._disabled_default_packs = disabled_default_packs
+
+    def _save_user_pack(self, pack_id: str) -> None:
+        """Persist a single user pack atomically inside user_packs_dir."""
+        if pack_id in self._repo_pack_ids:
+            raise ValidationError(f"Cannot write to immutable repo_default pack '{pack_id}'.")
+        pack_path = self._validate_pack_id_in_dir(self.user_packs_dir, pack_id)
         pack = self._packs[pack_id]
         atomic_write_json(
             pack_path,
@@ -302,11 +367,13 @@ class DictStore:
             },
         )
 
-    def _sync_manifest_and_save(self) -> None:
-        """Ensure manifest doc_types reflect pack entries and persist manifest atomically."""
-        meta_by_id = {nfc(p.get("id")): dict(p) for p in self._manifest.get("packs", [])}
+    def _sync_user_manifest_and_save(self) -> None:
+        """Persist user-data/manifest.json atomically for user packs only."""
+        meta_by_id = {nfc(p.get("id")): dict(p) for p in self._user_manifest.get("packs", [])}
         new_packs_meta: list[dict[str, Any]] = []
         for pid, pack in self._packs.items():
+            if self._pack_origin.get(pid) != ORIGIN_USER:
+                continue
             doc_types_set: set[str] = set()
             for e in pack["entries"]:
                 doc_types_set.update(e.get("doc_types", []))
@@ -320,15 +387,66 @@ class DictStore:
                     "doc_types": sorted(doc_types_set) if doc_types_set else existing_meta.get("doc_types", []),
                 }
             )
-        self._manifest["packs"] = new_packs_meta
-        atomic_write_json(self.manifest_path, self._manifest)
+        self._user_manifest["packs"] = new_packs_meta
+        atomic_write_json(self.user_manifest_path, self._user_manifest)
+
+    def _save_overrides(self) -> None:
+        atomic_write_json(
+            self.overrides_path,
+            {
+                "disabled_defaults": sorted(self._disabled_defaults),
+                "disabled_default_packs": sorted(self._disabled_default_packs),
+            },
+        )
+
+    def _is_entry_disabled(self, pack_id: str, origin: str, entry_id: str) -> bool:
+        if origin != ORIGIN_REPO_DEFAULT:
+            return False
+        return pack_id in self._disabled_default_packs or entry_id in self._disabled_defaults
+
+    def toggle_default(self, payload: dict[str, Any]) -> dict[str, Any]:
+        """Toggle a repo_default entry or pack, or reset all overrides atomically."""
+        with self._lock:
+            if payload.get("reset_all"):
+                self._disabled_defaults.clear()
+                self._disabled_default_packs.clear()
+            elif nfc(payload.get("entry_id")):
+                eid = nfc(payload.get("entry_id"))
+                if eid not in self._entries_by_id:
+                    raise NotFoundError(f"Entry '{eid}' not found.")
+                _, origin, _ = self._entries_by_id[eid]
+                if origin != ORIGIN_REPO_DEFAULT:
+                    raise ValidationError(f"Entry '{eid}' is a user entry, not a repo default.")
+                if payload.get("disabled"):
+                    self._disabled_defaults.add(eid)
+                else:
+                    self._disabled_defaults.discard(eid)
+            elif nfc(payload.get("pack_id")):
+                pid = nfc(payload.get("pack_id"))
+                if pid not in self._repo_pack_ids:
+                    raise NotFoundError(f"Repo default pack '{pid}' not found.")
+                if payload.get("disabled"):
+                    self._disabled_default_packs.add(pid)
+                else:
+                    self._disabled_default_packs.discard(pid)
+            else:
+                raise ValidationError("Specify entry_id, pack_id, or reset_all.")
+
+            self._save_overrides()
+            return {
+                "disabled_defaults": sorted(self._disabled_defaults),
+                "disabled_default_packs": sorted(self._disabled_default_packs),
+            }
 
     def get_meta(self) -> dict[str, Any]:
-        """Return pack metadata, available doc_types, statuses, and total counts."""
+        """Return pack metadata, overrides, storage info, doc_types, and total counts."""
         with self._lock:
             doc_types: set[str] = set()
             packs_out: list[dict[str, Any]] = []
-            meta_desc = {nfc(p.get("id")): nfc(p.get("description")) for p in self._manifest.get("packs", [])}
+            meta_desc = {
+                nfc(p.get("id")): nfc(p.get("description"))
+                for p in (self._repo_manifest.get("packs", []) + self._user_manifest.get("packs", []))
+            }
             for pid, pack in self._packs.items():
                 p_dts: set[str] = set()
                 for e in pack["entries"]:
@@ -341,15 +459,27 @@ class DictStore:
                         "description": meta_desc.get(pid, ""),
                         "count": len(pack["entries"]),
                         "doc_types": sorted(p_dts),
+                        "origin": self._pack_origin.get(pid, ORIGIN_REPO_DEFAULT),
                     }
                 )
             return {
-                "schema_version": self._manifest.get("schema_version", "1.0"),
+                "schema_version": self._repo_manifest.get("schema_version", "1.0"),
                 "total_entries": len(self._entries_by_id),
                 "packs": packs_out,
                 "doc_types": sorted(doc_types),
                 "statuses": list(VALID_STATUSES),
                 "directions": ["auto", "vi-en", "en-vi"],
+                "disabled_defaults": sorted(self._disabled_defaults),
+                "disabled_default_packs": sorted(self._disabled_default_packs),
+                "storage": {
+                    "mode": "local-server",
+                    "user_data_dir": str(self.user_dir),
+                    "os_paths": {
+                        "windows": "%APPDATA%\\lexiseal\\user-data\\",
+                        "macos": "~/Library/Application Support/lexiseal/user-data/",
+                        "linux": "~/.config/lexiseal/user-data/",
+                    },
+                },
             }
 
     @staticmethod
@@ -380,6 +510,7 @@ class DictStore:
         doc_type: str = "",
         pack_id: str = "",
         status: str = "",
+        include_disabled: bool = False,
         limit: int = 200,
     ) -> dict[str, Any]:
         """Search entries strictly 2-way (vi-en, en-vi, or auto) with ranking and filters."""
@@ -401,7 +532,11 @@ class DictStore:
                 if pack_filter and pid != pack_filter:
                     continue
                 pack_name = pack["name"]
+                origin = self._pack_origin.get(pid, ORIGIN_REPO_DEFAULT)
                 for entry in pack["entries"]:
+                    disabled = self._is_entry_disabled(pid, origin, entry["id"])
+                    if disabled and not include_disabled:
+                        continue
                     if dt_filter and dt_filter not in entry.get("doc_types", []):
                         continue
                     if status_filter and entry.get("status") != status_filter:
@@ -412,6 +547,8 @@ class DictStore:
                             **entry,
                             "pack_id": pid,
                             "pack_name": pack_name,
+                            "origin": origin,
+                            "disabled": disabled,
                             "matched_side": "vi" if direction != "en-vi" else "en",
                             "match_type": "all",
                         }
@@ -458,6 +595,8 @@ class DictStore:
                         **entry,
                         "pack_id": pid,
                         "pack_name": pack_name,
+                        "origin": origin,
+                        "disabled": disabled,
                         "matched_side": matched_side,
                         "match_type": match_label,
                     }
@@ -480,35 +619,58 @@ class DictStore:
                 "results": results,
             }
 
+    def _ensure_user_pack(self, pid: str, name: str = "") -> dict[str, Any]:
+        if pid in self._packs:
+            return self._packs[pid]
+        resolved_name = name or (DEFAULT_USER_PACK_NAME if pid == DEFAULT_USER_PACK_ID else pid)
+        pack = {"pack_id": pid, "name": resolved_name, "entries": []}
+        self._packs[pid] = pack
+        self._pack_origin[pid] = ORIGIN_USER
+        return pack
+
     def create_entry(self, payload: dict[str, Any]) -> dict[str, Any]:
-        """Create a new entry in the specified pack and persist atomically."""
+        """Create a new entry in user-data/packs/ and persist atomically."""
         with self._lock:
             pid = nfc(payload.get("pack_id"))
-            self.validate_pack_id(pid)
-            if pid not in self._packs:
-                raise NotFoundError(f"Pack '{pid}' not found.")
+            if not pid or pid in self._repo_pack_ids:
+                pid = DEFAULT_USER_PACK_ID
+            self._validate_pack_id_in_dir(self.user_packs_dir, pid)
+            self._ensure_user_pack(pid)
             existing_ids = set(self._entries_by_id.keys())
             entry = self._normalize_entry(payload, pid, existing_ids=existing_ids)
             if entry["id"] in self._entries_by_id:
                 raise ConflictError(f"Entry id '{entry['id']}' already exists.")
 
             self._packs[pid]["entries"].append(entry)
-            self._entries_by_id[entry["id"]] = (pid, entry)
-            self._save_pack(pid)
-            self._sync_manifest_and_save()
-            return {**entry, "pack_id": pid, "pack_name": self._packs[pid]["name"]}
+            self._entries_by_id[entry["id"]] = (pid, ORIGIN_USER, entry)
+            self._save_user_pack(pid)
+            self._sync_user_manifest_and_save()
+            return {
+                **entry,
+                "pack_id": pid,
+                "pack_name": self._packs[pid]["name"],
+                "origin": ORIGIN_USER,
+                "disabled": False,
+            }
 
     def update_entry(self, entry_id: str, payload: dict[str, Any]) -> dict[str, Any]:
-        """Update an existing entry (optionally moving it to another pack) atomically."""
+        """Update an existing user entry atomically; reject immutable repo_default entries."""
         eid = nfc(entry_id)
         with self._lock:
             if eid not in self._entries_by_id:
                 raise NotFoundError(f"Entry '{eid}' not found.")
-            old_pid, old_entry = self._entries_by_id[eid]
+            old_pid, origin, old_entry = self._entries_by_id[eid]
+            if origin == ORIGIN_REPO_DEFAULT:
+                raise ValidationError(
+                    "Repo default entries are immutable. Use POST /api/defaults/toggle to disable or hide them."
+                )
             new_pid = nfc(payload.get("pack_id")) or old_pid
-            self.validate_pack_id(new_pid)
-            if new_pid not in self._packs:
-                raise NotFoundError(f"Pack '{new_pid}' not found.")
+            if new_pid in self._repo_pack_ids:
+                raise ValidationError(
+                    f"Cannot move user entry into immutable repo_default pack '{new_pid}'."
+                )
+            self._validate_pack_id_in_dir(self.user_packs_dir, new_pid)
+            self._ensure_user_pack(new_pid)
 
             merged = {**old_entry, **payload, "id": eid}
             updated = self._normalize_entry(merged, new_pid)
@@ -519,40 +681,69 @@ class DictStore:
                     if item["id"] == eid:
                         entries[idx] = updated
                         break
-                self._entries_by_id[eid] = (old_pid, updated)
-                self._save_pack(old_pid)
+                self._entries_by_id[eid] = (old_pid, ORIGIN_USER, updated)
+                self._save_user_pack(old_pid)
             else:
                 self._packs[old_pid]["entries"] = [
                     e for e in self._packs[old_pid]["entries"] if e["id"] != eid
                 ]
                 self._packs[new_pid]["entries"].append(updated)
-                self._entries_by_id[eid] = (new_pid, updated)
-                self._save_pack(old_pid)
-                self._save_pack(new_pid)
+                self._entries_by_id[eid] = (new_pid, ORIGIN_USER, updated)
+                self._save_user_pack(old_pid)
+                self._save_user_pack(new_pid)
 
-            self._sync_manifest_and_save()
-            return {**updated, "pack_id": new_pid, "pack_name": self._packs[new_pid]["name"]}
+            self._sync_user_manifest_and_save()
+            return {
+                **updated,
+                "pack_id": new_pid,
+                "pack_name": self._packs[new_pid]["name"],
+                "origin": ORIGIN_USER,
+                "disabled": False,
+            }
 
     def delete_entry(self, entry_id: str) -> dict[str, Any]:
-        """Delete an entry by ID and persist atomically."""
+        """Delete a user entry by ID atomically; reject immutable repo_default entries."""
         eid = nfc(entry_id)
         with self._lock:
             if eid not in self._entries_by_id:
                 raise NotFoundError(f"Entry '{eid}' not found.")
-            pid, old_entry = self._entries_by_id.pop(eid)
+            pid, origin, old_entry = self._entries_by_id[eid]
+            if origin == ORIGIN_REPO_DEFAULT:
+                raise ValidationError(
+                    "Repo default entries are immutable. Use POST /api/defaults/toggle to disable or hide them."
+                )
+            self._entries_by_id.pop(eid)
             self._packs[pid]["entries"] = [
                 e for e in self._packs[pid]["entries"] if e["id"] != eid
             ]
-            self._save_pack(pid)
-            self._sync_manifest_and_save()
+            self._save_user_pack(pid)
+            self._sync_user_manifest_and_save()
             return {"deleted": eid, "pack_id": pid, "vi": old_entry["vi"]}
 
     def export_json(self, pack_id: str = "all") -> dict[str, Any]:
-        """Export either a single pack or the full bundle as a JSON-serializable dict."""
+        """Export a single pack, user data + overrides, or the full bundle as JSON."""
         with self._lock:
+            sv = self._repo_manifest.get("schema_version", "1.0")
+            if pack_id == "user":
+                return {
+                    "schema_version": sv,
+                    "packs": [
+                        {
+                            "pack_id": pid,
+                            "name": pack["name"],
+                            "entries": list(pack["entries"]),
+                        }
+                        for pid, pack in self._packs.items()
+                        if self._pack_origin.get(pid) == ORIGIN_USER
+                    ],
+                    "overrides": {
+                        "disabled_defaults": sorted(self._disabled_defaults),
+                        "disabled_default_packs": sorted(self._disabled_default_packs),
+                    },
+                }
             if pack_id == "all" or not pack_id:
                 return {
-                    "schema_version": self._manifest.get("schema_version", "1.0"),
+                    "schema_version": sv,
                     "packs": [
                         {
                             "pack_id": pid,
@@ -573,9 +764,15 @@ class DictStore:
             }
 
     def export_csv(self, pack_id: str = "all") -> bytes:
-        """Export a single pack or all packs as UTF-8 with BOM CSV bytes for Excel."""
+        """Export a single pack, user packs, or all packs as UTF-8 with BOM CSV bytes."""
         with self._lock:
-            if pack_id != "all" and pack_id:
+            if pack_id == "user":
+                target_packs = [
+                    (pid, pack)
+                    for pid, pack in self._packs.items()
+                    if self._pack_origin.get(pid) == ORIGIN_USER
+                ]
+            elif pack_id != "all" and pack_id:
                 self.validate_pack_id(pack_id)
                 if pack_id not in self._packs:
                     raise NotFoundError(f"Pack '{pack_id}' not found.")
@@ -627,27 +824,33 @@ class DictStore:
 
         # Parse into pack_id -> {"name": str, "entries": list[dict]}
         incoming_packs: dict[str, dict[str, Any]] = {}
+        incoming_overrides: dict[str, Any] | None = None
         if fmt == "json":
             try:
                 data = json.loads(text)
             except json.JSONDecodeError as exc:
                 raise ValidationError(f"Invalid JSON: {exc}") from exc
 
-            if isinstance(data, dict) and "packs" in data and isinstance(data["packs"], list):
-                for p in data["packs"]:
-                    pid = nfc(p.get("pack_id") or p.get("id"))
-                    self.validate_pack_id(pid)
+            if isinstance(data, dict):
+                if isinstance(data.get("overrides"), dict):
+                    incoming_overrides = data["overrides"]
+                if "packs" in data and isinstance(data["packs"], list):
+                    for p in data["packs"]:
+                        pid = nfc(p.get("pack_id") or p.get("id"))
+                        self._validate_pack_id_in_dir(self.user_packs_dir, pid)
+                        incoming_packs[pid] = {
+                            "name": nfc(p.get("name")) or pid,
+                            "entries": p.get("entries", []),
+                        }
+                elif "entries" in data:
+                    pid = nfc(target_pack_id or data.get("pack_id") or data.get("id")) or DEFAULT_USER_PACK_ID
+                    self._validate_pack_id_in_dir(self.user_packs_dir, pid)
                     incoming_packs[pid] = {
-                        "name": nfc(p.get("name")) or pid,
-                        "entries": p.get("entries", []),
+                        "name": nfc(data.get("name")) or pid,
+                        "entries": data["entries"],
                     }
-            elif isinstance(data, dict) and "entries" in data:
-                pid = nfc(target_pack_id or data.get("pack_id") or data.get("id"))
-                self.validate_pack_id(pid)
-                incoming_packs[pid] = {
-                    "name": nfc(data.get("name")) or pid,
-                    "entries": data["entries"],
-                }
+                elif incoming_overrides is None:
+                    raise ValidationError("JSON must be a pack ({pack_id, entries}) or bundle ({packs: [...]}).")
             else:
                 raise ValidationError("JSON must be a pack ({pack_id, entries}) or bundle ({packs: [...]}).")
         else:
@@ -655,62 +858,91 @@ class DictStore:
             if not reader.fieldnames or "vi" not in reader.fieldnames or "en" not in reader.fieldnames:
                 raise ValidationError("CSV must include 'vi' and 'en' columns.")
             for row in reader:
-                pid = nfc(row.get("pack_id") or target_pack_id)
-                self.validate_pack_id(pid)
+                pid = nfc(row.get("pack_id") or target_pack_id) or DEFAULT_USER_PACK_ID
+                self._validate_pack_id_in_dir(self.user_packs_dir, pid)
                 if pid not in incoming_packs:
                     incoming_packs[pid] = {"name": pid, "entries": []}
                 incoming_packs[pid]["entries"].append(row)
 
-        if not incoming_packs:
+        if not incoming_packs and incoming_overrides is None:
             raise ValidationError("No packs or entries found to import.")
 
         with self._lock:
             added = 0
             updated = 0
+            skipped = 0
             touched_packs: list[str] = []
 
-            for pid, pdata in incoming_packs.items():
-                self.validate_pack_id(pid)
-                if pid not in self._packs:
-                    self._packs[pid] = {"pack_id": pid, "name": pdata["name"] or pid, "entries": []}
-                elif pdata["name"] and pdata["name"] != pid:
-                    self._packs[pid]["name"] = pdata["name"]
+            for orig_pid, pdata in incoming_packs.items():
+                is_repo = orig_pid in self._repo_pack_ids
+                dest_pid = DEFAULT_USER_PACK_ID if is_repo else orig_pid
+                dest_name = "" if is_repo else pdata["name"]
 
-                if mode == "replace":
-                    for old_e in self._packs[pid]["entries"]:
-                        self._entries_by_id.pop(old_e["id"], None)
-                    self._packs[pid]["entries"] = []
+                if not is_repo:
+                    self._ensure_user_pack(dest_pid, dest_name)
+                    if dest_name and dest_name != dest_pid:
+                        self._packs[dest_pid]["name"] = dest_name
+                    if mode == "replace":
+                        for old_e in self._packs[dest_pid]["entries"]:
+                            self._entries_by_id.pop(old_e["id"], None)
+                        self._packs[dest_pid]["entries"] = []
 
                 existing_ids = set(self._entries_by_id.keys())
-                pack_index = {e["id"]: idx for idx, e in enumerate(self._packs[pid]["entries"])}
+                pack_touched = False
 
                 for raw_e in pdata["entries"]:
-                    norm_e = self._normalize_entry(raw_e, pid, existing_ids=existing_ids)
+                    norm_e = self._normalize_entry(raw_e, dest_pid, existing_ids=existing_ids)
                     eid = norm_e["id"]
                     existing_ids.add(eid)
 
                     if eid in self._entries_by_id:
-                        owner_pid, _ = self._entries_by_id[eid]
-                        if owner_pid != pid:
+                        owner_pid, owner_origin, _ = self._entries_by_id[eid]
+                        if owner_origin == ORIGIN_REPO_DEFAULT:
+                            skipped += 1
+                            continue
+                        if owner_pid != dest_pid:
                             raise ConflictError(
                                 f"Entry id '{eid}' already exists in pack '{owner_pid}'."
                             )
-                        self._packs[pid]["entries"][pack_index[eid]] = norm_e
-                        self._entries_by_id[eid] = (pid, norm_e)
+                        entries_list = self._packs[dest_pid]["entries"]
+                        for idx, existing_e in enumerate(entries_list):
+                            if existing_e["id"] == eid:
+                                entries_list[idx] = norm_e
+                                break
+                        self._entries_by_id[eid] = (dest_pid, ORIGIN_USER, norm_e)
                         updated += 1
+                        pack_touched = True
                     else:
-                        pack_index[eid] = len(self._packs[pid]["entries"])
-                        self._packs[pid]["entries"].append(norm_e)
-                        self._entries_by_id[eid] = (pid, norm_e)
+                        self._ensure_user_pack(dest_pid, dest_name)
+                        self._packs[dest_pid]["entries"].append(norm_e)
+                        self._entries_by_id[eid] = (dest_pid, ORIGIN_USER, norm_e)
                         added += 1
+                        pack_touched = True
 
-                self._save_pack(pid)
-                touched_packs.append(pid)
+                if pack_touched or (not is_repo and dest_pid in self._packs):
+                    self._save_user_pack(dest_pid)
+                    if dest_pid not in touched_packs:
+                        touched_packs.append(dest_pid)
 
-            self._sync_manifest_and_save()
+            if touched_packs:
+                self._sync_user_manifest_and_save()
+
+            if incoming_overrides is not None:
+                if mode == "replace":
+                    self._disabled_defaults.clear()
+                    self._disabled_default_packs.clear()
+                self._disabled_defaults.update(
+                    nfc(x) for x in incoming_overrides.get("disabled_defaults", []) if nfc(x)
+                )
+                self._disabled_default_packs.update(
+                    nfc(x) for x in incoming_overrides.get("disabled_default_packs", []) if nfc(x)
+                )
+                self._save_overrides()
+
             return {
                 "added": added,
                 "updated": updated,
+                "skipped": skipped,
                 "packs": touched_packs,
                 "total_entries": len(self._entries_by_id),
             }
@@ -806,12 +1038,15 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 elif path == "/api/search":
                     limit_raw = qparam("limit", "200")
                     limit = int(limit_raw) if limit_raw.isdigit() else 200
+                    inc_raw = qparam("include_disabled", "false").lower()
+                    include_disabled = inc_raw in ("true", "1", "yes")
                     res = store.search(
                         q=qparam("q"),
                         direction=qparam("dir", "auto"),
                         doc_type=qparam("doc_type"),
                         pack_id=qparam("pack"),
                         status=qparam("status"),
+                        include_disabled=include_disabled,
                         limit=limit,
                     )
                     self._send_json(HTTPStatus.OK, res)
@@ -849,6 +1084,9 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 if path == "/api/entries":
                     created = store.create_entry(body)
                     self._send_json(HTTPStatus.CREATED, created)
+                elif path == "/api/defaults/toggle":
+                    ov = store.toggle_default(body)
+                    self._send_json(HTTPStatus.OK, ov)
                 elif path == "/api/import":
                     fmt = nfc(body.get("format")) or "json"
                     mode = nfc(body.get("mode")) or "merge"
@@ -873,7 +1111,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 if not path.startswith("/api/entries/"):
                     self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint not found"})
                     return
-                entry_id = path[len("/api/entries/"):]
+                entry_id = unquote(path[len("/api/entries/"):])
                 body = self._read_json_body()
                 updated = store.update_entry(entry_id, body)
                 self._send_json(HTTPStatus.OK, updated)
@@ -886,7 +1124,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 if not path.startswith("/api/entries/"):
                     self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint not found"})
                     return
-                entry_id = path[len("/api/entries/"):]
+                entry_id = unquote(path[len("/api/entries/"):])
                 deleted = store.delete_entry(entry_id)
                 self._send_json(HTTPStatus.OK, deleted)
             except Exception as exc:
@@ -895,9 +1133,25 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
     return DictHandler
 
 
-def create_server(host: str = "127.0.0.1", port: int = 8765, db_dir: Path = DEFAULT_DB_DIR) -> ThreadingHTTPServer:
+def default_os_user_dir() -> Path:
+    """Return the OS-standard user-data directory for LexiSeal."""
+    if sys.platform == "win32":
+        base = Path(os.environ.get("APPDATA") or (Path.home() / "AppData" / "Roaming"))
+    elif sys.platform == "darwin":
+        base = Path.home() / "Library" / "Application Support"
+    else:
+        base = Path(os.environ.get("XDG_CONFIG_HOME") or (Path.home() / ".config"))
+    return base / "lexiseal" / "user-data"
+
+
+def create_server(
+    host: str = "127.0.0.1",
+    port: int = 8765,
+    db_dir: Path = DEFAULT_DB_DIR,
+    user_dir: Path | None = None,
+) -> ThreadingHTTPServer:
     """Instantiate a ThreadingHTTPServer backed by DictStore."""
-    store = DictStore(db_dir)
+    store = DictStore(db_dir, user_dir=user_dir)
     handler_cls = make_handler(store)
     return ThreadingHTTPServer((host, port), handler_cls)
 
@@ -906,12 +1160,21 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="LexiSeal Bilingual Legal & Civil Status Dictionary Server")
     parser.add_argument("--host", default="127.0.0.1", help="Bind host (default: 127.0.0.1)")
     parser.add_argument("--port", type=int, default=8765, help="Bind port (default: 8765)")
-    parser.add_argument("--db-dir", type=Path, default=DEFAULT_DB_DIR, help="Path to db/ directory")
+    parser.add_argument("--db-dir", type=Path, default=None, help="Path to db/ directory")
+    parser.add_argument("--user-dir", type=Path, default=None, help="Path to user-data/ directory")
     args = parser.parse_args()
 
-    server = create_server(args.host, args.port, args.db_dir)
+    db_dir = args.db_dir if args.db_dir is not None else DEFAULT_DB_DIR
+    if args.user_dir is not None:
+        user_dir = args.user_dir
+    elif args.db_dir is not None:
+        user_dir = db_dir / "user-data"
+    else:
+        user_dir = default_os_user_dir()
+
+    server = create_server(args.host, args.port, db_dir, user_dir=user_dir)
     actual_host, actual_port = server.server_address[:2]
-    print(f"LexiSeal running at http://{actual_host}:{actual_port} (db: {args.db_dir.resolve()})")
+    print(f"LexiSeal running at http://{actual_host}:{actual_port} (db: {db_dir.resolve()}, user-data: {user_dir.resolve()})")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

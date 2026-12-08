@@ -1,4 +1,6 @@
 dist/
+web_dist/
+.vercel/
 __pycache__/
 *.pyc
 .DS_Store

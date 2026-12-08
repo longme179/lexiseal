@@ -15,6 +15,13 @@ import (
 	"sync"
 )
 
+const (
+	OriginRepoDefault   = "repo_default"
+	OriginUser          = "user"
+	DefaultUserPackID   = "user_custom"
+	DefaultUserPackName = "Mục từ người dùng (User Custom)"
+)
+
 var (
 	packIDRe  = regexp.MustCompile(`^[a-z0-9][a-z0-9_-]{0,63}$`)
 	entryIDRe = regexp.MustCompile(`^[^\s/\\]{1,128}$`)
@@ -86,10 +93,17 @@ type Manifest struct {
 	Packs         []ManifestPack `json:"packs"`
 }
 
+type OverridesFile struct {
+	DisabledDefaults     []string `json:"disabled_defaults"`
+	DisabledDefaultPacks []string `json:"disabled_default_packs"`
+}
+
 type SearchResult struct {
 	Entry
 	PackID      string `json:"pack_id"`
 	PackName    string `json:"pack_name"`
+	Origin      string `json:"origin"`
+	Disabled    bool   `json:"disabled"`
 	MatchedSide string `json:"matched_side"`
 	MatchType   string `json:"match_type"`
 }
@@ -107,51 +121,102 @@ type MetaPack struct {
 	Description string   `json:"description"`
 	Count       int      `json:"count"`
 	DocTypes    []string `json:"doc_types"`
+	Origin      string   `json:"origin"`
+}
+
+type OSPaths struct {
+	Windows string `json:"windows"`
+	MacOS   string `json:"macos"`
+	Linux   string `json:"linux"`
+}
+
+type StorageInfo struct {
+	Mode        string  `json:"mode"`
+	UserDataDir string  `json:"user_data_dir"`
+	OSPaths     OSPaths `json:"os_paths"`
 }
 
 type MetaResponse struct {
-	SchemaVersion string     `json:"schema_version"`
-	TotalEntries  int        `json:"total_entries"`
-	Packs         []MetaPack `json:"packs"`
-	DocTypes      []string   `json:"doc_types"`
-	Statuses      []string   `json:"statuses"`
-	Directions    []string   `json:"directions"`
+	SchemaVersion        string      `json:"schema_version"`
+	TotalEntries         int         `json:"total_entries"`
+	Packs                []MetaPack  `json:"packs"`
+	DocTypes             []string    `json:"doc_types"`
+	Statuses             []string    `json:"statuses"`
+	Directions           []string    `json:"directions"`
+	DisabledDefaults     []string    `json:"disabled_defaults"`
+	DisabledDefaultPacks []string    `json:"disabled_default_packs"`
+	Storage              StorageInfo `json:"storage"`
 }
 
 type ImportSummary struct {
 	Added        int      `json:"added"`
 	Updated      int      `json:"updated"`
+	Skipped      int      `json:"skipped"`
 	Packs        []string `json:"packs"`
 	TotalEntries int      `json:"total_entries"`
 }
 
+type TogglePayload struct {
+	EntryID  string `json:"entry_id"`
+	PackID   string `json:"pack_id"`
+	Disabled bool   `json:"disabled"`
+	ResetAll bool   `json:"reset_all"`
+}
+
 type entryRef struct {
 	packID string
+	origin string
 	entry  Entry
 }
 
 type DictStore struct {
-	dbDir        string
-	manifestPath string
-	packsDir     string
-	mu           sync.RWMutex
-	manifest     Manifest
-	packOrder    []string
-	packs        map[string]*PackFile
-	entriesByID  map[string]entryRef
+	dbDir                string
+	manifestPath         string
+	packsDir             string
+	userDir              string
+	userManifestPath     string
+	userPacksDir         string
+	overridesPath        string
+	mu                   sync.RWMutex
+	repoManifest         Manifest
+	userManifest         Manifest
+	packOrder            []string
+	packs                map[string]*PackFile
+	packOrigin           map[string]string
+	repoPackIDs          map[string]bool
+	entriesByID          map[string]entryRef
+	disabledDefaults     map[string]bool
+	disabledDefaultPacks map[string]bool
 }
 
-func NewDictStore(dbDir string) (*DictStore, error) {
+func NewDictStore(dbDir, userDir string) (*DictStore, error) {
 	absDB, err := filepath.Abs(dbDir)
 	if err != nil {
 		return nil, err
 	}
+	var absUser string
+	if strings.TrimSpace(userDir) == "" {
+		absUser = filepath.Join(absDB, "user-data")
+	} else {
+		absUser, err = filepath.Abs(userDir)
+		if err != nil {
+			return nil, err
+		}
+	}
 	s := &DictStore{
-		dbDir:        absDB,
-		manifestPath: filepath.Join(absDB, "manifest.json"),
-		packsDir:     filepath.Join(absDB, "packs"),
-		packs:        make(map[string]*PackFile),
-		entriesByID:  make(map[string]entryRef),
+		dbDir:                absDB,
+		manifestPath:         filepath.Join(absDB, "manifest.json"),
+		packsDir:             filepath.Join(absDB, "packs"),
+		userDir:              absUser,
+		userManifestPath:     filepath.Join(absUser, "manifest.json"),
+		userPacksDir:         filepath.Join(absUser, "packs"),
+		overridesPath:        filepath.Join(absUser, "overrides.json"),
+		packs:                make(map[string]*PackFile),
+		packOrigin:           make(map[string]string),
+		repoPackIDs:          make(map[string]bool),
+		entriesByID:          make(map[string]entryRef),
+		disabledDefaults:     make(map[string]bool),
+		disabledDefaultPacks: make(map[string]bool),
 	}
 	if err := s.Reload(); err != nil {
 		return nil, err
@@ -170,28 +235,32 @@ func isSubPath(baseDir, target string) bool {
 	return true
 }
 
-func (s *DictStore) ValidatePackID(packID string) (string, error) {
+func validatePackIDInDir(packsDir, packID string) (string, error) {
 	pid := NormalizeNFC(packID)
 	if !packIDRe.MatchString(pid) {
 		return "", &ValidationError{Msg: fmt.Sprintf("Invalid pack_id '%s'. Must match ^[a-z0-9][a-z0-9_-]{0,63}$.", packID)}
 	}
-	candidate := filepath.Clean(filepath.Join(s.packsDir, pid+".json"))
-	if !isSubPath(s.packsDir, candidate) {
+	candidate := filepath.Clean(filepath.Join(packsDir, pid+".json"))
+	if !isSubPath(packsDir, candidate) {
 		return "", &ValidationError{Msg: fmt.Sprintf("Unsafe pack path for '%s'.", packID)}
 	}
 	return candidate, nil
 }
 
-func (s *DictStore) resolveManifestPackFile(packID, relFile string) (string, error) {
-	if _, err := s.ValidatePackID(packID); err != nil {
+func (s *DictStore) ValidatePackID(packID string) (string, error) {
+	return validatePackIDInDir(s.packsDir, packID)
+}
+
+func resolveManifestPackFileInDir(baseDir, packsDir, packID, relFile string) (string, error) {
+	if _, err := validatePackIDInDir(packsDir, packID); err != nil {
 		return "", err
 	}
 	rel := strings.ReplaceAll(NormalizeNFC(relFile), "\\", "/")
 	if rel == "" || strings.HasPrefix(rel, "/") || strings.Contains(rel, "..") {
 		return "", &ValidationError{Msg: fmt.Sprintf("Unsafe pack file path '%s'.", relFile)}
 	}
-	candidate := filepath.Clean(filepath.Join(s.dbDir, filepath.FromSlash(rel)))
-	if !isSubPath(s.packsDir, candidate) {
+	candidate := filepath.Clean(filepath.Join(baseDir, filepath.FromSlash(rel)))
+	if !isSubPath(packsDir, candidate) {
 		return "", &ValidationError{Msg: fmt.Sprintf("Pack file '%s' escapes packs directory.", relFile)}
 	}
 	return candidate, nil
@@ -311,36 +380,27 @@ func normalizeEntry(raw Entry, packID string, existingIDs map[string]struct{}) (
 	}, nil
 }
 
-func (s *DictStore) Reload() error {
-	s.mu.Lock()
-	defer s.mu.Unlock()
-
-	if err := os.MkdirAll(s.packsDir, 0o755); err != nil {
-		return err
-	}
-	rawManifest, err := os.ReadFile(s.manifestPath)
+func loadLayerPacks(
+	manifestPath, baseDir, packsDir, origin string,
+	loadedPacks map[string]*PackFile,
+	packOrder *[]string,
+	packOrigin map[string]string,
+	entriesByID map[string]entryRef,
+) (Manifest, error) {
+	rawManifest, err := os.ReadFile(manifestPath)
 	if err != nil {
 		if errors.Is(err, os.ErrNotExist) {
-			s.manifest = Manifest{SchemaVersion: "1.0", Packs: []ManifestPack{}}
-			s.packOrder = nil
-			s.packs = make(map[string]*PackFile)
-			s.entriesByID = make(map[string]entryRef)
-			return nil
+			return Manifest{SchemaVersion: "1.0", Packs: []ManifestPack{}}, nil
 		}
-		return err
+		return Manifest{}, err
 	}
-
 	var manifest Manifest
 	if err := json.Unmarshal(rawManifest, &manifest); err != nil {
-		return err
+		return Manifest{}, err
 	}
 	if NormalizeNFC(manifest.SchemaVersion) == "" {
 		manifest.SchemaVersion = "1.0"
 	}
-
-	loadedPacks := make(map[string]*PackFile)
-	packOrder := make([]string, 0, len(manifest.Packs))
-	entriesByID := make(map[string]entryRef)
 
 	for _, pm := range manifest.Packs {
 		pid := NormalizeNFC(pm.ID)
@@ -348,11 +408,15 @@ func (s *DictStore) Reload() error {
 		if relFile == "" {
 			relFile = "packs/" + pid + ".json"
 		}
-		packPath, err := s.resolveManifestPackFile(pid, relFile)
+		packPath, err := resolveManifestPackFileInDir(baseDir, packsDir, pid, relFile)
 		if err != nil {
-			return err
+			return Manifest{}, err
 		}
-		packOrder = append(packOrder, pid)
+		if _, exists := loadedPacks[pid]; exists {
+			continue // Never let user pack shadow repo pack ID
+		}
+		*packOrder = append(*packOrder, pid)
+		packOrigin[pid] = origin
 
 		rawPack, err := os.ReadFile(packPath)
 		if err != nil {
@@ -364,12 +428,12 @@ func (s *DictStore) Reload() error {
 				loadedPacks[pid] = &PackFile{PackID: pid, Name: name, Entries: []Entry{}}
 				continue
 			}
-			return err
+			return Manifest{}, err
 		}
 
 		var pf PackFile
 		if err := json.Unmarshal(rawPack, &pf); err != nil {
-			return err
+			return Manifest{}, err
 		}
 		name := NormalizeNFC(pf.Name)
 		if name == "" {
@@ -382,26 +446,87 @@ func (s *DictStore) Reload() error {
 		for _, re := range pf.Entries {
 			ne, err := normalizeEntry(re, pid, nil)
 			if err != nil {
-				return err
+				return Manifest{}, err
 			}
 			if _, dup := entriesByID[ne.ID]; dup {
-				return &ValidationError{Msg: fmt.Sprintf("Duplicate entry id '%s' across packs.", ne.ID)}
+				return Manifest{}, &ValidationError{Msg: fmt.Sprintf("Duplicate entry id '%s' across packs.", ne.ID)}
 			}
-			entriesByID[ne.ID] = entryRef{packID: pid, entry: ne}
+			entriesByID[ne.ID] = entryRef{packID: pid, origin: origin, entry: ne}
 			normEntries = append(normEntries, ne)
 		}
 		loadedPacks[pid] = &PackFile{PackID: pid, Name: name, Entries: normEntries}
 	}
+	return manifest, nil
+}
 
-	s.manifest = manifest
+func (s *DictStore) Reload() error {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+
+	loadedPacks := make(map[string]*PackFile)
+	var packOrder []string
+	packOrigin := make(map[string]string)
+	entriesByID := make(map[string]entryRef)
+
+	repoManifest, err := loadLayerPacks(
+		s.manifestPath, s.dbDir, s.packsDir, OriginRepoDefault,
+		loadedPacks, &packOrder, packOrigin, entriesByID,
+	)
+	if err != nil {
+		return err
+	}
+
+	repoPackIDs := make(map[string]bool)
+	for pid := range loadedPacks {
+		repoPackIDs[pid] = true
+	}
+
+	userManifest, err := loadLayerPacks(
+		s.userManifestPath, s.userDir, s.userPacksDir, OriginUser,
+		loadedPacks, &packOrder, packOrigin, entriesByID,
+	)
+	if err != nil {
+		return err
+	}
+
+	disabledDefaults := make(map[string]bool)
+	disabledDefaultPacks := make(map[string]bool)
+	if rawOv, err := os.ReadFile(s.overridesPath); err == nil {
+		var ov OverridesFile
+		if err := json.Unmarshal(rawOv, &ov); err != nil {
+			return err
+		}
+		for _, id := range ov.DisabledDefaults {
+			if v := NormalizeNFC(id); v != "" {
+				disabledDefaults[v] = true
+			}
+		}
+		for _, pid := range ov.DisabledDefaultPacks {
+			if v := NormalizeNFC(pid); v != "" {
+				disabledDefaultPacks[v] = true
+			}
+		}
+	} else if !errors.Is(err, os.ErrNotExist) {
+		return err
+	}
+
+	s.repoManifest = repoManifest
+	s.userManifest = userManifest
 	s.packOrder = packOrder
 	s.packs = loadedPacks
+	s.packOrigin = packOrigin
+	s.repoPackIDs = repoPackIDs
 	s.entriesByID = entriesByID
+	s.disabledDefaults = disabledDefaults
+	s.disabledDefaultPacks = disabledDefaultPacks
 	return nil
 }
 
-func (s *DictStore) savePackLocked(packID string) error {
-	packPath, err := s.ValidatePackID(packID)
+func (s *DictStore) saveUserPackLocked(packID string) error {
+	if s.repoPackIDs[packID] {
+		return &ValidationError{Msg: fmt.Sprintf("Cannot write to immutable repo_default pack '%s'.", packID)}
+	}
+	packPath, err := validatePackIDInDir(s.userPacksDir, packID)
 	if err != nil {
 		return err
 	}
@@ -413,13 +538,16 @@ func (s *DictStore) savePackLocked(packID string) error {
 	})
 }
 
-func (s *DictStore) syncManifestAndSaveLocked() error {
-	metaByID := make(map[string]ManifestPack, len(s.manifest.Packs))
-	for _, pm := range s.manifest.Packs {
+func (s *DictStore) syncUserManifestAndSaveLocked() error {
+	metaByID := make(map[string]ManifestPack, len(s.userManifest.Packs))
+	for _, pm := range s.userManifest.Packs {
 		metaByID[NormalizeNFC(pm.ID)] = pm
 	}
-	newPacks := make([]ManifestPack, 0, len(s.packOrder))
+	newPacks := make([]ManifestPack, 0)
 	for _, pid := range s.packOrder {
+		if s.packOrigin[pid] != OriginUser {
+			continue
+		}
 		pack := s.packs[pid]
 		dtSet := make(map[string]bool)
 		for _, e := range pack.Entries {
@@ -433,7 +561,7 @@ func (s *DictStore) syncManifestAndSaveLocked() error {
 		}
 		sort.Strings(dts)
 		existing := metaByID[pid]
-		if len(dts) == 0 {
+		if len(dts) == 0 && existing.DocTypes != nil {
 			dts = existing.DocTypes
 		}
 		if dts == nil {
@@ -447,16 +575,90 @@ func (s *DictStore) syncManifestAndSaveLocked() error {
 			DocTypes:    dts,
 		})
 	}
-	s.manifest.Packs = newPacks
-	return atomicWriteJSON(s.manifestPath, s.manifest)
+	if s.userManifest.SchemaVersion == "" {
+		s.userManifest.SchemaVersion = "1.0"
+	}
+	s.userManifest.Packs = newPacks
+	return atomicWriteJSON(s.userManifestPath, s.userManifest)
+}
+
+func sortedMapKeys(m map[string]bool) []string {
+	out := make([]string, 0, len(m))
+	for k, v := range m {
+		if v {
+			out = append(out, k)
+		}
+	}
+	sort.Strings(out)
+	return out
+}
+
+func (s *DictStore) saveOverridesLocked() error {
+	ov := OverridesFile{
+		DisabledDefaults:     sortedMapKeys(s.disabledDefaults),
+		DisabledDefaultPacks: sortedMapKeys(s.disabledDefaultPacks),
+	}
+	return atomicWriteJSON(s.overridesPath, ov)
+}
+
+func (s *DictStore) isEntryDisabledLocked(packID, origin, entryID string) bool {
+	if origin != OriginRepoDefault {
+		return false
+	}
+	return s.disabledDefaultPacks[packID] || s.disabledDefaults[entryID]
+}
+
+func (s *DictStore) ToggleDefault(payload TogglePayload) (OverridesFile, error) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+
+	if payload.ResetAll {
+		s.disabledDefaults = make(map[string]bool)
+		s.disabledDefaultPacks = make(map[string]bool)
+	} else if eid := NormalizeNFC(payload.EntryID); eid != "" {
+		ref, ok := s.entriesByID[eid]
+		if !ok {
+			return OverridesFile{}, &NotFoundError{Msg: fmt.Sprintf("Entry '%s' not found.", eid)}
+		}
+		if ref.origin != OriginRepoDefault {
+			return OverridesFile{}, &ValidationError{Msg: fmt.Sprintf("Entry '%s' is a user entry, not a repo default.", eid)}
+		}
+		if payload.Disabled {
+			s.disabledDefaults[eid] = true
+		} else {
+			delete(s.disabledDefaults, eid)
+		}
+	} else if pid := NormalizeNFC(payload.PackID); pid != "" {
+		if !s.repoPackIDs[pid] {
+			return OverridesFile{}, &NotFoundError{Msg: fmt.Sprintf("Repo default pack '%s' not found.", pid)}
+		}
+		if payload.Disabled {
+			s.disabledDefaultPacks[pid] = true
+		} else {
+			delete(s.disabledDefaultPacks, pid)
+		}
+	} else {
+		return OverridesFile{}, &ValidationError{Msg: "Specify entry_id, pack_id, or reset_all."}
+	}
+
+	if err := s.saveOverridesLocked(); err != nil {
+		return OverridesFile{}, err
+	}
+	return OverridesFile{
+		DisabledDefaults:     sortedMapKeys(s.disabledDefaults),
+		DisabledDefaultPacks: sortedMapKeys(s.disabledDefaultPacks),
+	}, nil
 }
 
 func (s *DictStore) GetMeta() MetaResponse {
 	s.mu.RLock()
 	defer s.mu.RUnlock()
 
-	descByID := make(map[string]string, len(s.manifest.Packs))
-	for _, pm := range s.manifest.Packs {
+	descByID := make(map[string]string, len(s.repoManifest.Packs)+len(s.userManifest.Packs))
+	for _, pm := range s.repoManifest.Packs {
+		descByID[NormalizeNFC(pm.ID)] = NormalizeNFC(pm.Description)
+	}
+	for _, pm := range s.userManifest.Packs {
 		descByID[NormalizeNFC(pm.ID)] = NormalizeNFC(pm.Description)
 	}
 	allDTs := make(map[string]bool)
@@ -482,6 +684,7 @@ func (s *DictStore) GetMeta() MetaResponse {
 			Description: descByID[pid],
 			Count:       len(pack.Entries),
 			DocTypes:    pDTs,
+			Origin:      s.packOrigin[pid],
 		})
 	}
 
@@ -491,17 +694,28 @@ func (s *DictStore) GetMeta() MetaResponse {
 	}
 	sort.Strings(dtList)
 
-	sv := s.manifest.SchemaVersion
+	sv := s.repoManifest.SchemaVersion
 	if sv == "" {
 		sv = "1.0"
 	}
 	return MetaResponse{
-		SchemaVersion: sv,
-		TotalEntries:  len(s.entriesByID),
-		Packs:         packsOut,
-		DocTypes:      dtList,
-		Statuses:      append([]string(nil), validStatuses...),
-		Directions:    []string{"auto", "vi-en", "en-vi"},
+		SchemaVersion:        sv,
+		TotalEntries:         len(s.entriesByID),
+		Packs:                packsOut,
+		DocTypes:             dtList,
+		Statuses:             append([]string(nil), validStatuses...),
+		Directions:           []string{"auto", "vi-en", "en-vi"},
+		DisabledDefaults:     sortedMapKeys(s.disabledDefaults),
+		DisabledDefaultPacks: sortedMapKeys(s.disabledDefaultPacks),
+		Storage: StorageInfo{
+			Mode:        "local-server",
+			UserDataDir: s.userDir,
+			OSPaths: OSPaths{
+				Windows: `%APPDATA%\lexiseal\user-data\`,
+				MacOS:   `~/Library/Application Support/lexiseal/user-data/`,
+				Linux:   `~/.config/lexiseal/user-data/`,
+			},
+		},
 	}
 }
 
@@ -553,7 +767,7 @@ type scoredItem struct {
 	res        SearchResult
 }
 
-func (s *DictStore) Search(q, direction, docType, packID, status string, limit int) (SearchResponse, error) {
+func (s *DictStore) Search(q, direction, docType, packID, status string, includeDisabled bool, limit int) (SearchResponse, error) {
 	if direction == "" {
 		direction = "auto"
 	}
@@ -585,7 +799,12 @@ func (s *DictStore) Search(q, direction, docType, packID, status string, limit i
 			continue
 		}
 		pack := s.packs[pid]
+		origin := s.packOrigin[pid]
 		for _, entry := range pack.Entries {
+			disabled := s.isEntryDisabledLocked(pid, origin, entry.ID)
+			if disabled && !includeDisabled {
+				continue
+			}
 			if dtFilter != "" {
 				foundDT := false
 				for _, dt := range entry.DocTypes {
@@ -616,6 +835,8 @@ func (s *DictStore) Search(q, direction, docType, packID, status string, limit i
 						Entry:       entry,
 						PackID:      pid,
 						PackName:    pack.Name,
+						Origin:      origin,
+						Disabled:    disabled,
 						MatchedSide: side,
 						MatchType:   "all",
 					},
@@ -664,6 +885,8 @@ func (s *DictStore) Search(q, direction, docType, packID, status string, limit i
 					Entry:       entry,
 					PackID:      pid,
 					PackName:    pack.Name,
+					Origin:      origin,
+					Disabled:    disabled,
 					MatchedSide: matchedSide,
 					MatchType:   matchLabel,
 				},
@@ -721,18 +944,36 @@ type EntryPayload struct {
 	Source          string   `json:"source"`
 }
 
+func (s *DictStore) ensureUserPackLocked(pid, name string) *PackFile {
+	if pack, exists := s.packs[pid]; exists {
+		return pack
+	}
+	if name == "" {
+		if pid == DefaultUserPackID {
+			name = DefaultUserPackName
+		} else {
+			name = pid
+		}
+	}
+	pack := &PackFile{PackID: pid, Name: name, Entries: []Entry{}}
+	s.packs[pid] = pack
+	s.packOrder = append(s.packOrder, pid)
+	s.packOrigin[pid] = OriginUser
+	return pack
+}
+
 func (s *DictStore) CreateEntry(payload EntryPayload) (SearchResult, error) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
 
 	pid := NormalizeNFC(payload.PackID)
-	if _, err := s.ValidatePackID(pid); err != nil {
+	if pid == "" || s.repoPackIDs[pid] {
+		pid = DefaultUserPackID
+	}
+	if _, err := validatePackIDInDir(s.userPacksDir, pid); err != nil {
 		return SearchResult{}, err
 	}
-	pack, exists := s.packs[pid]
-	if !exists {
-		return SearchResult{}, &NotFoundError{Msg: fmt.Sprintf("Pack '%s' not found.", pid)}
-	}
+	pack := s.ensureUserPackLocked(pid, "")
 
 	existingIDs := make(map[string]struct{}, len(s.entriesByID))
 	for k := range s.entriesByID {
@@ -759,14 +1000,14 @@ func (s *DictStore) CreateEntry(payload EntryPayload) (SearchResult, error) {
 	}
 
 	pack.Entries = append(pack.Entries, entry)
-	s.entriesByID[entry.ID] = entryRef{packID: pid, entry: entry}
-	if err := s.savePackLocked(pid); err != nil {
+	s.entriesByID[entry.ID] = entryRef{packID: pid, origin: OriginUser, entry: entry}
+	if err := s.saveUserPackLocked(pid); err != nil {
 		return SearchResult{}, err
 	}
-	if err := s.syncManifestAndSaveLocked(); err != nil {
+	if err := s.syncUserManifestAndSaveLocked(); err != nil {
 		return SearchResult{}, err
 	}
-	return SearchResult{Entry: entry, PackID: pid, PackName: pack.Name}, nil
+	return SearchResult{Entry: entry, PackID: pid, PackName: pack.Name, Origin: OriginUser}, nil
 }
 
 func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessage) (SearchResult, error) {
@@ -778,6 +1019,11 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 	if !exists {
 		return SearchResult{}, &NotFoundError{Msg: fmt.Sprintf("Entry '%s' not found.", eid)}
 	}
+	if ref.origin == OriginRepoDefault {
+		return SearchResult{}, &ValidationError{
+			Msg: "Repo default entries are immutable. Use POST /api/defaults/toggle to disable or hide them.",
+		}
+	}
 	oldPID := ref.packID
 	merged := ref.entry
 	newPID := oldPID
@@ -788,12 +1034,15 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 			newPID = NormalizeNFC(v)
 		}
 	}
-	if _, err := s.ValidatePackID(newPID); err != nil {
+	if s.repoPackIDs[newPID] {
+		return SearchResult{}, &ValidationError{
+			Msg: fmt.Sprintf("Cannot move user entry into immutable repo_default pack '%s'.", newPID),
+		}
+	}
+	if _, err := validatePackIDInDir(s.userPacksDir, newPID); err != nil {
 		return SearchResult{}, err
 	}
-	if _, ok := s.packs[newPID]; !ok {
-		return SearchResult{}, &NotFoundError{Msg: fmt.Sprintf("Pack '%s' not found.", newPID)}
-	}
+	s.ensureUserPackLocked(newPID, "")
 
 	if raw, ok := rawMap["vi"]; ok {
 		_ = json.Unmarshal(raw, &merged.VI)
@@ -848,8 +1097,8 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 				break
 			}
 		}
-		s.entriesByID[eid] = entryRef{packID: oldPID, entry: updated}
-		if err := s.savePackLocked(oldPID); err != nil {
+		s.entriesByID[eid] = entryRef{packID: oldPID, origin: OriginUser, entry: updated}
+		if err := s.saveUserPackLocked(oldPID); err != nil {
 			return SearchResult{}, err
 		}
 	} else {
@@ -862,19 +1111,19 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 		}
 		s.packs[oldPID].Entries = filtered
 		s.packs[newPID].Entries = append(s.packs[newPID].Entries, updated)
-		s.entriesByID[eid] = entryRef{packID: newPID, entry: updated}
-		if err := s.savePackLocked(oldPID); err != nil {
+		s.entriesByID[eid] = entryRef{packID: newPID, origin: OriginUser, entry: updated}
+		if err := s.saveUserPackLocked(oldPID); err != nil {
 			return SearchResult{}, err
 		}
-		if err := s.savePackLocked(newPID); err != nil {
+		if err := s.saveUserPackLocked(newPID); err != nil {
 			return SearchResult{}, err
 		}
 	}
 
-	if err := s.syncManifestAndSaveLocked(); err != nil {
+	if err := s.syncUserManifestAndSaveLocked(); err != nil {
 		return SearchResult{}, err
 	}
-	return SearchResult{Entry: updated, PackID: newPID, PackName: s.packs[newPID].Name}, nil
+	return SearchResult{Entry: updated, PackID: newPID, PackName: s.packs[newPID].Name, Origin: OriginUser}, nil
 }
 
 func (s *DictStore) DeleteEntry(entryID string) (map[string]string, error) {
@@ -886,6 +1135,11 @@ func (s *DictStore) DeleteEntry(entryID string) (map[string]string, error) {
 	if !exists {
 		return nil, &NotFoundError{Msg: fmt.Sprintf("Entry '%s' not found.", eid)}
 	}
+	if ref.origin == OriginRepoDefault {
+		return nil, &ValidationError{
+			Msg: "Repo default entries are immutable. Use POST /api/defaults/toggle to disable or hide them.",
+		}
+	}
 	delete(s.entriesByID, eid)
 	pid := ref.packID
 	filtered := make([]Entry, 0, len(s.packs[pid].Entries))
@@ -895,34 +1149,51 @@ func (s *DictStore) DeleteEntry(entryID string) (map[string]string, error) {
 		}
 	}
 	s.packs[pid].Entries = filtered
-	if err := s.savePackLocked(pid); err != nil {
+	if err := s.saveUserPackLocked(pid); err != nil {
 		return nil, err
 	}
-	if err := s.syncManifestAndSaveLocked(); err != nil {
+	if err := s.syncUserManifestAndSaveLocked(); err != nil {
 		return nil, err
 	}
 	return map[string]string{"deleted": eid, "pack_id": pid, "vi": ref.entry.VI}, nil
 }
 
 type BundleExport struct {
-	SchemaVersion string     `json:"schema_version"`
-	Packs         []PackFile `json:"packs"`
+	SchemaVersion string         `json:"schema_version"`
+	Packs         []PackFile     `json:"packs"`
+	Overrides     *OverridesFile `json:"overrides,omitempty"`
 }
 
 func (s *DictStore) ExportJSON(packID string) (any, error) {
 	s.mu.RLock()
 	defer s.mu.RUnlock()
 
+	sv := s.repoManifest.SchemaVersion
+	if sv == "" {
+		sv = "1.0"
+	}
+
+	if packID == "user" {
+		packs := make([]PackFile, 0)
+		for _, pid := range s.packOrder {
+			if s.packOrigin[pid] != OriginUser {
+				continue
+			}
+			p := s.packs[pid]
+			packs = append(packs, PackFile{PackID: pid, Name: p.Name, Entries: append([]Entry(nil), p.Entries...)})
+		}
+		ov := OverridesFile{
+			DisabledDefaults:     sortedMapKeys(s.disabledDefaults),
+			DisabledDefaultPacks: sortedMapKeys(s.disabledDefaultPacks),
+		}
+		return BundleExport{SchemaVersion: sv, Packs: packs, Overrides: &ov}, nil
+	}
+
 	if packID == "" || packID == "all" {
 		packs := make([]PackFile, 0, len(s.packOrder))
 		for _, pid := range s.packOrder {
 			p := s.packs[pid]
-			entriesCopy := append([]Entry(nil), p.Entries...)
-			packs = append(packs, PackFile{PackID: pid, Name: p.Name, Entries: entriesCopy})
-		}
-		sv := s.manifest.SchemaVersion
-		if sv == "" {
-			sv = "1.0"
+			packs = append(packs, PackFile{PackID: pid, Name: p.Name, Entries: append([]Entry(nil), p.Entries...)})
 		}
 		return BundleExport{SchemaVersion: sv, Packs: packs}, nil
 	}
@@ -946,7 +1217,13 @@ func (s *DictStore) ExportCSV(packID string) ([]byte, error) {
 	defer s.mu.RUnlock()
 
 	var targetIDs []string
-	if packID != "" && packID != "all" {
+	if packID == "user" {
+		for _, pid := range s.packOrder {
+			if s.packOrigin[pid] == OriginUser {
+				targetIDs = append(targetIDs, pid)
+			}
+		}
+	} else if packID != "" && packID != "all" {
 		if _, err := s.ValidatePackID(packID); err != nil {
 			return nil, err
 		}
@@ -1018,6 +1295,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 	}
 	incoming := make(map[string]*incomingPack)
 	var incomingOrder []string
+	var incomingOverrides *OverridesFile
 	addIncoming := func(pid, name string, e Entry) {
 		ip, ok := incoming[pid]
 		if !ok {
@@ -1033,11 +1311,12 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 
 	if fmtName == "json" {
 		var probe struct {
-			PackID  string `json:"pack_id"`
-			ID      string `json:"id"`
-			Name    string `json:"name"`
-			Entries []Entry `json:"entries"`
-			Packs   []struct {
+			PackID    string         `json:"pack_id"`
+			ID        string         `json:"id"`
+			Name      string         `json:"name"`
+			Entries   []Entry        `json:"entries"`
+			Overrides *OverridesFile `json:"overrides"`
+			Packs     []struct {
 				PackID  string  `json:"pack_id"`
 				ID      string  `json:"id"`
 				Name    string  `json:"name"`
@@ -1047,13 +1326,14 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 		if err := json.Unmarshal(trimmed, &probe); err != nil {
 			return ImportSummary{}, &ValidationError{Msg: fmt.Sprintf("Invalid JSON: %v", err)}
 		}
-		if len(probe.Packs) > 0 {
+		incomingOverrides = probe.Overrides
+		if probe.Packs != nil {
 			for _, p := range probe.Packs {
 				pid := NormalizeNFC(p.PackID)
 				if pid == "" {
 					pid = NormalizeNFC(p.ID)
 				}
-				if _, err := s.ValidatePackID(pid); err != nil {
+				if _, err := validatePackIDInDir(s.userPacksDir, pid); err != nil {
 					return ImportSummary{}, err
 				}
 				name := NormalizeNFC(p.Name)
@@ -1071,7 +1351,10 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			if pid == "" {
 				pid = NormalizeNFC(probe.ID)
 			}
-			if _, err := s.ValidatePackID(pid); err != nil {
+			if pid == "" {
+				pid = DefaultUserPackID
+			}
+			if _, err := validatePackIDInDir(s.userPacksDir, pid); err != nil {
 				return ImportSummary{}, err
 			}
 			name := NormalizeNFC(probe.Name)
@@ -1080,7 +1363,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			}
 			incoming[pid] = &incomingPack{name: name, entries: probe.Entries}
 			incomingOrder = append(incomingOrder, pid)
-		} else {
+		} else if incomingOverrides == nil {
 			return ImportSummary{}, &ValidationError{Msg: "JSON must be a pack ({pack_id, entries}) or bundle ({packs: [...]})."}
 		}
 	} else {
@@ -1118,7 +1401,10 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			if pid == "" {
 				pid = NormalizeNFC(targetPackID)
 			}
-			if _, err := s.ValidatePackID(pid); err != nil {
+			if pid == "" {
+				pid = DefaultUserPackID
+			}
+			if _, err := validatePackIDInDir(s.userPacksDir, pid); err != nil {
 				return ImportSummary{}, err
 			}
 			addIncoming(pid, pid, Entry{
@@ -1137,7 +1423,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 		}
 	}
 
-	if len(incoming) == 0 {
+	if len(incoming) == 0 && incomingOverrides == nil {
 		return ImportSummary{}, &ValidationError{Msg: "No packs or entries found to import."}
 	}
 
@@ -1146,76 +1432,124 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 
 	added := 0
 	updated := 0
-	touched := make([]string, 0, len(incomingOrder))
+	skipped := 0
+	touchedSet := make(map[string]bool)
+	var touched []string
 
-	for _, pid := range incomingOrder {
-		pdata := incoming[pid]
-		if _, err := s.ValidatePackID(pid); err != nil {
-			return ImportSummary{}, err
-		}
-		pack, exists := s.packs[pid]
-		if !exists {
-			name := pdata.name
-			if name == "" {
-				name = pid
-			}
-			pack = &PackFile{PackID: pid, Name: name, Entries: []Entry{}}
-			s.packs[pid] = pack
-			s.packOrder = append(s.packOrder, pid)
-		} else if pdata.name != "" && pdata.name != pid {
-			pack.Name = pdata.name
+	for _, origPID := range incomingOrder {
+		pdata := incoming[origPID]
+		isRepoPack := s.repoPackIDs[origPID]
+		destPID := origPID
+		destName := pdata.name
+		if isRepoPack {
+			destPID = DefaultUserPackID
+			destName = ""
 		}
 
-		if mode == "replace" {
-			for _, oldE := range pack.Entries {
-				delete(s.entriesByID, oldE.ID)
+		var pack *PackFile
+		if !isRepoPack {
+			pack = s.ensureUserPackLocked(destPID, destName)
+			if destName != "" && destName != destPID {
+				pack.Name = destName
 			}
-			pack.Entries = []Entry{}
+			if mode == "replace" {
+				for _, oldE := range pack.Entries {
+					delete(s.entriesByID, oldE.ID)
+				}
+				pack.Entries = []Entry{}
+			}
 		}
 
 		existingIDs := make(map[string]struct{}, len(s.entriesByID))
 		for k := range s.entriesByID {
 			existingIDs[k] = struct{}{}
 		}
-		packIdx := make(map[string]int, len(pack.Entries))
-		for i, e := range pack.Entries {
-			packIdx[e.ID] = i
-		}
 
 		for _, rawE := range pdata.entries {
-			ne, err := normalizeEntry(rawE, pid, existingIDs)
+			ne, err := normalizeEntry(rawE, destPID, existingIDs)
 			if err != nil {
 				return ImportSummary{}, err
 			}
 			existingIDs[ne.ID] = struct{}{}
 
 			if ref, dup := s.entriesByID[ne.ID]; dup {
-				if ref.packID != pid {
+				if ref.origin == OriginRepoDefault {
+					// Repo defaults are immutable; skip without error on bundle/CSV round-trips.
+					skipped++
+					continue
+				}
+				if ref.packID != destPID {
 					return ImportSummary{}, &ConflictError{Msg: fmt.Sprintf("Entry id '%s' already exists in pack '%s'.", ne.ID, ref.packID)}
 				}
-				pack.Entries[packIdx[ne.ID]] = ne
-				s.entriesByID[ne.ID] = entryRef{packID: pid, entry: ne}
+				upack := s.packs[destPID]
+				for i := range upack.Entries {
+					if upack.Entries[i].ID == ne.ID {
+						upack.Entries[i] = ne
+						break
+					}
+				}
+				s.entriesByID[ne.ID] = entryRef{packID: destPID, origin: OriginUser, entry: ne}
 				updated++
+				if !touchedSet[destPID] {
+					touchedSet[destPID] = true
+					touched = append(touched, destPID)
+				}
 			} else {
-				packIdx[ne.ID] = len(pack.Entries)
-				pack.Entries = append(pack.Entries, ne)
-				s.entriesByID[ne.ID] = entryRef{packID: pid, entry: ne}
+				upack := s.ensureUserPackLocked(destPID, destName)
+				upack.Entries = append(upack.Entries, ne)
+				s.entriesByID[ne.ID] = entryRef{packID: destPID, origin: OriginUser, entry: ne}
 				added++
+				if !touchedSet[destPID] {
+					touchedSet[destPID] = true
+					touched = append(touched, destPID)
+				}
 			}
 		}
 
-		if err := s.savePackLocked(pid); err != nil {
-			return ImportSummary{}, err
+		if touchedSet[destPID] || (!isRepoPack && pack != nil) {
+			if err := s.saveUserPackLocked(destPID); err != nil {
+				return ImportSummary{}, err
+			}
+			if !touchedSet[destPID] {
+				touchedSet[destPID] = true
+				touched = append(touched, destPID)
+			}
 		}
-		touched = append(touched, pid)
 	}
 
-	if err := s.syncManifestAndSaveLocked(); err != nil {
-		return ImportSummary{}, err
+	if len(touched) > 0 {
+		if err := s.syncUserManifestAndSaveLocked(); err != nil {
+			return ImportSummary{}, err
+		}
+	}
+
+	if incomingOverrides != nil {
+		if mode == "replace" {
+			s.disabledDefaults = make(map[string]bool)
+			s.disabledDefaultPacks = make(map[string]bool)
+		}
+		for _, id := range incomingOverrides.DisabledDefaults {
+			if v := NormalizeNFC(id); v != "" {
+				s.disabledDefaults[v] = true
+			}
+		}
+		for _, pid := range incomingOverrides.DisabledDefaultPacks {
+			if v := NormalizeNFC(pid); v != "" {
+				s.disabledDefaultPacks[v] = true
+			}
+		}
+		if err := s.saveOverridesLocked(); err != nil {
+			return ImportSummary{}, err
+		}
+	}
+
+	if touched == nil {
+		touched = []string{}
 	}
 	return ImportSummary{
 		Added:        added,
 		Updated:      updated,
+		Skipped:      skipped,
 		Packs:        touched,
 		TotalEntries: len(s.entriesByID),
 	}, nil

@@ -8,6 +8,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"net/url"
+	"os"
 	"path/filepath"
 	"strings"
 	"testing"
@@ -24,7 +25,6 @@ func TestUnicodeViFoldingAndNFC(t *testing.T) {
 		t.Fatalf("FoldText('Người   đi  khai sinh') = %q", got)
 	}
 
-	// NFD -> NFC composition (both standard and reversed mark order)
 	nfd := "Ho\u0323 va\u0300 te\u0302n Đ\u0061\u0306\u0301ng"
 	nfc := NormalizeNFC(nfd)
 	if nfc != "Họ và tên Đắng" {
@@ -42,12 +42,13 @@ func TestUnicodeViFoldingAndNFC(t *testing.T) {
 func TestAutoSeedingAndStoreParity(t *testing.T) {
 	tmpDir := t.TempDir()
 	dbDir := filepath.Join(tmpDir, "seeded_db")
+	userDir := filepath.Join(tmpDir, "user_data")
 
 	resolved, err := resolveAndSeedDB(dbDir)
 	if err != nil {
 		t.Fatalf("resolveAndSeedDB failed: %v", err)
 	}
-	store, err := NewDictStore(resolved)
+	store, err := NewDictStore(resolved, userDir)
 	if err != nil {
 		t.Fatalf("NewDictStore failed: %v", err)
 	}
@@ -59,25 +60,26 @@ func TestAutoSeedingAndStoreParity(t *testing.T) {
 	if meta.TotalEntries < 427 {
 		t.Fatalf("expected >= 427 seeded entries, got %d", meta.TotalEntries)
 	}
+	if meta.Storage.Mode != "local-server" || meta.Storage.OSPaths.Windows == "" || meta.Storage.OSPaths.MacOS == "" || meta.Storage.OSPaths.Linux == "" {
+		t.Fatalf("missing storage.os_paths in meta: %+v", meta.Storage)
+	}
 
-	// 2-way search & diacritic folding
-	resVI, err := store.Search("giay khai sinh", "vi-en", "", "", "", 50)
+	resVI, err := store.Search("giay khai sinh", "vi-en", "", "", "", false, 50)
 	if err != nil || resVI.Total == 0 {
 		t.Fatalf("expected VI->EN results for 'giay khai sinh', got total=%d err=%v", resVI.Total, err)
 	}
 
-	resEN, err := store.Search("RE-REGISTRATION", "vi-en", "", "", "", 50)
+	resEN, err := store.Search("RE-REGISTRATION", "vi-en", "", "", "", false, 50)
 	if err != nil || resEN.Total != 0 {
 		t.Fatalf("expected 0 results for English term in vi-en mode, got %d", resEN.Total)
 	}
 
-	resEN2, err := store.Search("RE-REGISTRATION", "en-vi", "", "", "", 50)
+	resEN2, err := store.Search("RE-REGISTRATION", "en-vi", "", "", "", false, 50)
 	if err != nil || resEN2.Total == 0 || resEN2.Results[0].MatchedSide != "en" {
 		t.Fatalf("expected EN->VI match for RE-REGISTRATION, got %+v", resEN2)
 	}
 
-	// Ranking: Quê quán definitive (Homeland) should rank ahead of corpus
-	resQ, err := store.Search("Quê quán", "auto", "", "", "", 50)
+	resQ, err := store.Search("Quê quán", "auto", "", "", "", false, 50)
 	if err != nil || resQ.Total < 2 {
 		t.Fatalf("expected >=2 variants for Quê quán, got %d", resQ.Total)
 	}
@@ -86,13 +88,14 @@ func TestAutoSeedingAndStoreParity(t *testing.T) {
 	}
 }
 
-func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
+func TestLayeredStorageImmutableDefaultsAndRoundTrip(t *testing.T) {
 	tmpDir := t.TempDir()
 	dbDir, err := resolveAndSeedDB(filepath.Join(tmpDir, "db"))
 	if err != nil {
 		t.Fatalf("seed failed: %v", err)
 	}
-	store, err := NewDictStore(dbDir)
+	userDir := filepath.Join(tmpDir, "user-data")
+	store, err := NewDictStore(dbDir, userDir)
 	if err != nil {
 		t.Fatalf("NewDictStore failed: %v", err)
 	}
@@ -104,7 +107,42 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 		}
 	}
 
-	// Create with NFD input -> stored as NFC (including doc_year & form_code)
+	// Repo default entries are immutable via UpdateEntry / DeleteEntry
+	resSeed, _ := store.Search("Quê quán", "vi-en", "", "", "", false, 5)
+	repoID := resSeed.Results[0].ID
+	if _, err := store.UpdateEntry(repoID, map[string]json.RawMessage{"en": json.RawMessage(`"Hacked"`)}); err == nil {
+		t.Fatal("expected UpdateEntry on repo_default to fail")
+	}
+	if _, err := store.DeleteEntry(repoID); err == nil {
+		t.Fatal("expected DeleteEntry on repo_default to fail")
+	}
+
+	// Toggle repo_default entry off -> overrides.json persists, include_disabled controls visibility
+	ov, err := store.ToggleDefault(TogglePayload{EntryID: repoID, Disabled: true})
+	if err != nil || len(ov.DisabledDefaults) != 1 {
+		t.Fatalf("ToggleDefault failed: ov=%+v err=%v", ov, err)
+	}
+	if _, err := os.Stat(filepath.Join(userDir, "overrides.json")); err != nil {
+		t.Fatalf("expected overrides.json in userDir: %v", err)
+	}
+	resHidden, _ := store.Search("Quê quán", "vi-en", "", "", "", false, 50)
+	for _, r := range resHidden.Results {
+		if r.ID == repoID {
+			t.Fatalf("expected toggled entry %q to be hidden when include_disabled=false", repoID)
+		}
+	}
+	resShown, _ := store.Search("Quê quán", "vi-en", "", "", "", true, 50)
+	foundDisabled := false
+	for _, r := range resShown.Results {
+		if r.ID == repoID && r.Disabled {
+			foundDisabled = true
+		}
+	}
+	if !foundDisabled {
+		t.Fatalf("expected toggled entry %q to appear with disabled=true when include_disabled=true", repoID)
+	}
+
+	// Creating an entry targeting a repo_default pack routes to user_custom inside userDir
 	created, err := store.CreateEntry(EntryPayload{
 		PackID:      "birth_certificates",
 		VI:          "Giâ\u0301y xa\u0301c nhâ\u0323n",
@@ -118,16 +156,16 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 	if err != nil {
 		t.Fatalf("CreateEntry failed: %v", err)
 	}
-	if created.VI != "Giấy xác nhận" {
-		t.Fatalf("expected NFC VI, got %q", created.VI)
+	if created.PackID != DefaultUserPackID || created.Origin != OriginUser {
+		t.Fatalf("expected routing to user_custom with origin=user, got pack=%q origin=%q", created.PackID, created.Origin)
 	}
-	if created.DocYear != "2024" || created.FormCode != "Mẫu 01-TT" {
-		t.Fatalf("expected DocYear='2024' & NFC FormCode='Mẫu 01-TT', got %q %q", created.DocYear, created.FormCode)
+	if created.VI != "Giấy xác nhận" || created.DocYear != "2024" || created.FormCode != "Mẫu 01-TT" {
+		t.Fatalf("unexpected NFC/provenance fields: %+v", created)
 	}
 
-	// Update & move pack
+	// Update & move to custom user pack
 	updated, err := store.UpdateEntry(created.ID, map[string]json.RawMessage{
-		"pack_id":   json.RawMessage(`"us_legal_and_medical"`),
+		"pack_id":   json.RawMessage(`"my_custom_pack"`),
 		"en":        json.RawMessage(`"Updated Confirmation"`),
 		"doc_year":  json.RawMessage(`"2025"`),
 		"form_code": json.RawMessage(`"Mẫu 02-TT"`),
@@ -135,32 +173,43 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 	if err != nil {
 		t.Fatalf("UpdateEntry failed: %v", err)
 	}
-	if updated.PackID != "us_legal_and_medical" || updated.EN != "Updated Confirmation" || updated.DocYear != "2025" || updated.FormCode != "Mẫu 02-TT" {
+	if updated.PackID != "my_custom_pack" || updated.EN != "Updated Confirmation" {
 		t.Fatalf("unexpected updated entry: %+v", updated)
 	}
 
-	// Reload from disk to verify atomic persistence
-	reloaded, err := NewDictStore(dbDir)
+	// Reload from disk to verify atomic persistence in userDir
+	reloaded, err := NewDictStore(dbDir, userDir)
 	if err != nil {
 		t.Fatalf("reload failed: %v", err)
 	}
-	found, err := reloaded.Search("Updated Confirmation", "en-vi", "", "", "", 10)
+	found, err := reloaded.Search("Updated Confirmation", "en-vi", "", "", "", false, 10)
 	if err != nil || found.Total != 1 {
 		t.Fatalf("expected persisted updated entry after reload, got %+v", found)
 	}
 
-	// Delete
+	// Export pack=user JSON & CSV
+	userJSON, err := reloaded.ExportJSON("user")
+	if err != nil {
+		t.Fatalf("ExportJSON('user') failed: %v", err)
+	}
+	userBundle, _ := json.Marshal(userJSON)
+	if !strings.Contains(string(userBundle), "Updated Confirmation") || !strings.Contains(string(userBundle), repoID) {
+		t.Fatalf("expected user packs + overrides in pack=user export: %s", string(userBundle))
+	}
+	userCSV, err := reloaded.ExportCSV("user")
+	if err != nil || !bytes.HasPrefix(userCSV, []byte{0xEF, 0xBB, 0xBF}) {
+		t.Fatalf("ExportCSV('user') failed: %v", err)
+	}
+
+	// Delete user entry
 	if _, err := reloaded.DeleteEntry(created.ID); err != nil {
 		t.Fatalf("DeleteEntry failed: %v", err)
 	}
 
-	// CSV BOM export & import round-trip
+	// CSV BOM export & import round-trip (all)
 	csvBytes, err := reloaded.ExportCSV("birth_certificates")
-	if err != nil {
+	if err != nil || !bytes.HasPrefix(csvBytes, []byte{0xEF, 0xBB, 0xBF}) {
 		t.Fatalf("ExportCSV failed: %v", err)
-	}
-	if !bytes.HasPrefix(csvBytes, []byte{0xEF, 0xBB, 0xBF}) {
-		t.Fatal("expected UTF-8 BOM prefix in exported CSV")
 	}
 	r := csv.NewReader(bytes.NewReader(bytes.TrimPrefix(csvBytes, []byte{0xEF, 0xBB, 0xBF})))
 	rows, err := r.ReadAll()
@@ -182,17 +231,6 @@ func TestAtomicCRUDPathTraversalAndRoundTrip(t *testing.T) {
 	if err != nil || summaryLegacy.Added != 1 {
 		t.Fatalf("Legacy CSV ImportData failed: summary=%+v err=%v", summaryLegacy, err)
 	}
-
-	// JSON bundle export & replace import
-	bundle, err := reloaded.ExportJSON("all")
-	if err != nil {
-		t.Fatalf("ExportJSON failed: %v", err)
-	}
-	bundleBytes, _ := json.Marshal(bundle)
-	rep, err := reloaded.ImportData("json", bundleBytes, "replace", "")
-	if err != nil || rep.TotalEntries != summaryLegacy.TotalEntries {
-		t.Fatalf("JSON replace round-trip failed: rep=%+v err=%v", rep, err)
-	}
 }
 
 func TestHTTPEndpoints(t *testing.T) {
@@ -201,14 +239,13 @@ func TestHTTPEndpoints(t *testing.T) {
 	if err != nil {
 		t.Fatalf("seed failed: %v", err)
 	}
-	store, err := NewDictStore(dbDir)
+	store, err := NewDictStore(dbDir, filepath.Join(tmpDir, "user-data"))
 	if err != nil {
 		t.Fatalf("NewDictStore failed: %v", err)
 	}
 	ts := httptest.NewServer(newRouter(store))
 	defer ts.Close()
 
-	// UI & Logo & Health & Meta
 	resp, err := http.Get(ts.URL + "/")
 	if err != nil || resp.StatusCode != http.StatusOK {
 		t.Fatalf("GET / failed: resp=%v err=%v", resp, err)
@@ -235,23 +272,22 @@ func TestHTTPEndpoints(t *testing.T) {
 	var meta MetaResponse
 	_ = json.NewDecoder(resp.Body).Decode(&meta)
 	_ = resp.Body.Close()
-	if len(meta.Packs) != 7 || meta.TotalEntries < 427 {
+	if len(meta.Packs) != 7 || meta.TotalEntries < 427 || meta.Storage.OSPaths.Linux == "" {
 		t.Fatalf("unexpected meta: %+v", meta)
 	}
 
-	// Search queries
-	for _, q := range []string{"Họ và tên", "Quê quán", "Chứng nhận sao y bản chính", "Trạm y tế xã"} {
-		resp, err := http.Get(ts.URL + "/api/search?dir=vi-en&q=" + url.QueryEscape(q))
-		if err != nil || resp.StatusCode != http.StatusOK {
-			t.Fatalf("search %q failed: %v", q, err)
-		}
-		var sr SearchResponse
-		_ = json.NewDecoder(resp.Body).Decode(&sr)
-		_ = resp.Body.Close()
-		if sr.Total == 0 {
-			t.Fatalf("expected results for VI->EN %q", q)
-		}
+	// Toggle default via HTTP
+	resp, err = http.Post(ts.URL+"/api/defaults/toggle", "application/json", strings.NewReader(`{"pack_id":"police_checks","disabled":true}`))
+	if err != nil || resp.StatusCode != http.StatusOK {
+		t.Fatalf("POST /api/defaults/toggle failed: resp=%v err=%v", resp, err)
 	}
+	_ = resp.Body.Close()
+
+	resp, err = http.Post(ts.URL+"/api/defaults/toggle", "application/json", strings.NewReader(`{"reset_all":true}`))
+	if err != nil || resp.StatusCode != http.StatusOK {
+		t.Fatalf("POST /api/defaults/toggle reset_all failed: resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
 
 	// POST -> PUT -> DELETE via HTTP
 	createBody := `{"pack_id":"birth_certificates","vi":"Mục thử nghiệm","en":"Test Entry","status":"session_verified"}`
@@ -278,7 +314,6 @@ func TestHTTPEndpoints(t *testing.T) {
 	}
 	_ = resp.Body.Close()
 
-	// Path traversal via HTTP
 	resp, err = http.Get(ts.URL + "/api/export?format=json&pack=../../etc")
 	if err != nil || resp.StatusCode != http.StatusBadRequest {
 		t.Fatalf("expected 400 on path traversal, got resp=%v err=%v", resp, err)

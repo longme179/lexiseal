@@ -125,6 +125,20 @@ func resolveAndSeedDB(flagDBDir string) (string, error) {
 	return userDB, nil
 }
 
+func resolveUserDir(flagDBDir, resolvedDBDir, flagUserDir string) (string, error) {
+	if flagUserDir != "" {
+		return filepath.Abs(flagUserDir)
+	}
+	if flagDBDir != "" {
+		return filepath.Join(resolvedDBDir, "user-data"), nil
+	}
+	cfgDir, err := os.UserConfigDir()
+	if err != nil {
+		return filepath.Join(resolvedDBDir, "user-data"), nil
+	}
+	return filepath.Join(cfgDir, "lexiseal", "user-data"), nil
+}
+
 func writeJSON(w http.ResponseWriter, status int, payload any) {
 	raw, err := json.Marshal(payload)
 	if err != nil {
@@ -235,12 +249,14 @@ func newRouter(store *DictStore) http.Handler {
 				limit = parsed
 			}
 		}
+		includeDisabled := strings.EqualFold(q.Get("include_disabled"), "true") || q.Get("include_disabled") == "1"
 		res, err := store.Search(
 			q.Get("q"),
 			q.Get("dir"),
 			q.Get("doc_type"),
 			q.Get("pack"),
 			q.Get("status"),
+			includeDisabled,
 			limit,
 		)
 		if err != nil {
@@ -343,6 +359,29 @@ func newRouter(store *DictStore) http.Handler {
 		writeJSON(w, http.StatusOK, summary)
 	})
 
+	mux.HandleFunc("/api/defaults/toggle", func(w http.ResponseWriter, r *http.Request) {
+		if r.Method != http.MethodPost {
+			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
+			return
+		}
+		raw, err := readLimitedBody(r)
+		if err != nil {
+			handleStoreError(w, err)
+			return
+		}
+		var payload TogglePayload
+		if err := json.Unmarshal(raw, &payload); err != nil {
+			handleStoreError(w, &ValidationError{Msg: fmt.Sprintf("Invalid JSON body: %v", err)})
+			return
+		}
+		ov, err := store.ToggleDefault(payload)
+		if err != nil {
+			handleStoreError(w, err)
+			return
+		}
+		writeJSON(w, http.StatusOK, ov)
+	})
+
 	mux.HandleFunc("/api/entries", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodPost {
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
@@ -423,6 +462,7 @@ func main() {
 	host := flag.String("host", "127.0.0.1", "Bind host")
 	port := flag.Int("port", 8765, "Bind port")
 	dbDirFlag := flag.String("db-dir", "", "Path to db/ directory (auto-seeded if omitted)")
+	userDirFlag := flag.String("user-dir", "", "Path to user-data/ directory (defaults to OS config dir or <db-dir>/user-data)")
 	noOpen := flag.Bool("no-open", false, "Do not open browser automatically")
 	flag.Parse()
 
@@ -432,7 +472,13 @@ func main() {
 		os.Exit(1)
 	}
 
-	store, err := NewDictStore(dbDir)
+	userDir, err := resolveUserDir(*dbDirFlag, dbDir, *userDirFlag)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "Failed to resolve user-data directory: %v\n", err)
+		os.Exit(1)
+	}
+
+	store, err := NewDictStore(dbDir, userDir)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "Failed to load dictionary store: %v\n", err)
 		os.Exit(1)

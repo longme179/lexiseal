@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Validate db/ and build static web_dist/ bundle for Vercel / static hosting."""
+
+from __future__ import annotations
+
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+WEB_DIST = ROOT_DIR / "web_dist"
+
+
+def main() -> int:
+    validate_script = ROOT_DIR / "scripts" / "validate_db.py"
+    db_dir = ROOT_DIR / "db"
+    res = subprocess.run([sys.executable, str(validate_script), str(db_dir)], check=False)
+    if res.returncode != 0:
+        return res.returncode
+
+    if WEB_DIST.exists():
+        shutil.rmtree(WEB_DIST)
+    WEB_DIST.mkdir(parents=True, exist_ok=True)
+
+    shutil.copy2(ROOT_DIR / "static" / "index.html", WEB_DIST / "index.html")
+    (WEB_DIST / "assets").mkdir(parents=True, exist_ok=True)
+    shutil.copy2(ROOT_DIR / "assets" / "logo.svg", WEB_DIST / "assets" / "logo.svg")
+
+    shutil.copytree(db_dir, WEB_DIST / "db")
+    print(f"Built static web bundle at {WEB_DIST}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

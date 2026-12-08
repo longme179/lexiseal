@@ -1,42 +1,45 @@
 # Architecture Overview
 
-## 1. Dual-Runtime Design
+## 1. Dual-Mode & Layered Storage Design
 
-LexiSeal runs identically on either a compiled **Go** binary (default distribution) or **Python 3** (`app.py`). Both runtimes serve the same `static/index.html` UI, `assets/logo.svg`, and `db/` JSON packs over an identical REST API.
+LexiSeal operates in **two runtime modes** sharing a single `static/index.html` UI:
+1. **Local Binary / Server Mode** (Go binary or `python3 app.py`): Probes `GET /api/health` on startup and routes all search, CRUD, toggle, and import/export requests to `/api/*`.
+2. **Vercel Static Web Mode** (deployed from `web_dist/`): When `/api/health` is unavailable, `static/index.html` loads `/db/manifest.json` and `/db/packs/*.json` directly, runs exact-parity JS search/ranking, and persists user edits, custom packs, and `overrides.json` via the browser **File System Access API** (`window.showDirectoryPicker`) or `localStorage` fallback.
 
 ```mermaid
 flowchart LR
-  UI["Browser UI (static/index.html)"] -->|HTTP JSON / CSV| Router
-  subgraph Runtime ["Go Binary (main.go) OR Python (app.py)"]
-    Router["HTTP Router"] --> Store["DictStore (RLock / RWMutex)"]
-    Store --> Unicode["NFC + đ/Đ->d Folding & Scoring"]
-    Store --> Atomic["Atomic Temp+Fsync+Rename"]
-  end
-  Atomic --> DB["db/manifest.json + db/packs/*.json"]
-  Embed["//go:embed (Go only)"] -.->|Seeds on first run| DB
+  UI["Browser UI (static/index.html)"] -->|"/api/health OK"| LocalAPI["Go / Python Server (/api/*)"]
+  UI -->|"Static Host (Vercel)"| StaticJS["Client-Side JS Engine"]
+  LocalAPI --> Layered["Immutable db/ + user-data/ Overlay"]
+  StaticJS -->|"Read-only"| StaticDB["/db/manifest.json + /db/packs/*.json"]
+  StaticJS -->|"Read/Write"| BrowserStore["showDirectoryPicker() or localStorage"]
+  Layered --> RepoDB["db/ (Immutable Defaults)"]
+  Layered --> UserData["user-data/ (overrides.json + packs/*.json)"]
 ```
 
 ### Parity Matrix
 
-| Capability | Go Implementation | Python Implementation |
-|---|---|---|
-| HTTP Server | `net/http` (`main.go`) | `http.server.ThreadingHTTPServer` (`app.py`) |
-| Store & Concurrency | `DictStore` + `sync.RWMutex` (`store.go`) | `DictStore` + `threading.RLock` (`app.py`) |
-| Unicode NFC & Folding | Pure-Go `NormalizeNFC`, `FoldText` (`unicode_vi.go`) | `unicodedata.normalize`, explicit `đ/Đ → d` (`app.py`) |
-| Atomic Persistence | `os.CreateTemp` + `Sync` + `os.Rename` (`store.go`) | `tempfile.NamedTemporaryFile` + `fsync` + `os.replace` (`app.py`) |
-| Embedded Assets | `//go:embed static/index.html db/manifest.json db/packs/*.json` | Reads local `static/` & `db/` on disk |
+| Capability | Go (`main.go` / `store.go`) | Python (`app.py`) | Static Web (`static/index.html`) |
+|---|---|---|---|
+| Server / Host | `net/http` | `ThreadingHTTPServer` | Static files (`web_dist/`) |
+| Concurrency | `sync.RWMutex` | `threading.RLock` | Single-threaded browser |
+| Unicode NFC & Folding | Pure-Go `NormalizeNFC`, `FoldText` (`đ/Đ → d`) | `unicodedata` + `đ/Đ → d` | `String.normalize('NFC'/'NFD')` + `đ/Đ → d` |
+| Persistence | Atomic `os.CreateTemp` + `Sync` + `os.Rename` | Atomic `NamedTemporaryFile` + `fsync` + `os.replace` | `showDirectoryPicker` / `localStorage` |
 
-## 2. Embedded Assets & DB Resolution Order
+## 2. Layered Storage & Cross-Machine Migration
 
-In the Go binary (`resolveAndSeedDB` in `main.go`), the database directory is resolved in this exact order:
-1. `--db-dir <path>`: Uses the specified path; if `manifest.json` is missing, seeds it from `embeddedFS`.
-2. `./db`: Uses `./db` in the current working directory if `db/manifest.json` exists.
-3. `<exe_dir>/db`: Checks next to the executable; if missing, attempts to seed `<exe_dir>/db` from `embeddedFS`.
-4. `<UserConfigDir>/lexiseal/db` *(or configured fallback dir)*: Seeds from `embeddedFS` if `<exe_dir>` is not writable.
+Built-in repository packs (`db/manifest.json` and `db/packs/*.json`) are **100% immutable** at runtime. All user customizations live in a separate `user-data/` directory:
+- `user-data/overrides.json`: `{"disabled_defaults": ["<entry_id>", ...]}`
+- `user-data/packs/*.json`: User-created entries (default pack `user_custom`) and custom packs.
 
-### CLI Flags
-- **Go (`lexiseal`)**: `--host` (`127.0.0.1`), `--port` (`8765`), `--db-dir` (`""`, auto-seeded), `--no-open` (`false`).
-- **Python (`app.py`)**: `--host` (`127.0.0.1`), `--port` (`8765`), `--db-dir` (`./db`).
+### Resolution Order & CLI Flags
+- **Go (`lexiseal`)**: `--host` (`127.0.0.1`), `--port` (`8765`), `--db-dir` (`""`, auto-seeded from `//go:embed` if omitted), `--user-dir` (`""`, defaults to OS config dir), `--no-open` (`false`).
+- **Python (`app.py`)**: `--host` (`127.0.0.1`), `--port` (`8765`), `--db-dir` (`./db`), `--user-dir` (`""`, defaults to OS config dir).
+
+Default OS `user-data/` paths (also returned in `GET /api/meta` under `storage.os_paths`):
+- **Windows**: `%APPDATA%\lexiseal\user-data\`
+- **macOS**: `~/Library/Application Support/lexiseal/user-data/`
+- **Linux**: `~/.config/lexiseal/user-data/`
 
 ## 3. Search Scoring & Tie-Break Formula
 
@@ -62,10 +65,11 @@ When `dir=auto` matches both `vi` and `en`, `vi` is chosen if `HasVietnameseDiac
 | `GET /` or `GET /index.html` | — | `200 OK`, `text/html; charset=utf-8` |
 | `GET /assets/logo.svg` | — | `200 OK`, `image/svg+xml; charset=utf-8` |
 | `GET /api/health` | — | `200 OK`, `{"status":"ok"}` |
-| `GET /api/meta` | — | `200 OK`, packs, `doc_types`, `statuses`, `directions`, `total_entries` |
-| `GET /api/search` | `q`, `dir` (`auto\|vi-en\|en-vi`), `doc_type`, `pack`, `status`, `limit` (`1..1000`, default `200`) | `200 OK`, `SearchResponse` |
-| `POST /api/entries` | JSON entry payload (`pack_id`, `vi`, `en`, `doc_types`, ...) | `201 Created`, created entry |
-| `PUT /api/entries/<id>` | Partial/full JSON entry fields | `200 OK`, updated entry |
-| `DELETE /api/entries/<id>` | — | `200 OK`, deleted entry |
-| `GET /api/export` | `format` (`json\|csv`), `pack` (`all\|<pack_id>`) | `200 OK`, attachment `lexiseal-<pack>.(json\|csv)` |
-| `POST /api/import` | `{"format":"json\|csv","mode":"merge\|replace","pack_id":"...","content":...}` | `200 OK`, `ImportSummary` |
+| `GET /api/meta` | — | `200 OK`, packs, `doc_types`, `statuses`, `directions`, `total_entries`, `storage.os_paths` |
+| `GET /api/search` | `q`, `dir` (`auto\|vi-en\|en-vi`), `doc_type`, `pack`, `status`, `include_disabled` (`false\|true`), `limit` (`1..1000`, default `200`) | `200 OK`, `SearchResponse` |
+| `POST /api/entries` | JSON entry payload (defaults to `user_custom` pack if `pack_id` omitted) | `201 Created`, created `user` entry |
+| `PUT /api/entries/<id>` | Partial/full JSON fields (`user` entries only; `400` for `repo_default`) | `200 OK`, updated entry |
+| `DELETE /api/entries/<id>` | `user` entries only (`400` for `repo_default`) | `200 OK`, deleted entry |
+| `POST /api/defaults/toggle` | `{"id":"<entry_id>","disabled":true\|false}` | `200 OK`, updates `user-data/overrides.json` |
+| `GET /api/export` | `format` (`json\|csv`), `pack` (`all\|user\|<pack_id>`) | `200 OK`, attachment `lexiseal-<pack>.(json\|csv)` |
+| `POST /api/import` | `{"format":"json\|csv","mode":"merge\|replace","pack_id":"...","content":...}` | `200 OK`, `ImportSummary` (imports into `user-data/`) |

@@ -175,7 +175,24 @@ class TestDictStoreIsolated(unittest.TestCase):
         self.assertEqual(variants["results"][1]["en"], "Place of origin")
 
     def test_atomic_crud_and_nfc_normalization(self) -> None:
-        # NFD input should be stored as NFC (including doc_year & form_code)
+        # Repo defaults are immutable
+        repo_res = self.store.search("Quê quán", direction="vi-en")
+        repo_id = repo_res["results"][0]["id"]
+        with self.assertRaises(app.ValidationError):
+            self.store.update_entry(repo_id, {"en": "Hacked"})
+        with self.assertRaises(app.ValidationError):
+            self.store.delete_entry(repo_id)
+
+        # Toggle repo_default off -> overrides.json persists & include_disabled works
+        ov = self.store.toggle_default({"entry_id": repo_id, "disabled": True})
+        self.assertIn(repo_id, ov["disabled_defaults"])
+        self.assertTrue((self.db_dir / "user-data" / "overrides.json").exists())
+        hidden = self.store.search("Quê quán", direction="vi-en", include_disabled=False)
+        self.assertNotIn(repo_id, [r["id"] for r in hidden["results"]])
+        shown = self.store.search("Quê quán", direction="vi-en", include_disabled=True)
+        self.assertTrue(any(r["id"] == repo_id and r["disabled"] for r in shown["results"]))
+
+        # NFD input should be stored as NFC in user_custom (routing off repo_default pack)
         nfd_vi = unicodedata.normalize("NFD", "Họ và tên")
         created = self.store.create_entry(
             {
@@ -189,6 +206,8 @@ class TestDictStoreIsolated(unittest.TestCase):
                 "status": "definitive",
             }
         )
+        self.assertEqual(created["pack_id"], "user_custom")
+        self.assertEqual(created["origin"], "user")
         self.assertEqual(created["vi"], unicodedata.normalize("NFC", "Họ và tên"))
         self.assertTrue(unicodedata.is_normalized("NFC", created["vi"]))
         self.assertEqual(created["doc_year"], "2008")
@@ -199,21 +218,28 @@ class TestDictStoreIsolated(unittest.TestCase):
         found = reloaded.search("Ho va ten", direction="vi-en")
         self.assertEqual(found["total"], 1)
 
-        # Update & move pack
+        # Update & move to custom user pack
         updated = reloaded.update_entry(
             created["id"],
             {
                 "en": "Full Name",
-                "pack_id": "us_legal_and_medical",
+                "pack_id": "my_user_pack",
                 "status": "verified_sample",
                 "doc_year": "2024",
                 "form_code": "Mẫu 01-TT",
             },
         )
-        self.assertEqual(updated["pack_id"], "us_legal_and_medical")
+        self.assertEqual(updated["pack_id"], "my_user_pack")
         self.assertEqual(updated["en"], "Full Name")
         self.assertEqual(updated["doc_year"], "2024")
         self.assertEqual(updated["form_code"], "Mẫu 01-TT")
+
+        # Export pack=user JSON & CSV
+        user_json = reloaded.export_json("user")
+        self.assertTrue(any(p["pack_id"] == "my_user_pack" and len(p["entries"]) == 1 for p in user_json["packs"]))
+        self.assertIn(repo_id, user_json["overrides"]["disabled_defaults"])
+        user_csv = reloaded.export_csv("user")
+        self.assertTrue(user_csv.startswith(b"\xef\xbb\xbf"))
 
         # Delete
         deleted = reloaded.delete_entry(created["id"])
@@ -299,6 +325,8 @@ class TestLiveHttpAndLiveDb(unittest.TestCase):
         self.assertEqual(status, 200)
         self.assertGreaterEqual(meta["total_entries"], 427)
         self.assertEqual(len(meta["packs"]), 7)
+        self.assertIn("os_paths", meta["storage"])
+        self.assertIn("windows", meta["storage"]["os_paths"])
 
     def test_required_live_queries(self) -> None:
         vi_queries = [

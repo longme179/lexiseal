@@ -1,6 +1,6 @@
 # Database Schema Specification
 
-All dictionary data lives under `db/` as UTF-8 **NFC**-normalized JSON files.
+All dictionary data lives as UTF-8 **NFC**-normalized JSON files under immutable `db/` and layered `user-data/`.
 
 ## 1. `db/manifest.json`
 
@@ -35,6 +35,8 @@ All dictionary data lives under `db/` as UTF-8 **NFC**-normalized JSON files.
       "vi": "Quê quán",
       "en": "Hometown",
       "doc_types": ["BC", "GCKH"],
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1",
       "form_variant": "BTP/HT-2006-KS.1 (2008) / TP/HT6 (1997)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
@@ -53,28 +55,40 @@ All dictionary data lives under `db/` as UTF-8 **NFC**-normalized JSON files.
 | `vi` | `string` | Yes | Non-empty, UTF-8 NFC |
 | `en` | `string` | Yes | Non-empty, UTF-8 NFC |
 | `doc_types` | `string[]` | Yes | Non-empty array of document-type tags |
-| `form_variant` | `string` | No | Form code or edition label (UTF-8 NFC) |
-| `doc_year` | `string` | No | Document year provenance (e.g. `"2024"`, UTF-8 NFC) |
-| `form_code` | `string` | No | Official form code (e.g. `"Mẫu BTP/HT-2006-KS.1"`, UTF-8 NFC) |
+| `doc_year` | `string` | No | Document year (e.g. `"2026"`, `"1997"`; UTF-8 NFC) |
+| `form_code` | `string` | No | Official form/circular code (e.g. `"Mẫu số 01-TT / TT 200/2014/TT-BTC"`; UTF-8 NFC) |
+| `form_variant` | `string` | No | Form edition label (UTF-8 NFC) |
 | `direction_origin` | `string` | Yes | Enum: `"vi->en"`, `"en->vi"`, `"bidirectional"` |
 | `status` | `string` | Yes | Enum: `"definitive"`, `"verified_sample"`, `"session_verified"`, `"corpus"` |
-| `notes` | `string` | No | Usage or disambiguation notes |
-| `source` | `string` | No | Source file or reference identifier |
+| `notes` | `string` | No | Usage, form context, or disambiguation notes |
+| `source` | `string` | No | Anonymized source file or reference identifier |
 
-## 3. CSV Import / Export Contract
+## 3. Layered `user-data/` Schema
+
+- `user-data/overrides.json`:
+  ```json
+  {
+    "disabled_defaults": ["bc-old-entry-id"]
+  }
+  ```
+- `user-data/packs/<pack_id>.json`: Uses the exact same pack JSON schema as `db/packs/*.json`. User-created packs must not collide with immutable `db/manifest.json` pack IDs.
+- In browser Static Web Mode, the same `overrides.json` and `packs/*.json` structure is written to the user-selected local folder (`showDirectoryPicker`) or `localStorage`.
+
+## 4. CSV Import / Export Contract
 
 - **Encoding**: Exported with **UTF-8 BOM** (`utf-8-sig`) for seamless Microsoft Excel opening; imported with BOM stripping.
-- **Columns** (exact order): `id,pack_id,vi,en,doc_types,form_variant,doc_year,form_code,direction_origin,status,notes,source`
-- **Backwards compatibility**: Older JSON/CSV imports omitting `doc_year` or `form_code` default to `""`.
+- **Columns** (exact order):
+  `id,pack_id,vi,en,doc_types,form_variant,doc_year,form_code,direction_origin,status,notes,source`
 - **`doc_types` encoding**: Pipe-delimited (`|`), e.g. `BC|GCKH`.
+- **Backwards compatibility**: CSV/JSON imports lacking `doc_year` or `form_code` default those fields to `""`.
 
-## 4. Validation & Generation Scripts
+## 5. Validation & Generation Scripts
 
 - **Validate** any `db/` directory:
   ```bash
   python3 scripts/validate_db.py db
   ```
-  Checks `manifest.json`, `pack_id` regex, path containment inside `db/packs/`, global `id` uniqueness, non-empty NFC `vi`/`en`, `doc_types`, `status`, and `direction_origin`.
+  Checks `manifest.json`, `pack_id` regex, path containment inside `db/packs/`, global `id` uniqueness, non-empty NFC `vi`/`en`, `doc_year`/`form_code` NFC strings, `doc_types`, `status`, and `direction_origin`.
 - **Rebuild** packs from source markdown + curated entries:
   ```bash
   python3 scripts/build_db.py --md <path-to-translation_algorithm.md> --out-dir db

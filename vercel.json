@@ -1,0 +1,15 @@
+{
+  "buildCommand": "python3 scripts/build_web.py",
+  "outputDirectory": "web_dist",
+  "headers": [
+    {
+      "source": "/db/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

@@ -22,6 +22,7 @@
       --danger-soft: #fbeaea;
       --serif: "Times New Roman", Times, Georgia, serif;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       --radius: 10px;
       --shadow: 0 2px 10px rgba(20, 30, 24, 0.06);
     }
@@ -38,7 +39,7 @@
     header {
       background: var(--primary);
       color: #fff;
-      padding: 18px 24px;
+      padding: 16px 24px;
       border-bottom: 3px solid var(--accent);
     }
     .header-inner {
@@ -55,11 +56,26 @@
       font-family: var(--serif);
       font-size: 1.55rem;
       letter-spacing: 0.2px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .mode-pill {
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
     }
     .brand p {
       margin: 2px 0 0;
-      font-size: 0.86rem;
-      opacity: 0.86;
+      font-size: 0.85rem;
+      opacity: 0.88;
     }
     .header-actions {
       display: flex;
@@ -85,6 +101,7 @@
       transition: background 0.15s, border-color 0.15s;
     }
     .btn:hover { background: var(--surface-alt); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
     .btn-primary {
       background: var(--primary);
       border-color: var(--primary);
@@ -104,6 +121,12 @@
       background: var(--danger-soft);
     }
     .btn-danger:hover { background: #f6dada; }
+    .btn-accent {
+      color: #744c0d;
+      border-color: #ead3a4;
+      background: var(--accent-soft);
+    }
+    .btn-accent:hover { background: #f6ebd3; }
 
     .search-panel {
       background: var(--surface);
@@ -120,6 +143,12 @@
       justify-content: space-between;
       gap: 10px;
       margin-bottom: 12px;
+    }
+    .toggle-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
     }
     .seg-group {
       display: inline-flex;
@@ -203,11 +232,10 @@
     .group-toggle {
       display: flex;
       align-items: center;
-      gap: 8px;
-      font-size: 0.86rem;
+      gap: 7px;
+      font-size: 0.85rem;
       font-weight: 600;
       color: var(--text);
-      padding-bottom: 6px;
       cursor: pointer;
     }
 
@@ -235,6 +263,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
       margin: 16px 2px 10px;
       font-size: 0.86rem;
       color: var(--muted);
@@ -286,6 +316,10 @@
       gap: 8px;
     }
     .variant-row:last-child { border-bottom: none; }
+    .variant-row.is-disabled {
+      opacity: 0.68;
+      background: #faf9f6;
+    }
 
     .pair-grid {
       display: grid;
@@ -349,6 +383,9 @@
     .badge-dt { background: #fff; border-color: var(--primary); color: var(--primary); }
     .badge-code { background: #eef2ff; border-color: #c7d2fe; color: #1e3a8a; }
     .badge-year { background: #f0fdf4; border-color: #bbf7d0; color: #166534; }
+    .badge-origin-default { background: #f1f5f9; border-color: #cbd5e1; color: #334155; }
+    .badge-origin-user { background: #fef3c7; border-color: #fcd34d; color: #92400e; }
+    .badge-disabled { background: var(--danger-soft); border-color: #ebc8c8; color: var(--danger); }
 
     .notes-line {
       font-size: 0.83rem;
@@ -357,6 +394,7 @@
     .row-actions {
       display: flex;
       gap: 6px;
+      flex-wrap: wrap;
     }
 
     .empty-state {
@@ -384,17 +422,25 @@
       background: var(--surface);
       border-radius: var(--radius);
       width: 100%;
-      max-width: 620px;
+      max-width: 640px;
       max-height: 90vh;
       overflow-y: auto;
       padding: 20px;
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
     }
+    .modal.modal-wide { max-width: 760px; }
     .modal h2 {
       margin: 0 0 14px;
       font-family: var(--serif);
       font-size: 1.25rem;
       color: var(--primary);
+    }
+    .modal h3 {
+      margin: 14px 0 8px;
+      font-size: 0.94rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
     }
     .form-grid {
       display: grid;
@@ -434,6 +480,55 @@
     }
     .msg-banner.ok { display: block; background: #e3f2eb; color: #145338; }
     .msg-banner.err { display: block; background: var(--danger-soft); color: var(--danger); }
+
+    /* Storage & Defaults Modal */
+    .info-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      font-size: 0.88rem;
+    }
+    .os-path-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 0;
+      border-bottom: 1px solid #eae5d9;
+      flex-wrap: wrap;
+    }
+    .os-path-row:last-child { border-bottom: none; }
+    .os-path-code {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 5px;
+      word-break: break-all;
+    }
+    .pack-mgr-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .pack-mgr-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+    }
+    .pack-mgr-item.is-off {
+      opacity: 0.65;
+      background: #faf9f6;
+    }
   </style>
 </head>
 <body>
@@ -442,11 +537,15 @@
       <div class="brand" style="display:flex;align-items:center;gap:12px;">
         <img src="/assets/logo.svg" alt="LexiSeal" style="width:42px;height:42px;flex-shrink:0;" />
         <div>
-          <h1>LexiSeal</h1>
+          <h1>
+            LexiSeal
+            <span class="mode-pill" id="modeBadge">Đang kết nối...</span>
+          </h1>
           <p id="statsLine">Từ điển Thuật ngữ Pháp lý &amp; Hộ tịch Song ngữ Anh ↔ Việt</p>
         </div>
       </div>
       <div class="header-actions">
+        <button class="btn btn-header" id="btnStorageMgr">Thư mục &amp; Mặc định</button>
         <button class="btn btn-header" id="btnAddEntry">+ Thêm mục từ</button>
         <button class="btn btn-header" id="btnOpenIO">Import / Export</button>
       </div>
@@ -461,10 +560,16 @@
           <button class="seg-btn" data-dir="vi-en">Việt → Anh</button>
           <button class="seg-btn" data-dir="en-vi">Anh → Việt</button>
         </div>
-        <label class="group-toggle">
-          <input type="checkbox" id="chkGroup" checked />
-          Nhóm biến thể theo cụm nguồn
-        </label>
+        <div class="toggle-group">
+          <label class="group-toggle">
+            <input type="checkbox" id="chkGroup" checked />
+            Nhóm biến thể theo cụm nguồn
+          </label>
+          <label class="group-toggle">
+            <input type="checkbox" id="chkIncludeDisabled" />
+            Hiện mục mặc định đã tắt
+          </label>
+        </div>
       </div>
 
       <div class="search-box">
@@ -517,12 +622,12 @@
         <input type="hidden" id="fMode" value="create" />
         <div class="form-grid">
           <div class="field">
-            <label for="fPack">Gói dữ liệu *</label>
+            <label for="fPack">Gói dữ liệu cá nhân *</label>
             <select id="fPack" required></select>
           </div>
           <div class="field">
             <label for="fId">ID (bỏ trống để tự tạo)</label>
-            <input id="fId" type="text" placeholder="vd: bc-que-quan-hometown" />
+            <input id="fId" type="text" placeholder="vd: user-que-quan-hometown" />
           </div>
           <div class="field form-full">
             <label for="fVi">Tiếng Việt *</label>
@@ -567,7 +672,7 @@
           </div>
           <div class="field form-full">
             <label for="fSource">Nguồn (Source)</label>
-            <input id="fSource" type="text" placeholder="vd: translation_algorithm.md" />
+            <input id="fSource" type="text" placeholder="vd: user_note" />
           </div>
           <div class="field form-full">
             <label for="fNotes">Ghi chú</label>
@@ -624,19 +729,130 @@
     </div>
   </div>
 
-  <script>
-    const state = {
-      dir: "auto",
-      meta: null,
-      results: [],
-      debounceTimer: null,
-    };
+  <!-- Storage, Migration & Defaults Modal -->
+  <div class="modal-backdrop" id="storageModal">
+    <div class="modal modal-wide">
+      <h2>Thư mục Lưu trữ, Di chuyển Máy &amp; Gói Mặc định</h2>
 
+      <div class="info-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div>
+            <strong>Chế độ đang chạy:</strong> <span id="stActiveMode">—</span><br />
+            <strong>Vị trí dữ liệu cá nhân:</strong> <span class="os-path-code" id="stActivePath">—</span>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;" id="stWebFolderActions">
+            <button type="button" class="btn btn-primary btn-sm" id="btnPickFolder">Chọn thư mục trên máy</button>
+            <button type="button" class="btn btn-sm" id="btnDisconnectFolder" style="display:none;">Ngắt kết nối thư mục</button>
+          </div>
+        </div>
+        <p style="margin:10px 0 0;font-size:0.82rem;color:var(--muted);" id="stSandboxExplain">
+          Trên <strong>Vercel Web</strong>, trình duyệt chạy trong sandbox bảo mật nên cần bấm <strong>"Chọn thư mục trên máy"</strong> (Chrome/Edge/Brave) để đọc/ghi trực tiếp <code>overrides.json</code> và <code>packs/*.json</code> vào ổ đĩa. Trên Safari/Firefox, dữ liệu cá nhân được lưu vào bộ nhớ trình duyệt (<code>localStorage</code>) và có thể sao lưu qua JSON. <strong>Desktop Binary</strong> tự động lưu trực tiếp vào thư mục chuẩn theo hệ điều hành bên dưới.
+        </p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+          <button type="button" class="btn btn-sm" id="btnExportUserBackup">Xuất Backup Dữ liệu Cá nhân (JSON)</button>
+          <label class="btn btn-sm" style="margin:0;">
+            Nhập Backup (JSON)
+            <input type="file" id="inpImportUserBackup" accept=".json,application/json" style="display:none;" />
+          </label>
+        </div>
+      </div>
+
+      <h3>Đường dẫn Chuẩn trên 3 Hệ điều hành (Chuyển máy / Sao lưu)</h3>
+      <div class="info-card" id="osPathsCard">
+        <div class="os-path-row">
+          <div>
+            <strong>Windows:</strong> <span class="os-path-code" id="pathWin">%APPDATA%\lexiseal\user-data\</span>
+            <div style="font-size:0.78rem;color:var(--muted);">Desktop app · gợi ý Web: <code>Documents\LexiSeal-Data\</code></div>
+          </div>
+          <button type="button" class="btn btn-sm copy-path-btn" data-path-target="pathWin">Copy</button>
+        </div>
+        <div class="os-path-row">
+          <div>
+            <strong>macOS:</strong> <span class="os-path-code" id="pathMac">~/Library/Application Support/lexiseal/user-data/</span>
+            <div style="font-size:0.78rem;color:var(--muted);">Desktop app · gợi ý Web: <code>~/Documents/LexiSeal-Data/</code></div>
+          </div>
+          <button type="button" class="btn btn-sm copy-path-btn" data-path-target="pathMac">Copy</button>
+        </div>
+        <div class="os-path-row">
+          <div>
+            <strong>Linux:</strong> <span class="os-path-code" id="pathLinux">~/.config/lexiseal/user-data/</span>
+            <div style="font-size:0.78rem;color:var(--muted);">Desktop app · gợi ý Web: <code>~/Documents/LexiSeal-Data/</code></div>
+          </div>
+          <button type="button" class="btn btn-sm copy-path-btn" data-path-target="pathLinux">Copy</button>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;">
+        <h3 style="margin:0;">Quản lý Gói Mặc định (Repo Defaults)</h3>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="font-size:0.82rem;color:var(--muted);" id="disabledCountsText">0 mục từ đang tắt</span>
+          <button type="button" class="btn btn-sm btn-accent" id="btnResetDefaults">Bật lại tất cả mặc định</button>
+        </div>
+      </div>
+      <div class="pack-mgr-list" id="defaultPacksManager"></div>
+
+      <div id="storageMsg" class="msg-banner"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn" id="btnCloseStorage">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
     const STATUS_LABELS = {
       definitive: "Bản chuẩn (Definitive)",
       verified_sample: "Mẫu đã kiểm (Verified)",
       session_verified: "Kiểm chứng phiên",
       corpus: "Corpus",
+    };
+
+    const STATUS_RANK = {
+      definitive: 4,
+      verified_sample: 3,
+      session_verified: 2,
+      corpus: 1,
+    };
+
+    const VALID_DIRECTIONS = ["vi->en", "en->vi", "bidirectional"];
+    const VALID_STATUSES = ["definitive", "verified_sample", "session_verified", "corpus"];
+    const PACK_ID_RE = /^[a-z0-9][a-z0-9_-]{0,63}$/;
+    const ENTRY_ID_RE = /^[^\s/\\]{1,128}$/;
+    const CSV_COLUMNS = [
+      "id",
+      "pack_id",
+      "vi",
+      "en",
+      "doc_types",
+      "form_variant",
+      "doc_year",
+      "form_code",
+      "direction_origin",
+      "status",
+      "notes",
+      "source",
+    ];
+    const LOCAL_STORAGE_KEY = "lexiseal_user_data_v1";
+    const DEFAULT_OS_PATHS = {
+      windows: "%APPDATA%\\lexiseal\\user-data\\",
+      macos: "~/Library/Application Support/lexiseal/user-data/",
+      linux: "~/.config/lexiseal/user-data/",
+    };
+
+    const state = {
+      mode: "local", // "local" | "static"
+      dir: "auto",
+      meta: null,
+      results: [],
+      debounceTimer: null,
+      // Static Web Mode in-memory store
+      repoManifest: null,
+      repoPacks: [], // [{ id, name, description, entries, origin: "repo_default" }]
+      userPacks: [], // [{ id, name, description, entries, origin: "user" }]
+      overrides: {
+        disabled_defaults: [],
+        disabled_default_packs: [],
+      },
+      dirHandle: null, // File System Access API directory handle
     };
 
     const el = (id) => document.getElementById(id);
@@ -650,6 +866,60 @@
         .replace(/'/g, "&#39;");
     }
 
+    function nfc(val) {
+      if (val === null || val === undefined) return "";
+      return String(val).normalize("NFC").trim();
+    }
+
+    function foldText(text) {
+      if (!text) return "";
+      const replaced = String(text).replace(/đ/g, "d").replace(/Đ/g, "D");
+      const nfd = replaced.normalize("NFD");
+      const stripped = nfd.replace(/[\u0300-\u036f]/g, "");
+      return stripped.toLowerCase().trim().split(/\s+/).filter(Boolean).join(" ");
+    }
+
+    function tokenize(folded) {
+      if (!folded) return [];
+      return folded.match(/[a-z0-9]+/g) || [];
+    }
+
+    function hasVietnameseDiacritics(text) {
+      if (!text) return false;
+      if (text.includes("đ") || text.includes("Đ")) return true;
+      const nfd = text.normalize("NFD");
+      return /[\u0300-\u036f]/.test(nfd);
+    }
+
+    function normalizeDocTypes(raw) {
+      let items = [];
+      if (Array.isArray(raw)) {
+        items = raw.map((x) => nfc(x));
+      } else if (typeof raw === "string") {
+        const sep = raw.includes("|") ? "|" : ",";
+        items = raw.split(sep).map((x) => nfc(x));
+      }
+      const seen = new Set();
+      const out = [];
+      for (const item of items) {
+        if (item && !seen.has(item)) {
+          seen.add(item);
+          out.push(item);
+        }
+      }
+      return out;
+    }
+
+    function slugifyId(prefix, text, existingIds) {
+      const baseTokens = tokenize(foldText(text)).slice(0, 6);
+      const slugBody = baseTokens.length ? baseTokens.join("-") : "entry";
+      const candidate = `${prefix}-${slugBody}`.slice(0, 120);
+      if (!existingIds.has(candidate)) return candidate;
+      let idx = 2;
+      while (existingIds.has(`${candidate.slice(0, 110)}-${idx}`)) idx += 1;
+      return `${candidate.slice(0, 110)}-${idx}`;
+    }
+
     async function api(url, opts = {}) {
       const res = await fetch(url, opts);
       const data = await res.json();
@@ -657,9 +927,785 @@
       return data;
     }
 
+    async function detectMode() {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 800);
+      try {
+        const res = await fetch("/api/health", { signal: controller.signal, cache: "no-store" });
+        if (res.ok) {
+          const data = await res.json().catch(() => null);
+          if (data && (data.status === "ok" || data.ok === true || data.service)) {
+            state.mode = "local";
+            return;
+          }
+        }
+      } catch {
+        // Fallback to static mode
+      } finally {
+        clearTimeout(timer);
+      }
+      state.mode = "static";
+    }
+
+    // --- Static Web Mode Persistence (File System Access API + localStorage) ---
+
+    function loadUserDataFromLocalStorage() {
+      try {
+        const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          if (Array.isArray(parsed.userPacks)) {
+            state.userPacks = parsed.userPacks.map((p) => ({
+              id: nfc(p.id || p.pack_id),
+              name: nfc(p.name) || nfc(p.id || p.pack_id),
+              description: nfc(p.description),
+              entries: Array.isArray(p.entries) ? p.entries : [],
+              origin: "user",
+            })).filter((p) => PACK_ID_RE.test(p.id));
+          }
+          if (parsed.overrides && typeof parsed.overrides === "object") {
+            state.overrides = {
+              disabled_defaults: Array.isArray(parsed.overrides.disabled_defaults)
+                ? parsed.overrides.disabled_defaults.map(nfc).filter(Boolean)
+                : [],
+              disabled_default_packs: Array.isArray(parsed.overrides.disabled_default_packs)
+                ? parsed.overrides.disabled_default_packs.map(nfc).filter(Boolean)
+                : [],
+            };
+          }
+        }
+      } catch {
+        // Ignore corrupt localStorage
+      }
+    }
+
+    function saveUserDataToLocalStorage() {
+      try {
+        const payload = {
+          userPacks: state.userPacks,
+          overrides: state.overrides,
+        };
+        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(payload));
+      } catch {
+        // Ignore quota errors
+      }
+    }
+
+    async function writeJsonToDir(dirHandle, fileName, obj) {
+      const fh = await dirHandle.getFileHandle(fileName, { create: true });
+      const writable = await fh.createWritable();
+      await writable.write(JSON.stringify(obj, null, 2) + "\n");
+      await writable.close();
+    }
+
+    async function persistStaticUserData() {
+      saveUserDataToLocalStorage();
+      if (!state.dirHandle) return;
+      await writeJsonToDir(state.dirHandle, "overrides.json", state.overrides);
+      const packsDir = await state.dirHandle.getDirectoryHandle("packs", { create: true });
+      for (const p of state.userPacks) {
+        await writeJsonToDir(packsDir, `${p.id}.json`, {
+          pack_id: p.id,
+          name: p.name,
+          description: p.description || "",
+          entries: p.entries || [],
+        });
+      }
+    }
+
+    async function loadUserDataFromFolder(dirHandle) {
+      let foundAny = false;
+      try {
+        const ovHandle = await dirHandle.getFileHandle("overrides.json");
+        const ovFile = await ovHandle.getFile();
+        const ovJson = JSON.parse(await ovFile.text());
+        state.overrides = {
+          disabled_defaults: Array.isArray(ovJson.disabled_defaults)
+            ? ovJson.disabled_defaults.map(nfc).filter(Boolean)
+            : [],
+          disabled_default_packs: Array.isArray(ovJson.disabled_default_packs)
+            ? ovJson.disabled_default_packs.map(nfc).filter(Boolean)
+            : [],
+        };
+        foundAny = true;
+      } catch {
+        // No overrides.json yet
+      }
+
+      const loadedPacks = [];
+      try {
+        const packsDir = await dirHandle.getDirectoryHandle("packs");
+        for await (const [name, handle] of packsDir.entries()) {
+          if (handle.kind === "file" && name.endsWith(".json")) {
+            try {
+              const f = await handle.getFile();
+              const data = JSON.parse(await f.text());
+              const pid = nfc(data.pack_id || name.replace(/\.json$/i, ""));
+              if (PACK_ID_RE.test(pid) && !isRepoPackId(pid)) {
+                loadedPacks.push({
+                  id: pid,
+                  name: nfc(data.name) || pid,
+                  description: nfc(data.description),
+                  entries: Array.isArray(data.entries) ? data.entries : [],
+                  origin: "user",
+                });
+                foundAny = true;
+              }
+            } catch {
+              // Skip invalid file
+            }
+          }
+        }
+      } catch {
+        // No packs/ directory yet
+      }
+
+      if (foundAny) {
+        if (loadedPacks.length > 0) state.userPacks = loadedPacks;
+        saveUserDataToLocalStorage();
+      } else {
+        // Empty folder: seed it with current localStorage user data
+        await persistStaticUserData();
+      }
+    }
+
+    function isRepoPackId(pid) {
+      return state.repoPacks.some((p) => p.id === pid);
+    }
+
+    async function initStaticRepoDb() {
+      const mRes = await fetch("/db/manifest.json", { cache: "no-store" });
+      if (!mRes.ok) throw new Error("Không tải được /db/manifest.json");
+      const manifest = await mRes.json();
+      state.repoManifest = manifest;
+
+      const packDefs = Array.isArray(manifest.packs) ? manifest.packs : [];
+      const loaded = await Promise.all(
+        packDefs.map(async (pDef) => {
+          const pUrl = `/db/${String(pDef.file || `packs/${pDef.id}.json`).replace(/^\/+/, "")}`;
+          const pRes = await fetch(pUrl, { cache: "no-store" });
+          if (!pRes.ok) throw new Error(`Không tải được ${pUrl}`);
+          const pData = await pRes.json();
+          return {
+            id: nfc(pData.pack_id || pDef.id),
+            name: nfc(pData.name || pDef.name),
+            description: nfc(pDef.description || ""),
+            entries: Array.isArray(pData.entries) ? pData.entries : [],
+            origin: "repo_default",
+          };
+        })
+      );
+      state.repoPacks = loaded;
+      loadUserDataFromLocalStorage();
+    }
+
+    function getAllStaticPacks() {
+      return [...state.repoPacks, ...state.userPacks];
+    }
+
+    function buildStaticMeta() {
+      const allPacks = getAllStaticPacks();
+      const docTypes = new Set();
+      let totalEntries = 0;
+      const disabledPackSet = new Set(state.overrides.disabled_default_packs);
+
+      const packsOut = allPacks.map((p) => {
+        const pDts = new Set();
+        (p.entries || []).forEach((e) => {
+          (e.doc_types || []).forEach((dt) => pDts.add(dt));
+        });
+        pDts.forEach((dt) => docTypes.add(dt));
+        const count = (p.entries || []).length;
+        totalEntries += count;
+        return {
+          id: p.id,
+          name: p.name,
+          description: p.description || "",
+          count,
+          doc_types: Array.from(pDts).sort(),
+          origin: p.origin,
+          disabled: p.origin === "repo_default" && disabledPackSet.has(p.id),
+        };
+      });
+
+      return {
+        schema_version: state.repoManifest?.schema_version || "1.0",
+        total_entries: totalEntries,
+        packs: packsOut,
+        doc_types: Array.from(docTypes).sort(),
+        statuses: [...VALID_STATUSES],
+        directions: ["auto", "vi-en", "en-vi"],
+        disabled_defaults: [...state.overrides.disabled_defaults],
+        disabled_default_packs: [...state.overrides.disabled_default_packs],
+        storage: {
+          mode: "static-web",
+          user_data_dir: state.dirHandle
+            ? `Thư mục: ${state.dirHandle.name}`
+            : "localStorage (Trình duyệt)",
+          os_paths: { ...DEFAULT_OS_PATHS },
+        },
+      };
+    }
+
+    function scoreField(qFold, qNfcLower, qTokens, target) {
+      const tFold = foldText(target);
+      if (!tFold) return null;
+      const tNfcLower = nfc(target).toLowerCase();
+      if (tFold === qFold) {
+        return [4, tNfcLower === qNfcLower ? 1.0 : 0.0];
+      }
+      if (tFold.startsWith(qFold)) {
+        return [3, -tFold.length];
+      }
+      if (qTokens.length > 0) {
+        const tTokens = new Set(tokenize(tFold));
+        if (qTokens.every((t) => tTokens.has(t))) {
+          return [2, -tFold.length];
+        }
+      }
+      if (tFold.includes(qFold)) {
+        return [1, -tFold.length];
+      }
+      return null;
+    }
+
+    function compareScorePair(a, b) {
+      if (a[0] !== b[0]) return a[0] - b[0];
+      return a[1] - b[1];
+    }
+
+    function compareSortKeys(a, b) {
+      for (let i = 0; i < a.length; i += 1) {
+        if (a[i] < b[i]) return -1;
+        if (a[i] > b[i]) return 1;
+      }
+      return 0;
+    }
+
+    function staticSearch({ q = "", dir = "auto", doc_type = "", pack = "", status = "", include_disabled = false, limit = 250 }) {
+      const qClean = nfc(q);
+      const qFold = foldText(qClean);
+      const qNfcLower = qClean.toLowerCase();
+      const qTokens = tokenize(qFold);
+      const dtFilter = nfc(doc_type);
+      const packFilter = nfc(pack);
+      const statusFilter = nfc(status);
+      const diacriticsInQ = hasVietnameseDiacritics(qClean);
+
+      const disabledEntries = new Set(state.overrides.disabled_defaults);
+      const disabledPacks = new Set(state.overrides.disabled_default_packs);
+
+      const scored = [];
+      for (const p of getAllStaticPacks()) {
+        if (packFilter && p.id !== packFilter) continue;
+        const isRepo = p.origin === "repo_default";
+        const packDisabled = isRepo && disabledPacks.has(p.id);
+
+        for (const entry of p.entries || []) {
+          const isDisabled = isRepo && (packDisabled || disabledEntries.has(entry.id));
+          if (!include_disabled && isDisabled) continue;
+          if (dtFilter && !(entry.doc_types || []).includes(dtFilter)) continue;
+          if (statusFilter && entry.status !== statusFilter) continue;
+
+          if (!qFold) {
+            const item = {
+              ...entry,
+              pack_id: p.id,
+              pack_name: p.name,
+              origin: p.origin,
+              disabled: isDisabled,
+              matched_side: dir !== "en-vi" ? "vi" : "en",
+              match_type: "all",
+            };
+            const sortKey = [
+              -(STATUS_RANK[entry.status] || 0),
+              foldText(entry.vi),
+              entry.id,
+            ];
+            scored.push([sortKey, item]);
+            continue;
+          }
+
+          const viScore = dir === "auto" || dir === "vi-en"
+            ? scoreField(qFold, qNfcLower, qTokens, entry.vi)
+            : null;
+          const enScore = dir === "auto" || dir === "en-vi"
+            ? scoreField(qFold, qNfcLower, qTokens, entry.en)
+            : null;
+
+          if (!viScore && !enScore) continue;
+
+          let bestScore;
+          let matchedSide;
+          if (viScore && enScore) {
+            if (diacriticsInQ || compareScorePair(viScore, enScore) >= 0) {
+              bestScore = viScore;
+              matchedSide = "vi";
+            } else {
+              bestScore = enScore;
+              matchedSide = "en";
+            }
+          } else if (viScore) {
+            bestScore = viScore;
+            matchedSide = "vi";
+          } else {
+            bestScore = enScore;
+            matchedSide = "en";
+          }
+
+          const [tier, subscore] = bestScore;
+          const matchLabel = { 4: "exact", 3: "prefix", 2: "token", 1: "substring" }[tier];
+          const item = {
+            ...entry,
+            pack_id: p.id,
+            pack_name: p.name,
+            origin: p.origin,
+            disabled: isDisabled,
+            matched_side: matchedSide,
+            match_type: matchLabel,
+          };
+          const sortKey = [
+            -tier,
+            -subscore,
+            -(STATUS_RANK[entry.status] || 0),
+            foldText(entry.vi),
+            entry.id,
+          ];
+          scored.push([sortKey, item]);
+        }
+      }
+
+      scored.sort((a, b) => compareSortKeys(a[0], b[0]));
+      const total = scored.length;
+      const capped = Math.max(1, Math.min(limit, 1000));
+      return {
+        query: qClean,
+        direction: dir,
+        total,
+        results: scored.slice(0, capped).map((pair) => pair[1]),
+      };
+    }
+
+    function staticAllIdsSet() {
+      const ids = new Set();
+      for (const p of getAllStaticPacks()) {
+        for (const e of p.entries || []) ids.add(e.id);
+      }
+      return ids;
+    }
+
+    function normalizeStaticEntry(payload, packId, existingIds) {
+      const vi = nfc(payload.vi);
+      const en = nfc(payload.en);
+      if (!vi || !en) throw new Error("Cả 'vi' và 'en' đều bắt buộc.");
+
+      let dirOrigin = nfc(payload.direction_origin || "vi->en");
+      if (dirOrigin === "vi-en") dirOrigin = "vi->en";
+      if (dirOrigin === "en-vi") dirOrigin = "en->vi";
+      if (!VALID_DIRECTIONS.includes(dirOrigin)) {
+        throw new Error(`direction_origin không hợp lệ: ${dirOrigin}`);
+      }
+
+      const status = nfc(payload.status || "corpus");
+      if (!VALID_STATUSES.includes(status)) {
+        throw new Error(`status không hợp lệ: ${status}`);
+      }
+
+      let id = nfc(payload.id);
+      if (!id) {
+        id = slugifyId(packId, vi || en, existingIds || new Set());
+      } else if (!ENTRY_ID_RE.test(id)) {
+        throw new Error("ID mục từ không hợp lệ (không chứa khoảng trắng hoặc / \\).");
+      }
+
+      return {
+        id,
+        vi,
+        en,
+        doc_types: normalizeDocTypes(payload.doc_types),
+        form_variant: nfc(payload.form_variant),
+        doc_year: nfc(payload.doc_year),
+        form_code: nfc(payload.form_code),
+        direction_origin: dirOrigin,
+        status,
+        notes: nfc(payload.notes),
+        source: nfc(payload.source),
+      };
+    }
+
+    function ensureUserPack(pid, name = "") {
+      let pack = state.userPacks.find((p) => p.id === pid);
+      if (!pack) {
+        pack = {
+          id: pid,
+          name: name || (pid === "user_custom" ? "Mục từ cá nhân" : pid),
+          description: pid === "user_custom" ? "Mục từ do người dùng thêm hoặc nhân bản" : "",
+          entries: [],
+          origin: "user",
+        };
+        state.userPacks.push(pack);
+      }
+      return pack;
+    }
+
+    async function staticCreateEntry(payload) {
+      let pid = nfc(payload.pack_id) || "user_custom";
+      if (isRepoPackId(pid)) pid = "user_custom";
+      if (!PACK_ID_RE.test(pid)) throw new Error(`pack_id không hợp lệ: ${pid}`);
+
+      const existingIds = staticAllIdsSet();
+      const entry = normalizeStaticEntry(payload, pid, existingIds);
+      if (existingIds.has(entry.id)) {
+        throw new Error(`ID '${entry.id}' đã tồn tại.`);
+      }
+
+      const pack = ensureUserPack(pid);
+      pack.entries.push(entry);
+      await persistStaticUserData();
+      return entry;
+    }
+
+    async function staticUpdateEntry(entryId, payload) {
+      const eid = nfc(entryId);
+      for (const p of state.repoPacks) {
+        if ((p.entries || []).some((e) => e.id === eid)) {
+          throw new Error("Mục mặc định (repo_default) chỉ đọc. Hãy dùng 'Tắt mặc định' hoặc 'Nhân bản để sửa'.");
+        }
+      }
+
+      let foundPack = null;
+      let foundIdx = -1;
+      for (const p of state.userPacks) {
+        const idx = (p.entries || []).findIndex((e) => e.id === eid);
+        if (idx !== -1) {
+          foundPack = p;
+          foundIdx = idx;
+          break;
+        }
+      }
+      if (!foundPack) throw new Error(`Không tìm thấy mục từ cá nhân '${eid}'.`);
+
+      let newPid = nfc(payload.pack_id) || foundPack.id;
+      if (isRepoPackId(newPid)) newPid = foundPack.id;
+
+      const oldEntry = foundPack.entries[foundIdx];
+      const updated = normalizeStaticEntry({ ...oldEntry, ...payload, id: eid }, newPid);
+
+      if (newPid === foundPack.id) {
+        foundPack.entries[foundIdx] = updated;
+      } else {
+        foundPack.entries.splice(foundIdx, 1);
+        const dest = ensureUserPack(newPid);
+        dest.entries.push(updated);
+      }
+      await persistStaticUserData();
+      return updated;
+    }
+
+    async function staticDeleteEntry(entryId) {
+      const eid = nfc(entryId);
+      for (const p of state.repoPacks) {
+        if ((p.entries || []).some((e) => e.id === eid)) {
+          throw new Error("Không thể xoá mục mặc định (repo_default). Hãy dùng 'Tắt mặc định'.");
+        }
+      }
+      for (const p of state.userPacks) {
+        const idx = (p.entries || []).findIndex((e) => e.id === eid);
+        if (idx !== -1) {
+          p.entries.splice(idx, 1);
+          await persistStaticUserData();
+          return;
+        }
+      }
+      throw new Error(`Không tìm thấy mục từ '${eid}'.`);
+    }
+
+    async function staticToggleDefault(body) {
+      if (body.reset_all) {
+        state.overrides.disabled_defaults = [];
+        state.overrides.disabled_default_packs = [];
+      } else if (body.entry_id) {
+        const eid = nfc(body.entry_id);
+        const set = new Set(state.overrides.disabled_defaults);
+        if (body.disabled) set.add(eid);
+        else set.delete(eid);
+        state.overrides.disabled_defaults = Array.from(set);
+      } else if (body.pack_id) {
+        const pid = nfc(body.pack_id);
+        const set = new Set(state.overrides.disabled_default_packs);
+        if (body.disabled) set.add(pid);
+        else set.delete(pid);
+        state.overrides.disabled_default_packs = Array.from(set);
+      }
+      await persistStaticUserData();
+      return { ...state.overrides };
+    }
+
+    // --- CSV & JSON Export/Import Helpers for Static Web Mode ---
+
+    function csvEscape(val) {
+      const s = String(val ?? "");
+      if (s.includes('"') || s.includes(",") || s.includes("\n") || s.includes("\r")) {
+        return `"${s.replace(/"/g, '""')}"`;
+      }
+      return s;
+    }
+
+    function entriesToCsv(entriesWithPack) {
+      const lines = [CSV_COLUMNS.join(",")];
+      for (const { pack_id, entry } of entriesWithPack) {
+        const row = [
+          entry.id,
+          pack_id,
+          entry.vi,
+          entry.en,
+          (entry.doc_types || []).join("|"),
+          entry.form_variant || "",
+          entry.doc_year || "",
+          entry.form_code || "",
+          entry.direction_origin || "vi->en",
+          entry.status || "corpus",
+          entry.notes || "",
+          entry.source || "",
+        ].map(csvEscape);
+        lines.push(row.join(","));
+      }
+      return "\uFEFF" + lines.join("\r\n") + "\r\n";
+    }
+
+    function parseCsv(text) {
+      const clean = String(text || "").replace(/^\uFEFF/, "");
+      const rows = [];
+      let row = [];
+      let field = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < clean.length; i += 1) {
+        const ch = clean[i];
+        if (inQuotes) {
+          if (ch === '"') {
+            if (clean[i + 1] === '"') {
+              field += '"';
+              i += 1;
+            } else {
+              inQuotes = false;
+            }
+          } else {
+            field += ch;
+          }
+        } else if (ch === '"') {
+          inQuotes = true;
+        } else if (ch === ",") {
+          row.push(field);
+          field = "";
+        } else if (ch === "\n") {
+          row.push(field);
+          if (row.some((c) => c.trim() !== "")) rows.push(row);
+          row = [];
+          field = "";
+        } else if (ch !== "\r") {
+          field += ch;
+        }
+      }
+      if (field.length > 0 || row.length > 0) {
+        row.push(field);
+        if (row.some((c) => c.trim() !== "")) rows.push(row);
+      }
+      if (rows.length < 2) return [];
+      const headers = rows[0].map((h) => nfc(h));
+      return rows.slice(1).map((cols) => {
+        const obj = {};
+        headers.forEach((h, idx) => {
+          obj[h] = cols[idx] !== undefined ? cols[idx] : "";
+        });
+        return obj;
+      });
+    }
+
+    function downloadBlob(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function staticExport(format, pack) {
+      const allPacks = getAllStaticPacks();
+      let selectedPacks;
+      if (pack === "all") {
+        selectedPacks = allPacks;
+      } else if (pack === "user") {
+        selectedPacks = state.userPacks;
+      } else {
+        selectedPacks = allPacks.filter((p) => p.id === pack);
+      }
+
+      if (format === "json") {
+        let payload;
+        if (pack === "all" || pack === "user") {
+          payload = {
+            schema_version: state.repoManifest?.schema_version || "1.0",
+            packs: selectedPacks.map((p) => ({
+              pack_id: p.id,
+              name: p.name,
+              description: p.description || "",
+              entries: p.entries || [],
+            })),
+            overrides: { ...state.overrides },
+          };
+        } else if (selectedPacks.length === 1) {
+          const p = selectedPacks[0];
+          payload = {
+            pack_id: p.id,
+            name: p.name,
+            description: p.description || "",
+            entries: p.entries || [],
+          };
+        } else {
+          payload = { schema_version: "1.0", packs: [] };
+        }
+        downloadBlob(
+          `lexiseal-${pack}.json`,
+          JSON.stringify(payload, null, 2) + "\n",
+          "application/json;charset=utf-8"
+        );
+      } else {
+        const flat = [];
+        for (const p of selectedPacks) {
+          for (const e of p.entries || []) {
+            flat.push({ pack_id: p.id, entry: e });
+          }
+        }
+        downloadBlob(
+          `lexiseal-${pack}.csv`,
+          entriesToCsv(flat),
+          "text/csv;charset=utf-8"
+        );
+      }
+    }
+
+    async function staticImport({ format, mode, pack_id, content }) {
+      let incomingPacks = [];
+      let incomingOverrides = null;
+
+      if (format === "json") {
+        const parsed = JSON.parse(content);
+        if (Array.isArray(parsed.packs)) {
+          incomingPacks = parsed.packs.map((p) => ({
+            id: nfc(p.pack_id || p.id),
+            name: nfc(p.name),
+            description: nfc(p.description),
+            entries: Array.isArray(p.entries) ? p.entries : [],
+          }));
+          if (parsed.overrides && typeof parsed.overrides === "object") {
+            incomingOverrides = parsed.overrides;
+          }
+        } else if (Array.isArray(parsed.entries)) {
+          const pid = nfc(parsed.pack_id || pack_id || "user_custom");
+          incomingPacks = [{
+            id: pid,
+            name: nfc(parsed.name || pid),
+            description: nfc(parsed.description),
+            entries: parsed.entries,
+          }];
+        } else {
+          throw new Error("Định dạng JSON không hợp lệ (cần 'packs' hoặc 'entries').");
+        }
+      } else {
+        const rows = parseCsv(content);
+        if (!rows.length) throw new Error("Tệp CSV trống hoặc không hợp lệ.");
+        const byPack = new Map();
+        for (const r of rows) {
+          const pid = nfc(r.pack_id || pack_id || "user_custom");
+          if (!byPack.has(pid)) byPack.set(pid, []);
+          byPack.get(pid).push(r);
+        }
+        incomingPacks = Array.from(byPack.entries()).map(([id, entries]) => ({
+          id,
+          name: id,
+          description: "",
+          entries,
+        }));
+      }
+
+      let added = 0;
+      let updated = 0;
+      const existingIds = staticAllIdsSet();
+
+      for (const inc of incomingPacks) {
+        let targetPid = inc.id || "user_custom";
+        if (isRepoPackId(targetPid)) {
+          targetPid = "user_custom";
+        }
+        if (!PACK_ID_RE.test(targetPid)) {
+          targetPid = "user_custom";
+        }
+        const dest = ensureUserPack(targetPid, inc.name);
+        if (mode === "replace") {
+          for (const old of dest.entries) existingIds.delete(old.id);
+          dest.entries = [];
+        }
+        for (const rawEntry of inc.entries) {
+          const norm = normalizeStaticEntry(rawEntry, targetPid, existingIds);
+          const idx = dest.entries.findIndex((e) => e.id === norm.id);
+          if (idx !== -1) {
+            dest.entries[idx] = norm;
+            updated += 1;
+          } else if (existingIds.has(norm.id)) {
+            norm.id = slugifyId(targetPid, norm.vi || norm.en, existingIds);
+            dest.entries.push(norm);
+            existingIds.add(norm.id);
+            added += 1;
+          } else {
+            dest.entries.push(norm);
+            existingIds.add(norm.id);
+            added += 1;
+          }
+        }
+      }
+
+      if (incomingOverrides) {
+        if (Array.isArray(incomingOverrides.disabled_defaults)) {
+          const s = new Set(state.overrides.disabled_defaults);
+          incomingOverrides.disabled_defaults.forEach((id) => s.add(nfc(id)));
+          state.overrides.disabled_defaults = Array.from(s);
+        }
+        if (Array.isArray(incomingOverrides.disabled_default_packs)) {
+          const s = new Set(state.overrides.disabled_default_packs);
+          incomingOverrides.disabled_default_packs.forEach((id) => s.add(nfc(id)));
+          state.overrides.disabled_default_packs = Array.from(s);
+        }
+      }
+
+      await persistStaticUserData();
+      const totalEntries = getAllStaticPacks().reduce((acc, p) => acc + (p.entries || []).length, 0);
+      return { added, updated, total_entries: totalEntries };
+    }
+
+    // --- UI Data Loading & Rendering ---
+
+    function updateModeHeader() {
+      const badge = el("modeBadge");
+      if (state.mode === "local") {
+        badge.textContent = "Local Binary";
+      } else if (state.dirHandle) {
+        badge.textContent = `Vercel Web · 📁 ${state.dirHandle.name}`;
+      } else {
+        badge.textContent = "Vercel Web · Browser Storage";
+      }
+    }
+
     async function loadMeta() {
-      const meta = await api("/api/meta");
+      const meta = state.mode === "local" ? await api("/api/meta") : buildStaticMeta();
       state.meta = meta;
+      updateModeHeader();
+
       el("statsLine").textContent = `${meta.total_entries} mục từ · ${meta.packs.length} gói dữ liệu · ${meta.doc_types.length} loại văn bản`;
 
       const fillSelect = (selectEl, firstLabel, items, getVal, getLabel) => {
@@ -671,29 +1717,68 @@
           opt.textContent = getLabel(item);
           selectEl.appendChild(opt);
         });
-        if (prev) selectEl.value = prev;
+        if (prev && Array.from(selectEl.options).some((o) => o.value === prev)) {
+          selectEl.value = prev;
+        }
       };
 
       fillSelect(el("filterDocType"), "Tất cả loại văn bản", meta.doc_types, (d) => d, (d) => d);
       fillSelect(el("filterPack"), "Tất cả gói", meta.packs, (p) => p.id, (p) => `${p.name} (${p.count})`);
       fillSelect(el("filterStatus"), "Tất cả trạng thái", meta.statuses, (s) => s, (s) => STATUS_LABELS[s] || s);
-      fillSelect(el("fPack"), null, meta.packs, (p) => p.id, (p) => p.name);
-      fillSelect(el("ioPack"), "Tất cả các gói (Bundle)", meta.packs, (p) => p.id, (p) => `${p.name} (${p.count})`);
-      if (el("ioPack").options[0]) el("ioPack").options[0].value = "all";
+
+      // User-writable packs for Entry Modal (repo defaults are immutable)
+      const userPacks = meta.packs.filter((p) => p.origin === "user");
+      const writablePacks = userPacks.some((p) => p.id === "user_custom")
+        ? userPacks
+        : [{ id: "user_custom", name: "Mục từ cá nhân (user_custom)" }, ...userPacks];
+      fillSelect(el("fPack"), null, writablePacks, (p) => p.id, (p) => p.name);
+
+      // IO pack selector: All, User, and individual packs
+      const ioSel = el("ioPack");
+      const prevIo = ioSel.value;
+      ioSel.innerHTML = `<option value="all">Tất cả các gói (Bundle)</option><option value="user">Chỉ dữ liệu cá nhân (user)</option>`;
+      meta.packs.forEach((p) => {
+        const opt = document.createElement("option");
+        opt.value = p.id;
+        opt.textContent = `${p.name} (${p.count})`;
+        ioSel.appendChild(opt);
+      });
+      if (prevIo && Array.from(ioSel.options).some((o) => o.value === prevIo)) {
+        ioSel.value = prevIo;
+      }
+
+      renderStorageModalState();
     }
 
     async function runSearch() {
       const q = el("searchInput").value.trim();
       el("btnClear").classList.toggle("visible", q.length > 0);
-      const params = new URLSearchParams({
-        q,
-        dir: state.dir,
-        doc_type: el("filterDocType").value,
-        pack: el("filterPack").value,
-        status: el("filterStatus").value,
-        limit: "250",
-      });
-      const data = await api(`/api/search?${params.toString()}`);
+      const includeDisabled = el("chkIncludeDisabled").checked;
+
+      let data;
+      if (state.mode === "local") {
+        const params = new URLSearchParams({
+          q,
+          dir: state.dir,
+          doc_type: el("filterDocType").value,
+          pack: el("filterPack").value,
+          status: el("filterStatus").value,
+          include_disabled: includeDisabled ? "true" : "false",
+          limit: "250",
+        });
+        data = await api(`/api/search?${params.toString()}`);
+      } else {
+        data = staticSearch({
+          q,
+          dir: state.dir,
+          doc_type: el("filterDocType").value,
+          pack: el("filterPack").value,
+          status: el("filterStatus").value,
+          include_disabled: includeDisabled,
+          limit: 250,
+        });
+      }
+
       state.results = data.results;
       const shown = data.results.length;
       el("resultSummary").textContent = q
@@ -708,10 +1793,18 @@
       const dstLabel = isEnSource ? "Tiếng Việt (Đích)" : "Tiếng Anh (Đích)";
       const srcText = isEnSource ? item.en : item.vi;
       const dstText = isEnSource ? item.vi : item.en;
+      const isDefault = (item.origin || "repo_default") === "repo_default";
+
       const dtBadges = (item.doc_types || [])
         .map((d) => `<span class="badge badge-dt">${escapeHtml(d)}</span>`)
         .join("");
       const statusBadge = `<span class="badge badge-${escapeHtml(item.status)}">${escapeHtml(STATUS_LABELS[item.status] || item.status)}</span>`;
+      const originBadge = isDefault
+        ? `<span class="badge badge-origin-default">Mặc định</span>`
+        : `<span class="badge badge-origin-user">Cá nhân</span>`;
+      const disabledBadge = item.disabled
+        ? `<span class="badge badge-disabled">Đã tắt</span>`
+        : "";
       const variantBadge = item.form_variant
         ? `<span class="badge">${escapeHtml(item.form_variant)}</span>`
         : "";
@@ -723,8 +1816,20 @@
         : "";
       const packBadge = `<span class="badge">${escapeHtml(item.pack_name || item.pack_id)}</span>`;
 
+      const actionsHtml = isDefault
+        ? `
+          <button class="btn btn-sm ${item.disabled ? "btn-primary" : "btn-accent"} toggle-default-btn" data-id="${escapeHtml(item.id)}" data-disabled="${item.disabled ? "1" : "0"}">
+            ${item.disabled ? "Bật lại" : "Tắt mặc định"}
+          </button>
+          <button class="btn btn-sm clone-btn" data-id="${escapeHtml(item.id)}">Nhân bản để sửa</button>
+        `
+        : `
+          <button class="btn btn-sm edit-btn" data-id="${escapeHtml(item.id)}">Sửa</button>
+          <button class="btn btn-sm btn-danger del-btn" data-id="${escapeHtml(item.id)}">Xoá</button>
+        `;
+
       return `
-        <div class="variant-row">
+        <div class="variant-row ${item.disabled ? "is-disabled" : ""}">
           <div class="pair-grid">
             <div>
               <div class="lang-label">${srcLabel}</div>
@@ -740,11 +1845,8 @@
           </div>
           ${item.notes || item.source ? `<div class="notes-line">${item.notes ? escapeHtml(item.notes) : ""}${item.notes && item.source ? " · " : ""}${item.source ? `Nguồn: ${escapeHtml(item.source)}` : ""}</div>` : ""}
           <div class="meta-row">
-            <div class="badges">${statusBadge}${variantBadge}${codeBadge}${yearBadge}${dtBadges}${packBadge}</div>
-            <div class="row-actions">
-              <button class="btn btn-sm edit-btn" data-id="${escapeHtml(item.id)}">Sửa</button>
-              <button class="btn btn-sm btn-danger del-btn" data-id="${escapeHtml(item.id)}">Xoá</button>
-            </div>
+            <div class="badges">${originBadge}${disabledBadge}${statusBadge}${variantBadge}${codeBadge}${yearBadge}${dtBadges}${packBadge}</div>
+            <div class="row-actions">${actionsHtml}</div>
           </div>
         </div>`;
     }
@@ -752,7 +1854,7 @@
     function renderResults() {
       const container = el("resultsContainer");
       if (!state.results.length) {
-        container.innerHTML = `<div class="empty-state">Không tìm thấy mục từ phù hợp. Thử bỏ dấu hoặc đổi bộ lọc.</div>`;
+        container.innerHTML = `<div class="empty-state">Không tìm thấy mục từ phù hợp. Thử bỏ dấu, đổi bộ lọc hoặc bật "Hiện mục mặc định đã tắt".</div>`;
         return;
       }
 
@@ -789,12 +1891,23 @@
 
     function openEntryModal(mode, item = null) {
       el("fMode").value = mode;
-      el("entryModalTitle").textContent = mode === "edit" ? "Chỉnh sửa mục từ" : "Thêm mục từ mới";
+      if (mode === "edit") {
+        el("entryModalTitle").textContent = "Chỉnh sửa mục từ cá nhân";
+      } else if (mode === "clone") {
+        el("entryModalTitle").textContent = "Nhân bản mục mặc định thành mục cá nhân";
+      } else {
+        el("entryModalTitle").textContent = "Thêm mục từ cá nhân mới";
+      }
       el("fId").disabled = mode === "edit";
       el("entryMsg").className = "msg-banner";
+
       if (item) {
-        el("fPack").value = item.pack_id;
-        el("fId").value = item.id;
+        const isClone = mode === "clone";
+        const targetPack = isClone || item.origin === "repo_default" ? "user_custom" : item.pack_id;
+        if (Array.from(el("fPack").options).some((o) => o.value === targetPack)) {
+          el("fPack").value = targetPack;
+        }
+        el("fId").value = isClone ? "" : item.id;
         el("fVi").value = item.vi;
         el("fEn").value = item.en;
         el("fDocTypes").value = (item.doc_types || []).join(", ");
@@ -807,13 +1920,85 @@
         el("fNotes").value = item.notes || "";
       } else {
         el("entryForm").reset();
-        if (el("filterPack").value) el("fPack").value = el("filterPack").value;
+        const fp = el("filterPack").value;
+        if (fp && Array.from(el("fPack").options).some((o) => o.value === fp)) {
+          el("fPack").value = fp;
+        }
         el("fStatus").value = "corpus";
       }
       el("entryModal").classList.add("open");
     }
 
-    // Event bindings
+    function renderStorageModalState() {
+      const meta = state.meta;
+      if (!meta) return;
+      const storage = meta.storage || {};
+      const osPaths = storage.os_paths || DEFAULT_OS_PATHS;
+
+      el("stActiveMode").textContent = state.mode === "local" ? "Local Binary (Máy chủ nội bộ)" : "Vercel Web (Static + Trình duyệt)";
+      el("stActivePath").textContent = storage.user_data_dir || (state.dirHandle ? `Thư mục: ${state.dirHandle.name}` : "localStorage (Trình duyệt)");
+
+      el("pathWin").textContent = osPaths.windows || DEFAULT_OS_PATHS.windows;
+      el("pathMac").textContent = osPaths.macos || DEFAULT_OS_PATHS.macos;
+      el("pathLinux").textContent = osPaths.linux || DEFAULT_OS_PATHS.linux;
+
+      const webFolderActions = el("stWebFolderActions");
+      if (state.mode === "local") {
+        webFolderActions.style.display = "none";
+      } else {
+        webFolderActions.style.display = "flex";
+        el("btnPickFolder").disabled = typeof window.showDirectoryPicker !== "function";
+        el("btnPickFolder").title = typeof window.showDirectoryPicker === "function"
+          ? "Chọn thư mục lưu overrides.json và packs/*.json"
+          : "Trình duyệt này không hỗ trợ File System Access API (hãy dùng Chrome/Edge/Brave)";
+        el("btnDisconnectFolder").style.display = state.dirHandle ? "inline-block" : "none";
+      }
+
+      const disabledDefaultsCount = (meta.disabled_defaults || []).length;
+      const disabledPacksCount = (meta.disabled_default_packs || []).length;
+      el("disabledCountsText").textContent = `${disabledDefaultsCount} mục từ tắt · ${disabledPacksCount} gói tắt`;
+
+      const disabledPackSet = new Set(meta.disabled_default_packs || []);
+      const defaultPacks = (meta.packs || []).filter((p) => (p.origin || "repo_default") === "repo_default");
+      const mgr = el("defaultPacksManager");
+      if (!defaultPacks.length) {
+        mgr.innerHTML = `<div class="notes-line">Không có gói mặc định nào.</div>`;
+        return;
+      }
+
+      mgr.innerHTML = defaultPacks
+        .map((p) => {
+          const isOff = disabledPackSet.has(p.id) || p.disabled;
+          return `
+            <div class="pack-mgr-item ${isOff ? "is-off" : ""}">
+              <div>
+                <strong>${escapeHtml(p.name)}</strong> <span class="badge">${p.count} mục</span>
+                <div class="notes-line">${escapeHtml(p.description || p.id)}</div>
+              </div>
+              <button type="button" class="btn btn-sm ${isOff ? "btn-primary" : "btn-danger"} toggle-pack-btn" data-pack="${escapeHtml(p.id)}" data-disabled="${isOff ? "1" : "0"}">
+                ${isOff ? "Bật gói" : "Tắt gói"}
+              </button>
+            </div>`;
+        })
+        .join("");
+    }
+
+    async function toggleDefault(payload) {
+      if (state.mode === "local") {
+        await api("/api/defaults/toggle", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+      } else {
+        await staticToggleDefault(payload);
+      }
+      await loadMeta();
+      await runSearch();
+    }
+
+    // --- Event Bindings ---
+
     document.querySelectorAll(".seg-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
@@ -840,7 +2025,7 @@
       runSearch();
     });
 
-    ["filterDocType", "filterPack", "filterStatus"].forEach((id) => {
+    ["filterDocType", "filterPack", "filterStatus", "chkIncludeDisabled"].forEach((id) => {
       el(id).addEventListener("change", runSearch);
     });
     el("chkGroup").addEventListener("change", renderResults);
@@ -867,6 +2052,25 @@
         return;
       }
 
+      const toggleBtn = e.target.closest(".toggle-default-btn");
+      if (toggleBtn) {
+        const id = toggleBtn.dataset.id;
+        const currentlyDisabled = toggleBtn.dataset.disabled === "1";
+        try {
+          await toggleDefault({ entry_id: id, disabled: !currentlyDisabled });
+        } catch (err) {
+          alert(err.message);
+        }
+        return;
+      }
+
+      const cloneBtn = e.target.closest(".clone-btn");
+      if (cloneBtn) {
+        const item = state.results.find((r) => r.id === cloneBtn.dataset.id);
+        if (item) openEntryModal("clone", item);
+        return;
+      }
+
       const editBtn = e.target.closest(".edit-btn");
       if (editBtn) {
         const item = state.results.find((r) => r.id === editBtn.dataset.id);
@@ -879,7 +2083,11 @@
         const id = delBtn.dataset.id;
         if (!confirm(`Xoá mục từ "${id}"?`)) return;
         try {
-          await api(`/api/entries/${encodeURIComponent(id)}`, { method: "DELETE" });
+          if (state.mode === "local") {
+            await api(`/api/entries/${encodeURIComponent(id)}`, { method: "DELETE" });
+          } else {
+            await staticDeleteEntry(id);
+          }
           await loadMeta();
           await runSearch();
         } catch (err) {
@@ -909,18 +2117,26 @@
         notes: el("fNotes").value.trim(),
       };
       try {
-        if (mode === "edit") {
-          await api(`/api/entries/${encodeURIComponent(payload.id)}`, {
-            method: "PUT",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-          });
+        if (state.mode === "local") {
+          if (mode === "edit") {
+            await api(`/api/entries/${encodeURIComponent(payload.id)}`, {
+              method: "PUT",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+          } else {
+            await api("/api/entries", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+          }
         } else {
-          await api("/api/entries", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-          });
+          if (mode === "edit") {
+            await staticUpdateEntry(payload.id, payload);
+          } else {
+            await staticCreateEntry(payload);
+          }
         }
         el("entryModal").classList.remove("open");
         await loadMeta();
@@ -939,11 +2155,19 @@
     el("btnCloseIO").addEventListener("click", () => el("ioModal").classList.remove("open"));
     el("btnExportJson").addEventListener("click", () => {
       const pack = el("ioPack").value || "all";
-      window.location.href = `/api/export?format=json&pack=${encodeURIComponent(pack)}`;
+      if (state.mode === "local") {
+        window.location.href = `/api/export?format=json&pack=${encodeURIComponent(pack)}`;
+      } else {
+        staticExport("json", pack);
+      }
     });
     el("btnExportCsv").addEventListener("click", () => {
       const pack = el("ioPack").value || "all";
-      window.location.href = `/api/export?format=csv&pack=${encodeURIComponent(pack)}`;
+      if (state.mode === "local") {
+        window.location.href = `/api/export?format=csv&pack=${encodeURIComponent(pack)}`;
+      } else {
+        staticExport("csv", pack);
+      }
     });
     el("btnDoImport").addEventListener("click", async () => {
       const file = el("ioFile").files[0];
@@ -955,16 +2179,19 @@
       try {
         const content = await file.text();
         const packVal = el("ioPack").value;
-        const res = await api("/api/import", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            format: el("ioFormat").value,
-            mode: el("ioMode").value,
-            pack_id: packVal === "all" ? "" : packVal,
-            content,
-          }),
-        });
+        const reqBody = {
+          format: el("ioFormat").value,
+          mode: el("ioMode").value,
+          pack_id: packVal === "all" || packVal === "user" ? "" : packVal,
+          content,
+        };
+        const res = state.mode === "local"
+          ? await api("/api/import", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(reqBody),
+            })
+          : await staticImport(reqBody);
         el("ioMsg").textContent = `Import thành công: +${res.added} mới, ${res.updated} cập nhật (tổng ${res.total_entries} mục từ).`;
         el("ioMsg").className = "msg-banner ok";
         await loadMeta();
@@ -972,6 +2199,114 @@
       } catch (err) {
         el("ioMsg").textContent = err.message;
         el("ioMsg").className = "msg-banner err";
+      }
+    });
+
+    // Storage, Migration & Defaults Modal
+    el("btnStorageMgr").addEventListener("click", () => {
+      el("storageMsg").className = "msg-banner";
+      renderStorageModalState();
+      el("storageModal").classList.add("open");
+    });
+    el("btnCloseStorage").addEventListener("click", () => el("storageModal").classList.remove("open"));
+
+    el("btnPickFolder").addEventListener("click", async () => {
+      if (typeof window.showDirectoryPicker !== "function") {
+        el("storageMsg").textContent = "Trình duyệt không hỗ trợ chọn thư mục trực tiếp. Hãy dùng Chrome/Edge/Brave hoặc dùng Export Backup JSON.";
+        el("storageMsg").className = "msg-banner err";
+        return;
+      }
+      try {
+        const handle = await window.showDirectoryPicker({ mode: "readwrite" });
+        state.dirHandle = handle;
+        await loadUserDataFromFolder(handle);
+        await loadMeta();
+        await runSearch();
+        el("storageMsg").textContent = `Đã kết nối thư mục "${handle.name}". Mọi thay đổi sẽ lưu trực tiếp vào overrides.json và packs/*.json.`;
+        el("storageMsg").className = "msg-banner ok";
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+        el("storageMsg").textContent = err.message || "Không thể mở thư mục.";
+        el("storageMsg").className = "msg-banner err";
+      }
+    });
+
+    el("btnDisconnectFolder").addEventListener("click", async () => {
+      state.dirHandle = null;
+      await loadMeta();
+      el("storageMsg").textContent = "Đã ngắt kết nối thư mục. Đang sử dụng bộ nhớ trình duyệt (localStorage).";
+      el("storageMsg").className = "msg-banner ok";
+    });
+
+    el("btnExportUserBackup").addEventListener("click", () => {
+      if (state.mode === "local") {
+        window.location.href = "/api/export?format=json&pack=user";
+      } else {
+        staticExport("json", "user");
+      }
+    });
+
+    el("inpImportUserBackup").addEventListener("change", async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const content = await file.text();
+        const reqBody = { format: "json", mode: "merge", pack_id: "", content };
+        const res = state.mode === "local"
+          ? await api("/api/import", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(reqBody),
+            })
+          : await staticImport(reqBody);
+        el("storageMsg").textContent = `Khôi phục dữ liệu cá nhân thành công: +${res.added} mới, ${res.updated} cập nhật.`;
+        el("storageMsg").className = "msg-banner ok";
+        await loadMeta();
+        await runSearch();
+      } catch (err) {
+        el("storageMsg").textContent = err.message;
+        el("storageMsg").className = "msg-banner err";
+      } finally {
+        e.target.value = "";
+      }
+    });
+
+    document.querySelectorAll(".copy-path-btn").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const targetEl = el(btn.dataset.pathTarget);
+        const text = targetEl ? targetEl.textContent : "";
+        try {
+          await navigator.clipboard.writeText(text);
+          const orig = btn.textContent;
+          btn.textContent = "Đã chép!";
+          setTimeout(() => (btn.textContent = orig), 1200);
+        } catch {
+          prompt("Sao chép đường dẫn:", text);
+        }
+      });
+    });
+
+    el("defaultPacksManager").addEventListener("click", async (e) => {
+      const btn = e.target.closest(".toggle-pack-btn");
+      if (!btn) return;
+      const packId = btn.dataset.pack;
+      const currentlyDisabled = btn.dataset.disabled === "1";
+      try {
+        await toggleDefault({ pack_id: packId, disabled: !currentlyDisabled });
+      } catch (err) {
+        el("storageMsg").textContent = err.message;
+        el("storageMsg").className = "msg-banner err";
+      }
+    });
+
+    el("btnResetDefaults").addEventListener("click", async () => {
+      try {
+        await toggleDefault({ reset_all: true });
+        el("storageMsg").textContent = "Đã bật lại toàn bộ mục từ và gói mặc định.";
+        el("storageMsg").className = "msg-banner ok";
+      } catch (err) {
+        el("storageMsg").textContent = err.message;
+        el("storageMsg").className = "msg-banner err";
       }
     });
 
@@ -984,8 +2319,16 @@
 
     // Init
     (async () => {
-      await loadMeta();
-      await runSearch();
+      try {
+        await detectMode();
+        if (state.mode === "static") {
+          await initStaticRepoDb();
+        }
+        await loadMeta();
+        await runSearch();
+      } catch (err) {
+        el("resultSummary").textContent = `Lỗi khởi tạo: ${err.message}`;
+      }
     })();
   </script>
 </body>
