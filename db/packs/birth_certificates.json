@@ -3,294 +3,6 @@
   "name": "Giấy khai sinh & Trích lục",
   "entries": [
     {
-      "id": "bc-giay-khai-sinh-birth-certificate",
-      "vi": "GIẤY KHAI SINH",
-      "en": "BIRTH CERTIFICATE",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-ban-sao-the-copy",
-      "vi": "(BẢN SAO)",
-      "en": "(THE COPY)",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-ban-chinh-the-original",
-      "vi": "(BẢN CHÍNH)",
-      "en": "(THE ORIGINAL)",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-ho-va-ten-full-name",
-      "vi": "Họ và tên",
-      "en": "Full name",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-gioi-tinh-gender",
-      "vi": "Giới tính",
-      "en": "Gender",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-ngay-thang-nam-sinh-date-of-birth",
-      "vi": "Ngày, tháng, năm sinh",
-      "en": "Date of birth",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-viet-bang-chu-written-in-words",
-      "vi": "(Viết bằng chữ)",
-      "en": "(Written in words)",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-noi-sinh-place-of-birth",
-      "vi": "Nơi sinh",
-      "en": "Place of birth",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-dan-toc-ethnic-group",
-      "vi": "Dân tộc",
-      "en": "Ethnic group",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-quoc-tich-nationality",
-      "vi": "Quốc tịch",
-      "en": "Nationality",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-que-quan-place-of-origin",
-      "vi": "Quê quán",
-      "en": "Place of origin",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-ho-va-ten-cha-full-name-of-the-fat",
-      "vi": "Họ và tên cha",
-      "en": "Full name of the Father",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-dan-toc-cha-ethnic-group",
-      "vi": "Dân tộc (cha)",
-      "en": "Ethnic group",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-quoc-tich-cha-nationality",
-      "vi": "Quốc tịch (cha)",
-      "en": "Nationality",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-ho-va-ten-me-full-name-of-the-mot",
-      "vi": "Họ và tên mẹ",
-      "en": "Full name of the Mother",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-ho-va-ten-nguoi-di-khai-sinh-full-name-of-the-bir",
-      "vi": "Họ và tên người đi khai sinh",
-      "en": "Full name of the Birth Declarant",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-quan-he-voi-nguoi-duoc-khai-sinh-relationship-with-th",
-      "vi": "Quan hệ với người được khai sinh",
-      "en": "Relationship with the person to whom the birth is declared thereon",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-dang-ky-ngay-thang-nam-registered-on",
-      "vi": "Đăng ký ngày ... tháng ... năm ...",
-      "en": "Registered on ...",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
       "id": "bc-can-bo-tu-phap-ho-tich-judicial-civil-statu",
       "vi": "Cán bộ Tư pháp hộ tịch",
       "en": "Judicial – Civil Status Registrar",
@@ -298,45 +10,30 @@
         "BC",
         "BS"
       ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
       "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-da-ky-signed",
-      "vi": "(Đã ký)",
-      "en": "(Signed)",
-      "doc_types": [
-        "BC",
-        "BS"
+      "tags": [
+        "signature"
       ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
-      "vi": "TM. UỶ BAN NHÂN DÂN",
-      "en": "ON BEHALF OF THE PEOPLE'S COMMITTEE",
-      "doc_types": [
-        "BC",
-        "BS"
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bc-chu-tich-pho-chu-tich-vice-chairperson",
@@ -346,61 +43,30 @@
         "BC",
         "BS"
       ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
       "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-da-ky-va-dong-dau-signed-and-sealed",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
-      "doc_types": [
-        "BC",
-        "BS"
+      "tags": [
+        "signature"
       ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-sao-tu-so-dang-ky-khai-sinh-copied-from-the-birt",
-      "vi": "Sao từ Sổ đăng ký khai sinh",
-      "en": "Copied from the Birth Register",
-      "doc_types": [
-        "BC",
-        "BS"
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "bc-uy-ban-nhan-dan-xa-phuong-people-s-committee",
-      "vi": "Ủy ban nhân dân (xã/phường)",
-      "en": "PEOPLE'S COMMITTEE",
-      "doc_types": [
-        "BC",
-        "BS"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bc-commune-ward-commune-ward",
@@ -410,29 +76,277 @@
         "BC",
         "BS"
       ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
       "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "bc-rural-district-urban-district-rural-district-urban",
-      "vi": "Rural District/Urban District: ...",
-      "en": "Rural District /Urban District: ...",
+      "id": "bc-cong-hoa-xa-hoi-chu-nghia-viet-nam-socialist-republic-o",
+      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "en": "SOCIALIST REPUBLIC OF VIETNAM",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "GCKH",
+        "GKSDĐ",
+        "LLTP2",
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Quốc hiệu chuẩn",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG",
+            "BC",
+            "BS",
+            "GCKH",
+            "GKSDĐ",
+            "LLTP2",
+            "TLKS"
+          ],
+          "form_variant": "Quốc hiệu chuẩn",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-dan-toc-cha-ethnic-group",
+      "vi": "Dân tộc (cha)",
+      "en": "Ethnic group",
       "doc_types": [
         "BC",
         "BS"
       ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
       "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-dang-ky-ngay-thang-nam-registered-on",
+      "vi": "Đăng ký ngày ... tháng ... năm ...",
+      "en": "Registered on ...",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
       "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-giay-khai-sinh-birth-certificate",
+      "vi": "GIẤY KHAI SINH",
+      "en": "BIRTH CERTIFICATE",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-ho-va-ten-cha-full-name-of-the-fat",
+      "vi": "Họ và tên cha",
+      "en": "Full name of the Father",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-ho-va-ten-me-full-name-of-the-mot",
+      "vi": "Họ và tên mẹ",
+      "en": "Full name of the Mother",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-ho-va-ten-nguoi-di-khai-sinh-full-name-of-the-bir",
+      "vi": "Họ và tên người đi khai sinh",
+      "en": "Full name of the Birth Declarant",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bc-province-city-province-city",
@@ -442,895 +356,96 @@
         "BC",
         "BS"
       ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
       "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-quan-he-voi-nguoi-duoc-khai-sinh-relationship-with-th",
+      "vi": "Quan hệ với người được khai sinh",
+      "en": "Relationship with the person to whom the birth is declared thereon",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
       "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a"
-    },
-    {
-      "id": "tlks-trich-luc-khai-sinh-extract-from-birth-c",
-      "vi": "TRÍCH LỤC KHAI SINH",
-      "en": "EXTRACT FROM BIRTH CERTIFICATE (hoặc EXTRACT OF BIRTH CERTIFICATE)",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-ban-sao-the-copy",
-      "vi": "(BẢN SAO)",
-      "en": "(THE COPY)",
-      "doc_types": [
-        "TLKS"
+      "status": "corpus",
+      "tags": [
+        "civil-status"
       ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-ho-va-ten-surname-middle-name-",
-      "vi": "Họ và tên",
-      "en": "Surname, middle name, first name",
-      "doc_types": [
-        "TLKS"
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlks-ngay-thang-nam-sinh-date-of-birth",
-      "vi": "Ngày, tháng, năm sinh",
-      "en": "Date of birth",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-viet-bang-chu-written-in-words",
-      "vi": "Viết bằng chữ",
-      "en": "Written in words",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-gioi-tinh-sex",
-      "vi": "Giới tính",
-      "en": "Sex",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-dan-toc-ethnic-group",
-      "vi": "Dân tộc",
-      "en": "Ethnic group",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-quoc-tich-nationality",
-      "vi": "Quốc tịch",
-      "en": "Nationality",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-noi-sinh-place-of-birth",
-      "vi": "Nơi sinh",
-      "en": "Place of birth",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-que-quan-homeland",
+      "id": "bc-que-quan-place-of-origin",
       "vi": "Quê quán",
-      "en": "Homeland",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-so-dinh-danh-ca-nhan-personal-identificat",
-      "vi": "Số định danh cá nhân",
-      "en": "Personal identification no.",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-ho-va-ten-me-surname-middle-name-",
-      "vi": "Họ và tên mẹ",
-      "en": "Surname, middle name, first name of the Mother",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-nam-sinh-me-year-of-birth",
-      "vi": "Năm sinh (mẹ)",
-      "en": "Year of birth",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-noi-cu-tru-me-residence-place",
-      "vi": "Nơi cư trú (mẹ)",
-      "en": "Residence place",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-ho-va-ten-cha-surname-middle-name-",
-      "vi": "Họ và tên cha",
-      "en": "Surname, middle name, first name of the Father",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-noi-dang-ky-khai-sinh-place-of-birth-regis",
-      "vi": "Nơi đăng ký khai sinh",
-      "en": "Place of birth registration",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-so-ngay-no-date",
-      "vi": "Số: ..., ngày: ...",
-      "en": "No.: ..., date: ...",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-ghi-chu-trich-sao-tu-so-khai-sinh-note-making-the-extr",
-      "vi": "Ghi chú: Trích sao từ Sổ khai sinh",
-      "en": "Note: Making the extract from the Birth Register",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-uy-ban-nhan-dan-ten-tinh-huyen-xa-pe",
-      "vi": "Ủy ban nhân dân ...",
-      "en": "(tên tỉnh/huyện/xã) PEOPLE'S COMMITTEE OF ...",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-so-tlks-bs-no-tlks-bs",
-      "vi": "Số: .../TLKS-BS",
-      "en": "No.: .../TLKS-BS",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-ngay-date",
-      "vi": "Ngày ...",
-      "en": "date",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-trich-luc-do-ky-the-extract-is-signe",
-      "vi": "TRÍCH LỤC DO ... KÝ",
-      "en": "THE EXTRACT IS SIGNED BY",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-pp-chu-tich-pp-chairperson",
-      "vi": "PP. CHỦ TỊCH",
-      "en": "PP. CHAIRPERSON",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-pho-chu-tich-vice-chairperson",
-      "vi": "PHÓ CHỦ TỊCH",
-      "en": "VICE-CHAIRPERSON",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "tlks-da-ky-va-dong-dau-signed-and-sealed",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
-      "doc_types": [
-        "TLKS"
-      ],
-      "form_variant": "Trích lục khai sinh (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "gksdđ-giay-khai-sinh-dinh-danh-birth-certificate",
-      "vi": "GIẤY KHAI SINH (ĐỊNH DANH)",
-      "en": "BIRTH CERTIFICATE",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ban-chinh-the-original",
-      "vi": "(BẢN CHÍNH)",
-      "en": "(THE ORIGINAL)",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ban-sao-the-copy",
-      "vi": "(BẢN SAO)",
-      "en": "(THE COPY)",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ho-chu-dem-ten-surname-middle-name-",
-      "vi": "Họ, chữ đệm, tên",
-      "en": "Surname, middle name, first name",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ngay-thang-nam-sinh-date-of-birth",
-      "vi": "Ngày, tháng, năm sinh",
-      "en": "Date of birth",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ghi-bang-chu-viet-bang-chu-written-in-words",
-      "vi": "Ghi bằng chữ / Viết bằng chữ",
-      "en": "Written in words",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-gioi-tinh-sex",
-      "vi": "Giới tính",
-      "en": "Sex",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-dan-toc-ethnic-group",
-      "vi": "Dân tộc",
-      "en": "Ethnic group",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-quoc-tich-nationality",
-      "vi": "Quốc tịch",
-      "en": "Nationality",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-noi-sinh-place-of-birth",
-      "vi": "Nơi sinh",
-      "en": "Place of birth",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-que-quan-homeland",
-      "vi": "Quê quán",
-      "en": "Homeland",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-so-dinh-danh-ca-nhan-personal-identificat",
-      "vi": "Số định danh cá nhân",
-      "en": "Personal identification no.",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ho-chu-dem-ten-nguoi-me-surname-middle-name-",
-      "vi": "Họ, chữ đệm, tên người mẹ",
-      "en": "Surname, middle name, first name of the Mother",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-nam-sinh-me-year-of-birth",
-      "vi": "Năm sinh (mẹ)",
-      "en": "Year of birth",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-noi-cu-tru-me-residence-place",
-      "vi": "Nơi cư trú (mẹ)",
-      "en": "Residence place",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ho-chu-dem-ten-nguoi-cha-surname-middle-name-",
-      "vi": "Họ, chữ đệm, tên người cha",
-      "en": "Surname, middle name, first name of the Father",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-nguoi-di-khai-sinh-surname-middle-name-",
-      "vi": "Người đi khai sinh",
-      "en": "Surname, middle name, first name of the Birth Declarant",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-giay-to-tuy-than-personal-identity-do",
-      "vi": "Giấy tờ tùy thân",
-      "en": "Personal identity document",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-giay-to-tuy-than-ghi-chi-tiet-personal-identity-do",
-      "vi": "Giấy tờ tùy thân (ghi chi tiết)",
-      "en": "Personal identity document: Citizen ID Card No. ..., issued by the Police Department for Administrative Management of Social Order on ...",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-noi-dang-ky-khai-sinh-place-of-birth-regis",
-      "vi": "Nơi đăng ký khai sinh",
-      "en": "Place of birth registration",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ngay-thang-nam-dang-ky-date-of-registration",
-      "vi": "Ngày, tháng, năm đăng ký",
-      "en": "Date of registration",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ghi-chu-note",
-      "vi": "Ghi chú",
-      "en": "Note",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-sao-tu-so-dang-ky-khai-sinh-copied-from-the-birt",
-      "vi": "Sao từ Sổ đăng ký khai sinh",
-      "en": "Copied from the Birth Registration Book",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-uy-ban-nhan-dan-people-s-committee-o",
-      "vi": "Ủy ban nhân dân ...",
-      "en": "PEOPLE'S COMMITTEE OF ...",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-so-quyen-so-no-book-no",
-      "vi": "Số: ... / Quyển số: ...",
-      "en": "No.: ... / Book No.: ...",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-trich-sao-copied-extracted",
-      "vi": "TRÍCH SAO ...",
-      "en": "Copied/Extracted...",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-uy-ban-nhan-dan-ky-the-birth-certificat",
-      "vi": "Ủy ban nhân dân ... ký",
-      "en": "THE BIRTH CERTIFICATE IS SIGNED BY / SIGNED BY",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-signature-surname-mi",
-      "vi": "(Ký, ghi rõ họ tên, chức vụ và đóng dấu)",
-      "en": "(Signature, surname, middle name, first name, position, and seal)",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-definitive--signature-full-name-",
-      "vi": "(Ký, ghi rõ họ tên, chức vụ và đóng dấu) — definitive 2026",
-      "en": "(Signature, full name, position and seal)",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-chu-tich-pho-chu-tich-chairperson-vice-cha",
-      "vi": "CHỦ TỊCH / PHÓ CHỦ TỊCH",
-      "en": "CHAIRPERSON / VICE-CHAIRPERSON",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "gksdđ-da-ky-va-dong-dau-signed-and-sealed",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
-      "doc_types": [
-        "GKSDĐ"
-      ],
-      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "bc-cong-hoa-xa-hoi-chu-nghia-viet-nam-socialist-republic-o",
-      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
-      "en": "SOCIALIST REPUBLIC OF VIETNAM",
+      "en": "Place of origin",
       "doc_types": [
         "BC",
-        "BS",
-        "TLKS",
-        "GKSDĐ",
-        "GCKH",
-        "LLTP2",
-        "BANG"
+        "BS"
       ],
-      "form_variant": "Quốc hiệu chuẩn",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
-    },
-    {
-      "id": "bc-doc-lap-tu-do-hanh-phuc-independence-freedom",
-      "vi": "Độc lập - Tự do - Hạnh phúc",
-      "en": "Independence – Freedom – Happiness",
-      "doc_types": [
-        "BC",
-        "BS",
-        "TLKS",
-        "GKSDĐ",
-        "GCKH",
-        "LLTP2",
-        "BANG"
+      "status": "corpus",
+      "tags": [
+        "civil-status"
       ],
-      "form_variant": "Tiêu ngữ chuẩn",
-      "direction_origin": "vi->en",
-      "status": "definitive",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLKS-BS"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bc-quoc-huy-national-emblem",
@@ -1339,428 +454,205 @@
       "doc_types": [
         "BC",
         "BS",
-        "GKSDĐ",
-        "GCKH"
-      ],
-      "form_variant": "Biểu tượng Quốc huy",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu GKS (Định danh 2026)"
-    },
-    {
-      "id": "tpht3-nam-hay-nu-male-or-female",
-      "vi": "Nam hay Nữ",
-      "en": "Male or Female",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Biến thể giới tính mẫu 1993",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-phan-khai-ve-cha-me-parents-records",
-      "vi": "Phần khai về cha, mẹ",
-      "en": "Parents' records",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tiêu đề bảng cha mẹ",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-nguoi-me-mother",
-      "vi": "Người mẹ",
-      "en": "MOTHER",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cột bảng cha mẹ",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-nguoi-cha-father",
-      "vi": "Người cha",
-      "en": "FATHER",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cột bảng cha mẹ",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-tuoi-age",
-      "vi": "Tuổi",
-      "en": "Age",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-nghe-nghiep-occupation",
-      "vi": "Nghề nghiệp",
-      "en": "Occupation",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-lam-vuon-gardener",
-      "vi": "Làm vườn",
-      "en": "Gardener",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Nghề nghiệp nông thôn",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-noi-thuong-tru-permanent-residence",
-      "vi": "Nơi thường trú",
-      "en": "Permanent residence",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-cu-full-name-age-perman",
-      "vi": "Họ tên, tuổi, nơi thường trú, số giấy chứng minh của người đứng khai",
-      "en": "Full name, age, permanent residence, Identity Card No. of the Birth Declarant",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-cha-dung-khai-father-as-the-declar",
-      "vi": "CHA ĐỨNG KHAI",
-      "en": "FATHER AS THE DECLARANT",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-nguoi-dung-khai-ky-birth-declarant",
-      "vi": "Người đứng khai ký",
-      "en": "Birth Declarant",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Kèm (Signed)",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-chung-nhan-sao-y-ban-chinh-certified-true-copy-",
-      "vi": "CHỨNG NHẬN SAO Y BẢN CHÍNH",
-      "en": "CERTIFIED TRUE COPY OF THE ORIGINAL",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cụm chứng thực sao y bản chính",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-t-m-ubnd-ky-ten-dong-dau-on-behalf-of-people-",
-      "vi": "T/M UBND KÝ TÊN ĐÓNG DẤU",
-      "en": "ON BEHALF OF PEOPLE'S COMMITTEE",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-t-l-chu-tich-pp-chairperson",
-      "vi": "T/L CHỦ TỊCH",
-      "en": "PP. CHAIRPERSON",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Thừa lệnh Chủ tịch",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "tpht3-chanh-van-phong-chief-of-office",
-      "vi": "CHÁNH VĂN PHÒNG",
-      "en": "CHIEF OF OFFICE",
-      "doc_types": [
-        "BS",
-        "TP/HT 3"
-      ],
-      "form_variant": "TP/HT 3 (1993)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chức danh ký chứng thực",
-      "source": "media_1796625275145_3df496b6.docx",
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3"
-    },
-    {
-      "id": "ks08-dang-ky-lai-re-registration",
-      "vi": "ĐĂNG KÝ LẠI",
-      "en": "RE-REGISTRATION",
-      "doc_types": [
-        "BC",
-        "BTP/HT-2006-KS.1"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Dấu đỏ đăng ký lại khai sinh",
-      "source": "media_1796625275145_55851458.docx",
-      "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1"
-    },
-    {
-      "id": "ks08-que-quan-hometown",
-      "vi": "Quê quán",
-      "en": "Hometown",
-      "doc_types": [
-        "BC",
-        "BTP/HT-2006-KS.1"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Biến thể mới bên cạnh Place of origin và Homeland",
-      "source": "media_1796625275145_55851458.docx",
-      "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1"
-    },
-    {
-      "id": "ks08-quan-he-voi-nguoi-duoc-khai-sinh-relation-with-the-pe",
-      "vi": "Quan hệ với người được khai sinh",
-      "en": "Relation with the person named on the Birth Certificate",
-      "doc_types": [
-        "BC",
-        "BTP/HT-2006-KS.1"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Biến thể của Relationship with...",
-      "source": "media_1796625275145_55851458.docx",
-      "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1"
-    },
-    {
-      "id": "ks08-chu-ky-cua-nguoi-di-khai-sinh-birth-declarant-s-si",
-      "vi": "Chữ ký của người đi khai sinh",
-      "en": "Birth Declarant's Signature",
-      "doc_types": [
-        "BC",
-        "BTP/HT-2006-KS.1"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "",
-      "source": "media_1796625275145_55851458.docx",
-      "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1"
-    },
-    {
-      "id": "ks08-can-bo-tu-phap-ho-tich-judicial-civil-statu",
-      "vi": "Cán bộ Tư pháp hộ tịch",
-      "en": "Judicial-Civil Status Registrar",
-      "doc_types": [
-        "BC",
-        "BTP/HT-2006-KS.1"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "",
-      "source": "media_1796625275145_55851458.docx",
-      "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1"
-    },
-    {
-      "id": "ks08-giay-khai-sinh-nay-phai-duoc-giu-gin-can-than-ng-the-birth-certificat",
-      "vi": "Giấy khai sinh này phải được giữ gìn cẩn thận. Nghiêm cấm việc tự ý tẩy xoá, sửa chữa nội dung trong Giấy khai sinh.",
-      "en": "The Birth Certificate must be preserved carefully. Any intentional erasures and amendments made thereto are prohibited.",
-      "doc_types": [
-        "BC",
-        "BTP/HT-2006-KS.1"
-      ],
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ghi chú cuối biểu mẫu",
-      "source": "media_1796625275145_55851458.docx",
-      "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1"
-    },
-    {
-      "id": "bc2-sao-tu-co-so-du-lieu-ho-tich-dien-tu-copied-from-the-elec",
-      "vi": "Sao từ Cơ sở dữ liệu hộ tịch điện tử",
-      "en": "Copied from the Electronic Civil Status Database",
-      "doc_types": [
-        "BC",
+        "GCKH",
         "GKSDĐ"
       ],
       "doc_year": "2026",
-      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Giấy khai sinh (Bản sao điện tử 2026)",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Biểu tượng Quốc huy",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Căn cứ cấp bản sao từ Cơ sở dữ liệu hộ tịch điện tử (Thông tư 04/2020/TT-BTP, mẫu 2026).",
-      "source": "sample:gks_bs_2026"
+      "status": "definitive",
+      "tags": [
+        "header",
+        "seal"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS",
+            "GCKH",
+            "GKSDĐ"
+          ],
+          "form_variant": "Biểu tượng Quốc huy",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "bc2-ghi-theo-so-trong-so-dang-ky-khai-sinh-enter-the-number-rec",
-      "vi": "Ghi theo số trong Sổ đăng ký khai sinh.",
-      "en": "Enter the number recorded in the Birth Registration Book.",
+      "id": "bc-quoc-tich-cha-nationality",
+      "vi": "Quốc tịch (cha)",
+      "en": "Nationality",
       "doc_types": [
-        "BC"
+        "BC",
+        "BS"
       ],
-      "doc_year": "2026",
-      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chú thích (1) mặt sau Giấy khai sinh bản sao (2026).",
-      "source": "sample:gks_bs_2026"
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "bc2-ghi-ten-co-quan-cap-ban-sao-giay-khai-sinh-enter-the-name-of-th",
-      "vi": "Ghi tên cơ quan cấp bản sao Giấy khai sinh.",
-      "en": "Enter the name of the authority issuing the copy of the Birth Certificate.",
+      "id": "bc-rural-district-urban-district-rural-district-urban",
+      "vi": "Rural District/Urban District: ...",
+      "en": "Rural District /Urban District: ...",
       "doc_types": [
-        "BC"
+        "BC",
+        "BS"
       ],
-      "doc_year": "2026",
-      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chú thích (2) mặt sau Giấy khai sinh bản sao (2026).",
-      "source": "sample:gks_bs_2026"
+      "status": "corpus",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "bc2-ghi-theo-so-trong-so-theo-doi-viec-cap-ban-sao-c-enter-the-number-rec",
-      "vi": "Ghi theo số trong Sổ theo dõi việc cấp bản sao của cơ quan cấp bản sao Trích lục hộ tịch.",
-      "en": "Enter the number recorded in the Register for Monitoring the Issuance of Copies maintained by the authority issuing the Extract of Civil Status Records.",
+      "id": "bc-sao-tu-so-dang-ky-khai-sinh-copied-from-the-birt",
+      "vi": "Sao từ Sổ đăng ký khai sinh",
+      "en": "Copied from the Birth Register",
       "doc_types": [
-        "BC"
+        "BC",
+        "BS"
       ],
-      "doc_year": "2026",
-      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chú thích (3) mặt sau Giấy khai sinh bản sao (2026).",
-      "source": "sample:gks_bs_2026"
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "bc2-tuy-theo-cach-thuc-thuc-hien-ghi-ro-can-cu-cap-b-depending-on-the-met",
-      "vi": "Tuỳ theo cách thức thực hiện, ghi rõ căn cứ cấp bản sao từ: “Sổ đăng ký khai sinh” hoặc “Cơ sở dữ liệu hộ tịch điện tử”.",
-      "en": "Depending on the method used, specify the source from which the copy is issued: the “Birth Registration Book” or the “Electronic Civil Status Database”.",
+      "id": "bc-uy-ban-nhan-dan-xa-phuong-people-s-committee",
+      "vi": "Ủy ban nhân dân (xã/phường)",
+      "en": "PEOPLE'S COMMITTEE",
       "doc_types": [
-        "BC"
+        "BC",
+        "BS"
       ],
-      "doc_year": "2026",
-      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
       "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chú thích (4) mặt sau Giấy khai sinh bản sao (2026).",
-      "source": "sample:gks_bs_2026"
+      "status": "corpus",
+      "tags": [
+        "address",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-viet-bang-chu-written-in-words",
+      "vi": "(Viết bằng chữ)",
+      "en": "(Written in words)",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bc2-benh-vien-nhan-dan-gia-dinh-gia-dinh-people-s-ho",
@@ -1775,6 +667,23 @@
       "form_variant": "Giấy khai sinh (Bản sao 2026)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 2026)",
+          "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Tên bệnh viện trong mục Nơi sinh trên Giấy khai sinh bản sao (2026)."
+        }
+      ],
       "notes": "Tên bệnh viện trong mục Nơi sinh trên Giấy khai sinh bản sao (2026).",
       "source": "sample:gks_bs_2026"
     },
@@ -1791,8 +700,182 @@
       "form_variant": "Giấy khai sinh (Bản sao 2022)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 2022)",
+          "form_code": "GKS-BS (2015/2022)",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2022",
+          "notes": "Tên bệnh viện trong mục Nơi sinh trên Giấy khai sinh bản sao (đăng ký 2015, sao 2022)."
+        }
+      ],
       "notes": "Tên bệnh viện trong mục Nơi sinh trên Giấy khai sinh bản sao (đăng ký 2015, sao 2022).",
       "source": "sample:gks_bs_2022"
+    },
+    {
+      "id": "bc2-da-chet-deceased",
+      "vi": "Đã chết",
+      "en": "Deceased",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+          "form_code": "038/1994 / 21/GKS-BS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gks_dung",
+          "notes": "Ghi chú tình trạng trong mục nơi cư trú của cha trên Giấy khai sinh bản sao (1994/2025)."
+        }
+      ],
+      "notes": "Ghi chú tình trạng trong mục nơi cư trú của cha trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-ghi-bang-chu-written-in-words",
+      "vi": "Ghi bằng chữ:",
+      "en": "Written in words:",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+          "form_code": "038/1994 / 21/GKS-BS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gks_dung",
+          "notes": "Biến thể cụm ngày sinh bằng chữ trên Giấy khai sinh bản sao (1994/2025)."
+        }
+      ],
+      "notes": "Biến thể cụm ngày sinh bằng chữ trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-ghi-ten-co-quan-cap-ban-sao-giay-khai-sinh-enter-the-name-of-th",
+      "vi": "Ghi tên cơ quan cấp bản sao Giấy khai sinh.",
+      "en": "Enter the name of the authority issuing the copy of the Birth Certificate.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 2026)",
+          "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Chú thích (2) mặt sau Giấy khai sinh bản sao (2026)."
+        }
+      ],
+      "notes": "Chú thích (2) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-ghi-theo-so-trong-so-dang-ky-khai-sinh-enter-the-number-rec",
+      "vi": "Ghi theo số trong Sổ đăng ký khai sinh.",
+      "en": "Enter the number recorded in the Birth Registration Book.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 2026)",
+          "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Chú thích (1) mặt sau Giấy khai sinh bản sao (2026)."
+        }
+      ],
+      "notes": "Chú thích (1) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-ghi-theo-so-trong-so-theo-doi-viec-cap-ban-sao-c-enter-the-number-rec",
+      "vi": "Ghi theo số trong Sổ theo dõi việc cấp bản sao của cơ quan cấp bản sao Trích lục hộ tịch.",
+      "en": "Enter the number recorded in the Register for Monitoring the Issuance of Copies maintained by the authority issuing the Extract of Civil Status Records.",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 2026)",
+          "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Chú thích (3) mặt sau Giấy khai sinh bản sao (2026)."
+        }
+      ],
+      "notes": "Chú thích (3) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
     },
     {
       "id": "bc2-kt-chu-tich-pp-chairperson",
@@ -1807,53 +890,25 @@
       "form_variant": "Giấy khai sinh & Trích lục kết hôn (2026)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "TLKH"
+          ],
+          "form_variant": "Giấy khai sinh & Trích lục kết hôn (2026)",
+          "form_code": "GKS-BS / TLKH-BS",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Ký thay Chủ tịch trên bản sao Giấy khai sinh và Trích lục kết hôn (2026)."
+        }
+      ],
       "notes": "Ký thay Chủ tịch trên bản sao Giấy khai sinh và Trích lục kết hôn (2026).",
       "source": "sample:gks_bs_2026"
-    },
-    {
-      "id": "bc2-ghi-bang-chu-written-in-words",
-      "vi": "Ghi bằng chữ:",
-      "en": "Written in words:",
-      "doc_types": [
-        "BC"
-      ],
-      "doc_year": "2025",
-      "form_code": "038/1994 / 21/GKS-BS",
-      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Biến thể cụm ngày sinh bằng chữ trên Giấy khai sinh bản sao (1994/2025).",
-      "source": "sample:gks_dung"
-    },
-    {
-      "id": "bc2-noi-cu-tru-residence-place",
-      "vi": "Nơi cư trú:",
-      "en": "Residence place:",
-      "doc_types": [
-        "BC"
-      ],
-      "doc_year": "2025",
-      "form_code": "038/1994 / 21/GKS-BS",
-      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Nhãn nơi cư trú của cha/mẹ trên Giấy khai sinh bản sao (1994/2025).",
-      "source": "sample:gks_dung"
-    },
-    {
-      "id": "bc2-da-chet-deceased",
-      "vi": "Đã chết",
-      "en": "Deceased",
-      "doc_types": [
-        "BC"
-      ],
-      "doc_year": "2025",
-      "form_code": "038/1994 / 21/GKS-BS",
-      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ghi chú tình trạng trong mục nơi cư trú của cha trên Giấy khai sinh bản sao (1994/2025).",
-      "source": "sample:gks_dung"
     },
     {
       "id": "bc2-nguoi-ky-giay-khai-sinh-the-birth-certificat",
@@ -1867,6 +922,23 @@
       "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+          "form_code": "038/1994 / 21/GKS-BS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gks_dung",
+          "notes": "Tiêu đề người ký bản chính trên Giấy khai sinh bản sao (1994/2025)."
+        }
+      ],
       "notes": "Tiêu đề người ký bản chính trên Giấy khai sinh bản sao (1994/2025).",
       "source": "sample:gks_dung"
     },
@@ -1882,7 +954,87 @@
       "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+          "form_code": "038/1994 / 21/GKS-BS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gks_dung",
+          "notes": "Tiêu đề người ký cấp bản sao trên Giấy khai sinh bản sao (1994/2025)."
+        }
+      ],
       "notes": "Tiêu đề người ký cấp bản sao trên Giấy khai sinh bản sao (1994/2025).",
+      "source": "sample:gks_dung"
+    },
+    {
+      "id": "bc2-sao-tu-co-so-du-lieu-ho-tich-dien-tu-copied-from-the-elec",
+      "vi": "Sao từ Cơ sở dữ liệu hộ tịch điện tử",
+      "en": "Copied from the Electronic Civil Status Database",
+      "doc_types": [
+        "BC",
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao điện tử 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao điện tử 2026)",
+          "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Căn cứ cấp bản sao từ Cơ sở dữ liệu hộ tịch điện tử (Thông tư 04/2020/TT-BTP, mẫu 2026)."
+        }
+      ],
+      "notes": "Căn cứ cấp bản sao từ Cơ sở dữ liệu hộ tịch điện tử (Thông tư 04/2020/TT-BTP, mẫu 2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "bc2-truong-phong-tu-phap-head-of-justice-divi",
+      "vi": "TRƯỞNG PHÒNG TƯ PHÁP",
+      "en": "HEAD OF JUSTICE DIVISION",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2025",
+      "form_code": "038/1994 / 21/GKS-BS",
+      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+          "form_code": "038/1994 / 21/GKS-BS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gks_dung",
+          "notes": "Chức danh Trưởng phòng Tư pháp ký cấp bản sao Giấy khai sinh (1994/2025)."
+        }
+      ],
+      "notes": "Chức danh Trưởng phòng Tư pháp ký cấp bản sao Giấy khai sinh (1994/2025).",
       "source": "sample:gks_dung"
     },
     {
@@ -1897,23 +1049,1582 @@
       "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+          "form_code": "038/1994 / 21/GKS-BS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gks_dung",
+          "notes": "Thừa ủy quyền Chủ tịch trên Giấy khai sinh bản sao (1994/2025)."
+        }
+      ],
       "notes": "Thừa ủy quyền Chủ tịch trên Giấy khai sinh bản sao (1994/2025).",
       "source": "sample:gks_dung"
     },
     {
-      "id": "bc2-truong-phong-tu-phap-head-of-justice-divi",
-      "vi": "TRƯỞNG PHÒNG TƯ PHÁP",
-      "en": "HEAD OF JUSTICE DIVISION",
+      "id": "bc2-tuy-theo-cach-thuc-thuc-hien-ghi-ro-can-cu-cap-b-depending-on-the-met",
+      "vi": "Tuỳ theo cách thức thực hiện, ghi rõ căn cứ cấp bản sao từ: “Sổ đăng ký khai sinh” hoặc “Cơ sở dữ liệu hộ tịch điện tử”.",
+      "en": "Depending on the method used, specify the source from which the copy is issued: the “Birth Registration Book” or the “Electronic Civil Status Database”.",
       "doc_types": [
         "BC"
       ],
-      "doc_year": "2025",
-      "form_code": "038/1994 / 21/GKS-BS",
-      "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+      "doc_year": "2026",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Giấy khai sinh (Bản sao 2026)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
-      "notes": "Chức danh Trưởng phòng Tư pháp ký cấp bản sao Giấy khai sinh (1994/2025).",
-      "source": "sample:gks_dung"
+      "tags": [
+        "civil-status",
+        "copy-status",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 2026)",
+          "form_code": "GKS-BS / TT 04/2020/TT-BTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gks_bs_2026",
+          "notes": "Chú thích (4) mặt sau Giấy khai sinh bản sao (2026)."
+        }
+      ],
+      "notes": "Chú thích (4) mặt sau Giấy khai sinh bản sao (2026).",
+      "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "gksdđ-ghi-bang-chu-viet-bang-chu-written-in-words",
+      "vi": "Ghi bằng chữ / Viết bằng chữ",
+      "en": "Written in words",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-giay-khai-sinh-dinh-danh-birth-certificate",
+      "vi": "GIẤY KHAI SINH (ĐỊNH DANH)",
+      "en": "BIRTH CERTIFICATE",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-giay-to-tuy-than-ghi-chi-tiet-personal-identity-do",
+      "vi": "Giấy tờ tùy thân (ghi chi tiết)",
+      "en": "Personal identity document: Citizen ID Card No. ..., issued by the Police Department for Administrative Management of Social Order on ...",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-giay-to-tuy-than-personal-identity-do",
+      "vi": "Giấy tờ tùy thân",
+      "en": "Personal identity document",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-gioi-tinh-sex",
+      "vi": "Giới tính",
+      "en": "Sex",
+      "doc_types": [
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-ho-chu-dem-ten-nguoi-cha-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên người cha",
+      "en": "Surname, middle name, first name of the Father",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-ho-chu-dem-ten-nguoi-me-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên người mẹ",
+      "en": "Surname, middle name, first name of the Mother",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-ho-chu-dem-ten-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên",
+      "en": "Surname, middle name, first name",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-definitive--signature-full-name-",
+      "vi": "(Ký, ghi rõ họ tên, chức vụ và đóng dấu) — definitive 2026",
+      "en": "(Signature, full name, position and seal)",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-nam-sinh-me-year-of-birth",
+      "vi": "Năm sinh (mẹ)",
+      "en": "Year of birth",
+      "doc_types": [
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-ngay-thang-nam-dang-ky-date-of-registration",
+      "vi": "Ngày, tháng, năm đăng ký",
+      "en": "Date of registration",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-nguoi-di-khai-sinh-surname-middle-name-",
+      "vi": "Người đi khai sinh",
+      "en": "Surname, middle name, first name of the Birth Declarant",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-noi-cu-tru-me-residence-place",
+      "vi": "Nơi cư trú (mẹ)",
+      "en": "Residence place",
+      "doc_types": [
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-noi-dang-ky-khai-sinh-place-of-birth-regis",
+      "vi": "Nơi đăng ký khai sinh",
+      "en": "Place of birth registration",
+      "doc_types": [
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-que-quan-homeland",
+      "vi": "Quê quán",
+      "en": "Homeland",
+      "doc_types": [
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-sao-tu-so-dang-ky-khai-sinh-copied-from-the-birt",
+      "vi": "Sao từ Sổ đăng ký khai sinh",
+      "en": "Copied from the Birth Registration Book",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-so-dinh-danh-ca-nhan-personal-identificat",
+      "vi": "Số định danh cá nhân",
+      "en": "Personal identification no.",
+      "doc_types": [
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-so-quyen-so-no-book-no",
+      "vi": "Số: ... / Quyển số: ...",
+      "en": "No.: ... / Book No.: ...",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-trich-sao-copied-extracted",
+      "vi": "TRÍCH SAO ...",
+      "en": "Copied/Extracted...",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-uy-ban-nhan-dan-ky-the-birth-certificat",
+      "vi": "Ủy ban nhân dân ... ký",
+      "en": "THE BIRTH CERTIFICATE IS SIGNED BY / SIGNED BY",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "header",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "ks08-can-bo-tu-phap-ho-tich-judicial-civil-statu",
+      "vi": "Cán bộ Tư pháp hộ tịch",
+      "en": "Judicial-Civil Status Registrar",
+      "doc_types": [
+        "BC",
+        "BTP/HT-2006-KS.1"
+      ],
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1",
+      "form_variant": "BTP/HT-2006-KS.1 (2008)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1 (2008)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "media_1796625275145_55851458.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_55851458.docx"
+    },
+    {
+      "id": "ks08-chu-ky-cua-nguoi-di-khai-sinh-birth-declarant-s-si",
+      "vi": "Chữ ký của người đi khai sinh",
+      "en": "Birth Declarant's Signature",
+      "doc_types": [
+        "BC",
+        "BTP/HT-2006-KS.1"
+      ],
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1",
+      "form_variant": "BTP/HT-2006-KS.1 (2008)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1 (2008)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "media_1796625275145_55851458.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_55851458.docx"
+    },
+    {
+      "id": "ks08-dang-ky-lai-re-registration",
+      "vi": "ĐĂNG KÝ LẠI",
+      "en": "RE-REGISTRATION",
+      "doc_types": [
+        "BC",
+        "BTP/HT-2006-KS.1"
+      ],
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1",
+      "form_variant": "BTP/HT-2006-KS.1 (2008)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1 (2008)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "media_1796625275145_55851458.docx",
+          "notes": "Dấu đỏ đăng ký lại khai sinh"
+        }
+      ],
+      "notes": "Dấu đỏ đăng ký lại khai sinh",
+      "source": "media_1796625275145_55851458.docx"
+    },
+    {
+      "id": "ks08-giay-khai-sinh-nay-phai-duoc-giu-gin-can-than-ng-the-birth-certificat",
+      "vi": "Giấy khai sinh này phải được giữ gìn cẩn thận. Nghiêm cấm việc tự ý tẩy xoá, sửa chữa nội dung trong Giấy khai sinh.",
+      "en": "The Birth Certificate must be preserved carefully. Any intentional erasures and amendments made thereto are prohibited.",
+      "doc_types": [
+        "BC",
+        "BTP/HT-2006-KS.1"
+      ],
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1",
+      "form_variant": "BTP/HT-2006-KS.1 (2008)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1 (2008)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "media_1796625275145_55851458.docx",
+          "notes": "Ghi chú cuối biểu mẫu"
+        }
+      ],
+      "notes": "Ghi chú cuối biểu mẫu",
+      "source": "media_1796625275145_55851458.docx"
+    },
+    {
+      "id": "ks08-quan-he-voi-nguoi-duoc-khai-sinh-relation-with-the-pe",
+      "vi": "Quan hệ với người được khai sinh",
+      "en": "Relation with the person named on the Birth Certificate",
+      "doc_types": [
+        "BC",
+        "BTP/HT-2006-KS.1"
+      ],
+      "doc_year": "2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1",
+      "form_variant": "BTP/HT-2006-KS.1 (2008)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1 (2008)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "media_1796625275145_55851458.docx",
+          "notes": "Biến thể của Relationship with..."
+        }
+      ],
+      "notes": "Biến thể của Relationship with...",
+      "source": "media_1796625275145_55851458.docx"
+    },
+    {
+      "id": "tlks-ghi-chu-trich-sao-tu-so-khai-sinh-note-making-the-extr",
+      "vi": "Ghi chú: Trích sao từ Sổ khai sinh",
+      "en": "Note: Making the extract from the Birth Register",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-ho-va-ten-cha-surname-middle-name-",
+      "vi": "Họ và tên cha",
+      "en": "Surname, middle name, first name of the Father",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-ho-va-ten-me-surname-middle-name-",
+      "vi": "Họ và tên mẹ",
+      "en": "Surname, middle name, first name of the Mother",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-so-ngay-no-date",
+      "vi": "Số: ..., ngày: ...",
+      "en": "No.: ..., date: ...",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "date-time",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-so-tlks-bs-no-tlks-bs",
+      "vi": "Số: .../TLKS-BS",
+      "en": "No.: .../TLKS-BS",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-trich-luc-khai-sinh-extract-from-birth-c",
+      "vi": "TRÍCH LỤC KHAI SINH",
+      "en": "EXTRACT FROM BIRTH CERTIFICATE (hoặc EXTRACT OF BIRTH CERTIFICATE)",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-uy-ban-nhan-dan-ten-tinh-huyen-xa-pe",
+      "vi": "Ủy ban nhân dân ...",
+      "en": "(tên tỉnh/huyện/xã) PEOPLE'S COMMITTEE OF ...",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-viet-bang-chu-written-in-words",
+      "vi": "Viết bằng chữ",
+      "en": "Written in words",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS",
+      "form_variant": "Trích lục khai sinh (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tpht3-cha-dung-khai-father-as-the-declar",
+      "vi": "CHA ĐỨNG KHAI",
+      "en": "FATHER AS THE DECLARANT",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-chanh-van-phong-chief-of-office",
+      "vi": "CHÁNH VĂN PHÒNG",
+      "en": "CHIEF OF OFFICE",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Chức danh ký chứng thực"
+        }
+      ],
+      "notes": "Chức danh ký chứng thực",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-cu-full-name-age-perman",
+      "vi": "Họ tên, tuổi, nơi thường trú, số giấy chứng minh của người đứng khai",
+      "en": "Full name, age, permanent residence, Identity Card No. of the Birth Declarant",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-nam-hay-nu-male-or-female",
+      "vi": "Nam hay Nữ",
+      "en": "Male or Female",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Biến thể giới tính mẫu 1993"
+        }
+      ],
+      "notes": "Biến thể giới tính mẫu 1993",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-nguoi-cha-father",
+      "vi": "Người cha",
+      "en": "FATHER",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Cột bảng cha mẹ"
+        }
+      ],
+      "notes": "Cột bảng cha mẹ",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-nguoi-dung-khai-ky-birth-declarant",
+      "vi": "Người đứng khai ký",
+      "en": "Birth Declarant",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Kèm (Signed)"
+        }
+      ],
+      "notes": "Kèm (Signed)",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-nguoi-me-mother",
+      "vi": "Người mẹ",
+      "en": "MOTHER",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Cột bảng cha mẹ"
+        }
+      ],
+      "notes": "Cột bảng cha mẹ",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-noi-thuong-tru-permanent-residence",
+      "vi": "Nơi thường trú",
+      "en": "Permanent residence",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-phan-khai-ve-cha-me-parents-records",
+      "vi": "Phần khai về cha, mẹ",
+      "en": "Parents' records",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Tiêu đề bảng cha mẹ"
+        }
+      ],
+      "notes": "Tiêu đề bảng cha mẹ",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-t-l-chu-tich-pp-chairperson",
+      "vi": "T/L CHỦ TỊCH",
+      "en": "PP. CHAIRPERSON",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Thừa lệnh Chủ tịch"
+        }
+      ],
+      "notes": "Thừa lệnh Chủ tịch",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-t-m-ubnd-ky-ten-dong-dau-on-behalf-of-people-",
+      "vi": "T/M UBND KÝ TÊN ĐÓNG DẤU",
+      "en": "ON BEHALF OF PEOPLE'S COMMITTEE",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tpht3-tuoi-age",
+      "vi": "Tuổi",
+      "en": "Age",
+      "doc_types": [
+        "BS",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 3",
+      "form_variant": "TP/HT 3 (1993)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi"
+        }
+      ],
+      "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi",
+      "source": "media_1796625275145_3df496b6.docx"
     }
   ]
 }

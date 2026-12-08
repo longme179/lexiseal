@@ -105,6 +105,25 @@ func isCombiningMark(r rune) bool {
 	return (r >= 0x0300 && r <= 0x036F) || unicode.Is(unicode.Mn, r)
 }
 
+func isZeroWidth(r rune) bool {
+	return r == '\u200B' || r == '\u200C' || r == '\u200D' || r == '\uFEFF'
+}
+
+func normalizeTypographyRune(r rune) rune {
+	switch r {
+	case '\u2013', '\u2014': // en-dash, em-dash
+		return '-'
+	case '\u2018', '\u2019': // curly single quotes
+		return '\''
+	case '\u201C', '\u201D': // curly double quotes
+		return '"'
+	case '\u00A0': // NBSP
+		return ' '
+	default:
+		return r
+	}
+}
+
 // NormalizeNFC trims surrounding whitespace and composes NFD Vietnamese base+combining sequences into NFC.
 func NormalizeNFC(s string) string {
 	s = strings.TrimSpace(s)
@@ -115,14 +134,14 @@ func NormalizeNFC(s string) string {
 	out := make([]rune, 0, len(runes))
 	for i := 0; i < len(runes); i++ {
 		r := runes[i]
+		if isZeroWidth(r) {
+			continue
+		}
 		if len(out) > 0 && isCombiningMark(r) {
-			// Check if previous rune + current combining mark composes directly.
 			if composed, ok := composePair[[2]rune{out[len(out)-1], r}]; ok {
 				out[len(out)-1] = composed
 				continue
 			}
-			// Handle reversed NFD order (e.g. tone before circumflex/horn/breve):
-			// peek if next rune is a modifier (0302, 0306, 031B) that composes with base first.
 			if i+1 < len(runes) && (runes[i+1] == '\u0302' || runes[i+1] == '\u0306' || runes[i+1] == '\u031B') {
 				if mid, ok := composePair[[2]rune{out[len(out)-1], runes[i+1]}]; ok {
 					if composed, ok2 := composePair[[2]rune{mid, r}]; ok2 {
@@ -135,11 +154,11 @@ func NormalizeNFC(s string) string {
 		}
 		out = append(out, r)
 	}
-	return string(out)
+	return strings.TrimSpace(string(out))
 }
 
-// FoldText folds Vietnamese/Latin-extended diacritics (including đ/Đ -> d),
-// strips combining marks, lowercases, and collapses whitespace.
+// FoldText normalizes typography, folds Vietnamese/Latin-extended diacritics (including đ/Đ -> d),
+// strips combining marks & zero-width chars, lowercases, and collapses whitespace.
 func FoldText(s string) string {
 	if s == "" {
 		return ""
@@ -148,9 +167,10 @@ func FoldText(s string) string {
 	b.Grow(len(s))
 	inSpace := true
 	for _, r := range s {
-		if isCombiningMark(r) {
+		if isZeroWidth(r) || isCombiningMark(r) {
 			continue
 		}
+		r = normalizeTypographyRune(r)
 		if mapped, ok := foldRuneMap[r]; ok {
 			r = mapped
 		}
@@ -163,6 +183,37 @@ func FoldText(s string) string {
 		}
 		inSpace = false
 		b.WriteRune(unicode.ToLower(r))
+	}
+	return strings.TrimSpace(b.String())
+}
+
+// CleanFold strips wrapping/separator punctuation from a folded string so
+// "(BẢN CHÍNH)" -> "ban chinh" and "People's Committee" -> "people s committee".
+func CleanFold(folded string) string {
+	if folded == "" {
+		return ""
+	}
+	var b strings.Builder
+	b.Grow(len(folded))
+	inSpace := true
+	for _, r := range folded {
+		switch r {
+		case '(', ')', '[', ']', ':', '.', ',', ';', '!', '?', '"', '\'', '-', '/':
+			if !inSpace {
+				b.WriteByte(' ')
+				inSpace = true
+			}
+		default:
+			if unicode.IsSpace(r) {
+				if !inSpace {
+					b.WriteByte(' ')
+					inSpace = true
+				}
+			} else {
+				inSpace = false
+				b.WriteRune(r)
+			}
+		}
 	}
 	return strings.TrimSpace(b.String())
 }
@@ -196,6 +247,35 @@ func Tokenize(folded string) []string {
 		tokens = append(tokens, cur.String())
 	}
 	return tokens
+}
+
+// NormalizeTags normalizes tags to deduplicated lowercase slugs.
+func NormalizeTags(raw []string) []string {
+	seen := make(map[string]bool)
+	out := make([]string, 0, len(raw))
+	for _, item := range raw {
+		folded := FoldText(item)
+		if folded == "" {
+			continue
+		}
+		var b strings.Builder
+		lastDash := false
+		for _, r := range folded {
+			if (r >= 'a' && r <= 'z') || (r >= '0' && r <= '9') {
+				b.WriteRune(r)
+				lastDash = false
+			} else if (r == '-' || r == '_' || r == ' ') && b.Len() > 0 && !lastDash {
+				b.WriteByte('-')
+				lastDash = true
+			}
+		}
+		slug := strings.Trim(b.String(), "-")
+		if slug != "" && !seen[slug] {
+			seen[slug] = true
+			out = append(out, slug)
+		}
+	}
+	return out
 }
 
 // SlugifyID generates a globally unique slug ID from prefix and text.

@@ -3,229 +3,35 @@
   "name": "Lý lịch Tư pháp số 2",
   "entries": [
     {
-      "id": "lltp2-phieu-ly-lich-tu-phap-so-2-police-check-2",
-      "vi": "PHIẾU LÝ LỊCH TƯ PHÁP SỐ 2",
-      "en": "POLICE CHECK # 2",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-can-cu-luat-ly-lich-tu-phap-so-28-2009-qh12-pursuant-to-the-law-",
-      "vi": "Căn cứ Luật Lý lịch tư pháp số 28/2009/QH12 ...",
-      "en": "Pursuant to the Law on Judicial Records No. 28/2009/QH12, with a number of articles were amended and supplemented by Law No. 68/2020/QH14 and Law No. 107/2025/QH15;",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-can-cu-nghi-dinh-so-216-2026-nd-cp-pursuant-to-decree-n",
-      "vi": "Căn cứ Nghị định số 216/2026/NĐ-CP",
-      "en": "Pursuant to Decree No. 216/2026/ND-CP of the Government detailing and guiding the implementation of a number of articles of the Law on Judicial Records;",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-can-cu-thong-tu-so-101-2026-tt-bca-pursuant-to-circular",
-      "vi": "Căn cứ Thông tư số 101/2026/TT-BCA",
-      "en": "Pursuant to Circular No. 101/2026/TT-BCA of the Minister of Public Security stipulating the management, use, and exploitation of the police check database, the order, procedures for issuance of Police Check Certificates, the provision of police check information, and the use of Forms of Police Check;",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-chung-nhan-hereby-certifies",
-      "vi": "CHỨNG NHẬN:",
-      "en": "HEREBY CERTIFIES:",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
       "id": "lltp2-1-ho-va-ten-1-full-name",
       "vi": "1. Họ và tên*",
       "en": "1. Full name*",
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-2-ten-goi-khac-2-other-name",
-      "vi": "2. Tên gọi khác",
-      "en": "2. Other name",
-      "doc_types": [
-        "LLTP2"
+      "tags": [
+        "personal-info"
       ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-3-gioi-tinh-3-sex",
-      "vi": "3. Giới tính*",
-      "en": "3. Sex*",
-      "doc_types": [
-        "LLTP2"
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-4-ngay-thang-nam-sinh-4-date-of-birth",
-      "vi": "4. Ngày, tháng, năm sinh*",
-      "en": "4. Date of birth*",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-5-noi-dang-ky-khai-sinh-5-place-of-birth-reg",
-      "vi": "5. Nơi đăng ký khai sinh*",
-      "en": "5. Place of birth registration*",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-6-quoc-tich-6-nationality",
-      "vi": "6. Quốc tịch",
-      "en": "6. Nationality",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-7-dan-toc-7-ethnic-group",
-      "vi": "7. Dân tộc",
-      "en": "7. Ethnic group",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-8-so-cmnd-cccd-ho-chieu-8-citizen-id-card-id",
-      "vi": "8. Số CMND/CCCD/Hộ chiếu*",
-      "en": "8. Citizen ID Card/ Identity Card/ Certificate of Identity Card/ Passport*",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-so-ngay-cap-noi-cap-no-date-of-issue-pla",
-      "vi": "Số* / Ngày cấp / Nơi cấp",
-      "en": "No.* / Date of issue / Place of issue",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-9-noi-thuong-tru-9-permanent-residenc",
-      "vi": "9. Nơi thường trú",
-      "en": "9. Permanent residence",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-10-noi-tam-tru-10-temporary-residen",
@@ -234,13 +40,29 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-11-noi-o-hien-nay-11-current-residence",
@@ -249,13 +71,29 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-12-ho-va-ten-cha-12-full-name-of-fath",
@@ -264,13 +102,30 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-13-ho-va-ten-me-13-full-name-of-moth",
@@ -279,13 +134,30 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-14-ho-va-ten-vo-chong-14-full-name-of-spou",
@@ -294,13 +166,30 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-15-tinh-trang-an-tich-15-situation-of-prev",
@@ -309,28 +198,29 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-khong-co-an-tich-no-criminal-convicti",
-      "vi": "Không có án tích",
-      "en": "No criminal conviction is found",
-      "doc_types": [
-        "LLTP2"
+      "tags": [
+        "legal-basis"
       ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-16-thong-tin-ve-cam-dam-nhiem-chuc-vu-thanh-lap--16-information-of-ho",
@@ -339,28 +229,279 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "address",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "lltp2-khong-bi-cam-be-not-prohibited-fr",
-      "vi": "Không bị cấm ...",
-      "en": "Be not prohibited from holding the positions, establishing, managing the enterprise, cooperative.",
+      "id": "lltp2-2-ten-goi-khac-2-other-name",
+      "vi": "2. Tên gọi khác",
+      "en": "2. Other name",
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-3-gioi-tinh-3-sex",
+      "vi": "3. Giới tính*",
+      "en": "3. Sex*",
+      "doc_types": [
+        "LLTP2"
+      ],
       "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-4-ngay-thang-nam-sinh-4-date-of-birth",
+      "vi": "4. Ngày, tháng, năm sinh*",
+      "en": "4. Date of birth*",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-5-noi-dang-ky-khai-sinh-5-place-of-birth-reg",
+      "vi": "5. Nơi đăng ký khai sinh*",
+      "en": "5. Place of birth registration*",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-6-quoc-tich-6-nationality",
+      "vi": "6. Quốc tịch",
+      "en": "6. Nationality",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-7-dan-toc-7-ethnic-group",
+      "vi": "7. Dân tộc",
+      "en": "7. Ethnic group",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-8-so-cmnd-cccd-ho-chieu-8-citizen-id-card-id",
+      "vi": "8. Số CMND/CCCD/Hộ chiếu*",
+      "en": "8. Citizen ID Card/ Identity Card/ Certificate of Identity Card/ Passport*",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-9-noi-thuong-tru-9-permanent-residenc",
+      "vi": "9. Nơi thường trú",
+      "en": "9. Permanent residence",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-bo-cong-an-ministry-of-public-s",
@@ -369,133 +510,29 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-cong-an-public-security-of",
-      "vi": "CÔNG AN ...",
-      "en": "PUBLIC SECURITY OF ...",
-      "doc_types": [
-        "LLTP2"
+      "tags": [
+        "header"
       ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-so-lltp-hsnv-no-lltp-hsnv",
-      "vi": "Số: .../LLTP-HSNV",
-      "en": "No.: .../LLTP-HSNV",
-      "doc_types": [
-        "LLTP2"
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-so-0155674-lltp-hsnv-no-0155674-lltp-hsnv",
-      "vi": "Số: 0155674/LLTP-HSNV",
-      "en": "No.: 0155674/LLTP-HSNV",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-cong-hoa-xa-hoi-chu-nghia-vn-socialist-republic-o",
-      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VN",
-      "en": "SOCIALIST REPUBLIC OF VIETNAM",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-doc-lap-tu-do-hanh-phuc-independence-freedom",
-      "vi": "Độc lập - Tự do - Hạnh phúc",
-      "en": "Independence – Freedom – Happiness",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-dia-danh-ngay-thang-nam-city-month-ddth-yyyy",
-      "vi": "(Địa danh), ngày ... tháng ... năm ...",
-      "en": "(City), Month DDth, YYYY",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-tp-ho-chi-minh-ngay-31-10-2026-ho-chi-minh-october-",
-      "vi": "TP. Hồ Chí Minh, ngày 31/10/2026",
-      "en": "Ho Chi Minh, October 31st, 2026",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
-    },
-    {
-      "id": "lltp2-ma-qr-qr-code",
-      "vi": "(Mã QR)",
-      "en": "(QR Code)",
-      "doc_types": [
-        "LLTP2"
-      ],
-      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-by-uy-quyen-giam-doc-authorized-by-the-di",
@@ -504,73 +541,309 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "lltp2-truong-phong-head-of-the-division",
-      "vi": "Trưởng phòng ...",
-      "en": "HEAD OF THE DIVISION OF PROFESSIONAL RECORDS",
+      "id": "lltp2-can-cu-luat-ly-lich-tu-phap-so-28-2009-qh12-pursuant-to-the-law-",
+      "vi": "Căn cứ Luật Lý lịch tư pháp số 28/2009/QH12 ...",
+      "en": "Pursuant to the Law on Judicial Records No. 28/2009/QH12, with a number of articles were amended and supplemented by Law No. 68/2020/QH14 and Law No. 107/2025/QH15;",
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "lltp2-da-ky-va-dong-dau-signed-and-sealed",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
+      "id": "lltp2-can-cu-nghi-dinh-so-216-2026-nd-cp-pursuant-to-decree-n",
+      "vi": "Căn cứ Nghị định số 216/2026/NĐ-CP",
+      "en": "Pursuant to Decree No. 216/2026/ND-CP of the Government detailing and guiding the implementation of a number of articles of the Law on Judicial Records;",
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "lltp2-thuong-ta-trung-ta-dai-ta-col-lt-col-sen-lt-co",
-      "vi": "Thượng tá / Trung tá / Đại tá ...",
-      "en": "Col. / Lt. Col. / Sen. Lt. Col. ...",
+      "id": "lltp2-can-cu-thong-tu-so-101-2026-tt-bca-pursuant-to-circular",
+      "vi": "Căn cứ Thông tư số 101/2026/TT-BCA",
+      "en": "Pursuant to Circular No. 101/2026/TT-BCA of the Minister of Public Security stipulating the management, use, and exploitation of the police check database, the order, procedures for issuance of Police Check Certificates, the provision of police check information, and the use of Forms of Police Check;",
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "lltp2-thuong-ta-nguyen-van-tan-col-nguyen-van-tan",
-      "vi": "Thượng tá Nguyễn Văn Tấn",
-      "en": "Col. Nguyen Van Tan",
+      "id": "lltp2-chung-nhan-hereby-certifies",
+      "vi": "CHỨNG NHẬN:",
+      "en": "HEREBY CERTIFIES:",
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-cong-an-public-security-of",
+      "vi": "CÔNG AN ...",
+      "en": "PUBLIC SECURITY OF ...",
+      "doc_types": [
+        "LLTP2"
+      ],
       "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-dia-danh-ngay-thang-nam-city-month-ddth-yyyy",
+      "vi": "(Địa danh), ngày ... tháng ... năm ...",
+      "en": "(City), Month DDth, YYYY",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-khong-bi-cam-be-not-prohibited-fr",
+      "vi": "Không bị cấm ...",
+      "en": "Be not prohibited from holding the positions, establishing, managing the enterprise, cooperative.",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-khong-co-an-tich-no-criminal-convicti",
+      "vi": "Không có án tích",
+      "en": "No criminal conviction is found",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-ma-qr-qr-code",
+      "vi": "(Mã QR)",
+      "en": "(QR Code)",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "lltp2-o-trong-item",
@@ -579,13 +852,277 @@
       "doc_types": [
         "LLTP2"
       ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
       "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
       "direction_origin": "vi->en",
       "status": "definitive",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-phieu-ly-lich-tu-phap-so-2-police-check-2",
+      "vi": "PHIẾU LÝ LỊCH TƯ PHÁP SỐ 2",
+      "en": "POLICE CHECK # 2",
+      "doc_types": [
+        "LLTP2"
+      ],
       "doc_year": "2026",
-      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)"
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-so-0155674-lltp-hsnv-no-0155674-lltp-hsnv",
+      "vi": "Số: 0155674/LLTP-HSNV",
+      "en": "No.: 0155674/LLTP-HSNV",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-so-lltp-hsnv-no-lltp-hsnv",
+      "vi": "Số: .../LLTP-HSNV",
+      "en": "No.: .../LLTP-HSNV",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-so-ngay-cap-noi-cap-no-date-of-issue-pla",
+      "vi": "Số* / Ngày cấp / Nơi cấp",
+      "en": "No.* / Date of issue / Place of issue",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-thuong-ta-nguyen-van-tan-col-nguyen-van-tan",
+      "vi": "Thượng tá Nguyễn Văn Tấn",
+      "en": "Col. Nguyen Van Tan",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-thuong-ta-trung-ta-dai-ta-col-lt-col-sen-lt-co",
+      "vi": "Thượng tá / Trung tá / Đại tá ...",
+      "en": "Col. / Lt. Col. / Sen. Lt. Col. ...",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-tp-ho-chi-minh-ngay-31-10-2026-ho-chi-minh-october-",
+      "vi": "TP. Hồ Chí Minh, ngày 31/10/2026",
+      "en": "Ho Chi Minh, October 31st, 2026",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "lltp2-truong-phong-head-of-the-division",
+      "vi": "Trưởng phòng ...",
+      "en": "HEAD OF THE DIVISION OF PROFESSIONAL RECORDS",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+      "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     }
   ]
 }

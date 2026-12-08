@@ -41,9 +41,11 @@ Default OS `user-data/` paths (also returned in `GET /api/meta` under `storage.o
 - **macOS**: `~/Library/Application Support/lexiseal/user-data/`
 - **Linux**: `~/.config/lexiseal/user-data/`
 
-## 3. Search Scoring & Tie-Break Formula
+## 3. Precomputed Search Index, Folding & Tie-Break Formula
 
-Queries are normalized to NFC and folded (`đ/Đ → d`, combining marks stripped, lowercased, whitespace collapsed). Each candidate field (`vi` and/or `en` depending on `dir=auto|vi-en|en-vi`) is scored into tiers:
+At load, create, update, and import time, all 3 runtimes precompute normalized search fields (`viFold`, `enFold`, `viClean`, `enClean`, `viTokens`, `enTokens`) so queries perform zero per-request Unicode normalization.
+
+Queries are normalized to NFC and folded (`–`/`—` → `-`, `’`/`‘` → `'`, `“`/`”` → `"`, `\u00A0` → space, zero-width chars stripped, `đ/Đ → d`, combining marks stripped, lowercased, whitespace collapsed). `CleanFold` additionally strips wrapping/separator punctuation (`(`, `)`, `:`, `.`, `,`) so `"BAN CHINH"` matches `"(BẢN CHÍNH)"` at `exact` tier and `"People's Committee"` matches `"People’s Committee"`. Each candidate field (`vi` and/or `en` depending on `dir=auto|vi-en|en-vi`) is scored into tiers:
 
 | Tier | Match Type | Subscore |
 |---|---|---|
@@ -65,11 +67,11 @@ When `dir=auto` matches both `vi` and `en`, `vi` is chosen if `HasVietnameseDiac
 | `GET /` or `GET /index.html` | — | `200 OK`, `text/html; charset=utf-8` |
 | `GET /assets/logo.svg` | — | `200 OK`, `image/svg+xml; charset=utf-8` |
 | `GET /api/health` | — | `200 OK`, `{"status":"ok"}` |
-| `GET /api/meta` | — | `200 OK`, packs, `doc_types`, `statuses`, `directions`, `total_entries`, `storage.os_paths` |
-| `GET /api/search` | `q`, `dir` (`auto\|vi-en\|en-vi`), `doc_type`, `pack`, `status`, `include_disabled` (`false\|true`), `limit` (`1..1000`, default `200`) | `200 OK`, `SearchResponse` |
-| `POST /api/entries` | JSON entry payload (defaults to `user_custom` pack if `pack_id` omitted) | `201 Created`, created `user` entry |
+| `GET /api/meta` | — | `200 OK`, packs, `doc_types`, `tags`, `statuses`, `directions`, `total_entries`, `storage.os_paths` |
+| `GET /api/search` | `q`, `dir` (`auto\|vi-en\|en-vi`), `doc_type`, `pack`, `status`, `tag`, `include_disabled` (`false\|true`), `limit` (`1..1000`, default `200`) | `200 OK`, `SearchResponse` |
+| `POST /api/entries` | JSON entry payload (defaults to `user_custom` pack; `409 Conflict` if active `(vi, en)` exists) | `201 Created`, created `user` entry |
 | `PUT /api/entries/<id>` | Partial/full JSON fields (`user` entries only; `400` for `repo_default`) | `200 OK`, updated entry |
 | `DELETE /api/entries/<id>` | `user` entries only (`400` for `repo_default`) | `200 OK`, deleted entry |
-| `POST /api/defaults/toggle` | `{"id":"<entry_id>","disabled":true\|false}` | `200 OK`, updates `user-data/overrides.json` |
+| `POST /api/defaults/toggle` | `{"id":"<entry_id>","disabled":true\|false}` (`404` if missing) | `200 OK`, updates `user-data/overrides.json` |
 | `GET /api/export` | `format` (`json\|csv`), `pack` (`all\|user\|<pack_id>`) | `200 OK`, attachment `lexiseal-<pack>.(json\|csv)` |
-| `POST /api/import` | `{"format":"json\|csv","mode":"merge\|replace","pack_id":"...","content":...}` | `200 OK`, `ImportSummary` (imports into `user-data/`) |
+| `POST /api/import` | `{"format":"json\|csv","mode":"merge\|replace","pack_id":"...","content":...}` | `200 OK`, `ImportSummary` (dedup-merges into `user-data/`) |

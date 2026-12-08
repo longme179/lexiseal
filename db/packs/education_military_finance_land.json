@@ -3,34 +3,36 @@
   "name": "Giáo dục, Quân đội, Tài chính & Đất đai",
   "entries": [
     {
-      "id": "bang-cong-hoa-xa-hoi-chu-nghia-vn-socialist-republic-o",
-      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VN",
-      "en": "SOCIALIST REPUBLIC OF VIETNAM",
+      "id": "bang-anh-photo",
+      "vi": "(Ảnh)",
+      "en": "(PHOTO)",
       "doc_types": [
         "BANG"
       ],
+      "doc_year": "2015",
+      "form_code": "Bằng THPT (GDTX)",
       "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-doc-lap-tu-do-hanh-phuc-independence-freedom",
-      "vi": "Độc lập - Tự do - Hạnh phúc",
-      "en": "Independence – Freedom – Happiness",
-      "doc_types": [
-        "BANG"
+      "tags": [
+        "education",
+        "personal-info"
       ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bang-bang-tot-nghiep-trung-hoc-pho-thong-senior-high-school-d",
@@ -39,238 +41,29 @@
       "doc_types": [
         "BANG"
       ],
+      "doc_year": "2015",
+      "form_code": "Bằng THPT (GDTX)",
       "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-chuong-trinh-giao-duc-thuong-xuyen-continuing-education",
-      "vi": "CHƯƠNG TRÌNH GIÁO DỤC THƯỜNG XUYÊN",
-      "en": "CONTINUING EDUCATION PROGRAMME",
-      "doc_types": [
-        "BANG"
+      "tags": [
+        "education"
       ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-ho-va-ten-full-name",
-      "vi": "Họ và tên",
-      "en": "Full name",
-      "doc_types": [
-        "BANG"
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-ngay-sinh-date-of-birth",
-      "vi": "Ngày sinh",
-      "en": "Date of birth",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-gioi-tinh-gender",
-      "vi": "Giới tính",
-      "en": "Gender",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-noi-sinh-place-of-birth",
-      "vi": "Nơi sinh",
-      "en": "Place of birth",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-hoc-sinh-lop-a-student-of",
-      "vi": "Học sinh lớp ...",
-      "en": "A student of:",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-da-tot-nghiep-thpt-chuong-trinh-gdtx-successfully-passed-",
-      "vi": "Đã tốt nghiệp THPT chương trình GDTX",
-      "en": "Successfully passed the senior high school graduation examination for the continuing education programme",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-ky-thi-ngay-the-examination-was-",
-      "vi": "Kỳ thi ngày ...",
-      "en": "The examination was held on ...",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-tai-hoi-dong-thi-at-the-examination-b",
-      "vi": "Tại Hội đồng thi ...",
-      "en": "At the Examination Board: ...",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-xep-loai-tot-nghiep-rank-of-graduation",
-      "vi": "Xếp loại tốt nghiệp",
-      "en": "Rank of graduation",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-ngay-date",
-      "vi": "Ngày ...",
-      "en": "date",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-giam-doc-so-gd-dt-director-of-the-depa",
-      "vi": "GIÁM ĐỐC SỞ GD&ĐT",
-      "en": "DIRECTOR OF THE DEPARTMENT OF SCHOOLS – GENERAL STAFF",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-da-ky-va-dong-dau-signed-and-sealed",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-thuong-ta-dai-ta-colonel",
-      "vi": "Thượng tá/Đại tá",
-      "en": "Colonel",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-logo-logo",
-      "vi": "(Logo)",
-      "en": "(Logo)",
-      "doc_types": [
-        "BANG"
-      ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bang-bo-giao-duc-va-dao-tao-ministry-of-educatio",
@@ -279,58 +72,92 @@
       "doc_types": [
         "BANG"
       ],
+      "doc_year": "2015",
+      "form_code": "Bằng THPT (GDTX)",
       "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "bang-so-bang-diploma-serial-no",
-      "vi": "Số bằng: ...",
-      "en": "Diploma Serial No.: ...",
+      "id": "bang-chuong-trinh-giao-duc-thuong-xuyen-continuing-education",
+      "vi": "CHƯƠNG TRÌNH GIÁO DỤC THƯỜNG XUYÊN",
+      "en": "CONTINUING EDUCATION PROGRAMME",
       "doc_types": [
         "BANG"
       ],
+      "doc_year": "2015",
+      "form_code": "Bằng THPT (GDTX)",
       "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "bang-so-vao-so-cap-bang-ref-no-in-the-diplom",
-      "vi": "Số vào sổ cấp bằng: ...",
-      "en": "Ref. No. in the diploma issuance book: ...",
+      "id": "bang-da-tot-nghiep-thpt-chuong-trinh-gdtx-successfully-passed-",
+      "vi": "Đã tốt nghiệp THPT chương trình GDTX",
+      "en": "Successfully passed the senior high school graduation examination for the continuing education programme",
       "doc_types": [
         "BANG"
       ],
+      "doc_year": "2015",
+      "form_code": "Bằng THPT (GDTX)",
       "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "bang-anh-photo",
-      "vi": "(Ảnh)",
-      "en": "(PHOTO)",
-      "doc_types": [
-        "BANG"
+      "tags": [
+        "education"
       ],
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "bang-dong-dau-sealed",
@@ -339,1183 +166,312 @@
       "doc_types": [
         "BANG"
       ],
+      "doc_year": "2015",
+      "form_code": "Bằng THPT (GDTX)",
       "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education",
+        "seal"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-giam-doc-so-gd-dt-director-of-the-depa",
+      "vi": "GIÁM ĐỐC SỞ GD&ĐT",
+      "en": "DIRECTOR OF THE DEPARTMENT OF SCHOOLS – GENERAL STAFF",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)"
-    },
-    {
-      "id": "qdxn-quyet-dinh-cua-trung-doan-truong-decision-of-the-regi",
-      "vi": "QUYẾT ĐỊNH CỦA TRUNG ĐOÀN TRƯỞNG",
-      "en": "DECISION OF THE REGIMENTAL COMMANDER",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-hoc-sinh-lop-a-student-of",
+      "vi": "Học sinh lớp ...",
+      "en": "A student of:",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-ve-viec-cho-quan-nhan-xuat-ngu-on-the-demobilizatio",
-      "vi": "Về việc cho quân nhân xuất ngũ",
-      "en": "On the demobilization of a soldier",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-ky-thi-ngay-the-examination-was-",
+      "vi": "Kỳ thi ngày ...",
+      "en": "The examination was held on ...",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-can-cu-luat-nghia-vu-quan-su-pursuant-to-the-law-",
-      "vi": "Căn cứ Luật nghĩa vụ quân sự ...",
-      "en": "Pursuant to the Law on Military Service and the Law on Officers of the Vietnam People's Army.",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-logo-logo",
+      "vi": "(Logo)",
+      "en": "(Logo)",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-can-cu-quyet-dinh-so-596ttg-pursuant-to-decision",
-      "vi": "Căn cứ Quyết định số 596TTg ...",
-      "en": "Pursuant to Decision No.: 596TTg dated ... of the Government and Circular No.: 448/TT-LB dated ... of the Joint Ministries ...",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-so-bang-diploma-serial-no",
+      "vi": "Số bằng: ...",
+      "en": "Diploma Serial No.: ...",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-theo-de-nghi-cua-chi-huy-tieu-doan-2-va-tro-ly-q-at-the-request-of-th",
-      "vi": "Theo đề nghị của Chỉ huy Tiểu đoàn 2 và trợ lý Quân lực",
-      "en": "At the request of The Commander of Battalion 2 and the Military Personnel Assistant.",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-so-vao-so-cap-bang-ref-no-in-the-diplom",
+      "vi": "Số vào sổ cấp bằng: ...",
+      "en": "Ref. No. in the diploma issuance book: ...",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-quyet-dinh-hereby-decided",
-      "vi": "QUYẾT ĐỊNH",
-      "en": "HEREBY DECIDED",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-tai-hoi-dong-thi-at-the-examination-b",
+      "vi": "Tại Hội đồng thi ...",
+      "en": "At the Examination Board: ...",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-dieu-1-dong-chi-article-1-comrade",
-      "vi": "Điều 1. Đồng chí: ...",
-      "en": "Article 1. Comrade ...",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-thuong-ta-dai-ta-colonel",
+      "vi": "Thượng tá/Đại tá",
+      "en": "Colonel",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-so-hieu-quan-nhan-military-id-no",
-      "vi": "Số hiệu quân nhân",
-      "en": "Military ID No.",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "education",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-xep-loai-tot-nghiep-rank-of-graduation",
+      "vi": "Xếp loại tốt nghiệp",
+      "en": "Rank of graduation",
+      "doc_types": [
+        "BANG"
+      ],
       "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-sinh-ngay-date-of-birth",
-      "vi": "Sinh ngày",
-      "en": "Date of birth",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-nhap-ngu-date-of-enlistment",
-      "vi": "Nhập ngũ",
-      "en": "Date of enlistment",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-cap-bac-rank",
-      "vi": "Cấp bậc",
-      "en": "Rank",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-chuc-vu-position",
-      "vi": "Chức vụ",
-      "en": "Position",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-cnqs-military-professiona",
-      "vi": "CNQS",
-      "en": "Military Professionalism",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-don-vi-work-unit",
-      "vi": "Đơn vị",
-      "en": "Work unit",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-sinh-quan-place-of-birth",
-      "vi": "Sinh quán",
-      "en": "Place of birth",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-noi-gia-dinh-o-hien-nay-place-of-current-res",
-      "vi": "Nơi gia đình ở hiện nay",
-      "en": "Place of current residence of the family",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-thuong-binh-benh-binh-benh-nghe-nghiep-tai-nan-l-invalids-sick-soldie",
-      "vi": "Thương binh, bệnh binh, bệnh nghề nghiệp, tai nạn lao động",
-      "en": "Invalids, sick soldiers, occupational diseases, labor accidents",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-hang-class",
-      "vi": "Hạng",
-      "en": "Class",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-muc-suy-giam-kha-nang-lao-dong-or-the-impaired-work",
-      "vi": "Mức suy giảm khả năng lao động",
-      "en": "or the impaired working capacity",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-thoi-gian-duoc-tinh-de-huong-tro-cap-xuat-ngu-the-time-counted-to-",
-      "vi": "Thời gian được tính để hưởng trợ cấp xuất ngũ",
-      "en": "The time counted to be entitled to the demobilization benefits",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-gom-thoi-gian-tinh-tuoi-quan-in-which-the-time-co",
-      "vi": "Gồm: thời gian tính tuổi quân",
-      "en": "In which: - The time counted for military age",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-thoi-gian-la-cong-chuc-nha-nuoc-va-cnqp-time-served-as-a-sta",
-      "vi": "Thời gian là công chức nhà nước và CNQP",
-      "en": "- Time served as a state official and national defense worker",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-duoc-xuat-ngu-ve-allowed-to-demobiliz",
-      "vi": "Được xuất ngũ về",
-      "en": "Allowed to demobilize to",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-dieu-2-don-vi-giai-quyet-cac-quyen-loi-article-2-the-unit-s",
-      "vi": "Điều 2. Đơn vị giải quyết các quyền lợi ...",
-      "en": "Article 2. The unit shall settle and finalize demobilization benefits for Comrade ... by the end of ...",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-dieu-3-chiu-trach-nhiem-thi-hanh-quyet-dinh-nay-article-3-are-respon",
-      "vi": "Điều 3. ... chịu trách nhiệm thi hành Quyết định này",
-      "en": "Article 3. ... are responsible for the implementation of this Decision.",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-noi-nhan-recipients",
-      "vi": "Nơi nhận",
-      "en": "Recipients",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-trung-doan-truong-regimental-commander",
-      "vi": "TRUNG ĐOÀN TRƯỞNG",
-      "en": "REGIMENTAL COMMANDER",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-da-ky-va-dong-dau-signed-and-sealed",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-thuong-ta-sen-lt-col",
-      "vi": "Thượng tá",
-      "en": "Sen. Lt. Col.",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-qua-trinh-cong-tac-summary-of-the-worki",
-      "vi": "QUÁ TRÌNH CÔNG TÁC",
-      "en": "SUMMARY OF THE WORKING PROGRESS",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-tu-den-from-to",
-      "vi": "Từ ... Đến ...",
-      "en": "From ... To ...",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-cap-bac-chuc-vu-don-vi-rank-position-unit",
-      "vi": "Cấp bậc, chức vụ, đơn vị",
-      "en": "RANK, POSITION, UNIT",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-so-nam-so-thang-number-of-years-numb",
-      "vi": "Số năm / Số tháng",
-      "en": "Number of years / Number of months",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-cong-total",
-      "vi": "Cộng",
-      "en": "Total",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-thang-luong-truoc-khi-xuat-ngu-monthly-salary-befor",
-      "vi": "THANG LƯƠNG TRƯỚC KHI XUẤT NGŨ",
-      "en": "MONTHLY SALARY BEFORE DEMOBILIZATION",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-luong-chinh-main-salary",
-      "vi": "Lương chính",
-      "en": "Main salary",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-phu-cap-tham-nien-seniority-allowance",
-      "vi": "Phụ cấp thâm niên",
-      "en": "Seniority allowance",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-phu-cap-chuc-vu-allowance-based-on-p",
-      "vi": "Phụ cấp chức vụ",
-      "en": "Allowance based on position",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-phu-cap-khu-vuc-regional-allowance",
-      "vi": "Phụ cấp khu vực",
-      "en": "Regional allowance",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-cong-total-2",
-      "vi": "Cộng",
-      "en": "Total",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-bang-chu-in-words",
-      "vi": "(Bằng chữ)",
-      "en": "(In words)",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-quyen-loi-duoc-huong-benefits-to-be-entit",
-      "vi": "QUYỀN LỢI ĐƯỢC HƯỞNG",
-      "en": "BENEFITS TO BE ENTITLED TO",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-tro-cap-xuat-ngu-allowance-upon-demob",
-      "vi": "Trợ cấp xuất ngũ",
-      "en": "Allowance upon demobilization",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-tro-cap-hoc-nghe-allowance-for-occupa",
-      "vi": "Trợ cấp học nghề",
-      "en": "Allowance for occupational training",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-tien-tau-xe-transportation-allow",
-      "vi": "Tiền tàu xe",
-      "en": "Transportation allowance",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-tien-phu-cap-di-duong-allowance-for-meals-",
-      "vi": "Tiền phụ cấp đi đường",
-      "en": "Allowance for meals on trip",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-tien-an-duong-allowance-for-meals-",
-      "vi": "Tiền ăn đường",
-      "en": "Allowance for meals on trip",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-tro-cap-doan-tu-reunion-allowance",
-      "vi": "Trợ cấp đoàn tụ",
-      "en": "Reunion allowance",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-co-quan-quan-luc-agency-of-military-p",
-      "vi": "CƠ QUAN QUÂN LỰC",
-      "en": "AGENCY OF MILITARY PERSONNEL",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-co-quan-tai-chinh-agency-of-finance",
-      "vi": "CƠ QUAN TÀI CHÍNH",
-      "en": "AGENCY OF FINANCE",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-nguoi-nhan-recipient",
-      "vi": "NGƯỜI NHẬN",
-      "en": "RECIPIENT",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-ngay-date",
-      "vi": "Ngày ...",
-      "en": "date",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-ban-chi-huy-quan-su-huyen-military-command-of-",
-      "vi": "BAN CHỈ HUY QUÂN SỰ HUYỆN ...",
-      "en": "MILITARY COMMAND OF DISTRICT ...",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-da-dang-ky-du-bi-has-been-registered-",
-      "vi": "Đã đăng ký dự bị",
-      "en": "Has been registered as a reserve soldier",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-pho-chi-huy-dong-vien-va-tuyen-quan-deputy-commander-mob",
-      "vi": "PHÓ CHỈ HUY / ĐỘNG VIÊN VÀ TUYỂN QUÂN",
-      "en": "DEPUTY COMMANDER / MOBILIZATION AND RECRUITMENT",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-da-ky-va-dong-dau-signed-and-sealed-2",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "qdxn-trung-ta-lt-col",
-      "vi": "Trung tá",
-      "en": "Lt. Col.",
-      "doc_types": [
-        "QDXN"
-      ],
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ"
-    },
-    {
-      "id": "gbco-cong-ty-tnhh-happy-citizen-happy-citizen-compan",
-      "vi": "CÔNG TY TNHH HAPPY CITIZEN",
-      "en": "HAPPY CITIZEN COMPANY LIMITED",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-mau-so-01-tt-form-no-01-tt",
-      "vi": "Mẫu số 01-TT",
-      "en": "Form No. 01-TT",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ban-hanh-kem-theo-thong-tu-so-200-2014-tt-btc-promulgated-under-ci",
-      "vi": "(Ban hành kèm theo Thông tư số 200/2014/TT-BTC ...)",
-      "en": "(Promulgated under Circular No. 200/2014/TT-BTC dated December 22nd, 2014 by the Ministry of Finance)",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-giay-bao-co-credit-note",
-      "vi": "GIẤY BÁO CÓ",
-      "en": "CREDIT NOTE",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-so-gbco-no-gbco",
-      "vi": "Số: GBCO-...",
-      "en": "No.: GBCO-...",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-no-co-debit-credit",
-      "vi": "Nợ: ... / Có: ...",
-      "en": "Debit: ... / Credit: ...",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ngay-thang-nam-date",
-      "vi": "Ngày ... tháng ... năm ...",
-      "en": "date",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ho-va-ten-nguoi-giao-dich-full-name-of-the-ind",
-      "vi": "Họ và tên người giao dịch",
-      "en": "Full name of the Individual who makes the transaction",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-dia-chi-address",
-      "vi": "Địa chỉ",
-      "en": "Address",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ly-do-nop-reasons-for-payment",
-      "vi": "Lý do nộp",
-      "en": "Reasons for payment",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-so-tien-d-viet-bang-chu-paid-amount-vnd-writ",
-      "vi": "Số tiền: ...đ (Viết bằng chữ)",
-      "en": "Paid amount: VND ... (Written in words): ...",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-kem-theo-chung-tu-goc-attached-documents-o",
-      "vi": "Kèm theo chứng từ gốc",
-      "en": "Attached documents: original documents.",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ngay-thang-nam-date-month-year",
-      "vi": "Ngày ... tháng ... năm ...",
-      "en": "Date...month...year....",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ky-ghi-ro-ho-ten-signature-and-full-n",
-      "vi": "(Ký, ghi rõ họ tên)",
-      "en": "(Signature and full name)",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-nguoi-giao-dich-transactor",
-      "vi": "Người giao dịch",
-      "en": "Transactor",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-nguoi-lap-phieu-made-by",
-      "vi": "Người lập phiếu",
-      "en": "Made by",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-thu-quy-cashier",
-      "vi": "Thủ quỹ",
-      "en": "Cashier",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ke-toan-truong-chief-accountant",
-      "vi": "Kế toán trưởng",
-      "en": "Chief Accountant",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-giam-doc-director",
-      "vi": "Giám đốc",
-      "en": "Director",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-da-ky-signed",
-      "vi": "(Đã ký)",
-      "en": "(Signed)",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
-    },
-    {
-      "id": "gbco-ky-ghi-ro-ho-ten-dong-dau-signature-full-name-",
-      "vi": "(Ký, ghi rõ họ tên, đóng dấu)",
-      "en": "(Signature, full name, and seal)",
-      "doc_types": [
-        "GBCO"
-      ],
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC"
+      "form_code": "Bằng THPT (GDTX)",
+      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "btt-ban-tuong-trinh-statement",
@@ -1524,88 +480,29 @@
       "doc_types": [
         "BTT"
       ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình",
       "form_variant": "Bản tường trình",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Bản tường trình"
-    },
-    {
-      "id": "btt-ten-toi-la-my-name-is",
-      "vi": "Tên tôi là ...",
-      "en": "My name is ...",
-      "doc_types": [
-        "BTT"
+      "tags": [
+        "address"
       ],
-      "form_variant": "Bản tường trình",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Bản tường trình"
-    },
-    {
-      "id": "btt-sinh-ngay-born-on",
-      "vi": "sinh ngày ...",
-      "en": "born on ...",
-      "doc_types": [
-        "BTT"
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình",
+          "form_code": "Bản tường trình",
+          "doc_year": "2026",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "Bản tường trình",
-      "direction_origin": "vi->en",
-      "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Bản tường trình"
-    },
-    {
-      "id": "btt-khanh-hoa-nha-trang-november-28th-2026-dia-danh-ngay-thang-",
-      "vi": "Khanh Hoa, Nha Trang, November 28th, 2026",
-      "en": "(địa danh + ngày tháng năm)",
-      "doc_types": [
-        "BTT"
-      ],
-      "form_variant": "Bản tường trình",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Bản tường trình"
-    },
-    {
-      "id": "btt-tran-trong-kinh-gui-sincerely",
-      "vi": "Trân trọng / Kính gửi",
-      "en": "Sincerely,",
-      "doc_types": [
-        "BTT"
-      ],
-      "form_variant": "Bản tường trình",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Bản tường trình"
-    },
-    {
-      "id": "btt-da-ky-signed",
-      "vi": "(Đã ký)",
-      "en": "(Signed)",
-      "doc_types": [
-        "BTT"
-      ],
-      "form_variant": "Bản tường trình",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Bản tường trình"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "btt-ho-va-ten-nguoi-ky-ten",
@@ -1614,43 +511,792 @@
       "doc_types": [
         "BTT"
       ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình",
       "form_variant": "Bản tường trình",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "personal-info",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình",
+          "form_code": "Bản tường trình",
+          "doc_year": "2026",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2026",
-      "form_code": "Bản tường trình"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "qsdd-chung-nhan-sao-y-ban-chinh-certified-true-copy-",
-      "vi": "CHỨNG NHẬN SAO Y BẢN CHÍNH",
-      "en": "CERTIFIED TRUE COPY OF THE ORIGINAL",
+      "id": "btt-khanh-hoa-nha-trang-november-28th-2026-dia-danh-ngay-thang-",
+      "vi": "Khanh Hoa, Nha Trang, November 28th, 2026",
+      "en": "(địa danh + ngày tháng năm)",
       "doc_types": [
-        "QSDĐ"
+        "BTT"
       ],
-      "form_variant": "Giấy chứng nhận QSDĐ (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "Kèm Cert. No., Book No., Date",
-      "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx",
       "doc_year": "2026",
-      "form_code": "Mẫu 01-SCT/BS"
+      "form_code": "Bản tường trình",
+      "form_variant": "Bản tường trình",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình",
+          "form_code": "Bản tường trình",
+          "doc_year": "2026",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "qsdd-pho-giam-doc-trung-tam-phuc-vu-hanh-chinh-cong-x-deputy-director-of-t",
-      "vi": "PHÓ GIÁM ĐỐC TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ",
-      "en": "DEPUTY DIRECTOR OF THE PUBLIC ADMINISTRATION SERVICE CENTER OF COMMUNE",
+      "id": "btt-sinh-ngay-born-on",
+      "vi": "sinh ngày ...",
+      "en": "born on ...",
       "doc_types": [
-        "QSDĐ"
+        "BTT"
       ],
-      "form_variant": "Giấy chứng nhận QSDĐ (2026 Definitive)",
-      "direction_origin": "vi->en",
-      "status": "definitive",
-      "notes": "",
-      "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx",
       "doc_year": "2026",
-      "form_code": "Mẫu 01-SCT/BS"
+      "form_code": "Bản tường trình",
+      "form_variant": "Bản tường trình",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình",
+          "form_code": "Bản tường trình",
+          "doc_year": "2026",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "btt-ten-toi-la-my-name-is",
+      "vi": "Tên tôi là ...",
+      "en": "My name is ...",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình",
+      "form_variant": "Bản tường trình",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình",
+          "form_code": "Bản tường trình",
+          "doc_year": "2026",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "btt-tran-trong-kinh-gui-sincerely",
+      "vi": "Trân trọng / Kính gửi",
+      "en": "Sincerely,",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình",
+      "form_variant": "Bản tường trình",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình",
+          "form_code": "Bản tường trình",
+          "doc_year": "2026",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ban-hanh-kem-theo-thong-tu-so-200-2014-tt-btc-promulgated-under-ci",
+      "vi": "(Ban hành kèm theo Thông tư số 200/2014/TT-BTC ...)",
+      "en": "(Promulgated under Circular No. 200/2014/TT-BTC dated December 22nd, 2014 by the Ministry of Finance)",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time",
+        "finance",
+        "header",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-cong-ty-tnhh-happy-citizen-happy-citizen-compan",
+      "vi": "CÔNG TY TNHH HAPPY CITIZEN",
+      "en": "HAPPY CITIZEN COMPANY LIMITED",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-dia-chi-address",
+      "vi": "Địa chỉ",
+      "en": "Address",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "address",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-giam-doc-director",
+      "vi": "Giám đốc",
+      "en": "Director",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-giay-bao-co-credit-note",
+      "vi": "GIẤY BÁO CÓ",
+      "en": "CREDIT NOTE",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ho-va-ten-nguoi-giao-dich-full-name-of-the-ind",
+      "vi": "Họ và tên người giao dịch",
+      "en": "Full name of the Individual who makes the transaction",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ke-toan-truong-chief-accountant",
+      "vi": "Kế toán trưởng",
+      "en": "Chief Accountant",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-kem-theo-chung-tu-goc-attached-documents-o",
+      "vi": "Kèm theo chứng từ gốc",
+      "en": "Attached documents: original documents.",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ky-ghi-ro-ho-ten-dong-dau-signature-full-name-",
+      "vi": "(Ký, ghi rõ họ tên, đóng dấu)",
+      "en": "(Signature, full name, and seal)",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance",
+        "personal-info",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ky-ghi-ro-ho-ten-signature-and-full-n",
+      "vi": "(Ký, ghi rõ họ tên)",
+      "en": "(Signature and full name)",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance",
+        "personal-info",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ly-do-nop-reasons-for-payment",
+      "vi": "Lý do nộp",
+      "en": "Reasons for payment",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-mau-so-01-tt-form-no-01-tt",
+      "vi": "Mẫu số 01-TT",
+      "en": "Form No. 01-TT",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ngay-thang-nam-date",
+      "vi": "Ngày ... tháng ... năm ...",
+      "en": "date",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-ngay-thang-nam-date-month-year",
+      "vi": "Ngày ... tháng ... năm ...",
+      "en": "Date...month...year....",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-nguoi-giao-dich-transactor",
+      "vi": "Người giao dịch",
+      "en": "Transactor",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-nguoi-lap-phieu-made-by",
+      "vi": "Người lập phiếu",
+      "en": "Made by",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-no-co-debit-credit",
+      "vi": "Nợ: ... / Có: ...",
+      "en": "Debit: ... / Credit: ...",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-so-gbco-no-gbco",
+      "vi": "Số: GBCO-...",
+      "en": "No.: GBCO-...",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-so-tien-d-viet-bang-chu-paid-amount-vnd-writ",
+      "vi": "Số tiền: ...đ (Viết bằng chữ)",
+      "en": "Paid amount: VND ... (Written in words): ...",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time",
+        "education",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-thu-quy-cashier",
+      "vi": "Thủ quỹ",
+      "en": "Cashier",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "gbco2-ban-hanh-kem-theo-thong-tu-so-200-2014-tt-btc-ng-promulgated-under-ci",
@@ -1664,67 +1310,26 @@
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "finance",
+        "header",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2014",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Dòng căn cứ pháp lý ban hành Giấy báo có Mẫu 01-TT (TT 200/2014/TT-BTC, dùng trên mẫu 2025–2026)."
+        }
+      ],
       "notes": "Dòng căn cứ pháp lý ban hành Giấy báo có Mẫu 01-TT (TT 200/2014/TT-BTC, dùng trên mẫu 2025–2026).",
-      "source": "sample:gbco_2025_2026"
-    },
-    {
-      "id": "gbco2-no-debit",
-      "vi": "Nợ:",
-      "en": "Debit:",
-      "doc_types": [
-        "GBCO"
-      ],
-      "doc_year": "2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Nhãn tài khoản Nợ kế toán trên Giấy báo có Mẫu 01-TT (2025–2026).",
-      "source": "sample:gbco_2025_2026"
-    },
-    {
-      "id": "gbco2-co-credit",
-      "vi": "Có:",
-      "en": "Credit:",
-      "doc_types": [
-        "GBCO"
-      ],
-      "doc_year": "2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Nhãn tài khoản Có kế toán trên Giấy báo có Mẫu 01-TT (2025–2026).",
-      "source": "sample:gbco_2025_2026"
-    },
-    {
-      "id": "gbco2-so-tien-paid-amount",
-      "vi": "Số tiền:",
-      "en": "Paid amount:",
-      "doc_types": [
-        "GBCO"
-      ],
-      "doc_year": "2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Nhãn số tiền thanh toán trên Giấy báo có Mẫu 01-TT (2025–2026).",
-      "source": "sample:gbco_2025_2026"
-    },
-    {
-      "id": "gbco2-viet-bang-chu-written-in-words",
-      "vi": "(Viết bằng chữ):",
-      "en": "(Written in words):",
-      "doc_types": [
-        "GBCO"
-      ],
-      "doc_year": "2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Nhãn số tiền viết bằng chữ trên Giấy báo có Mẫu 01-TT (2025–2026).",
       "source": "sample:gbco_2025_2026"
     },
     {
@@ -1739,7 +1344,85 @@
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Lý do nộp bổ sung phí dịch vụ đợt 1 trên GBCO-00006 (2025)."
+        }
+      ],
       "notes": "Lý do nộp bổ sung phí dịch vụ đợt 1 trên GBCO-00006 (2025).",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
+      "id": "gbco2-co-credit",
+      "vi": "Có:",
+      "en": "Credit:",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Nhãn tài khoản Có kế toán trên Giấy báo có Mẫu 01-TT (2025–2026)."
+        }
+      ],
+      "notes": "Nhãn tài khoản Có kế toán trên Giấy báo có Mẫu 01-TT (2025–2026).",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
+      "id": "gbco2-no-debit",
+      "vi": "Nợ:",
+      "en": "Debit:",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Nhãn tài khoản Nợ kế toán trên Giấy báo có Mẫu 01-TT (2025–2026)."
+        }
+      ],
+      "notes": "Nhãn tài khoản Nợ kế toán trên Giấy báo có Mẫu 01-TT (2025–2026).",
       "source": "sample:gbco_2025_2026"
     },
     {
@@ -1754,6 +1437,22 @@
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Lý do nộp phí dịch vụ đợt 2 trên GBCO-00111 (2026)."
+        }
+      ],
       "notes": "Lý do nộp phí dịch vụ đợt 2 trên GBCO-00111 (2026).",
       "source": "sample:gbco_2025_2026"
     },
@@ -1769,7 +1468,54 @@
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Lý do nộp phí dịch vụ đợt 3 trên GBCO-00053 (2026)."
+        }
+      ],
       "notes": "Lý do nộp phí dịch vụ đợt 3 trên GBCO-00053 (2026).",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
+      "id": "gbco2-so-tien-paid-amount",
+      "vi": "Số tiền:",
+      "en": "Paid amount:",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Nhãn số tiền thanh toán trên Giấy báo có Mẫu 01-TT (2025–2026)."
+        }
+      ],
+      "notes": "Nhãn số tiền thanh toán trên Giấy báo có Mẫu 01-TT (2025–2026).",
       "source": "sample:gbco_2025_2026"
     },
     {
@@ -1784,8 +1530,1722 @@
       "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Lý do nộp phí thẩm định hồ sơ trên GBCO-00181 (2025)."
+        }
+      ],
       "notes": "Lý do nộp phí thẩm định hồ sơ trên GBCO-00181 (2025).",
       "source": "sample:gbco_2025_2026"
+    },
+    {
+      "id": "gbco2-viet-bang-chu-written-in-words",
+      "vi": "(Viết bằng chữ):",
+      "en": "(Written in words):",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "education",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Nhãn số tiền viết bằng chữ trên Giấy báo có Mẫu 01-TT (2025–2026)."
+        }
+      ],
+      "notes": "Nhãn số tiền viết bằng chữ trên Giấy báo có Mẫu 01-TT (2025–2026).",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
+      "id": "qdxn-ban-chi-huy-quan-su-huyen-military-command-of-",
+      "vi": "BAN CHỈ HUY QUÂN SỰ HUYỆN ...",
+      "en": "MILITARY COMMAND OF DISTRICT ...",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "address",
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-bang-chu-in-words",
+      "vi": "(Bằng chữ)",
+      "en": "(In words)",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-can-cu-luat-nghia-vu-quan-su-pursuant-to-the-law-",
+      "vi": "Căn cứ Luật nghĩa vụ quân sự ...",
+      "en": "Pursuant to the Law on Military Service and the Law on Officers of the Vietnam People's Army.",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-can-cu-quyet-dinh-so-596ttg-pursuant-to-decision",
+      "vi": "Căn cứ Quyết định số 596TTg ...",
+      "en": "Pursuant to Decision No.: 596TTg dated ... of the Government and Circular No.: 448/TT-LB dated ... of the Joint Ministries ...",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "date-time",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-cap-bac-chuc-vu-don-vi-rank-position-unit",
+      "vi": "Cấp bậc, chức vụ, đơn vị",
+      "en": "RANK, POSITION, UNIT",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-cap-bac-rank",
+      "vi": "Cấp bậc",
+      "en": "Rank",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-chuc-vu-position",
+      "vi": "Chức vụ",
+      "en": "Position",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-cnqs-military-professiona",
+      "vi": "CNQS",
+      "en": "Military Professionalism",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-co-quan-quan-luc-agency-of-military-p",
+      "vi": "CƠ QUAN QUÂN LỰC",
+      "en": "AGENCY OF MILITARY PERSONNEL",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-co-quan-tai-chinh-agency-of-finance",
+      "vi": "CƠ QUAN TÀI CHÍNH",
+      "en": "AGENCY OF FINANCE",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-cong-total",
+      "vi": "Cộng",
+      "en": "Total",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-da-dang-ky-du-bi-has-been-registered-",
+      "vi": "Đã đăng ký dự bị",
+      "en": "Has been registered as a reserve soldier",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-dieu-1-dong-chi-article-1-comrade",
+      "vi": "Điều 1. Đồng chí: ...",
+      "en": "Article 1. Comrade ...",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-dieu-2-don-vi-giai-quyet-cac-quyen-loi-article-2-the-unit-s",
+      "vi": "Điều 2. Đơn vị giải quyết các quyền lợi ...",
+      "en": "Article 2. The unit shall settle and finalize demobilization benefits for Comrade ... by the end of ...",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-dieu-3-chiu-trach-nhiem-thi-hanh-quyet-dinh-nay-article-3-are-respon",
+      "vi": "Điều 3. ... chịu trách nhiệm thi hành Quyết định này",
+      "en": "Article 3. ... are responsible for the implementation of this Decision.",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-don-vi-work-unit",
+      "vi": "Đơn vị",
+      "en": "Work unit",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-duoc-xuat-ngu-ve-allowed-to-demobiliz",
+      "vi": "Được xuất ngũ về",
+      "en": "Allowed to demobilize to",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-gom-thoi-gian-tinh-tuoi-quan-in-which-the-time-co",
+      "vi": "Gồm: thời gian tính tuổi quân",
+      "en": "In which: - The time counted for military age",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-hang-class",
+      "vi": "Hạng",
+      "en": "Class",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-luong-chinh-main-salary",
+      "vi": "Lương chính",
+      "en": "Main salary",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-muc-suy-giam-kha-nang-lao-dong-or-the-impaired-work",
+      "vi": "Mức suy giảm khả năng lao động",
+      "en": "or the impaired working capacity",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "address",
+        "court",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-nguoi-nhan-recipient",
+      "vi": "NGƯỜI NHẬN",
+      "en": "RECIPIENT",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-nhap-ngu-date-of-enlistment",
+      "vi": "Nhập ngũ",
+      "en": "Date of enlistment",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-noi-gia-dinh-o-hien-nay-place-of-current-res",
+      "vi": "Nơi gia đình ở hiện nay",
+      "en": "Place of current residence of the family",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "address",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-pho-chi-huy-dong-vien-va-tuyen-quan-deputy-commander-mob",
+      "vi": "PHÓ CHỈ HUY / ĐỘNG VIÊN VÀ TUYỂN QUÂN",
+      "en": "DEPUTY COMMANDER / MOBILIZATION AND RECRUITMENT",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-phu-cap-chuc-vu-allowance-based-on-p",
+      "vi": "Phụ cấp chức vụ",
+      "en": "Allowance based on position",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-phu-cap-khu-vuc-regional-allowance",
+      "vi": "Phụ cấp khu vực",
+      "en": "Regional allowance",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-phu-cap-tham-nien-seniority-allowance",
+      "vi": "Phụ cấp thâm niên",
+      "en": "Seniority allowance",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-qua-trinh-cong-tac-summary-of-the-worki",
+      "vi": "QUÁ TRÌNH CÔNG TÁC",
+      "en": "SUMMARY OF THE WORKING PROGRESS",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-quyen-loi-duoc-huong-benefits-to-be-entit",
+      "vi": "QUYỀN LỢI ĐƯỢC HƯỞNG",
+      "en": "BENEFITS TO BE ENTITLED TO",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-quyet-dinh-cua-trung-doan-truong-decision-of-the-regi",
+      "vi": "QUYẾT ĐỊNH CỦA TRUNG ĐOÀN TRƯỞNG",
+      "en": "DECISION OF THE REGIMENTAL COMMANDER",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "legal-basis",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-quyet-dinh-hereby-decided",
+      "vi": "QUYẾT ĐỊNH",
+      "en": "HEREBY DECIDED",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-sinh-quan-place-of-birth",
+      "vi": "Sinh quán",
+      "en": "Place of birth",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-so-hieu-quan-nhan-military-id-no",
+      "vi": "Số hiệu quân nhân",
+      "en": "Military ID No.",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-so-nam-so-thang-number-of-years-numb",
+      "vi": "Số năm / Số tháng",
+      "en": "Number of years / Number of months",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-thang-luong-truoc-khi-xuat-ngu-monthly-salary-befor",
+      "vi": "THANG LƯƠNG TRƯỚC KHI XUẤT NGŨ",
+      "en": "MONTHLY SALARY BEFORE DEMOBILIZATION",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-theo-de-nghi-cua-chi-huy-tieu-doan-2-va-tro-ly-q-at-the-request-of-th",
+      "vi": "Theo đề nghị của Chỉ huy Tiểu đoàn 2 và trợ lý Quân lực",
+      "en": "At the request of The Commander of Battalion 2 and the Military Personnel Assistant.",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-thoi-gian-duoc-tinh-de-huong-tro-cap-xuat-ngu-the-time-counted-to-",
+      "vi": "Thời gian được tính để hưởng trợ cấp xuất ngũ",
+      "en": "The time counted to be entitled to the demobilization benefits",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-thoi-gian-la-cong-chuc-nha-nuoc-va-cnqp-time-served-as-a-sta",
+      "vi": "Thời gian là công chức nhà nước và CNQP",
+      "en": "- Time served as a state official and national defense worker",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "address",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-thuong-binh-benh-binh-benh-nghe-nghiep-tai-nan-l-invalids-sick-soldie",
+      "vi": "Thương binh, bệnh binh, bệnh nghề nghiệp, tai nạn lao động",
+      "en": "Invalids, sick soldiers, occupational diseases, labor accidents",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "medical",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-thuong-ta-sen-lt-col",
+      "vi": "Thượng tá",
+      "en": "Sen. Lt. Col.",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-tien-an-duong-allowance-for-meals-",
+      "vi": "Tiền ăn đường",
+      "en": "Allowance for meals on trip",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-tien-phu-cap-di-duong-allowance-for-meals-",
+      "vi": "Tiền phụ cấp đi đường",
+      "en": "Allowance for meals on trip",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-tien-tau-xe-transportation-allow",
+      "vi": "Tiền tàu xe",
+      "en": "Transportation allowance",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-tro-cap-doan-tu-reunion-allowance",
+      "vi": "Trợ cấp đoàn tụ",
+      "en": "Reunion allowance",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-tro-cap-hoc-nghe-allowance-for-occupa",
+      "vi": "Trợ cấp học nghề",
+      "en": "Allowance for occupational training",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-tro-cap-xuat-ngu-allowance-upon-demob",
+      "vi": "Trợ cấp xuất ngũ",
+      "en": "Allowance upon demobilization",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-trung-doan-truong-regimental-commander",
+      "vi": "TRUNG ĐOÀN TRƯỞNG",
+      "en": "REGIMENTAL COMMANDER",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-trung-ta-lt-col",
+      "vi": "Trung tá",
+      "en": "Lt. Col.",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-tu-den-from-to",
+      "vi": "Từ ... Đến ...",
+      "en": "From ... To ...",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-ve-viec-cho-quan-nhan-xuat-ngu-on-the-demobilizatio",
+      "vi": "Về việc cho quân nhân xuất ngũ",
+      "en": "On the demobilization of a soldier",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "QĐ Xuất ngũ",
+      "form_variant": "Quyết định xuất ngũ",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qsdd-pho-giam-doc-trung-tam-phuc-vu-hanh-chinh-cong-x-deputy-director-of-t",
+      "vi": "PHÓ GIÁM ĐỐC TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ",
+      "en": "DEPUTY DIRECTOR OF THE PUBLIC ADMINISTRATION SERVICE CENTER OF COMMUNE",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu 01-SCT/BS",
+      "form_variant": "Giấy chứng nhận QSDĐ (2026 Definitive)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ (2026 Definitive)",
+          "form_code": "Mẫu 01-SCT/BS",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx"
     }
   ]
 }

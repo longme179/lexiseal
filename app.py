@@ -48,6 +48,7 @@ CSV_COLUMNS = [
     "vi",
     "en",
     "doc_types",
+    "tags",
     "form_variant",
     "doc_year",
     "form_code",
@@ -57,24 +58,55 @@ CSV_COLUMNS = [
     "source",
 ]
 
+WINDOWS_RESERVED_NAMES = {
+    "con", "prn", "aux", "nul",
+    *(f"com{i}" for i in range(1, 10)),
+    *(f"lpt{i}" for i in range(1, 10)),
+}
+
+ZERO_WIDTH_TRANS = str.maketrans("", "", "\u200b\u200c\u200d\ufeff")
+TYPOGRAPHY_TRANS = str.maketrans({
+    "\u2013": "-",
+    "\u2014": "-",
+    "\u2018": "'",
+    "\u2019": "'",
+    "\u201c": '"',
+    "\u201d": '"',
+    "\u00a0": " ",
+})
+PUNCT_CLEAN_TRANS = str.maketrans({ch: " " for ch in "()[]:.,;!?\"'-/"})
+
 MAX_BODY_BYTES = 10 * 1024 * 1024  # 10 MB
 
 
 def nfc(text: Any) -> str:
-    """Normalize any value to a trimmed UTF-8 NFC string."""
+    """Normalize any value to a trimmed UTF-8 NFC string (stripping zero-width chars)."""
     if text is None:
         return ""
-    return unicodedata.normalize("NFC", str(text)).strip()
+    cleaned = str(text).translate(ZERO_WIDTH_TRANS)
+    return unicodedata.normalize("NFC", cleaned).strip()
 
 
 def fold_text(text: str) -> str:
-    """Fold Vietnamese/Unicode text to lowercase ASCII for diacritic-insensitive search."""
+    """Normalize typography and fold Vietnamese/Unicode text to lowercase ASCII."""
     if not text:
         return ""
-    replaced = text.replace("đ", "d").replace("Đ", "D")
+    replaced = (
+        text.translate(ZERO_WIDTH_TRANS)
+        .translate(TYPOGRAPHY_TRANS)
+        .replace("đ", "d")
+        .replace("Đ", "D")
+    )
     nfd = unicodedata.normalize("NFD", replaced)
     stripped = "".join(ch for ch in nfd if not unicodedata.combining(ch))
     return " ".join(stripped.lower().split())
+
+
+def clean_fold(folded: str) -> str:
+    """Strip wrapping/separator punctuation from folded text."""
+    if not folded:
+        return ""
+    return " ".join(folded.translate(PUNCT_CLEAN_TRANS).split())
 
 
 def tokenize(folded: str) -> list[str]:
@@ -119,6 +151,69 @@ def normalize_doc_types(raw: Any) -> list[str]:
             seen.add(item)
             out.append(item)
     return out
+
+
+def normalize_tags(raw: Any) -> list[str]:
+    """Normalize tags from list or pipe/comma string into deduplicated lowercase slugs."""
+    if isinstance(raw, list):
+        items = [str(x) for x in raw]
+    elif isinstance(raw, str):
+        sep = "|" if "|" in raw else ","
+        items = raw.split(sep)
+    else:
+        items = []
+    seen: set[str] = set()
+    out: list[str] = []
+    for item in items:
+        folded = fold_text(item)
+        slug = re.sub(r"[^a-z0-9]+", "-", folded).strip("-")
+        if slug and slug not in seen:
+            seen.add(slug)
+            out.append(slug)
+    return out
+
+
+def normalize_occurrences(raw: Any) -> list[dict[str, Any]]:
+    """Normalize occurrences array for v2.0 entries."""
+    if not isinstance(raw, list):
+        return []
+    out: list[dict[str, Any]] = []
+    for occ in raw:
+        if not isinstance(occ, dict):
+            continue
+        st = nfc(occ.get("status")) or "corpus"
+        out.append(
+            {
+                "doc_types": normalize_doc_types(occ.get("doc_types")),
+                "form_variant": nfc(occ.get("form_variant")),
+                "form_code": nfc(occ.get("form_code")),
+                "doc_year": nfc(occ.get("doc_year")),
+                "status": st,
+                "source": nfc(occ.get("source")),
+                "notes": nfc(occ.get("notes")),
+            }
+        )
+    return out
+
+
+def _build_search_index(entry: dict[str, Any]) -> dict[str, Any]:
+    """Precompute folded, punctuation-clean, and tokenized fields for fast search."""
+    vi_fold = fold_text(entry["vi"])
+    en_fold = fold_text(entry["en"])
+    vi_clean = clean_fold(vi_fold)
+    en_clean = clean_fold(en_fold)
+    return {
+        "vi_fold": vi_fold,
+        "en_fold": en_fold,
+        "vi_clean": vi_clean,
+        "en_clean": en_clean,
+        "vi_nfc_lower": entry["vi"].lower(),
+        "en_nfc_lower": entry["en"].lower(),
+        "vi_tokens": set(tokenize(vi_clean)),
+        "en_tokens": set(tokenize(en_clean)),
+        "tags_set": set(entry.get("tags", [])),
+        "doc_set": set(entry.get("doc_types", [])),
+    }
 
 
 def atomic_write_json(path: Path, payload: Any) -> None:
@@ -189,6 +284,9 @@ class DictStore:
             raise ValidationError(
                 f"Invalid pack_id '{pack_id}'. Must match ^[a-z0-9][a-z0-9_-]{{0,63}}$."
             )
+        base = pid.removesuffix(".json").lower()
+        if base in WINDOWS_RESERVED_NAMES:
+            raise ValidationError(f"Invalid pack_id '{pack_id}': reserved OS filename.")
         candidate = (packs_dir / f"{pid}.json").resolve()
         if not candidate.is_relative_to(packs_dir.resolve()):
             raise ValidationError(f"Unsafe pack path for '{pack_id}'.")
@@ -239,17 +337,20 @@ class DictStore:
             raise ValidationError(f"Invalid status '{status}'.")
 
         doc_types = normalize_doc_types(raw.get("doc_types"))
+        tags = normalize_tags(raw.get("tags"))
         form_variant = nfc(raw.get("form_variant"))
         doc_year = nfc(raw.get("doc_year"))
         form_code = nfc(raw.get("form_code"))
         notes = nfc(raw.get("notes"))
         source = nfc(raw.get("source"))
+        occurrences = normalize_occurrences(raw.get("occurrences"))
 
         return {
             "id": entry_id,
             "vi": vi,
             "en": en,
             "doc_types": doc_types,
+            "tags": tags,
             "form_variant": form_variant,
             "doc_year": doc_year,
             "form_code": form_code,
@@ -257,6 +358,7 @@ class DictStore:
             "status": status,
             "notes": notes,
             "source": source,
+            "occurrences": occurrences,
         }
 
     def _load_layer(
@@ -265,20 +367,33 @@ class DictStore:
         base_dir: Path,
         packs_dir: Path,
         origin: str,
+        tolerate_corruption: bool,
         loaded_packs: dict[str, dict[str, Any]],
         pack_origin: dict[str, str],
         entries_by_id: dict[str, tuple[str, str, dict[str, Any]]],
     ) -> dict[str, Any]:
         if not manifest_path.exists():
-            return {"schema_version": "1.0", "packs": []}
-        with manifest_path.open("r", encoding="utf-8") as fh:
-            manifest = json.load(fh)
+            return {"schema_version": "2.0", "packs": []}
+        try:
+            with manifest_path.open("r", encoding="utf-8") as fh:
+                manifest = json.load(fh)
+        except Exception as exc:
+            if tolerate_corruption:
+                print(f"Warning: corrupted user manifest {manifest_path} ({exc}); ignoring.", file=sys.stderr)
+                return {"schema_version": "2.0", "packs": []}
+            raise
         packs_meta = manifest.get("packs", [])
         for pmeta in packs_meta:
             pid = nfc(pmeta.get("id"))
-            pack_path = self._resolve_manifest_pack_file_in_dir(
-                base_dir, packs_dir, pid, pmeta.get("file", f"packs/{pid}.json")
-            )
+            try:
+                pack_path = self._resolve_manifest_pack_file_in_dir(
+                    base_dir, packs_dir, pid, pmeta.get("file", f"packs/{pid}.json")
+                )
+            except Exception as exc:
+                if tolerate_corruption:
+                    print(f"Warning: skipping invalid user pack {pid!r} ({exc}).", file=sys.stderr)
+                    continue
+                raise
             if pid in loaded_packs:
                 continue
             pack_origin[pid] = origin
@@ -289,14 +404,35 @@ class DictStore:
                     "entries": [],
                 }
                 continue
-            with pack_path.open("r", encoding="utf-8") as pfh:
-                pack_data = json.load(pfh)
+            try:
+                with pack_path.open("r", encoding="utf-8") as pfh:
+                    pack_data = json.load(pfh)
+            except Exception as exc:
+                if tolerate_corruption:
+                    print(f"Warning: corrupted user pack {pack_path} ({exc}); falling back to empty pack.", file=sys.stderr)
+                    loaded_packs[pid] = {
+                        "pack_id": pid,
+                        "name": nfc(pmeta.get("name")) or pid,
+                        "entries": [],
+                    }
+                    continue
+                raise
             norm_entries: list[dict[str, Any]] = []
             for raw_entry in pack_data.get("entries", []):
-                entry = self._normalize_entry(raw_entry, pid)
+                try:
+                    entry = self._normalize_entry(raw_entry, pid)
+                except Exception as exc:
+                    if tolerate_corruption:
+                        print(f"Warning: skipping invalid user entry in {pid} ({exc}).", file=sys.stderr)
+                        continue
+                    raise
                 if entry["id"] in entries_by_id:
+                    if tolerate_corruption:
+                        print(f"Warning: skipping duplicate user entry id '{entry['id']}'.", file=sys.stderr)
+                        continue
                     raise ValidationError(f"Duplicate entry id '{entry['id']}' across packs.")
                 entries_by_id[entry["id"]] = (pid, origin, entry)
+                self._search_index[entry["id"]] = _build_search_index(entry)
                 norm_entries.append(entry)
             loaded_packs[pid] = {
                 "pack_id": pid,
@@ -304,7 +440,7 @@ class DictStore:
                 "entries": norm_entries,
             }
         return {
-            "schema_version": nfc(manifest.get("schema_version")) or "1.0",
+            "schema_version": nfc(manifest.get("schema_version")) or "2.0",
             "packs": packs_meta,
         }
 
@@ -314,12 +450,14 @@ class DictStore:
             loaded_packs: dict[str, dict[str, Any]] = {}
             pack_origin: dict[str, str] = {}
             entries_by_id: dict[str, tuple[str, str, dict[str, Any]]] = {}
+            self._search_index: dict[str, dict[str, Any]] = {}
 
             repo_manifest = self._load_layer(
                 self.manifest_path,
                 self.db_dir,
                 self.packs_dir,
                 ORIGIN_REPO_DEFAULT,
+                False,
                 loaded_packs,
                 pack_origin,
                 entries_by_id,
@@ -330,6 +468,7 @@ class DictStore:
                 self.user_dir,
                 self.user_packs_dir,
                 ORIGIN_USER,
+                True,
                 loaded_packs,
                 pack_origin,
                 entries_by_id,
@@ -338,10 +477,16 @@ class DictStore:
             disabled_defaults: set[str] = set()
             disabled_default_packs: set[str] = set()
             if self.overrides_path.exists():
-                with self.overrides_path.open("r", encoding="utf-8") as ofh:
-                    ov = json.load(ofh)
-                disabled_defaults = {nfc(x) for x in ov.get("disabled_defaults", []) if nfc(x)}
-                disabled_default_packs = {nfc(x) for x in ov.get("disabled_default_packs", []) if nfc(x)}
+                try:
+                    with self.overrides_path.open("r", encoding="utf-8") as ofh:
+                        ov = json.load(ofh)
+                    disabled_defaults = {nfc(x) for x in ov.get("disabled_defaults", []) if nfc(x)}
+                    disabled_default_packs = {nfc(x) for x in ov.get("disabled_default_packs", []) if nfc(x)}
+                except Exception as exc:
+                    print(
+                        f"Warning: corrupted overrides file {self.overrides_path} ({exc}); falling back to empty overrides.",
+                        file=sys.stderr,
+                    )
 
             self._repo_manifest = repo_manifest
             self._user_manifest = user_manifest
@@ -412,11 +557,8 @@ class DictStore:
                 self._disabled_default_packs.clear()
             elif nfc(payload.get("entry_id")):
                 eid = nfc(payload.get("entry_id"))
-                if eid not in self._entries_by_id:
-                    raise NotFoundError(f"Entry '{eid}' not found.")
-                _, origin, _ = self._entries_by_id[eid]
-                if origin != ORIGIN_REPO_DEFAULT:
-                    raise ValidationError(f"Entry '{eid}' is a user entry, not a repo default.")
+                if eid not in self._entries_by_id or self._entries_by_id[eid][1] != ORIGIN_REPO_DEFAULT:
+                    raise NotFoundError(f"Repo default entry '{eid}' not found.")
                 if payload.get("disabled"):
                     self._disabled_defaults.add(eid)
                 else:
@@ -439,9 +581,10 @@ class DictStore:
             }
 
     def get_meta(self) -> dict[str, Any]:
-        """Return pack metadata, overrides, storage info, doc_types, and total counts."""
+        """Return pack metadata, overrides, storage info, doc_types, tags, and total counts."""
         with self._lock:
             doc_types: set[str] = set()
+            all_tags: set[str] = set()
             packs_out: list[dict[str, Any]] = []
             meta_desc = {
                 nfc(p.get("id")): nfc(p.get("description"))
@@ -451,6 +594,7 @@ class DictStore:
                 p_dts: set[str] = set()
                 for e in pack["entries"]:
                     p_dts.update(e.get("doc_types", []))
+                    all_tags.update(e.get("tags", []))
                 doc_types.update(p_dts)
                 packs_out.append(
                     {
@@ -463,10 +607,11 @@ class DictStore:
                     }
                 )
             return {
-                "schema_version": self._repo_manifest.get("schema_version", "1.0"),
+                "schema_version": self._repo_manifest.get("schema_version", "2.0"),
                 "total_entries": len(self._entries_by_id),
                 "packs": packs_out,
                 "doc_types": sorted(doc_types),
+                "tags": sorted(all_tags),
                 "statuses": list(VALID_STATUSES),
                 "directions": ["auto", "vi-en", "en-vi"],
                 "disabled_defaults": sorted(self._disabled_defaults),
@@ -483,24 +628,30 @@ class DictStore:
             }
 
     @staticmethod
-    def _score_field(q_fold: str, q_nfc_lower: str, q_tokens: list[str], target: str) -> tuple[int, float] | None:
-        """Score a query against a target string. Returns (tier, subscore) or None."""
-        t_fold = fold_text(target)
-        if not t_fold:
+    def _score_indexed_field(
+        q_fold: str,
+        q_clean: str,
+        q_nfc_lower: str,
+        q_tokens: list[str],
+        t_fold: str,
+        t_clean: str,
+        t_nfc_lower: str,
+        t_tokens: set[str],
+    ) -> tuple[int, float] | None:
+        """Score a query against a precomputed target index. Returns (tier, subscore) or None."""
+        if not t_fold and not t_clean:
             return None
-        t_nfc_lower = nfc(target).lower()
-
         if t_fold == q_fold:
-            exact_diacritic = 1.0 if t_nfc_lower == q_nfc_lower else 0.0
+            exact_diacritic = 1.0 if t_nfc_lower == q_nfc_lower else 0.5
             return (4, exact_diacritic)
-        if t_fold.startswith(q_fold):
-            return (3, -len(t_fold))
-        if q_tokens:
-            t_tokens = set(tokenize(t_fold))
-            if set(q_tokens).issubset(t_tokens):
-                return (2, -len(t_fold))
-        if q_fold in t_fold:
-            return (1, -len(t_fold))
+        if q_clean and t_clean == q_clean:
+            return (4, 0.0)
+        if t_fold.startswith(q_fold) or (q_clean and t_clean.startswith(q_clean)):
+            return (3, -len(t_clean))
+        if q_tokens and set(q_tokens).issubset(t_tokens):
+            return (2, -len(t_clean))
+        if q_fold in t_fold or (q_clean and q_clean in t_clean):
+            return (1, -len(t_clean))
         return None
 
     def search(
@@ -510,21 +661,29 @@ class DictStore:
         doc_type: str = "",
         pack_id: str = "",
         status: str = "",
+        tag: str = "",
         include_disabled: bool = False,
         limit: int = 200,
     ) -> dict[str, Any]:
         """Search entries strictly 2-way (vi-en, en-vi, or auto) with ranking and filters."""
         if direction not in ("auto", "vi-en", "en-vi"):
             raise ValidationError(f"Invalid direction '{direction}'. Use auto, vi-en, or en-vi.")
+        if limit < 1:
+            limit = 200
+        elif limit > 1000:
+            limit = 1000
 
-        q_clean = nfc(q)
-        q_fold = fold_text(q_clean)
-        q_nfc_lower = q_clean.lower()
-        q_tokens = tokenize(q_fold)
+        q_clean_raw = nfc(q)
+        q_fold = fold_text(q_clean_raw)
+        q_clean = clean_fold(q_fold)
+        q_nfc_lower = q_clean_raw.lower()
+        q_tokens = tokenize(q_clean)
         dt_filter = nfc(doc_type)
         pack_filter = nfc(pack_id)
         status_filter = nfc(status)
-        diacritics_in_q = has_vietnamese_diacritics(q_clean)
+        tag_filter_list = normalize_tags([tag]) if tag else []
+        tag_filter = tag_filter_list[0] if tag_filter_list else ""
+        diacritics_in_q = has_vietnamese_diacritics(q_clean_raw)
 
         with self._lock:
             scored: list[tuple[tuple[Any, ...], dict[str, Any]]] = []
@@ -537,9 +696,12 @@ class DictStore:
                     disabled = self._is_entry_disabled(pid, origin, entry["id"])
                     if disabled and not include_disabled:
                         continue
-                    if dt_filter and dt_filter not in entry.get("doc_types", []):
+                    idx = self._search_index.get(entry["id"]) or _build_search_index(entry)
+                    if dt_filter and dt_filter not in idx["doc_set"]:
                         continue
                     if status_filter and entry.get("status") != status_filter:
+                        continue
+                    if tag_filter and tag_filter not in idx["tags_set"]:
                         continue
 
                     if not q_fold:
@@ -554,19 +716,25 @@ class DictStore:
                         }
                         sort_key = (
                             -STATUS_RANK.get(entry["status"], 0),
-                            fold_text(entry["vi"]),
+                            idx["vi_fold"],
                             entry["id"],
                         )
                         scored.append((sort_key, item))
                         continue
 
                     vi_score = (
-                        self._score_field(q_fold, q_nfc_lower, q_tokens, entry["vi"])
+                        self._score_indexed_field(
+                            q_fold, q_clean, q_nfc_lower, q_tokens,
+                            idx["vi_fold"], idx["vi_clean"], idx["vi_nfc_lower"], idx["vi_tokens"],
+                        )
                         if direction in ("auto", "vi-en")
                         else None
                     )
                     en_score = (
-                        self._score_field(q_fold, q_nfc_lower, q_tokens, entry["en"])
+                        self._score_indexed_field(
+                            q_fold, q_clean, q_nfc_lower, q_tokens,
+                            idx["en_fold"], idx["en_clean"], idx["en_nfc_lower"], idx["en_tokens"],
+                        )
                         if direction in ("auto", "en-vi")
                         else None
                     )
@@ -611,9 +779,9 @@ class DictStore:
 
             scored.sort(key=lambda pair: pair[0])
             total = len(scored)
-            results = [item for _, item in scored[: max(1, min(limit, 1000))]]
+            results = [item for _, item in scored[:limit]]
             return {
-                "query": q_clean,
+                "query": q_clean_raw,
                 "direction": direction,
                 "total": total,
                 "results": results,
@@ -628,6 +796,15 @@ class DictStore:
         self._pack_origin[pid] = ORIGIN_USER
         return pack
 
+    def _has_active_pair(self, vi: str, en: str, exclude_id: str = "") -> str | None:
+        for eid, (pid, origin, entry) in self._entries_by_id.items():
+            if eid == exclude_id:
+                continue
+            if entry["vi"] == vi and entry["en"] == en:
+                if origin == ORIGIN_USER or not self._is_entry_disabled(pid, origin, eid):
+                    return eid
+        return None
+
     def create_entry(self, payload: dict[str, Any]) -> dict[str, Any]:
         """Create a new entry in user-data/packs/ and persist atomically."""
         with self._lock:
@@ -635,14 +812,18 @@ class DictStore:
             if not pid or pid in self._repo_pack_ids:
                 pid = DEFAULT_USER_PACK_ID
             self._validate_pack_id_in_dir(self.user_packs_dir, pid)
-            self._ensure_user_pack(pid)
             existing_ids = set(self._entries_by_id.keys())
             entry = self._normalize_entry(payload, pid, existing_ids=existing_ids)
             if entry["id"] in self._entries_by_id:
                 raise ConflictError(f"Entry id '{entry['id']}' already exists.")
+            dup_id = self._has_active_pair(entry["vi"], entry["en"])
+            if dup_id:
+                raise ConflictError(f"Entry pair ({entry['vi']!r}, {entry['en']!r}) already exists as '{dup_id}'.")
 
+            self._ensure_user_pack(pid)
             self._packs[pid]["entries"].append(entry)
             self._entries_by_id[entry["id"]] = (pid, ORIGIN_USER, entry)
+            self._search_index[entry["id"]] = _build_search_index(entry)
             self._save_user_pack(pid)
             self._sync_user_manifest_and_save()
             return {
@@ -674,6 +855,9 @@ class DictStore:
 
             merged = {**old_entry, **payload, "id": eid}
             updated = self._normalize_entry(merged, new_pid)
+            dup_id = self._has_active_pair(updated["vi"], updated["en"], exclude_id=eid)
+            if dup_id:
+                raise ConflictError(f"Entry pair ({updated['vi']!r}, {updated['en']!r}) already exists as '{dup_id}'.")
 
             if new_pid == old_pid:
                 entries = self._packs[old_pid]["entries"]
@@ -682,6 +866,7 @@ class DictStore:
                         entries[idx] = updated
                         break
                 self._entries_by_id[eid] = (old_pid, ORIGIN_USER, updated)
+                self._search_index[eid] = _build_search_index(updated)
                 self._save_user_pack(old_pid)
             else:
                 self._packs[old_pid]["entries"] = [
@@ -689,6 +874,7 @@ class DictStore:
                 ]
                 self._packs[new_pid]["entries"].append(updated)
                 self._entries_by_id[eid] = (new_pid, ORIGIN_USER, updated)
+                self._search_index[eid] = _build_search_index(updated)
                 self._save_user_pack(old_pid)
                 self._save_user_pack(new_pid)
 
@@ -792,6 +978,7 @@ class DictStore:
                             "vi": entry["vi"],
                             "en": entry["en"],
                             "doc_types": "|".join(entry.get("doc_types", [])),
+                            "tags": "|".join(entry.get("tags", [])),
                             "form_variant": entry.get("form_variant", ""),
                             "doc_year": entry.get("doc_year", ""),
                             "form_code": entry.get("form_code", ""),
@@ -802,6 +989,22 @@ class DictStore:
                         }
                     )
             return buf.getvalue().encode("utf-8-sig")
+
+    @staticmethod
+    def _merge_entries(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[str, Any]:
+        merged = dict(existing)
+        merged["doc_types"] = normalize_doc_types(existing.get("doc_types", []) + incoming.get("doc_types", []))
+        merged["tags"] = normalize_tags(existing.get("tags", []) + incoming.get("tags", []))
+        if incoming.get("occurrences"):
+            merged["occurrences"] = normalize_occurrences(
+                existing.get("occurrences", []) + incoming.get("occurrences", [])
+            )
+        if STATUS_RANK.get(incoming.get("status", ""), 0) > STATUS_RANK.get(existing.get("status", ""), 0):
+            merged["status"] = incoming["status"]
+        for k in ("doc_year", "form_code", "notes"):
+            if not merged.get(k) and incoming.get(k):
+                merged[k] = incoming[k]
+        return merged
 
     def import_data(
         self,
@@ -896,7 +1099,7 @@ class DictStore:
                     existing_ids.add(eid)
 
                     if eid in self._entries_by_id:
-                        owner_pid, owner_origin, _ = self._entries_by_id[eid]
+                        owner_pid, owner_origin, owner_entry = self._entries_by_id[eid]
                         if owner_origin == ORIGIN_REPO_DEFAULT:
                             skipped += 1
                             continue
@@ -904,18 +1107,41 @@ class DictStore:
                             raise ConflictError(
                                 f"Entry id '{eid}' already exists in pack '{owner_pid}'."
                             )
+                        merged = self._merge_entries(owner_entry, norm_e)
                         entries_list = self._packs[dest_pid]["entries"]
                         for idx, existing_e in enumerate(entries_list):
                             if existing_e["id"] == eid:
-                                entries_list[idx] = norm_e
+                                entries_list[idx] = merged
                                 break
-                        self._entries_by_id[eid] = (dest_pid, ORIGIN_USER, norm_e)
+                        self._entries_by_id[eid] = (dest_pid, ORIGIN_USER, merged)
+                        self._search_index[eid] = _build_search_index(merged)
                         updated += 1
                         pack_touched = True
                     else:
+                        dup_id = self._has_active_pair(norm_e["vi"], norm_e["en"])
+                        if dup_id:
+                            dup_pid, dup_origin, dup_entry = self._entries_by_id[dup_id]
+                            if dup_origin == ORIGIN_REPO_DEFAULT:
+                                skipped += 1
+                                continue
+                            if dup_pid == dest_pid:
+                                merged = self._merge_entries(dup_entry, norm_e)
+                                entries_list = self._packs[dest_pid]["entries"]
+                                for idx, existing_e in enumerate(entries_list):
+                                    if existing_e["id"] == dup_id:
+                                        entries_list[idx] = merged
+                                        break
+                                self._entries_by_id[dup_id] = (dest_pid, ORIGIN_USER, merged)
+                                self._search_index[dup_id] = _build_search_index(merged)
+                                updated += 1
+                                pack_touched = True
+                                continue
+                            skipped += 1
+                            continue
                         self._ensure_user_pack(dest_pid, dest_name)
                         self._packs[dest_pid]["entries"].append(norm_e)
                         self._entries_by_id[eid] = (dest_pid, ORIGIN_USER, norm_e)
+                        self._search_index[eid] = _build_search_index(norm_e)
                         added += 1
                         pack_touched = True
 
@@ -1037,7 +1263,14 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                     self._send_json(HTTPStatus.OK, store.get_meta())
                 elif path == "/api/search":
                     limit_raw = qparam("limit", "200")
-                    limit = int(limit_raw) if limit_raw.isdigit() else 200
+                    try:
+                        limit = int(limit_raw) if limit_raw else 200
+                    except ValueError:
+                        limit = 200
+                    if limit < 1:
+                        limit = 200
+                    elif limit > 1000:
+                        limit = 1000
                     inc_raw = qparam("include_disabled", "false").lower()
                     include_disabled = inc_raw in ("true", "1", "yes")
                     res = store.search(
@@ -1046,6 +1279,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                         doc_type=qparam("doc_type"),
                         pack_id=qparam("pack"),
                         status=qparam("status"),
+                        tag=qparam("tag"),
                         include_disabled=include_disabled,
                         limit=limit,
                     )
@@ -1105,6 +1339,21 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
             except Exception as exc:
                 self._handle_error(exc)
 
+        def _send_method_not_allowed(self, allow: str) -> None:
+            self._send_json(HTTPStatus.METHOD_NOT_ALLOWED, {"error": "Method not allowed"}, {"Allow": allow})
+
+        def do_PATCH(self) -> None:
+            path = urlparse(self.path).path
+            if path.startswith("/api/entries/"):
+                self._send_method_not_allowed("PUT, DELETE")
+            elif path in ("/api/entries", "/api/import", "/api/defaults/toggle"):
+                self._send_method_not_allowed("POST")
+            else:
+                self._send_method_not_allowed("GET")
+
+        def do_OPTIONS(self) -> None:
+            self._send_method_not_allowed("GET, POST, PUT, DELETE")
+
         def do_PUT(self) -> None:
             path = urlparse(self.path).path
             try:
@@ -1112,6 +1361,8 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                     self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint not found"})
                     return
                 entry_id = unquote(path[len("/api/entries/"):])
+                if not entry_id.strip() or "/" in entry_id or "\\" in entry_id or ".." in entry_id:
+                    raise ValidationError("Invalid entry id.")
                 body = self._read_json_body()
                 updated = store.update_entry(entry_id, body)
                 self._send_json(HTTPStatus.OK, updated)
@@ -1125,6 +1376,8 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                     self._send_json(HTTPStatus.NOT_FOUND, {"error": "Endpoint not found"})
                     return
                 entry_id = unquote(path[len("/api/entries/"):])
+                if not entry_id.strip() or "/" in entry_id or "\\" in entry_id or ".." in entry_id:
+                    raise ValidationError("Invalid entry id.")
                 deleted = store.delete_entry(entry_id)
                 self._send_json(HTTPStatus.OK, deleted)
             except Exception as exc:

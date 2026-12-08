@@ -158,6 +158,17 @@ class TestDictStoreIsolated(unittest.TestCase):
         self.assertEqual(res3["total"], 1)
         self.assertEqual(res3["results"][0]["en"], "RE-REGISTRATION")
 
+        # Punctuation & typography-tolerant matching
+        self.assertEqual(app.clean_fold(app.fold_text("(BẢN CHÍNH)")), "ban chinh")
+        self.assertEqual(
+            app.clean_fold(app.fold_text("People’s Committee")),
+            app.clean_fold(app.fold_text("People's Committee")),
+        )
+        self.assertEqual(
+            app.clean_fold(app.fold_text("Independence – Freedom – Happiness")),
+            app.clean_fold(app.fold_text("Independence - Freedom - Happiness")),
+        )
+
     def test_strict_two_way_and_ranking(self) -> None:
         # vi-en should NOT match English-only query "RE-REGISTRATION"
         vi_only = self.store.search("RE-REGISTRATION", direction="vi-en")
@@ -182,6 +193,12 @@ class TestDictStoreIsolated(unittest.TestCase):
             self.store.update_entry(repo_id, {"en": "Hacked"})
         with self.assertRaises(app.ValidationError):
             self.store.delete_entry(repo_id)
+
+        # Dedup check: creating exact (vi, en) of active repo_default raises ConflictError
+        repo_vi = repo_res["results"][0]["vi"]
+        repo_en = repo_res["results"][0]["en"]
+        with self.assertRaises(app.ConflictError):
+            self.store.create_entry({"vi": repo_vi, "en": repo_en})
 
         # Toggle repo_default off -> overrides.json persists & include_disabled works
         ov = self.store.toggle_default({"entry_id": repo_id, "disabled": True})
@@ -247,7 +264,7 @@ class TestDictStoreIsolated(unittest.TestCase):
         self.assertEqual(app.DictStore(self.db_dir).search("Ho va ten")["total"], 0)
 
     def test_path_traversal_protection(self) -> None:
-        for bad_id in ["../evil", "../../etc/passwd", "packs/evil", "BadUpper", "", "a/b"]:
+        for bad_id in ["../evil", "../../etc/passwd", "packs/evil", "BadUpper", "", "a/b", "con", "nul", "com1", "lpt9"]:
             with self.assertRaises(app.ValidationError):
                 self.store.validate_pack_id(bad_id)
             with self.assertRaises(app.ValidationError):
@@ -323,8 +340,9 @@ class TestLiveHttpAndLiveDb(unittest.TestCase):
 
         status, meta = self._get_json("/api/meta")
         self.assertEqual(status, 200)
-        self.assertGreaterEqual(meta["total_entries"], 427)
-        self.assertEqual(len(meta["packs"]), 7)
+        self.assertGreaterEqual(meta["total_entries"], 361)
+        self.assertEqual(len(meta["packs"]), 8)
+        self.assertGreater(len(meta["tags"]), 0)
         self.assertIn("os_paths", meta["storage"])
         self.assertIn("windows", meta["storage"]["os_paths"])
 

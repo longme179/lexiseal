@@ -18,8 +18,8 @@
   - **Vercel Static Web Mode**: Runs 100% client-side with zero backend—loads `/db/manifest.json` and `/db/packs/*.json` directly, with exact JS parity for 2-way search and persistence via the browser **File System Access API** (`showDirectoryPicker`) or `localStorage` fallback.
   - **Local Binary / Server Mode**: Single-file Go binary (`//go:embed` UI + default `db/`) and full-parity Python 3 stdlib fallback (`app.py`).
 - **Strict 2-Way Lookup**: `Tự động` (`auto`), `Việt → Anh` (`vi-en`), and `Anh → Việt` (`en-vi`).
-- **Diacritic-Insensitive Search**: NFD combining-mark stripping + explicit `đ/Đ → d` folding (`giay khai sinh` → `Giấy khai sinh`, `di khai sinh` → `đi khai sinh`).
-- **Variant-First Ranking**: Ranks `Exact > Prefix > Token > Substring`, then `status` (`definitive > verified_sample > session_verified > corpus`), surfacing all form variants (`TP/HT 3`, `BTP/HT-2006-KS.1`, `TP/HT6`, `TLKS`, `GKSDĐ`, `LLTP2`, `BHYT`, `THE_HS`, `GCN`, US court/civil forms) with `doc_year` and `form_code` provenance pills.
+- **Diacritic & Typography-Tolerant Search**: Precomputed search index with NFD combining-mark stripping, explicit `đ/Đ → d` folding, typography normalization (`–`/`—` → `-`, `’`/`‘` → `'`), and punctuation-tolerant `CleanFold` (`"BAN CHINH"` → `"(BẢN CHÍNH)"` at `exact` tier).
+- **Variant-First Deduplicated Ranking**: Ranks `Exact > Prefix > Token > Substring`, then `status` (`definitive > verified_sample > session_verified > corpus`), consolidating cross-pack duplicates into `shared_core` with `tags`, `occurrences[]` breakdown, `doc_year`, and `form_code` pills, plus `Tag` filtering.
 - **Immutable Defaults + Layered User Data**: Built-in repository packs remain 100% immutable; user entries, custom packs, and disabled-default overrides live separately in `user-data/` (`overrides.json` + `packs/*.json`) for clean upgrades and cross-machine migration.
 - **Modular Packs & Import/Export**: Atomic writes, CRUD modal, toggleable defaults, one-click copy, and JSON / Excel-friendly `utf-8-sig` BOM CSV import/export (`all`, `user`, or single pack).
 
@@ -77,11 +77,12 @@ Copy that folder (or export/import `pack=user` JSON) to migrate your personal di
 
 ## Modular Database (`db/`)
 
-`db/manifest.json` (`schema_version: "1.0"`) indexes **7 packs** (**427 entries**) with `doc_year` and `form_code` provenance:
+`db/manifest.json` (`schema_version: "2.0"`) indexes **8 packs** (**361 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
 
 | Pack ID | Name | Document Types |
 |---|---|---|
-| `birth_certificates` | Giấy khai sinh & Trích lục | `BANG`, `BC`, `BS`, `BTP/HT-2006-KS.1`, `GCKH`, `GKSDĐ`, `LLTP2`, `TLKS`, `TP/HT 3` |
+| `shared_core` | Thuật ngữ dùng chung (Shared Core) | `BANG`, `BC`, `BS`, `BTT`, `DKKH`, `GBCO`, `GCKH`, `GKSDĐ`, `LLTP2`, `QDCC`, `QDXN`, `QSDĐ`, `TLCC`, `TLKS` |
+| `birth_certificates` | Giấy khai sinh & Trích lục | `BC`, `BS`, `BTP/HT-2006-KS.1`, `GKSDĐ`, `HEALTH_FACILITY`, `TLKS`, `TP/HT 3` |
 | `marriage_certificates` | Giấy chứng nhận Kết hôn | `DKKH`, `GCKH`, `TP/HT6` |
 | `civil_status_corrections` | Cải chính Hộ tịch | `QDCC`, `TLCC` |
 | `police_checks` | Lý lịch Tư pháp số 2 | `LLTP2` |

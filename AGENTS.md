@@ -21,9 +21,10 @@ This file gives AI coding agents everything needed to work safely and accurately
 | `tests/test_app.py` | Python `unittest` suite & live HTTP smoke tests | Python tests |
 | `static/index.html` | Dual-mode Vanilla HTML/CSS/JS UI (Local API + Static Web) | Frontend |
 | `assets/logo.svg` | Brand SVG logo (served at `/assets/logo.svg`) | Brand asset |
-| `db/manifest.json` | Immutable default pack index (`schema_version: "1.0"`) | Data |
-| `db/packs/*.json` | Immutable default UTF-8 NFC dictionary packs | Data |
-| `scripts/validate_db.py` | Schema, NFC, `doc_year`/`form_code`, uniqueness, and path validator | Tooling |
+| `db/manifest.json` | Immutable default pack index (`schema_version: "2.0"`) | Data |
+| `db/packs/*.json` | Immutable default UTF-8 NFC dictionary packs (`shared_core` + 7 domain packs) | Data |
+| `scripts/dedup_and_upgrade_db.py` | Deduplicates `(vi, en)` pairs into `shared_core` and upgrades DB to v2.0 | Tooling |
+| `scripts/validate_db.py` | Schema v2.0, 0-duplicate `(vi, en)`, `tags`, `occurrences`, NFC, and PII validator | Tooling |
 | `scripts/build_db.py` | Pack generator from source markdown + curated samples | Tooling |
 | `scripts/build_web.py` | Validates DB and builds `web_dist/` for Vercel static hosting | Web build |
 | `scripts/build_release.sh` | Cross-compiles 7 release binaries + `SHA256SUMS.txt` | Release |

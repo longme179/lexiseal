@@ -185,6 +185,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	serveIndex := func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -207,6 +208,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/assets/logo.svg", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -223,6 +225,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/api/health", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -231,6 +234,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/api/meta", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -239,14 +243,21 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/api/search", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
 		q := r.URL.Query()
 		limit := 200
 		if lStr := q.Get("limit"); lStr != "" {
-			if parsed, err := strconv.Atoi(lStr); err == nil && parsed > 0 {
-				limit = parsed
+			if parsed, err := strconv.Atoi(lStr); err == nil {
+				if parsed < 1 {
+					limit = 200
+				} else if parsed > 1000 {
+					limit = 1000
+				} else {
+					limit = parsed
+				}
 			}
 		}
 		includeDisabled := strings.EqualFold(q.Get("include_disabled"), "true") || q.Get("include_disabled") == "1"
@@ -256,6 +267,7 @@ func newRouter(store *DictStore) http.Handler {
 			q.Get("doc_type"),
 			q.Get("pack"),
 			q.Get("status"),
+			q.Get("tag"),
 			includeDisabled,
 			limit,
 		)
@@ -268,6 +280,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/api/export", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -308,6 +321,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/api/import", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodPost {
+			w.Header().Set("Allow", "POST")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -361,6 +375,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/api/defaults/toggle", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodPost {
+			w.Header().Set("Allow", "POST")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -384,6 +399,7 @@ func newRouter(store *DictStore) http.Handler {
 
 	mux.HandleFunc("/api/entries", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodPost {
+			w.Header().Set("Allow", "POST")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
@@ -408,7 +424,7 @@ func newRouter(store *DictStore) http.Handler {
 	mux.HandleFunc("/api/entries/", func(w http.ResponseWriter, r *http.Request) {
 		rawID := strings.TrimPrefix(r.URL.Path, "/api/entries/")
 		entryID, err := url.PathUnescape(rawID)
-		if err != nil || entryID == "" {
+		if err != nil || strings.TrimSpace(entryID) == "" || strings.ContainsAny(entryID, "/\\") || strings.Contains(entryID, "..") {
 			handleStoreError(w, &ValidationError{Msg: "Invalid entry id."})
 			return
 		}
@@ -438,6 +454,7 @@ func newRouter(store *DictStore) http.Handler {
 			}
 			writeJSON(w, http.StatusOK, deleted)
 		default:
+			w.Header().Set("Allow", "PUT, DELETE")
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 		}
 	})
@@ -494,6 +511,9 @@ func main() {
 	srv := &http.Server{
 		Handler:           newRouter(store),
 		ReadHeaderTimeout: 10 * time.Second,
+		ReadTimeout:       30 * time.Second,
+		WriteTimeout:      30 * time.Second,
+		IdleTimeout:       60 * time.Second,
 	}
 
 	urlStr := fmt.Sprintf("http://%s", ln.Addr().String())

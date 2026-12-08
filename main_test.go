@@ -25,6 +25,16 @@ func TestUnicodeViFoldingAndNFC(t *testing.T) {
 		t.Fatalf("FoldText('Người   đi  khai sinh') = %q", got)
 	}
 
+	if got := CleanFold(FoldText("(BẢN CHÍNH)")); got != "ban chinh" {
+		t.Fatalf("CleanFold('(BẢN CHÍNH)') = %q", got)
+	}
+	if got := CleanFold(FoldText("People’s Committee")); got != CleanFold(FoldText("People's Committee")) {
+		t.Fatalf("expected curly/straight apostrophe parity, got %q", got)
+	}
+	if got := CleanFold(FoldText("Independence – Freedom – Happiness")); got != CleanFold(FoldText("Independence - Freedom - Happiness")) {
+		t.Fatalf("expected en-dash/hyphen parity, got %q", got)
+	}
+
 	nfd := "Ho\u0323 va\u0300 te\u0302n Đ\u0061\u0306\u0301ng"
 	nfc := NormalizeNFC(nfd)
 	if nfc != "Họ và tên Đắng" {
@@ -54,37 +64,46 @@ func TestAutoSeedingAndStoreParity(t *testing.T) {
 	}
 
 	meta := store.GetMeta()
-	if len(meta.Packs) != 7 {
-		t.Fatalf("expected 7 seeded packs, got %d", len(meta.Packs))
+	if len(meta.Packs) != 8 {
+		t.Fatalf("expected 8 seeded packs, got %d", len(meta.Packs))
 	}
-	if meta.TotalEntries < 427 {
-		t.Fatalf("expected >= 427 seeded entries, got %d", meta.TotalEntries)
+	if meta.TotalEntries < 361 {
+		t.Fatalf("expected >= 361 seeded entries, got %d", meta.TotalEntries)
+	}
+	if len(meta.Tags) == 0 {
+		t.Fatal("expected non-empty meta.Tags")
 	}
 	if meta.Storage.Mode != "local-server" || meta.Storage.OSPaths.Windows == "" || meta.Storage.OSPaths.MacOS == "" || meta.Storage.OSPaths.Linux == "" {
 		t.Fatalf("missing storage.os_paths in meta: %+v", meta.Storage)
 	}
 
-	resVI, err := store.Search("giay khai sinh", "vi-en", "", "", "", false, 50)
+	resVI, err := store.Search("giay khai sinh", "vi-en", "", "", "", "", false, 50)
 	if err != nil || resVI.Total == 0 {
 		t.Fatalf("expected VI->EN results for 'giay khai sinh', got total=%d err=%v", resVI.Total, err)
 	}
 
-	resEN, err := store.Search("RE-REGISTRATION", "vi-en", "", "", "", false, 50)
+	resEN, err := store.Search("RE-REGISTRATION", "vi-en", "", "", "", "", false, 50)
 	if err != nil || resEN.Total != 0 {
 		t.Fatalf("expected 0 results for English term in vi-en mode, got %d", resEN.Total)
 	}
 
-	resEN2, err := store.Search("RE-REGISTRATION", "en-vi", "", "", "", false, 50)
+	resEN2, err := store.Search("RE-REGISTRATION", "en-vi", "", "", "", "", false, 50)
 	if err != nil || resEN2.Total == 0 || resEN2.Results[0].MatchedSide != "en" {
 		t.Fatalf("expected EN->VI match for RE-REGISTRATION, got %+v", resEN2)
 	}
 
-	resQ, err := store.Search("Quê quán", "auto", "", "", "", false, 50)
+	resQ, err := store.Search("Quê quán", "auto", "", "", "", "", false, 50)
 	if err != nil || resQ.Total < 2 {
 		t.Fatalf("expected >=2 variants for Quê quán, got %d", resQ.Total)
 	}
 	if resQ.Results[0].Status != "definitive" {
 		t.Fatalf("expected definitive variant first, got %q", resQ.Results[0].Status)
+	}
+
+	// Punctuation-tolerant exact match: "BAN CHINH" -> "(BẢN CHÍNH)"
+	resBC, err := store.Search("BAN CHINH", "vi-en", "", "", "", "", false, 20)
+	if err != nil || resBC.Total == 0 || resBC.Results[0].MatchType != "exact" {
+		t.Fatalf("expected exact match for 'BAN CHINH', got %+v", resBC)
 	}
 }
 
@@ -100,21 +119,28 @@ func TestLayeredStorageImmutableDefaultsAndRoundTrip(t *testing.T) {
 		t.Fatalf("NewDictStore failed: %v", err)
 	}
 
-	// Path traversal checks
-	for _, bad := range []string{"../evil", "../../etc/passwd", "packs/evil", "BadUpper", "", "a/b"} {
+	// Path traversal & Windows reserved filename checks
+	for _, bad := range []string{"../evil", "../../etc/passwd", "packs/evil", "BadUpper", "", "a/b", "con", "nul", "com1", "lpt9"} {
 		if _, err := store.ValidatePackID(bad); err == nil {
 			t.Fatalf("expected ValidatePackID(%q) to fail", bad)
 		}
 	}
 
 	// Repo default entries are immutable via UpdateEntry / DeleteEntry
-	resSeed, _ := store.Search("Quê quán", "vi-en", "", "", "", false, 5)
+	resSeed, _ := store.Search("Quê quán", "vi-en", "", "", "", "", false, 5)
 	repoID := resSeed.Results[0].ID
+	repoVI := resSeed.Results[0].VI
+	repoEN := resSeed.Results[0].EN
 	if _, err := store.UpdateEntry(repoID, map[string]json.RawMessage{"en": json.RawMessage(`"Hacked"`)}); err == nil {
 		t.Fatal("expected UpdateEntry on repo_default to fail")
 	}
 	if _, err := store.DeleteEntry(repoID); err == nil {
 		t.Fatal("expected DeleteEntry on repo_default to fail")
+	}
+
+	// Dedup check: creating exact (vi, en) of active repo_default returns ConflictError
+	if _, err := store.CreateEntry(EntryPayload{VI: repoVI, EN: repoEN}); err == nil {
+		t.Fatal("expected ConflictError when creating duplicate of active repo_default")
 	}
 
 	// Toggle repo_default entry off -> overrides.json persists, include_disabled controls visibility
@@ -125,13 +151,13 @@ func TestLayeredStorageImmutableDefaultsAndRoundTrip(t *testing.T) {
 	if _, err := os.Stat(filepath.Join(userDir, "overrides.json")); err != nil {
 		t.Fatalf("expected overrides.json in userDir: %v", err)
 	}
-	resHidden, _ := store.Search("Quê quán", "vi-en", "", "", "", false, 50)
+	resHidden, _ := store.Search("Quê quán", "vi-en", "", "", "", "", false, 50)
 	for _, r := range resHidden.Results {
 		if r.ID == repoID {
 			t.Fatalf("expected toggled entry %q to be hidden when include_disabled=false", repoID)
 		}
 	}
-	resShown, _ := store.Search("Quê quán", "vi-en", "", "", "", true, 50)
+	resShown, _ := store.Search("Quê quán", "vi-en", "", "", "", "", true, 50)
 	foundDisabled := false
 	for _, r := range resShown.Results {
 		if r.ID == repoID && r.Disabled {
@@ -182,9 +208,21 @@ func TestLayeredStorageImmutableDefaultsAndRoundTrip(t *testing.T) {
 	if err != nil {
 		t.Fatalf("reload failed: %v", err)
 	}
-	found, err := reloaded.Search("Updated Confirmation", "en-vi", "", "", "", false, 10)
+	found, err := reloaded.Search("Updated Confirmation", "en-vi", "", "", "", "", false, 10)
 	if err != nil || found.Total != 1 {
 		t.Fatalf("expected persisted updated entry after reload, got %+v", found)
+	}
+
+	// Corrupted overrides.json recovery
+	if err := os.WriteFile(filepath.Join(userDir, "overrides.json"), []byte("{not-valid-json"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	recovered, err := NewDictStore(dbDir, userDir)
+	if err != nil {
+		t.Fatalf("expected graceful recovery on corrupted overrides.json, got %v", err)
+	}
+	if len(recovered.GetMeta().DisabledDefaults) != 0 {
+		t.Fatal("expected empty disabled_defaults after corrupted overrides.json recovery")
 	}
 
 	// Export pack=user JSON & CSV
@@ -272,16 +310,32 @@ func TestHTTPEndpoints(t *testing.T) {
 	var meta MetaResponse
 	_ = json.NewDecoder(resp.Body).Decode(&meta)
 	_ = resp.Body.Close()
-	if len(meta.Packs) != 7 || meta.TotalEntries < 427 || meta.Storage.OSPaths.Linux == "" {
+	if len(meta.Packs) != 8 || meta.TotalEntries < 361 || meta.Storage.OSPaths.Linux == "" {
 		t.Fatalf("unexpected meta: %+v", meta)
 	}
 
-	// Toggle default via HTTP
+	// Toggle default via HTTP (404 on fake ID, 200 on valid)
+	resp, err = http.Post(ts.URL+"/api/defaults/toggle", "application/json", strings.NewReader(`{"entry_id":"nonexistent-id-999","disabled":true}`))
+	if err != nil || resp.StatusCode != http.StatusNotFound {
+		t.Fatalf("expected 404 on fake entry_id toggle, got resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
 	resp, err = http.Post(ts.URL+"/api/defaults/toggle", "application/json", strings.NewReader(`{"pack_id":"police_checks","disabled":true}`))
 	if err != nil || resp.StatusCode != http.StatusOK {
 		t.Fatalf("POST /api/defaults/toggle failed: resp=%v err=%v", resp, err)
 	}
 	_ = resp.Body.Close()
+
+	// 405 Method Not Allowed with Allow header
+	for _, ep := range []string{"/api/meta", "/api/entries", "/api/defaults/toggle", "/api/export"} {
+		reqPatch, _ := http.NewRequest(http.MethodPatch, ts.URL+ep, nil)
+		resp, err = http.DefaultClient.Do(reqPatch)
+		if err != nil || resp.StatusCode != http.StatusMethodNotAllowed || resp.Header.Get("Allow") == "" {
+			t.Fatalf("expected 405 with Allow header on PATCH %s, got resp=%v err=%v", ep, resp, err)
+		}
+		_ = resp.Body.Close()
+	}
 
 	resp, err = http.Post(ts.URL+"/api/defaults/toggle", "application/json", strings.NewReader(`{"reset_all":true}`))
 	if err != nil || resp.StatusCode != http.StatusOK {

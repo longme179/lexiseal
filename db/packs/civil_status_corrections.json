@@ -3,64 +3,35 @@
   "name": "Cải chính Hộ tịch",
   "entries": [
     {
-      "id": "qdcc-quyet-dinh-decision",
-      "vi": "QUYẾT ĐỊNH",
-      "en": "DECISION",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-ve-viec-cai-chinh-trong-giay-khai-sinh-on-the-correction-of",
-      "vi": "Về việc cải chính ... trong giấy khai sinh",
-      "en": "On the correction of the year of birth in the birth certificate",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-ban-sao-the-copy",
-      "vi": "(BẢN SAO)",
-      "en": "(THE COPY)",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
       "id": "qdcc-can-cu-luat-pursuant-to-the-law-",
       "vi": "Căn cứ Luật ...",
       "en": "Pursuant to the Law on ...",
       "doc_types": [
         "QDCC"
       ],
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
       "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "qdcc-can-cu-nghi-dinh-pursuant-to-decree-n",
@@ -69,13 +40,29 @@
       "doc_types": [
         "QDCC"
       ],
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
       "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "qdcc-can-cu-thong-tu-pursuant-to-circular",
@@ -84,313 +71,29 @@
       "doc_types": [
         "QDCC"
       ],
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
       "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-xet-de-nghi-cua-ong-ba-considering-the-writ",
-      "vi": "Xét đề nghị của ông (bà): ...",
-      "en": "Considering the written request of Mr./Ms.: ...",
-      "doc_types": [
-        "QDCC"
+      "tags": [
+        "legal-basis"
       ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-quyet-dinh-decided",
-      "vi": "QUYẾT ĐỊNH:",
-      "en": "DECIDED:",
-      "doc_types": [
-        "QDCC"
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-dieu-1-cho-phep-nguoi-co-ten-duoi-day-article-1-the-below-",
-      "vi": "Điều 1. Cho phép người có tên dưới đây",
-      "en": "Article 1: The below-named person is hereby decided to approve:",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-ho-va-ten-full-name",
-      "vi": "Họ và tên",
-      "en": "Full name",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-gioi-tinh-gender",
-      "vi": "Giới tính",
-      "en": "Gender",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-ngay-thang-nam-sinh-date-of-birth",
-      "vi": "Ngày, tháng, năm sinh",
-      "en": "Date of birth",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-dan-toc-ethnic-group",
-      "vi": "Dân tộc",
-      "en": "Ethnic group",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-quoc-tich-nationality",
-      "vi": "Quốc tịch",
-      "en": "Nationality",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-noi-thuong-tru-tam-tru-permanent-temporary-",
-      "vi": "Nơi thường trú/tạm trú",
-      "en": "Permanent/Temporary residence",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-duoc-cai-chinh-nam-sinh-trong-giay-khai-sinh-so-the-year-of-birth-is",
-      "vi": "Được cải chính năm sinh trong Giấy khai sinh số ...",
-      "en": "The year of birth is corrected in The Birth Certificate No. ...",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-quyen-so-do-uy-ban-nhan-dan-cap-ngay-book-no-issued-by-th",
-      "vi": "Quyển số: ... do Ủy ban nhân dân ... cấp ngày ...",
-      "en": "Book No.: ... issued by the People's Committee of ... on ...",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-tu-sinh-from",
-      "vi": "Từ: ... sinh ...",
-      "en": "From: ...",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-thanh-sinh-to",
-      "vi": "Thành: ... sinh ...",
-      "en": "To: ...",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-dieu-2-quyet-dinh-nay-co-hieu-luc-ke-tu-ngay-ky-article-2-the-decisi",
-      "vi": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký",
-      "en": "Article 2: The Decision shall be effective from the date of signing.",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-dieu-3-chiu-trach-nhiem-thi-hanh-quyet-dinh-nay-article-3-shall-be-r",
-      "vi": "Điều 3. ... chịu trách nhiệm thi hành Quyết định này",
-      "en": "Article 3: ... shall be responsible for the implementation of this Decision.",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-noi-nhan-recipients",
-      "vi": "Nơi nhận",
-      "en": "Recipients",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-sao-trich-sao-tu-so-dang-ky-thay-doi-cai-chinh-h-copied-extracted-fro",
-      "vi": "Sao/Trích sao từ Sổ đăng ký thay đổi, cải chính hộ tịch",
-      "en": "Copied/Extracted from the Register of Civil Status Changes and Corrections",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-ngay-date",
-      "vi": "Ngày ...",
-      "en": "date",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
-      "vi": "TM. UỶ BAN NHÂN DÂN",
-      "en": "ON BEHALF OF THE PEOPLE'S COMMITTEE",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "qdcc-chu-tich-pho-chu-tich-chairperson-vice-cha",
-      "vi": "CHỦ TỊCH / PHÓ CHỦ TỊCH",
-      "en": "CHAIRPERSON / VICE-CHAIRPERSON",
-      "doc_types": [
-        "QDCC"
-      ],
-      "form_variant": "Quyết định cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
+      "source": "translation_algorithm.md"
     },
     {
       "id": "qdcc-da-ky-va-dong-dau-signed-and-sealed",
@@ -399,193 +102,438 @@
       "doc_types": [
         "QDCC"
       ],
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
       "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdcc-dieu-1-cho-phep-nguoi-co-ten-duoi-day-article-1-the-below-",
+      "vi": "Điều 1. Cho phép người có tên dưới đây",
+      "en": "Article 1: The below-named person is hereby decided to approve:",
+      "doc_types": [
+        "QDCC"
+      ],
       "doc_year": "2015",
-      "form_code": "Mẫu QĐCC"
-    },
-    {
-      "id": "tlcc-trich-luc-cai-chinh-ho-tich-extract-of-correctio",
-      "vi": "TRÍCH LỤC CẢI CHÍNH HỘ TỊCH",
-      "en": "EXTRACT OF CORRECTION OF CIVIL STATUS",
-      "doc_types": [
-        "TLCC"
-      ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-ho-va-ten-surname-middle-name-",
-      "vi": "Họ và tên",
-      "en": "Surname, middle name, first name",
+      "id": "qdcc-dieu-2-quyet-dinh-nay-co-hieu-luc-ke-tu-ngay-ky-article-2-the-decisi",
+      "vi": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký",
+      "en": "Article 2: The Decision shall be effective from the date of signing.",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "date-time",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-ngay-sinh-date-of-birth",
-      "vi": "Ngày sinh",
-      "en": "Date of birth",
+      "id": "qdcc-dieu-3-chiu-trach-nhiem-thi-hanh-quyet-dinh-nay-article-3-shall-be-r",
+      "vi": "Điều 3. ... chịu trách nhiệm thi hành Quyết định này",
+      "en": "Article 3: ... shall be responsible for the implementation of this Decision.",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-gioi-tinh-gender",
-      "vi": "Giới tính",
-      "en": "Gender",
+      "id": "qdcc-duoc-cai-chinh-nam-sinh-trong-giay-khai-sinh-so-the-year-of-birth-is",
+      "vi": "Được cải chính năm sinh trong Giấy khai sinh số ...",
+      "en": "The year of birth is corrected in The Birth Certificate No. ...",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "civil-status",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-dan-toc-ethnic-group",
-      "vi": "Dân tộc",
-      "en": "Ethnic Group",
+      "id": "qdcc-noi-thuong-tru-tam-tru-permanent-temporary-",
+      "vi": "Nơi thường trú/tạm trú",
+      "en": "Permanent/Temporary residence",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-quoc-tich-nationality",
-      "vi": "Quốc tịch",
-      "en": "Nationality",
+      "id": "qdcc-quyen-so-do-uy-ban-nhan-dan-cap-ngay-book-no-issued-by-th",
+      "vi": "Quyển số: ... do Ủy ban nhân dân ... cấp ngày ...",
+      "en": "Book No.: ... issued by the People's Committee of ... on ...",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "date-time",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-so-cmnd-cccd-personal-identity-do",
-      "vi": "Số CMND/CCCD",
-      "en": "Personal Identity Document",
+      "id": "qdcc-quyet-dinh-decided",
+      "vi": "QUYẾT ĐỊNH:",
+      "en": "DECIDED:",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-noi-cu-tru-place-of-residence",
-      "vi": "Nơi cư trú",
-      "en": "Place of residence",
+      "id": "qdcc-quyet-dinh-decision",
+      "vi": "QUYẾT ĐỊNH",
+      "en": "DECISION",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-duoc-entitlement-cai-chinh-ngay-sinh-cua-chong-being-entitled-to-co",
-      "vi": "Được entitlement: Cải chính ngày sinh của chồng...",
-      "en": "Being entitled to: Correct the Date of birth of the husband; Month of birth of the husband;",
+      "id": "qdcc-sao-trich-sao-tu-so-dang-ky-thay-doi-cai-chinh-h-copied-extracted-fro",
+      "vi": "Sao/Trích sao từ Sổ đăng ký thay đổi, cải chính hộ tịch",
+      "en": "Copied/Extracted from the Register of Civil Status Changes and Corrections",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "civil-status",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-trong-so-dang-ky-ket-hon-va-trich-luc-ket-hon-in-the-marriage-regi",
-      "vi": "Trong Sổ đăng ký kết hôn và Trích lục kết hôn",
-      "en": "In the Marriage Register and the Marriage Extract",
+      "id": "qdcc-thanh-sinh-to",
+      "vi": "Thành: ... sinh ...",
+      "en": "To: ...",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-so-ngay-no-dated",
-      "vi": "Số: ..., ngày ...",
-      "en": "No.: ..., dated ...",
+      "id": "qdcc-tu-sinh-from",
+      "vi": "Từ: ... sinh ...",
+      "en": "From: ...",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-noi-dang-ky-place-of-registratio",
-      "vi": "Nơi đăng ký",
-      "en": "Place of registration",
+      "id": "qdcc-ve-viec-cai-chinh-trong-giay-khai-sinh-on-the-correction-of",
+      "vi": "Về việc cải chính ... trong giấy khai sinh",
+      "en": "On the correction of the year of birth in the birth certificate",
       "doc_types": [
-        "TLCC"
+        "QDCC"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "civil-status",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdcc-xet-de-nghi-cua-ong-ba-considering-the-writ",
+      "vi": "Xét đề nghị của ông (bà): ...",
+      "en": "Considering the written request of Mr./Ms.: ...",
+      "doc_types": [
+        "QDCC"
+      ],
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC",
+      "form_variant": "Quyết định cải chính hộ tịch",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "tlcc-chi-tiet-tu-thanh-details-from-to",
@@ -594,28 +542,217 @@
       "doc_types": [
         "TLCC"
       ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
       "form_variant": "Trích lục cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-uy-ban-nhan-dan-people-s-committee-o",
-      "vi": "Ủy ban nhân dân ...",
-      "en": "PEOPLE'S COMMITTEE OF ...",
+      "id": "tlcc-dan-toc-ethnic-group",
+      "vi": "Dân tộc",
+      "en": "Ethnic Group",
       "doc_types": [
         "TLCC"
       ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
       "form_variant": "Trích lục cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlcc-duoc-entitlement-cai-chinh-ngay-sinh-cua-chong-being-entitled-to-co",
+      "vi": "Được entitlement: Cải chính ngày sinh của chồng...",
+      "en": "Being entitled to: Correct the Date of birth of the husband; Month of birth of the husband;",
+      "doc_types": [
+        "TLCC"
+      ],
       "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "form_code": "Mẫu TLCCHT",
+      "form_variant": "Trích lục cải chính hộ tịch",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlcc-noi-cu-tru-place-of-residence",
+      "vi": "Nơi cư trú",
+      "en": "Place of residence",
+      "doc_types": [
+        "TLCC"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
+      "form_variant": "Trích lục cải chính hộ tịch",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlcc-noi-dang-ky-place-of-registratio",
+      "vi": "Nơi đăng ký",
+      "en": "Place of registration",
+      "doc_types": [
+        "TLCC"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
+      "form_variant": "Trích lục cải chính hộ tịch",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlcc-so-cmnd-cccd-personal-identity-do",
+      "vi": "Số CMND/CCCD",
+      "en": "Personal Identity Document",
+      "doc_types": [
+        "TLCC"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
+      "form_variant": "Trích lục cải chính hộ tịch",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlcc-so-ngay-no-dated",
+      "vi": "Số: ..., ngày ...",
+      "en": "No.: ..., dated ...",
+      "doc_types": [
+        "TLCC"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
+      "form_variant": "Trích lục cải chính hộ tịch",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "date-time",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
     },
     {
       "id": "tlcc-so-tlccht-no-tlccht",
@@ -624,88 +761,93 @@
       "doc_types": [
         "TLCC"
       ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
       "form_variant": "Trích lục cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-ngay-date",
-      "vi": "Ngày ...",
-      "en": "date",
+      "id": "tlcc-trich-luc-cai-chinh-ho-tich-extract-of-correctio",
+      "vi": "TRÍCH LỤC CẢI CHÍNH HỘ TỊCH",
+      "en": "EXTRACT OF CORRECTION OF CIVIL STATUS",
       "doc_types": [
         "TLCC"
       ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
       "form_variant": "Trích lục cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
+      "tags": [
+        "civil-status",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     },
     {
-      "id": "tlcc-trich-luc-do-ky-the-extract-is-signe",
-      "vi": "TRÍCH LỤC DO ... KÝ",
-      "en": "THE EXTRACT IS SIGNED BY",
+      "id": "tlcc-trong-so-dang-ky-ket-hon-va-trich-luc-ket-hon-in-the-marriage-regi",
+      "vi": "Trong Sổ đăng ký kết hôn và Trích lục kết hôn",
+      "en": "In the Marriage Register and the Marriage Extract",
       "doc_types": [
         "TLCC"
       ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLCCHT",
       "form_variant": "Trích lục cải chính hộ tịch",
       "direction_origin": "vi->en",
       "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
-    },
-    {
-      "id": "tlcc-pp-chu-tich-pp-chairperson",
-      "vi": "PP. CHỦ TỊCH",
-      "en": "PP. CHAIRPERSON",
-      "doc_types": [
-        "TLCC"
+      "tags": [
+        "civil-status",
+        "copy-status"
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
-    },
-    {
-      "id": "tlcc-pho-chu-tich-vice-chairperson",
-      "vi": "PHÓ CHỦ TỊCH",
-      "en": "VICE-CHAIRPERSON",
-      "doc_types": [
-        "TLCC"
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
       ],
-      "form_variant": "Trích lục cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
       "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
-    },
-    {
-      "id": "tlcc-da-ky-va-dong-dau-signed-and-sealed",
-      "vi": "(Đã ký và đóng dấu)",
-      "en": "(Signed and sealed)",
-      "doc_types": [
-        "TLCC"
-      ],
-      "form_variant": "Trích lục cải chính hộ tịch",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "",
-      "source": "translation_algorithm.md",
-      "doc_year": "2020",
-      "form_code": "Mẫu TLCCHT"
+      "source": "translation_algorithm.md"
     }
   ]
 }

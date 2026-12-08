@@ -1,0 +1,1755 @@
+{
+  "pack_id": "shared_core",
+  "name": "Thuật ngữ dùng chung (Shared Core)",
+  "entries": [
+    {
+      "id": "bang-gioi-tinh-gender",
+      "vi": "Giới tính",
+      "en": "Gender",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "QDCC",
+        "TLCC"
+      ],
+      "doc_year": "2006, 2015, 2020",
+      "form_code": "Bằng THPT (GDTX) | Mẫu BTP/HT-2006-KS.1.a | Mẫu QĐCC | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 4 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common",
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-ho-va-ten-full-name",
+      "vi": "Họ và tên",
+      "en": "Full name",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "QDCC"
+      ],
+      "doc_year": "2006, 2015",
+      "form_code": "Bằng THPT (GDTX) | Mẫu BTP/HT-2006-KS.1.a | Mẫu QĐCC",
+      "form_variant": "Dùng chung 3 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common",
+        "education",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-ngay-sinh-date-of-birth",
+      "vi": "Ngày sinh",
+      "en": "Date of birth",
+      "doc_types": [
+        "BANG",
+        "TLCC"
+      ],
+      "doc_year": "2015, 2020",
+      "form_code": "Bằng THPT (GDTX) | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "civil-status",
+        "common",
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-doc-lap-tu-do-hanh-phuc-independence-freedom",
+      "vi": "Độc lập - Tự do - Hạnh phúc",
+      "en": "Independence – Freedom – Happiness",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "GCKH",
+        "GKSDĐ",
+        "LLTP2",
+        "TLKS"
+      ],
+      "doc_year": "2015, 2020, 2026",
+      "form_code": "Mẫu TLKS-BS | Mẫu LLTP2 (TT 101/2026/TT-BCA) | Bằng THPT (GDTX)",
+      "form_variant": "Dùng chung 3 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG",
+            "BC",
+            "BS",
+            "GCKH",
+            "GKSDĐ",
+            "LLTP2",
+            "TLKS"
+          ],
+          "form_variant": "Tiêu ngữ chuẩn",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
+      "vi": "TM. UỶ BAN NHÂN DÂN",
+      "en": "ON BEHALF OF THE PEOPLE'S COMMITTEE",
+      "doc_types": [
+        "BC",
+        "BS",
+        "QDCC"
+      ],
+      "doc_year": "2006, 2015",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a | Mẫu QĐCC",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "common",
+        "header",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc2-noi-cu-tru-residence-place",
+      "vi": "Nơi cư trú:",
+      "en": "Residence place:",
+      "doc_types": [
+        "BC",
+        "TLKH"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "038/1994 / 21/GKS-BS | TLKH-BS / TT 04/2020/TT-BTP",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao 1994, sao 2025)",
+          "form_code": "038/1994 / 21/GKS-BS",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:gks_dung",
+          "notes": "Nhãn nơi cư trú của cha/mẹ trên Giấy khai sinh bản sao (1994/2025)."
+        },
+        {
+          "doc_types": [
+            "TLKH"
+          ],
+          "form_variant": "Trích lục kết hôn (Bản sao 2026)",
+          "form_code": "TLKH-BS / TT 04/2020/TT-BTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:tlkh_2026",
+          "notes": "Nhãn nơi cư trú trên Trích lục kết hôn (2026)."
+        }
+      ],
+      "notes": "Nhãn nơi cư trú của cha/mẹ trên Giấy khai sinh bản sao (1994/2025). | Nhãn nơi cư trú trên Trích lục kết hôn (2026).",
+      "source": "sample:gks_dung; sample:tlkh_2026"
+    },
+    {
+      "id": "gckh-ban-chinh-the-original",
+      "vi": "(BẢN CHÍNH)",
+      "en": "(THE ORIGINAL)",
+      "doc_types": [
+        "BC",
+        "BS",
+        "DKKH",
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2006, 2018, 2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu GKS (Định danh 2026) | Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "Dùng chung 3 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+          "form_code": "Mẫu TP/HT-2010-KH.2",
+          "doc_year": "2018",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-da-ky-signed",
+      "vi": "(Đã ký)",
+      "en": "(Signed)",
+      "doc_types": [
+        "BC",
+        "BS",
+        "BTT",
+        "DKKH",
+        "GBCO",
+        "GCKH"
+      ],
+      "doc_year": "2006, 2018, 2025, 2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu BTP/HT-2006-KS.1.a | Bản tường trình | Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Dùng chung 4 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "finance",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+          "form_code": "Mẫu TP/HT-2010-KH.2",
+          "doc_year": "2018",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình",
+          "form_code": "Bản tường trình",
+          "doc_year": "2026",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2025",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-da-ky-va-dong-dau-signed-and-sealed",
+      "vi": "(Đã ký và đóng dấu)",
+      "en": "(Signed and sealed)",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "DKKH",
+        "GCKH",
+        "GKSDĐ",
+        "LLTP2",
+        "QDXN",
+        "TLCC",
+        "TLKS"
+      ],
+      "doc_year": "2006, 2015, 2018, 2020, 2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu GKS (Định danh 2026) | Mẫu LLTP2 (TT 101/2026/TT-BCA) | Mẫu TLKS-BS | Bằng THPT (GDTX) | Mẫu BTP/HT-2006-KS.1.a | QĐ Xuất ngũ | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 9 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "court",
+        "education",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+          "form_code": "Mẫu TP/HT-2010-KH.2",
+          "doc_year": "2018",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ghi-chu-note",
+      "vi": "Ghi chú",
+      "en": "Note",
+      "doc_types": [
+        "DKKH",
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2018, 2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu GKS (Định danh 2026)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+          "form_code": "Mẫu TP/HT-2010-KH.2",
+          "doc_year": "2018",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-signature-surname-mi",
+      "vi": "(Ký, ghi rõ họ tên, chức vụ và đóng dấu)",
+      "en": "(Signature, surname, middle name, first name, position, and seal)",
+      "doc_types": [
+        "DKKH",
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2018, 2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu GKS (Định danh 2026)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "personal-info",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+          "form_code": "Mẫu TP/HT-2010-KH.2",
+          "doc_year": "2018",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-pho-chu-tich-vice-chairperson",
+      "vi": "PHÓ CHỦ TỊCH",
+      "en": "VICE-CHAIRPERSON",
+      "doc_types": [
+        "DKKH",
+        "GCKH",
+        "TLCC",
+        "TLKS"
+      ],
+      "doc_year": "2018, 2020",
+      "form_code": "Mẫu TP/HT-2010-KH.2 | Mẫu TLKS-BS | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 3 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (Definitive)",
+          "form_code": "Mẫu TP/HT-2010-KH.2",
+          "doc_year": "2018",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-ban-sao-the-copy",
+      "vi": "(BẢN SAO)",
+      "en": "(THE COPY)",
+      "doc_types": [
+        "BC",
+        "BS",
+        "GKSDĐ",
+        "QDCC",
+        "TLKS"
+      ],
+      "doc_year": "2006, 2015, 2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS | Mẫu BTP/HT-2006-KS.1.a | Mẫu QĐCC",
+      "form_variant": "Dùng chung 4 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-chu-tich-pho-chu-tich-chairperson-vice-cha",
+      "vi": "CHỦ TỊCH / PHÓ CHỦ TỊCH",
+      "en": "CHAIRPERSON / VICE-CHAIRPERSON",
+      "doc_types": [
+        "GKSDĐ",
+        "QDCC"
+      ],
+      "doc_year": "2015, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu QĐCC",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-dan-toc-ethnic-group",
+      "vi": "Dân tộc",
+      "en": "Ethnic group",
+      "doc_types": [
+        "BC",
+        "BS",
+        "GKSDĐ",
+        "QDCC",
+        "TLKS"
+      ],
+      "doc_year": "2006, 2015, 2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS | Mẫu BTP/HT-2006-KS.1.a | Mẫu QĐCC",
+      "form_variant": "Dùng chung 4 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-ngay-thang-nam-sinh-date-of-birth",
+      "vi": "Ngày, tháng, năm sinh",
+      "en": "Date of birth",
+      "doc_types": [
+        "BC",
+        "BS",
+        "GKSDĐ",
+        "QDCC",
+        "TLKS"
+      ],
+      "doc_year": "2006, 2015, 2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS | Mẫu BTP/HT-2006-KS.1.a | Mẫu QĐCC",
+      "form_variant": "Dùng chung 4 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-noi-sinh-place-of-birth",
+      "vi": "Nơi sinh",
+      "en": "Place of birth",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2006, 2015, 2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS | Bằng THPT (GDTX) | Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "Dùng chung 4 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-quoc-tich-nationality",
+      "vi": "Quốc tịch",
+      "en": "Nationality",
+      "doc_types": [
+        "BC",
+        "BS",
+        "GKSDĐ",
+        "QDCC",
+        "TLCC",
+        "TLKS"
+      ],
+      "doc_year": "2006, 2015, 2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLKS-BS | Mẫu BTP/HT-2006-KS.1.a | Mẫu QĐCC | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 5 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gksdđ-uy-ban-nhan-dan-people-s-committee-o",
+      "vi": "Ủy ban nhân dân ...",
+      "en": "PEOPLE'S COMMITTEE OF ...",
+      "doc_types": [
+        "GKSDĐ",
+        "TLCC"
+      ],
+      "doc_year": "2020, 2026",
+      "form_code": "Mẫu GKS (Định danh 2026) | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026 Definitive)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "ks08-que-quan-hometown",
+      "vi": "Quê quán",
+      "en": "Hometown",
+      "doc_types": [
+        "BC",
+        "BTP/HT-2006-KS.1",
+        "GCKH",
+        "TP/HT6"
+      ],
+      "doc_year": "1997, 2008",
+      "form_code": "Mẫu BTP/HT-2006-KS.1 | Mẫu TP/HT6",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "BTP/HT-2006-KS.1 (2008)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "media_1796625275145_55851458.docx",
+          "notes": "Biến thể mới bên cạnh Place of origin và Homeland"
+        },
+        {
+          "doc_types": [
+            "GCKH",
+            "TP/HT6"
+          ],
+          "form_variant": "TP/HT6 (1997)",
+          "form_code": "Mẫu TP/HT6",
+          "doc_year": "1997",
+          "status": "verified_sample",
+          "source": "media_1796625275145_bf2c7e35.docx",
+          "notes": "Dùng Hometown tương tự mẫu 2008"
+        }
+      ],
+      "notes": "Biến thể mới bên cạnh Place of origin và Homeland | Dùng Hometown tương tự mẫu 2008",
+      "source": "media_1796625275145_55851458.docx; media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "lltp2-cong-hoa-xa-hoi-chu-nghia-vn-socialist-republic-o",
+      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VN",
+      "en": "SOCIALIST REPUBLIC OF VIETNAM",
+      "doc_types": [
+        "BANG",
+        "LLTP2"
+      ],
+      "doc_year": "2015, 2026",
+      "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA) | Bằng THPT (GDTX)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "education",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "LLTP2 Mẫu 2026 (Definitive)",
+          "form_code": "Mẫu LLTP2 (TT 101/2026/TT-BCA)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdcc-noi-nhan-recipients",
+      "vi": "Nơi nhận",
+      "en": "Recipients",
+      "doc_types": [
+        "QDCC",
+        "QDXN"
+      ],
+      "doc_year": "2015",
+      "form_code": "Mẫu QĐCC | QĐ Xuất ngũ",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "address",
+        "common",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qsdd-chung-nhan-sao-y-ban-chinh-certified-true-copy-",
+      "vi": "CHỨNG NHẬN SAO Y BẢN CHÍNH",
+      "en": "CERTIFIED TRUE COPY OF THE ORIGINAL",
+      "doc_types": [
+        "BS",
+        "QSDĐ",
+        "TP/HT 3"
+      ],
+      "doc_year": "1993, 2026",
+      "form_code": "Mẫu 01-SCT/BS | Mẫu TP/HT 3",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "copy-status",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ (2026 Definitive)",
+          "form_code": "Mẫu 01-SCT/BS",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx",
+          "notes": "Kèm Cert. No., Book No., Date"
+        },
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Cụm chứng thực sao y bản chính"
+        }
+      ],
+      "notes": "Kèm Cert. No., Book No., Date | Cụm chứng thực sao y bản chính",
+      "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx; media_1796625275145_3df496b6.docx"
+    },
+    {
+      "id": "tlks-ho-va-ten-surname-middle-name-",
+      "vi": "Họ và tên",
+      "en": "Surname, middle name, first name",
+      "doc_types": [
+        "TLCC",
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-ngay-date",
+      "vi": "Ngày ...",
+      "en": "date",
+      "doc_types": [
+        "BANG",
+        "QDCC",
+        "QDXN",
+        "TLCC",
+        "TLKS"
+      ],
+      "doc_year": "2015, 2020",
+      "form_code": "Mẫu TLKS-BS | Bằng THPT (GDTX) | Mẫu QĐCC | QĐ Xuất ngũ | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 5 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "court",
+        "date-time",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+          "form_code": "Bằng THPT (GDTX)",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "Quyết định cải chính hộ tịch",
+          "form_code": "Mẫu QĐCC",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-pp-chu-tich-pp-chairperson",
+      "vi": "PP. CHỦ TỊCH",
+      "en": "PP. CHAIRPERSON",
+      "doc_types": [
+        "TLCC",
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-trich-luc-do-ky-the-extract-is-signe",
+      "vi": "TRÍCH LỤC DO ... KÝ",
+      "en": "THE EXTRACT IS SIGNED BY",
+      "doc_types": [
+        "TLCC",
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Mẫu TLKS-BS | Mẫu TLCCHT",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "copy-status",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "Trích lục khai sinh (Definitive)",
+          "form_code": "Mẫu TLKS-BS",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "Trích lục cải chính hộ tịch",
+          "form_code": "Mẫu TLCCHT",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tpht3-lam-vuon-gardener",
+      "vi": "Làm vườn",
+      "en": "Gardener",
+      "doc_types": [
+        "BS",
+        "GCKH",
+        "TP/HT 3",
+        "TP/HT6"
+      ],
+      "doc_year": "1993, 1997",
+      "form_code": "Mẫu TP/HT 3 | Mẫu TP/HT6",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": "Nghề nghiệp nông thôn"
+        },
+        {
+          "doc_types": [
+            "GCKH",
+            "TP/HT6"
+          ],
+          "form_variant": "TP/HT6 (1997)",
+          "form_code": "Mẫu TP/HT6",
+          "doc_year": "1997",
+          "status": "verified_sample",
+          "source": "media_1796625275145_bf2c7e35.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "Nghề nghiệp nông thôn",
+      "source": "media_1796625275145_3df496b6.docx; media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht3-nghe-nghiep-occupation",
+      "vi": "Nghề nghiệp",
+      "en": "Occupation",
+      "doc_types": [
+        "BS",
+        "GCKH",
+        "TP/HT 3",
+        "TP/HT6"
+      ],
+      "doc_year": "1993, 1997",
+      "form_code": "Mẫu TP/HT 3 | Mẫu TP/HT6",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS",
+            "TP/HT 3"
+          ],
+          "form_variant": "TP/HT 3 (1993)",
+          "form_code": "Mẫu TP/HT 3",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "media_1796625275145_3df496b6.docx",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "GCKH",
+            "TP/HT6"
+          ],
+          "form_variant": "TP/HT6 (1997)",
+          "form_code": "Mẫu TP/HT6",
+          "doc_year": "1997",
+          "status": "verified_sample",
+          "source": "media_1796625275145_bf2c7e35.docx",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_3df496b6.docx; media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "tpht6-sinh-ngay-date-of-birth",
+      "vi": "Sinh ngày",
+      "en": "Date of birth",
+      "doc_types": [
+        "GCKH",
+        "QDXN",
+        "TP/HT6"
+      ],
+      "doc_year": "1997, 2015",
+      "form_code": "Mẫu TP/HT6 | QĐ Xuất ngũ",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "common",
+        "court",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH",
+            "TP/HT6"
+          ],
+          "form_variant": "TP/HT6 (1997)",
+          "form_code": "Mẫu TP/HT6",
+          "doc_year": "1997",
+          "status": "verified_sample",
+          "source": "media_1796625275145_bf2c7e35.docx",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "Quyết định xuất ngũ",
+          "form_code": "QĐ Xuất ngũ",
+          "doc_year": "2015",
+          "status": "corpus",
+          "source": "translation_algorithm.md",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "media_1796625275145_bf2c7e35.docx; translation_algorithm.md"
+    }
+  ]
+}

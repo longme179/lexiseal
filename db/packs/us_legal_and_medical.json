@@ -9,184 +9,193 @@
       "doc_types": [
         "US_MARRIAGE_MD"
       ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
       "form_variant": "Maryland Marriage Record",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "civil-status",
+        "copy-status",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "Maryland Marriage Record",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": "Tiêu đề hồ sơ kết hôn bang Maryland"
+        }
+      ],
       "notes": "Tiêu đề hồ sơ kết hôn bang Maryland",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
+      "source": "session:maryland_marriage"
     },
     {
-      "id": "usmed-giay-phep-va-giay-chung-nhan-ket-hon-marriage-license-and",
-      "vi": "Giấy phép và Giấy chứng nhận Kết hôn",
-      "en": "Marriage License and Certificate",
+      "id": "usmed-benh-vien-da-khoa-general-hospital",
+      "vi": "Bệnh viện Đa khoa",
+      "en": "General Hospital",
       "doc_types": [
-        "US_MARRIAGE_UT"
+        "BC",
+        "GKSDĐ",
+        "HEALTH_FACILITY"
       ],
-      "form_variant": "Utah Marriage Certificate",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "Tiêu đề giấy kết hôn bang Utah",
-      "source": "session:utah_marriage",
       "doc_year": "2020",
-      "form_code": "UT Marriage License & Certificate"
-    },
-    {
-      "id": "usmed-so-ho-so-ket-hon-marriage-record-numb",
-      "vi": "Số Hồ sơ Kết hôn",
-      "en": "Marriage Record Number",
-      "doc_types": [
-        "US_MARRIAGE_MD"
+      "form_code": "Mẫu Nơi sinh (Bệnh viện)",
+      "form_variant": "Theo mẫu Vạn Hạnh / Cái Nước trong corpus",
+      "direction_origin": "vi->en",
+      "status": "corpus",
+      "tags": [
+        "medical"
       ],
-      "form_variant": "Maryland Marriage Record",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "Theo mẫu Vạn Hạnh / Cái Nước trong corpus",
+          "form_code": "Mẫu Nơi sinh (Bệnh viện)",
+          "doc_year": "2020",
+          "status": "corpus",
+          "source": "corpus:civil_status",
+          "notes": "VD: Van Hanh General Hospital, Cai Nuoc District General Hospital"
+        }
+      ],
+      "notes": "VD: Van Hanh General Hospital, Cai Nuoc District General Hospital",
+      "source": "corpus:civil_status"
     },
     {
-      "id": "usmed-tieu-bang-state",
-      "vi": "Tiểu bang",
-      "en": "State",
+      "id": "usmed-bon-ngon-tay-trai-phai-lan-dong-thoi-left-right-four-fing",
+      "vi": "Bốn ngón tay trái / phải lăn đồng thời",
+      "en": "Left / Right Four Fingers Taken Simultaneously",
       "doc_types": [
-        "US_MARRIAGE_MD",
-        "US_MARRIAGE_UT",
         "US_COURT_TX"
       ],
-      "form_variant": "US State",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "FBI Applicant Card",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "FBI Applicant Card",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:us_forms",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
+      "source": "session:texas_name_change"
     },
     {
-      "id": "usmed-hat-county",
-      "vi": "Hạt",
-      "en": "County",
+      "id": "usmed-chu-ky-cua-vien-chuc-lay-dau-van-tay-signature-of-officia",
+      "vi": "Chữ ký của Viên chức lấy dấu vân tay",
+      "en": "Signature of Official Taking Fingerprints",
       "doc_types": [
-        "US_MARRIAGE_MD",
-        "US_MARRIAGE_UT",
         "US_COURT_TX"
       ],
-      "form_variant": "US County",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "FBI Applicant Card",
       "direction_origin": "en->vi",
       "status": "session_verified",
-      "notes": "",
-      "source": "session:us_forms",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
-    },
-    {
-      "id": "usmed-toa-an-luu-dong-circuit-court",
-      "vi": "Tòa án Lưu động",
-      "en": "Circuit Court",
-      "doc_types": [
-        "US_MARRIAGE_MD"
+      "tags": [
+        "court",
+        "signature"
       ],
-      "form_variant": "Maryland Circuit Court",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "FBI Applicant Card",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
+      "source": "session:texas_name_change"
     },
     {
-      "id": "usmed-pho-thu-ky-deputy-clerk",
-      "vi": "Phó Thư ký",
-      "en": "Deputy Clerk",
+      "id": "usmed-co-quan-tu-phap-hinh-su-texas-tdcj-texas-department-of-",
+      "vi": "Cơ quan Tư pháp Hình sự Texas (TDCJ)",
+      "en": "Texas Department of Criminal Justice (TDCJ)",
       "doc_types": [
-        "US_MARRIAGE_MD",
         "US_COURT_TX"
       ],
-      "form_variant": "US Court Clerk",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "Texas Court Form",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Texas Court Form",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
+      "source": "session:texas_name_change"
     },
     {
-      "id": "usmed-thu-ky-toa-an-luu-dong-clerk-of-the-circuit",
-      "vi": "Thư ký Tòa án Lưu động",
-      "en": "Clerk Of The Circuit Court",
+      "id": "usmed-cong-chung-vien-tieu-bang-texas-notary-public-state-",
+      "vi": "Công chứng viên Tiểu bang Texas",
+      "en": "Notary Public, State of Texas",
       "doc_types": [
-        "US_MARRIAGE_MD"
+        "US_COURT_TX"
       ],
-      "form_variant": "Maryland Circuit Court",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "Texas Notary Block",
       "direction_origin": "en->vi",
       "status": "session_verified",
-      "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
-    },
-    {
-      "id": "usmed-thu-ky-hat-county-clerk",
-      "vi": "Thư ký Hạt",
-      "en": "County Clerk",
-      "doc_types": [
-        "US_MARRIAGE_UT"
+      "tags": [
+        "address",
+        "court",
+        "signature"
       ],
-      "form_variant": "Utah County Clerk",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:utah_marriage",
-      "doc_year": "2020",
-      "form_code": "UT Marriage License & Certificate"
-    },
-    {
-      "id": "usmed-nguoi-chu-hon-officiant",
-      "vi": "Người chủ hôn",
-      "en": "Officiant",
-      "doc_types": [
-        "US_MARRIAGE_UT"
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Texas Notary Block",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
       ],
-      "form_variant": "Utah Marriage Certificate",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
       "notes": "",
-      "source": "session:utah_marriage",
-      "doc_year": "2020",
-      "form_code": "UT Marriage License & Certificate"
-    },
-    {
-      "id": "usmed-nhan-chung-witness",
-      "vi": "Nhân chứng",
-      "en": "Witness",
-      "doc_types": [
-        "US_MARRIAGE_UT"
-      ],
-      "form_variant": "Utah Marriage Certificate",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:utah_marriage",
-      "doc_year": "2020",
-      "form_code": "UT Marriage License & Certificate"
-    },
-    {
-      "id": "usmed-tinh-trang-hon-nhan-marital-status",
-      "vi": "Tình trạng hôn nhân",
-      "en": "Marital Status",
-      "doc_types": [
-        "US_MARRIAGE_MD",
-        "US_MARRIAGE_UT"
-      ],
-      "form_variant": "US Marriage Record",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
+      "source": "session:texas_name_change"
     },
     {
       "id": "usmed-doc-than-single",
@@ -196,58 +205,31 @@
         "US_MARRIAGE_MD",
         "US_MARRIAGE_UT"
       ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
       "form_variant": "US Marriage Record",
       "direction_origin": "en->vi",
       "status": "session_verified",
-      "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
-    },
-    {
-      "id": "usmed-quan-he-huyet-thong-hoac-hon-nhan-giua-cac-ben-k-relationship-of-the-",
-      "vi": "Quan hệ huyết thống hoặc hôn nhân giữa các bên: KHÔNG CÓ",
-      "en": "Relationship of the parties by blood or marriage: NONE",
-      "doc_types": [
-        "US_MARRIAGE_MD"
+      "tags": [
+        "civil-status",
+        "court"
       ],
-      "form_variant": "Maryland Marriage Record",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
-    },
-    {
-      "id": "usmed-ho-ten-vien-chuc-co-tham-quyen-name-of-authorized-o",
-      "vi": "Họ tên Viên chức có thẩm quyền",
-      "en": "Name of Authorized Official",
-      "doc_types": [
-        "US_MARRIAGE_MD"
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD",
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "US Marriage Record",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
       ],
-      "form_variant": "Maryland Marriage Record",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
       "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
-    },
-    {
-      "id": "usmed-dong-dau-noi-embossed-seal",
-      "vi": "(Đóng dấu nổi)",
-      "en": "(Embossed Seal)",
-      "doc_types": [
-        "US_MARRIAGE_MD"
-      ],
-      "form_variant": "Dấu nổi góc trái dưới",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:maryland_marriage",
-      "doc_year": "2021",
-      "form_code": "MD Circuit Court Marriage Record"
+      "source": "session:maryland_marriage"
     },
     {
       "id": "usmed-don-xin-doi-ten-cua-nguoi-thanh-nien-petition-to-change-t",
@@ -256,133 +238,162 @@
       "doc_types": [
         "US_COURT_TX"
       ],
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
       "form_variant": "Texas Court Form",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Texas Court Form",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": "Bỏ dòng tiếng Tây Ban Nha trùng lặp"
+        }
+      ],
       "notes": "Bỏ dòng tiếng Tây Ban Nha trùng lặp",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "source": "session:texas_name_change"
     },
     {
-      "id": "usmed-nguoi-nop-don-petitioner",
-      "vi": "Người nộp đơn",
-      "en": "Petitioner",
+      "id": "usmed-dong-dau-noi-embossed-seal",
+      "vi": "(Đóng dấu nổi)",
+      "en": "(Embossed Seal)",
       "doc_types": [
-        "US_COURT_TX"
+        "US_MARRIAGE_MD"
       ],
-      "form_variant": "Texas Court Form",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "Dấu nổi góc trái dưới",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "court",
+        "seal"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "Dấu nổi góc trái dưới",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "source": "session:maryland_marriage"
     },
     {
-      "id": "usmed-thu-ky-toa-an-khu-vuc-district-clerk",
-      "vi": "Thư ký Tòa án Khu vực",
-      "en": "District Clerk",
+      "id": "usmed-giay-phep-va-giay-chung-nhan-ket-hon-marriage-license-and",
+      "vi": "Giấy phép và Giấy chứng nhận Kết hôn",
+      "en": "Marriage License and Certificate",
       "doc_types": [
-        "US_COURT_TX"
+        "US_MARRIAGE_UT"
       ],
-      "form_variant": "Texas District Court",
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate",
+      "form_variant": "Utah Marriage Certificate",
       "direction_origin": "en->vi",
       "status": "session_verified",
-      "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "tags": [
+        "civil-status",
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "Utah Marriage Certificate",
+          "form_code": "UT Marriage License & Certificate",
+          "doc_year": "2020",
+          "status": "session_verified",
+          "source": "session:utah_marriage",
+          "notes": "Tiêu đề giấy kết hôn bang Utah"
+        }
+      ],
+      "notes": "Tiêu đề giấy kết hôn bang Utah",
+      "source": "session:utah_marriage"
     },
     {
-      "id": "usmed-toa-an-khu-vuc-so-131-131st-district-court",
-      "vi": "Tòa án Khu vực số 131",
-      "en": "131st District Court",
+      "id": "usmed-hat-county",
+      "vi": "Hạt",
+      "en": "County",
       "doc_types": [
-        "US_COURT_TX"
+        "US_COURT_TX",
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT"
       ],
-      "form_variant": "Bexar County, Texas",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "US County",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "address",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX",
+            "US_MARRIAGE_MD",
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "US County",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:us_forms",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "source": "session:us_forms"
     },
     {
-      "id": "usmed-toi-nhe-loai-a-hoac-b-hoac-trong-toi-class-a-or-b-misdeme",
-      "vi": "tội nhẹ loại A hoặc B hoặc trọng tội",
-      "en": "Class A or B misdemeanor or a felony",
+      "id": "usmed-ho-ten-vien-chuc-co-tham-quyen-name-of-authorized-o",
+      "vi": "Họ tên Viên chức có thẩm quyền",
+      "en": "Name of Authorized Official",
       "doc_types": [
-        "US_COURT_TX"
+        "US_MARRIAGE_MD"
       ],
-      "form_variant": "Texas Criminal History",
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "Maryland Marriage Record",
       "direction_origin": "en->vi",
       "status": "session_verified",
-      "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
-    },
-    {
-      "id": "usmed-co-quan-tu-phap-hinh-su-texas-tdcj-texas-department-of-",
-      "vi": "Cơ quan Tư pháp Hình sự Texas (TDCJ)",
-      "en": "Texas Department of Criminal Justice (TDCJ)",
-      "doc_types": [
-        "US_COURT_TX"
+      "tags": [
+        "court",
+        "personal-info"
       ],
-      "form_variant": "Texas Court Form",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
-    },
-    {
-      "id": "usmed-cong-chung-vien-tieu-bang-texas-notary-public-state-",
-      "vi": "Công chứng viên Tiểu bang Texas",
-      "en": "Notary Public, State of Texas",
-      "doc_types": [
-        "US_COURT_TX"
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "Maryland Marriage Record",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
       ],
-      "form_variant": "Texas Notary Block",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
       "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
-    },
-    {
-      "id": "usmed-phu-luc-a-b-c-exhibit-a-b-c",
-      "vi": "Phụ lục A / B / C",
-      "en": "Exhibit A / B / C",
-      "doc_types": [
-        "US_COURT_TX"
-      ],
-      "form_variant": "Texas Court Attachments",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
-    },
-    {
-      "id": "usmed-the-lan-dau-van-tay-fingerprint-card",
-      "vi": "Thẻ lăn dấu vân tay",
-      "en": "Fingerprint Card",
-      "doc_types": [
-        "US_COURT_TX"
-      ],
-      "form_variant": "FBI Applicant Card",
-      "direction_origin": "en->vi",
-      "status": "session_verified",
-      "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "source": "session:maryland_marriage"
     },
     {
       "id": "usmed-ly-do-lan-dau-van-tay-doi-ten-reason-fingerprinted",
@@ -391,13 +402,219 @@
       "doc_types": [
         "US_COURT_TX"
       ],
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
       "form_variant": "FBI Applicant Card",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "FBI Applicant Card",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:texas_name_change",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-nguoi-chu-hon-officiant",
+      "vi": "Người chủ hôn",
+      "en": "Officiant",
+      "doc_types": [
+        "US_MARRIAGE_UT"
+      ],
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate",
+      "form_variant": "Utah Marriage Certificate",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "Utah Marriage Certificate",
+          "form_code": "UT Marriage License & Certificate",
+          "doc_year": "2020",
+          "status": "session_verified",
+          "source": "session:utah_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:utah_marriage"
+    },
+    {
+      "id": "usmed-nguoi-nop-don-petitioner",
+      "vi": "Người nộp đơn",
+      "en": "Petitioner",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
       "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "Texas Court Form",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Texas Court Form",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-nhan-chung-witness",
+      "vi": "Nhân chứng",
+      "en": "Witness",
+      "doc_types": [
+        "US_MARRIAGE_UT"
+      ],
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate",
+      "form_variant": "Utah Marriage Certificate",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "Utah Marriage Certificate",
+          "form_code": "UT Marriage License & Certificate",
+          "doc_year": "2020",
+          "status": "session_verified",
+          "source": "session:utah_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:utah_marriage"
+    },
+    {
+      "id": "usmed-pho-thu-ky-deputy-clerk",
+      "vi": "Phó Thư ký",
+      "en": "Deputy Clerk",
+      "doc_types": [
+        "US_COURT_TX",
+        "US_MARRIAGE_MD"
+      ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "US Court Clerk",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX",
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "US Court Clerk",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-phu-luc-a-b-c-exhibit-a-b-c",
+      "vi": "Phụ lục A / B / C",
+      "en": "Exhibit A / B / C",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "Texas Court Attachments",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Texas Court Attachments",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-quan-he-huyet-thong-hoac-hon-nhan-giua-cac-ben-k-relationship-of-the-",
+      "vi": "Quan hệ huyết thống hoặc hôn nhân giữa các bên: KHÔNG CÓ",
+      "en": "Relationship of the parties by blood or marriage: NONE",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "Maryland Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "civil-status",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "Maryland Marriage Record",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:maryland_marriage"
     },
     {
       "id": "usmed-so-an-sinh-xa-hoi-social-security-numb",
@@ -406,93 +623,427 @@
       "doc_types": [
         "US_COURT_TX"
       ],
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
       "form_variant": "US SSN",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "address",
+        "court",
+        "header",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "US SSN",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "source": "session:texas_name_change"
     },
     {
-      "id": "usmed-chu-ky-cua-vien-chuc-lay-dau-van-tay-signature-of-officia",
-      "vi": "Chữ ký của Viên chức lấy dấu vân tay",
-      "en": "Signature of Official Taking Fingerprints",
+      "id": "usmed-so-ho-so-ket-hon-marriage-record-numb",
+      "vi": "Số Hồ sơ Kết hôn",
+      "en": "Marriage Record Number",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "Maryland Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "civil-status",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "Maryland Marriage Record",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-the-lan-dau-van-tay-fingerprint-card",
+      "vi": "Thẻ lăn dấu vân tay",
+      "en": "Fingerprint Card",
       "doc_types": [
         "US_COURT_TX"
       ],
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
       "form_variant": "FBI Applicant Card",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "FBI Applicant Card",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:texas_name_change",
-      "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "source": "session:texas_name_change"
     },
     {
-      "id": "usmed-bon-ngon-tay-trai-phai-lan-dong-thoi-left-right-four-fing",
-      "vi": "Bốn ngón tay trái / phải lăn đồng thời",
-      "en": "Left / Right Four Fingers Taken Simultaneously",
+      "id": "usmed-thu-ky-hat-county-clerk",
+      "vi": "Thư ký Hạt",
+      "en": "County Clerk",
+      "doc_types": [
+        "US_MARRIAGE_UT"
+      ],
+      "doc_year": "2020",
+      "form_code": "UT Marriage License & Certificate",
+      "form_variant": "Utah County Clerk",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "address",
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "Utah County Clerk",
+          "form_code": "UT Marriage License & Certificate",
+          "doc_year": "2020",
+          "status": "session_verified",
+          "source": "session:utah_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:utah_marriage"
+    },
+    {
+      "id": "usmed-thu-ky-toa-an-khu-vuc-district-clerk",
+      "vi": "Thư ký Tòa án Khu vực",
+      "en": "District Clerk",
       "doc_types": [
         "US_COURT_TX"
       ],
-      "form_variant": "FBI Applicant Card",
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "Texas District Court",
       "direction_origin": "en->vi",
       "status": "session_verified",
+      "tags": [
+        "address",
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Texas District Court",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
       "notes": "",
-      "source": "session:texas_name_change",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-thu-ky-toa-an-luu-dong-clerk-of-the-circuit",
+      "vi": "Thư ký Tòa án Lưu động",
+      "en": "Clerk Of The Circuit Court",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "Maryland Circuit Court",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "Maryland Circuit Court",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-tieu-bang-state",
+      "vi": "Tiểu bang",
+      "en": "State",
+      "doc_types": [
+        "US_COURT_TX",
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT"
+      ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "US State",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "address",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX",
+            "US_MARRIAGE_MD",
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "US State",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:us_forms",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:us_forms"
+    },
+    {
+      "id": "usmed-tinh-trang-hon-nhan-marital-status",
+      "vi": "Tình trạng hôn nhân",
+      "en": "Marital Status",
+      "doc_types": [
+        "US_MARRIAGE_MD",
+        "US_MARRIAGE_UT"
+      ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "US Marriage Record",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "civil-status",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD",
+            "US_MARRIAGE_UT"
+          ],
+          "form_variant": "US Marriage Record",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-toa-an-khu-vuc-so-131-131st-district-court",
+      "vi": "Tòa án Khu vực số 131",
+      "en": "131st District Court",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
       "doc_year": "2011",
-      "form_code": "TX PL Feb 2007 / FBI FD-258"
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "Bexar County, Texas",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "address",
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Bexar County, Texas",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:texas_name_change"
+    },
+    {
+      "id": "usmed-toa-an-luu-dong-circuit-court",
+      "vi": "Tòa án Lưu động",
+      "en": "Circuit Court",
+      "doc_types": [
+        "US_MARRIAGE_MD"
+      ],
+      "doc_year": "2021",
+      "form_code": "MD Circuit Court Marriage Record",
+      "form_variant": "Maryland Circuit Court",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_MD"
+          ],
+          "form_variant": "Maryland Circuit Court",
+          "form_code": "MD Circuit Court Marriage Record",
+          "doc_year": "2021",
+          "status": "session_verified",
+          "source": "session:maryland_marriage",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:maryland_marriage"
+    },
+    {
+      "id": "usmed-toi-nhe-loai-a-hoac-b-hoac-trong-toi-class-a-or-b-misdeme",
+      "vi": "tội nhẹ loại A hoặc B hoặc trọng tội",
+      "en": "Class A or B misdemeanor or a felony",
+      "doc_types": [
+        "US_COURT_TX"
+      ],
+      "doc_year": "2011",
+      "form_code": "TX PL Feb 2007 / FBI FD-258",
+      "form_variant": "Texas Criminal History",
+      "direction_origin": "en->vi",
+      "status": "session_verified",
+      "tags": [
+        "court"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_COURT_TX"
+          ],
+          "form_variant": "Texas Criminal History",
+          "form_code": "TX PL Feb 2007 / FBI FD-258",
+          "doc_year": "2011",
+          "status": "session_verified",
+          "source": "session:texas_name_change",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "session:texas_name_change"
     },
     {
       "id": "usmed-tram-y-te-xa-commune-health-stati",
       "vi": "Trạm y tế xã",
       "en": "Commune Health Station",
       "doc_types": [
-        "HEALTH_FACILITY",
         "BC",
+        "HEALTH_FACILITY",
         "TLKS"
       ],
+      "doc_year": "2025",
+      "form_code": "TT 33/2015/TT-BYT & TT 43/2025/TT-BYT",
       "form_variant": "Chuẩn Bộ Y tế (TT 33/2015 & 43/2025/TT-BYT)",
       "direction_origin": "bidirectional",
       "status": "session_verified",
+      "tags": [
+        "address",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "HEALTH_FACILITY",
+            "TLKS"
+          ],
+          "form_variant": "Chuẩn Bộ Y tế (TT 33/2015 & 43/2025/TT-BYT)",
+          "form_code": "TT 33/2015/TT-BYT & TT 43/2025/TT-BYT",
+          "doc_year": "2025",
+          "status": "session_verified",
+          "source": "session:medical_research",
+          "notes": "Tuyến y tế cơ sở xã/phường; phân biệt với Trung tâm Y tế (Health Center)"
+        }
+      ],
       "notes": "Tuyến y tế cơ sở xã/phường; phân biệt với Trung tâm Y tế (Health Center)",
-      "source": "session:medical_research",
-      "doc_year": "2025",
-      "form_code": "TT 33/2015/TT-BYT & TT 43/2025/TT-BYT"
+      "source": "session:medical_research"
     },
     {
       "id": "usmed-tram-y-te-xa-tam-phu-tam-phu-commune-heal",
       "vi": "Trạm y tế xã Tam Phú",
       "en": "Tam Phu Commune Health Station",
       "doc_types": [
-        "HEALTH_FACILITY",
-        "BC"
+        "BC",
+        "HEALTH_FACILITY"
       ],
+      "doc_year": "2020",
+      "form_code": "Mẫu Nơi sinh (Bệnh viện)",
       "form_variant": "Chuẩn Nơi sinh Hộ tịch + Bộ Y tế",
       "direction_origin": "bidirectional",
       "status": "session_verified",
-      "notes": "Trật tự từ chuẩn: [Tên xã] Commune Health Station",
-      "source": "session:medical_research",
-      "doc_year": "2020",
-      "form_code": "Mẫu Nơi sinh (Bệnh viện)"
-    },
-    {
-      "id": "usmed-benh-vien-da-khoa-general-hospital",
-      "vi": "Bệnh viện Đa khoa",
-      "en": "General Hospital",
-      "doc_types": [
-        "HEALTH_FACILITY",
-        "BC",
-        "GKSDĐ"
+      "tags": [
+        "address",
+        "medical"
       ],
-      "form_variant": "Theo mẫu Vạn Hạnh / Cái Nước trong corpus",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "notes": "VD: Van Hanh General Hospital, Cai Nuoc District General Hospital",
-      "source": "corpus:civil_status",
-      "doc_year": "2020",
-      "form_code": "Mẫu Nơi sinh (Bệnh viện)"
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "Chuẩn Nơi sinh Hộ tịch + Bộ Y tế",
+          "form_code": "Mẫu Nơi sinh (Bệnh viện)",
+          "doc_year": "2020",
+          "status": "session_verified",
+          "source": "session:medical_research",
+          "notes": "Trật tự từ chuẩn: [Tên xã] Commune Health Station"
+        }
+      ],
+      "notes": "Trật tự từ chuẩn: [Tên xã] Commune Health Station",
+      "source": "session:medical_research"
     }
   ]
 }

@@ -1,6 +1,32 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "packs": [
+    {
+      "id": "shared_core",
+      "name": "Thuật ngữ dùng chung (Shared Core)",
+      "description": "Các thuật ngữ và cụm từ xuất hiện ở nhiều loại văn bản khác nhau.",
+      "file": "packs/shared_core.json",
+      "doc_types": [
+        "BANG",
+        "BC",
+        "BS",
+        "BTP/HT-2006-KS.1",
+        "BTT",
+        "DKKH",
+        "GBCO",
+        "GCKH",
+        "GKSDĐ",
+        "LLTP2",
+        "QDCC",
+        "QDXN",
+        "QSDĐ",
+        "TLCC",
+        "TLKH",
+        "TLKS",
+        "TP/HT 3",
+        "TP/HT6"
+      ]
+    },
     {
       "id": "birth_certificates",
       "name": "Giấy khai sinh & Trích lục",
