@@ -1,6 +1,6 @@
 {
   "pack_id": "marriage_certificates",
-  "name": "Giấy chứng nhận Kết hôn",
+  "name": "Kết hôn & Tình trạng Hôn nhân",
   "entries": [
     {
       "id": "dkkh-chong-husband",
@@ -43,16 +43,18 @@
       "en": "Ethnic group:",
       "doc_types": [
         "DKKH",
-        "GCKH"
+        "GCKH",
+        "XNTTHN"
       ],
       "doc_year": "2026",
-      "form_code": "GCKH-2026",
-      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "form_code": "GCKH-2026 | UBND-XNTTHN",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
         "civil-status",
         "marriage",
+        "personal-info",
         "print-ready"
       ],
       "occurrences": [
@@ -67,10 +69,21 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Marriage Certificate (2026): Ethnic group label."
+        },
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn dân tộc trên XNTTHN."
         }
       ],
-      "notes": "Print-ready IC(1) Marriage Certificate (2026): Ethnic group label.",
-      "source": "sample:ic_print_ready"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Ethnic group label. | Nhãn dân tộc trên XNTTHN.",
+      "source": "sample:ic_print_ready; sample:xntthn_yenly_2026"
     },
     {
       "id": "dkkh-giay-to-tuy-than-personal-identity-do",
@@ -253,16 +266,19 @@
       "en": "Date of birth:",
       "doc_types": [
         "DKKH",
-        "GCKH"
+        "GCKH",
+        "XNTTHN"
       ],
       "doc_year": "2026",
-      "form_code": "GCKH-2026",
-      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "form_code": "GCKH-2026 | UBND-XNTTHN",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
         "civil-status",
+        "date-time",
         "marriage",
+        "personal-info",
         "print-ready"
       ],
       "occurrences": [
@@ -277,10 +293,21 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Marriage Certificate (2026): Date of birth label."
+        },
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn ngày tháng năm sinh trên XNTTHN."
         }
       ],
-      "notes": "Print-ready IC(1) Marriage Certificate (2026): Date of birth label.",
-      "source": "sample:ic_print_ready"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Date of birth label. | Nhãn ngày tháng năm sinh trên XNTTHN.",
+      "source": "sample:ic_print_ready; sample:xntthn_yenly_2026"
     },
     {
       "id": "dkkh-noi-cu-tru-place-of-residence",
@@ -288,16 +315,19 @@
       "en": "Place of residence:",
       "doc_types": [
         "DKKH",
-        "GCKH"
+        "GCKH",
+        "XNTTHN"
       ],
       "doc_year": "2026",
-      "form_code": "GCKH-2026",
-      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "form_code": "GCKH-2026 | UBND-XNTTHN",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "address",
         "civil-status",
         "marriage",
+        "personal-info",
         "print-ready"
       ],
       "occurrences": [
@@ -312,10 +342,21 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of residence label."
+        },
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn nơi cư trú trên XNTTHN."
         }
       ],
-      "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of residence label.",
-      "source": "sample:ic_print_ready"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of residence label. | Nhãn nơi cư trú trên XNTTHN.",
+      "source": "sample:ic_print_ready; sample:xntthn_yenly_2026"
     },
     {
       "id": "dkkh-noi-dang-ky-ket-hon-place-of-marriage-re",
@@ -358,16 +399,18 @@
       "en": "Nationality:",
       "doc_types": [
         "DKKH",
-        "GCKH"
+        "GCKH",
+        "XNTTHN"
       ],
       "doc_year": "2026",
-      "form_code": "GCKH-2026",
-      "form_variant": "Giấy chứng nhận kết hôn (2026)",
+      "form_code": "GCKH-2026 | UBND-XNTTHN",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
         "civil-status",
         "marriage",
+        "personal-info",
         "print-ready"
       ],
       "occurrences": [
@@ -382,10 +425,21 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Marriage Certificate (2026): Nationality label."
+        },
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn quốc tịch trên XNTTHN."
         }
       ],
-      "notes": "Print-ready IC(1) Marriage Certificate (2026): Nationality label.",
-      "source": "sample:ic_print_ready"
+      "notes": "Print-ready IC(1) Marriage Certificate (2026): Nationality label. | Nhãn quốc tịch trên XNTTHN.",
+      "source": "sample:ic_print_ready; sample:xntthn_yenly_2026"
     },
     {
       "id": "dkkh-vo-wife",
@@ -1621,6 +1675,386 @@
       ],
       "notes": "",
       "source": "media_1796625275145_bf2c7e35.docx"
+    },
+    {
+      "id": "xntthn-cong-chuc-tu-phap-ho-tich-judicial-civil-statu",
+      "vi": "Công chức Tư pháp - Hộ tịch",
+      "en": "Judicial – Civil Status Officer",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Chức danh công chức đề nghị cấp XNTTHN."
+        }
+      ],
+      "notes": "Chức danh công chức đề nghị cấp XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-giay-nay-duoc-su-dung-de-this-certificate-is-",
+      "vi": "Giấy này được sử dụng để:",
+      "en": "This certificate is used to:",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn mục đích sử dụng XNTTHN."
+        }
+      ],
+      "notes": "Nhãn mục đích sử dụng XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-giay-to-tuy-than-personal-identity-do",
+      "vi": "Giấy tờ tùy thân:",
+      "en": "Personal Identity Document:",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn giấy tờ tùy thân (CCCD/CMND/Hộ chiếu)."
+        }
+      ],
+      "notes": "Nhãn giấy tờ tùy thân (CCCD/CMND/Hộ chiếu).",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-giay-xac-nhan-tinh-trang-hon-nhan-certificate-of-marit",
+      "vi": "GIẤY XÁC NHẬN TÌNH TRẠNG HÔN NHÂN",
+      "en": "CERTIFICATE OF MARITAL STATUS",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Tiêu đề chính Giấy xác nhận tình trạng hôn nhân."
+        }
+      ],
+      "notes": "Tiêu đề chính Giấy xác nhận tình trạng hôn nhân.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-giay-xac-nhan-tinh-trang-hon-nhan-co-gia-tri-den-the-certificate-of-m",
+      "vi": "Giấy xác nhận tình trạng hôn nhân có giá trị đến thời điểm thay đổi tình trạng hôn nhân hoặc 06 tháng kể từ ngày cấp, tùy theo thời điểm nào đến trước.",
+      "en": "The certificate of marital status is valid until the time of the change in marital status or will be expired after 06 months from the date of issuance, depending on whichever comes sooner.",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "date-time",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Điều khoản thời hạn hiệu lực chuẩn của XNTTHN."
+        }
+      ],
+      "notes": "Điều khoản thời hạn hiệu lực chuẩn của XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-gioi-tinh-gender",
+      "vi": "Giới tính:",
+      "en": "Gender:",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn giới tính trên XNTTHN."
+        }
+      ],
+      "notes": "Nhãn giới tính trên XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-hien-tai-chua-dang-ky-ket-hon-voi-ai-she-currently-has-no",
+      "vi": "Hiện tại chưa đăng ký kết hôn với ai.",
+      "en": "She currently has not registered a marriage with anyone yet.",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Cụm xác nhận hiện tại chưa đăng ký kết hôn."
+        }
+      ],
+      "notes": "Cụm xác nhận hiện tại chưa đăng ký kết hôn.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-ho-chu-dem-ten-surname-middle-name-",
+      "vi": "Họ, chữ đệm, tên:",
+      "en": "Surname, middle name, and first name:",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn họ chữ đệm tên trên XNTTHN."
+        }
+      ],
+      "notes": "Nhãn họ chữ đệm tên trên XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-nguoi-ky-giay-xac-nhan-the-certificate-is-s",
+      "vi": "NGƯỜI KÝ GIẤY XÁC NHẬN",
+      "en": "THE CERTIFICATE IS SIGNED BY",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn người ký trên XNTTHN."
+        }
+      ],
+      "notes": "Nhãn người ký trên XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-tinh-trang-hon-nhan-marital-status",
+      "vi": "Tình trạng hôn nhân:",
+      "en": "Marital status:",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Nhãn tình trạng hôn nhân."
+        }
+      ],
+      "notes": "Nhãn tình trạng hôn nhân.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-xac-nhan-hereby-certifies",
+      "vi": "XÁC NHẬN",
+      "en": "HEREBY CERTIFIES:",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Từ khóa xác nhận trên XNTTHN."
+        }
+      ],
+      "notes": "Từ khóa xác nhận trên XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
+    },
+    {
+      "id": "xntthn-xet-de-nghi-cua-in-consideration-of-",
+      "vi": "Xét đề nghị của",
+      "en": "In consideration of the request by:",
+      "doc_types": [
+        "XNTTHN"
+      ],
+      "doc_year": "2026",
+      "form_code": "UBND-XNTTHN",
+      "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "XNTTHN"
+          ],
+          "form_variant": "Giấy xác nhận tình trạng hôn nhân (2026)",
+          "form_code": "UBND-XNTTHN",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:xntthn_yenly_2026",
+          "notes": "Cụm mở đầu căn cứ xét đề nghị cấp XNTTHN."
+        }
+      ],
+      "notes": "Cụm mở đầu căn cứ xét đề nghị cấp XNTTHN.",
+      "source": "sample:xntthn_yenly_2026"
     }
   ]
 }

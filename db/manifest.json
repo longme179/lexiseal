@@ -20,6 +20,7 @@
         "LLTP2",
         "QDCC",
         "QDXN",
+        "QSDD",
         "QSDĐ",
         "THUE_MON_BAI",
         "THUE_TNDN",
@@ -48,14 +49,15 @@
     },
     {
       "id": "marriage_certificates",
-      "name": "Giấy chứng nhận Kết hôn",
-      "description": "Giấy chứng nhận kết hôn, đăng ký kết hôn các thời kỳ (TP/HT6, TP/HT-2010, mẫu mới).",
+      "name": "Kết hôn & Tình trạng Hôn nhân",
+      "description": "Giấy chứng nhận kết hôn, đăng ký kết hôn, trích lục kết hôn và giấy xác nhận tình trạng hôn nhân (XNTTHN).",
       "file": "packs/marriage_certificates.json",
       "doc_types": [
         "DKKH",
         "GCKH",
         "TLKH",
-        "TP/HT6"
+        "TP/HT6",
+        "XNTTHN"
       ]
     },
     {
@@ -87,6 +89,7 @@
         "BTT",
         "GBCO",
         "QDXN",
+        "QSDD",
         "QSDĐ"
       ]
     },
@@ -111,6 +114,17 @@
         "GCN",
         "HOC_BA_THCS",
         "THE_HS"
+      ]
+    },
+    {
+      "id": "corporate_and_passports",
+      "name": "Hồ sơ Doanh nghiệp & Hộ chiếu",
+      "description": "Giấy chứng nhận đăng ký doanh nghiệp (BVI/HK), Apostille, Sổ đăng ký Giám đốc và Hộ chiếu.",
+      "file": "packs/corporate_and_passports.json",
+      "doc_types": [
+        "CORP_CERT",
+        "PASSPORT",
+        "REG_DIRECTORS"
       ]
     },
     {

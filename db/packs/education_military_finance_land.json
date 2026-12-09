@@ -695,6 +695,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "gbco-bo-sung-phi-dich-vu-dot-2-supplementary-paymen",
+      "vi": "Bổ sung phí dịch vụ đợt 2",
+      "en": "Supplementary payment for the second installment of the service fee",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "credit-note",
+        "finance",
+        "tt200-2014"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2025–2026, Mẫu số 01-TT): NEW payment reason (GBCO-00015)."
+        }
+      ],
+      "notes": "Verified sample GBCO (2025–2026, Mẫu số 01-TT): NEW payment reason (GBCO-00015).",
+      "source": "sample:gbco_2025_2026"
+    },
+    {
       "id": "gbco-cong-ty-tnhh-happy-citizen-happy-citizen-compan",
       "vi": "CÔNG TY TNHH HAPPY CITIZEN",
       "en": "HAPPY CITIZEN COMPANY LIMITED",
@@ -1134,9 +1168,9 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025, 2026",
+      "doc_year": "2014, 2025, 2026",
       "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Dùng chung 2 biểu mẫu",
+      "form_variant": "Dùng chung 3 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -1168,9 +1202,20 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Form code."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
+          "doc_year": "2014",
+          "status": "verified_sample",
+          "source": "sample:gbco_2025_2026",
+          "notes": "Verified sample GBCO (2025–2026, Mẫu số 01-TT): Form code."
         }
       ],
-      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Form code.",
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Form code. | Verified sample GBCO (2025–2026, Mẫu số 01-TT): Form code.",
       "source": "translation_algorithm.md; sample:gbco_2025_2026"
     },
     {
@@ -3481,6 +3526,824 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "qsdd-1-thua-dat-1-land-parcel",
+      "vi": "1. Thửa đất:",
+      "en": "1. Land Parcel:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Tiểu mục thông tin thửa đất."
+        }
+      ],
+      "notes": "Tiểu mục thông tin thửa đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-2-nha-o-2-residential-house",
+      "vi": "2. Nhà ở:",
+      "en": "2. Residential House:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Tiểu mục nhà ở trên Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Tiểu mục nhà ở trên Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-3-cong-trinh-xay-dung-khac-other-construction-w",
+      "vi": "3. Công trình xây dựng khác:",
+      "en": "Other construction works:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Tiểu mục công trình xây dựng khác."
+        }
+      ],
+      "notes": "Tiểu mục công trình xây dựng khác.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-4-rung-san-xuat-la-rung-trong-4-planted-production",
+      "vi": "4. Rừng sản xuất là rừng trồng:",
+      "en": "4. Planted production forest:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Tiểu mục rừng sản xuất là rừng trồng."
+        }
+      ],
+      "notes": "Tiểu mục rừng sản xuất là rừng trồng.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-5-cay-lau-nam-5-perennial-crops",
+      "vi": "5. Cây lâu năm:",
+      "en": "5. Perennial crops:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Tiểu mục cây lâu năm."
+        }
+      ],
+      "notes": "Tiểu mục cây lâu năm.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-6-ghi-chu-6-note",
+      "vi": "6. Ghi chú:",
+      "en": "6. Note:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Tiểu mục ghi chú trên Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Tiểu mục ghi chú trên Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-a-thua-dat-so-a-land-parcel-no",
+      "vi": "a) Thửa đất số:",
+      "en": "a) Land Parcel No.:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Số hiệu thửa đất."
+        }
+      ],
+      "notes": "Số hiệu thửa đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-b-dia-chi-b-address",
+      "vi": "b) Địa chỉ:",
+      "en": "b) Address:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Địa chỉ thửa đất."
+        }
+      ],
+      "notes": "Địa chỉ thửa đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-c-dien-tich-c-area",
+      "vi": "c) Diện tích:",
+      "en": "c) Area:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Diện tích thửa đất."
+        }
+      ],
+      "notes": "Diện tích thửa đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-cmnd-so-id-card-no",
+      "vi": "CMND số:",
+      "en": "ID Card No.:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Nhãn số CMND trên Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Nhãn số CMND trên Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-cong-nhan-qsdd-nhu-giao-dat-co-thu-tien-su-dung--the-land-use-rights-",
+      "vi": "Công nhận QSDĐ như giao đất có thu tiền sử dụng đất",
+      "en": "The land use rights were recognized by the State as allocated land with collection of land use levy.",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Cụm từ chuẩn về nguồn gốc sử dụng đất."
+        }
+      ],
+      "notes": "Cụm từ chuẩn về nguồn gốc sử dụng đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-d-hinh-thuc-su-dung-d-use-form",
+      "vi": "d) Hình thức sử dụng:",
+      "en": "d) Use Form:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Hình thức sử dụng đất (riêng/chung)."
+        }
+      ],
+      "notes": "Hình thức sử dụng đất (riêng/chung).",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-d-muc-dich-su-dung-d-land-use-purpose",
+      "vi": "đ) Mục đích sử dụng:",
+      "en": "đ) Land Use Purpose:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Mục đích sử dụng đất."
+        }
+      ],
+      "notes": "Mục đích sử dụng đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-dat-o-tai-nong-thon-residential-land-in-",
+      "vi": "Đất ở tại nông thôn",
+      "en": "Residential land in rural area",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Loại đất ở tại nông thôn (ONT)."
+        }
+      ],
+      "notes": "Loại đất ở tại nông thôn (ONT).",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-dia-chi-thuong-tru-place-of-permanent-r",
+      "vi": "Địa chỉ thường trú:",
+      "en": "Place of permanent residence:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Nhãn địa chỉ thường trú trên Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Nhãn địa chỉ thường trú trên Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-e-thoi-han-su-dung-e-use-term",
+      "vi": "e) Thời hạn sử dụng:",
+      "en": "e) Use term:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Thời hạn sử dụng đất."
+        }
+      ],
+      "notes": "Thời hạn sử dụng đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-g-nguon-goc-su-dung-g-origin-of-land-use",
+      "vi": "g) Nguồn gốc sử dụng:",
+      "en": "g) Origin of Land Use:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Nguồn gốc sử dụng đất."
+        }
+      ],
+      "notes": "Nguồn gốc sử dụng đất.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-giam-doc-director",
+      "vi": "GIÁM ĐỐC",
+      "en": "DIRECTOR",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Chức danh Giám đốc Văn phòng Đăng ký đất đai ký biến động."
+        }
+      ],
+      "notes": "Chức danh Giám đốc Văn phòng Đăng ký đất đai ký biến động.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-giay-chung-nhan-quyen-su-dung-dat-quyen-so-huu-n-certificate-of-land-",
+      "vi": "GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT QUYỀN SỞ HỮU NHÀ Ở VÀ TÀI SẢN KHÁC GẮN LIỀN VỚI ĐẤT",
+      "en": "CERTIFICATE OF LAND-USE RIGHTS AND THE OWNERSHIP OF THE RESIDENTIAL HOUSE AND OTHER LAND-ATTACHED PROPERTIES",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Tiêu đề chính Giấy chứng nhận QSDĐ (bìa hồng)."
+        }
+      ],
+      "notes": "Tiêu đề chính Giấy chứng nhận QSDĐ (bìa hồng).",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-i-nguoi-su-dung-dat-chu-so-huu-nha-o-va-tai-san--name-of-the-land-use",
+      "vi": "I. Người sử dụng đất, chủ sở hữu nhà ở và tài sản khác gắn liền với đất",
+      "en": "Name of the land user and the owner of the residential house and other land-attached properties:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Mục I trên trang 1 Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Mục I trên trang 1 Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-ii-thua-dat-nha-o-va-tai-san-khac-gan-lien-voi-d-land-parcel-resident",
+      "vi": "II. Thửa đất, nhà ở và tài sản khác gắn liền với đất",
+      "en": "Land parcel, residential house, and other land-attached properties",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Mục II trên trang 2 Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Mục II trên trang 2 Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-iii-so-do-thua-dat-nha-o-va-tai-san-khac-gan-lie-iii-diagram-of-the-l",
+      "vi": "III. Sơ đồ thửa đất, nhà ở và tài sản khác gắn liền với đất",
+      "en": "III. Diagram of the land parcel, the residential house, and other land-attached properties",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Mục III sơ đồ thửa đất trên trang 3."
+        }
+      ],
+      "notes": "Mục III sơ đồ thửa đất trên trang 3.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-iv-nhung-thay-doi-sau-khi-cap-giay-chung-nhan-iv-changes-after-the",
+      "vi": "IV. Những thay đổi sau khi cấp giấy chứng nhận",
+      "en": "IV. Changes after the Certificate is issued",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Mục IV biến động sau khi cấp Giấy chứng nhận."
+        }
+      ],
+      "notes": "Mục IV biến động sau khi cấp Giấy chứng nhận.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-lau-dai-long-term",
+      "vi": "Lâu dài",
+      "en": "Long-term",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "date-time"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Thời hạn sử dụng đất lâu dài."
+        }
+      ],
+      "notes": "Thời hạn sử dụng đất lâu dài.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-nguoi-duoc-cap-giay-chung-nhan-khong-duoc-sua-ch-the-person-to-whom-t",
+      "vi": "Người được cấp Giấy chứng nhận không được sửa chữa, tẩy xóa hoặc bổ sung bất kỳ nội dung nào trong Giấy chứng nhận; khi bị mất hoặc hư hỏng Giấy chứng nhận phải khai báo ngay với cơ quan cấp Giấy.",
+      "en": "The person to whom the Certificate is issued shall not make any alterations, erasures or additions to the contents of the Certificate; in the event of loss of or damage to the Certificate, such person shall immediately report to the issuing authority.",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Lưu ý pháp lý ở trang 4 bìa hồng Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Lưu ý pháp lý ở trang 4 bìa hồng Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-noi-dung-thay-doi-va-co-so-phap-ly-contents-of-changes-",
+      "vi": "Nội dung thay đổi và cơ sở pháp lý",
+      "en": "Contents of changes and legal foundation",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Cột trái bảng biến động trang 3-4."
+        }
+      ],
+      "notes": "Cột trái bảng biến động trang 3-4.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
       "id": "qsdd-pho-giam-doc-trung-tam-phuc-vu-hanh-chinh-cong-x-deputy-director-of-t",
       "vi": "PHÓ GIÁM ĐỐC TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG XÃ",
       "en": "DEPUTY DIRECTOR OF THE PUBLIC ADMINISTRATION SERVICE CENTER OF COMMUNE",
@@ -3511,6 +4374,163 @@
       ],
       "notes": "",
       "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx"
+    },
+    {
+      "id": "qsdd-so-vao-so-cap-gcn-ref-no-in-the-certif",
+      "vi": "Số vào sổ cấp GCN:",
+      "en": "Ref. No. in the Certificate Issuance Book:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Số vào sổ cấp Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Số vào sổ cấp Giấy chứng nhận QSDĐ.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-su-dung-chung-common",
+      "vi": "Sử dụng chung:",
+      "en": "common:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Diện tích sử dụng chung."
+        }
+      ],
+      "notes": "Diện tích sử dụng chung.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-su-dung-rieng-private",
+      "vi": "Sử dụng riêng:",
+      "en": "Private:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Diện tích sử dụng riêng."
+        }
+      ],
+      "notes": "Diện tích sử dụng riêng.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-to-ban-do-so-map-sheet-no",
+      "vi": "Tờ bản đồ số:",
+      "en": "Map sheet No.:",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Số hiệu tờ bản đồ địa chính."
+        }
+      ],
+      "notes": "Số hiệu tờ bản đồ địa chính.",
+      "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-xac-nhan-cua-co-quan-co-tham-quyen-authentication-of-th",
+      "vi": "Xác nhận của cơ quan có thẩm quyền",
+      "en": "Authentication of the competent authority",
+      "doc_types": [
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023",
+      "form_code": "TT 23/2014/TT-BTNMT",
+      "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Cột phải bảng biến động trang 3-4."
+        }
+      ],
+      "notes": "Cột phải bảng biến động trang 3-4.",
+      "source": "sample:qsdd_yenly_2016_2023"
     }
   ]
 }

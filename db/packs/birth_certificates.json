@@ -301,6 +301,41 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "bc-giay-khai-sinh-ban-sao-birth-certificate-th",
+      "vi": "GIẤY KHAI SINH (BẢN SAO)",
+      "en": "BIRTH CERTIFICATE (THE COPY)",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "copy-status",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Tiêu đề Giấy khai sinh bản sao mẫu TP/HT 3."
+        }
+      ],
+      "notes": "Tiêu đề Giấy khai sinh bản sao mẫu TP/HT 3.",
+      "source": "sample:gks_yenly_1995"
+    },
+    {
       "id": "bc-giay-khai-sinh-birth-certificate",
       "vi": "GIẤY KHAI SINH",
       "en": "BIRTH CERTIFICATE",
@@ -512,6 +547,40 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "bc-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-cu-full-name-age-perman",
+      "vi": "Họ, tên, tuổi, nơi thường trú, số giấy chứng minh của người đứng khai:",
+      "en": "Full name, age, permanent residence, ID Card No. of the Declarant:",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Mục thông tin người đi khai sinh trên mẫu TP/HT 3."
+        }
+      ],
+      "notes": "Mục thông tin người đi khai sinh trên mẫu TP/HT 3.",
+      "source": "sample:gks_yenly_1995"
+    },
+    {
       "id": "bc-ho-va-ten-cha-full-name-of-the-fat",
       "vi": "Họ và tên cha",
       "en": "Full name of the Father",
@@ -647,37 +716,38 @@
       "source": "sample:ic_print_ready"
     },
     {
-      "id": "bc-nam-sinh-year-of-birth",
-      "vi": "Năm sinh:",
-      "en": "Year of birth:",
+      "id": "bc-mau-tp-ht-3-form-tp-ht-3",
+      "vi": "Mẫu TP/HT 3",
+      "en": "Form TP/HT 3",
       "doc_types": [
-        "BC"
+        "BC",
+        "BS"
       ],
-      "doc_year": "2026",
-      "form_code": "BTP/KS/20920",
-      "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
       "direction_origin": "vi->en",
-      "status": "definitive",
+      "status": "verified_sample",
       "tags": [
-        "birth",
         "civil-status",
-        "print-ready"
+        "header"
       ],
       "occurrences": [
         {
           "doc_types": [
-            "BC"
+            "BC",
+            "BS"
           ],
-          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
-          "form_code": "BTP/KS/20920",
-          "doc_year": "2026",
-          "status": "definitive",
-          "source": "sample:ic_print_ready",
-          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent year/date of birth label."
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Ký hiệu mẫu Giấy khai sinh năm 1995."
         }
       ],
-      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent year/date of birth label.",
-      "source": "sample:ic_print_ready"
+      "notes": "Ký hiệu mẫu Giấy khai sinh năm 1995.",
+      "source": "sample:gks_yenly_1995"
     },
     {
       "id": "bc-noi-dang-ky-khai-sinh-place-of-birth-regis",
@@ -744,6 +814,40 @@
       ],
       "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Place of birth label.",
       "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-phan-ke-khai-ve-cha-me-parents-related-reco",
+      "vi": "Phần kê khai về cha mẹ",
+      "en": "Parents-related records",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Tiêu đề bảng thông tin cha mẹ trên mẫu TP/HT 3."
+        }
+      ],
+      "notes": "Tiêu đề bảng thông tin cha mẹ trên mẫu TP/HT 3.",
+      "source": "sample:gks_yenly_1995"
     },
     {
       "id": "bc-province-city-province-city",
@@ -1048,6 +1152,40 @@
       ],
       "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Personal identification number label.",
       "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "bc-tem-chung-thu-stamp",
+      "vi": "TEM CHỨNG THƯ",
+      "en": "STAMP",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "seal"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Nhãn tem chứng thư dán trên GKS 1995."
+        }
+      ],
+      "notes": "Nhãn tem chứng thư dán trên GKS 1995.",
+      "source": "sample:gks_yenly_1995"
     },
     {
       "id": "bc-uy-ban-nhan-dan-xa-phuong-people-s-committee",
@@ -2419,6 +2557,142 @@
       "source": "media_1796625275145_55851458.docx"
     },
     {
+      "id": "rev-nam-hay-nu-male-or-female",
+      "vi": "Nam hay nữ",
+      "en": "Male or Female",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Nhãn giới tính trên mẫu TP/HT 3."
+        }
+      ],
+      "notes": "Nhãn giới tính trên mẫu TP/HT 3.",
+      "source": "sample:gks_yenly_1995"
+    },
+    {
+      "id": "rev-nguoi-cha-father",
+      "vi": "Người cha",
+      "en": "Father",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Cột thông tin người cha trên mẫu TP/HT 3."
+        }
+      ],
+      "notes": "Cột thông tin người cha trên mẫu TP/HT 3.",
+      "source": "sample:gks_yenly_1995"
+    },
+    {
+      "id": "rev-nguoi-dung-khai-ky-declarant-s-signatur",
+      "vi": "Người đứng khai ký",
+      "en": "Declarant's Signature",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Chữ ký người đứng khai sinh."
+        }
+      ],
+      "notes": "Chữ ký người đứng khai sinh.",
+      "source": "sample:gks_yenly_1995"
+    },
+    {
+      "id": "rev-nguoi-me-mother",
+      "vi": "Người mẹ",
+      "en": "Mother",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "1995",
+      "form_code": "TP/HT 3",
+      "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Cột thông tin người mẹ trên mẫu TP/HT 3."
+        }
+      ],
+      "notes": "Cột thông tin người mẹ trên mẫu TP/HT 3.",
+      "source": "sample:gks_yenly_1995"
+    },
+    {
       "id": "tlks-ghi-chu-trich-sao-tu-so-khai-sinh-note-making-the-extr",
       "vi": "Ghi chú: Trích sao từ Sổ khai sinh",
       "en": "Note: Making the extract from the Birth Register",
@@ -2778,7 +3052,6 @@
       "vi": "Nam hay Nữ",
       "en": "Male or Female",
       "doc_types": [
-        "BS",
         "TP/HT 3"
       ],
       "doc_year": "1993",
@@ -2792,7 +3065,6 @@
       "occurrences": [
         {
           "doc_types": [
-            "BS",
             "TP/HT 3"
           ],
           "form_variant": "TP/HT 3 (1993)",
@@ -2811,7 +3083,6 @@
       "vi": "Người cha",
       "en": "FATHER",
       "doc_types": [
-        "BS",
         "TP/HT 3"
       ],
       "doc_year": "1993",
@@ -2825,7 +3096,6 @@
       "occurrences": [
         {
           "doc_types": [
-            "BS",
             "TP/HT 3"
           ],
           "form_variant": "TP/HT 3 (1993)",
@@ -2844,7 +3114,6 @@
       "vi": "Người đứng khai ký",
       "en": "Birth Declarant",
       "doc_types": [
-        "BS",
         "TP/HT 3"
       ],
       "doc_year": "1993",
@@ -2858,7 +3127,6 @@
       "occurrences": [
         {
           "doc_types": [
-            "BS",
             "TP/HT 3"
           ],
           "form_variant": "TP/HT 3 (1993)",
@@ -2877,7 +3145,6 @@
       "vi": "Người mẹ",
       "en": "MOTHER",
       "doc_types": [
-        "BS",
         "TP/HT 3"
       ],
       "doc_year": "1993",
@@ -2891,7 +3158,6 @@
       "occurrences": [
         {
           "doc_types": [
-            "BS",
             "TP/HT 3"
           ],
           "form_variant": "TP/HT 3 (1993)",
@@ -3044,15 +3310,17 @@
       "vi": "Tuổi",
       "en": "Age",
       "doc_types": [
+        "BC",
         "BS",
         "TP/HT 3"
       ],
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3",
-      "form_variant": "TP/HT 3 (1993)",
+      "doc_year": "1993, 1995",
+      "form_code": "Mẫu TP/HT 3 | TP/HT 3",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
+        "civil-status",
         "personal-info"
       ],
       "occurrences": [
@@ -3067,10 +3335,22 @@
           "status": "verified_sample",
           "source": "media_1796625275145_3df496b6.docx",
           "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi"
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Dòng tuổi (năm sinh) của cha/mẹ trên mẫu TP/HT 3."
         }
       ],
-      "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi",
-      "source": "media_1796625275145_3df496b6.docx"
+      "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi | Dòng tuổi (năm sinh) của cha/mẹ trên mẫu TP/HT 3.",
+      "source": "media_1796625275145_3df496b6.docx; sample:gks_yenly_1995"
     }
   ]
 }

@@ -64,11 +64,11 @@ func TestAutoSeedingAndStoreParity(t *testing.T) {
 	}
 
 	meta := store.GetMeta()
-	if len(meta.Packs) != 9 {
-		t.Fatalf("expected 9 seeded packs, got %d", len(meta.Packs))
+	if len(meta.Packs) != 10 {
+		t.Fatalf("expected 10 seeded packs, got %d", len(meta.Packs))
 	}
-	if meta.TotalEntries < 719 {
-		t.Fatalf("expected >= 719 seeded entries, got %d", meta.TotalEntries)
+	if meta.TotalEntries < 836 {
+		t.Fatalf("expected >= 836 seeded entries, got %d", meta.TotalEntries)
 	}
 	if len(meta.Tags) == 0 {
 		t.Fatal("expected non-empty meta.Tags")
@@ -310,7 +310,7 @@ func TestHTTPEndpoints(t *testing.T) {
 	var meta MetaResponse
 	_ = json.NewDecoder(resp.Body).Decode(&meta)
 	_ = resp.Body.Close()
-	if len(meta.Packs) != 9 || meta.TotalEntries < 719 || meta.Storage.OSPaths.Linux == "" {
+	if len(meta.Packs) != 10 || meta.TotalEntries < 836 || meta.Storage.OSPaths.Linux == "" {
 		t.Fatalf("unexpected meta: %+v", meta)
 	}
 

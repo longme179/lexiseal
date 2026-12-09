@@ -77,18 +77,19 @@ Copy that folder (or export/import `pack=user` JSON) to migrate your personal di
 
 ## Modular Database (`db/`)
 
-`db/manifest.json` (`schema_version: "2.0"`) indexes **9 packs** (**719 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
+`db/manifest.json` (`schema_version: "2.0"`) indexes **10 packs** (**836 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
 
 | Pack ID | Name | Document Types |
 |---|---|---|
-| `shared_core` | Thuật ngữ dùng chung (Shared Core) | `BANG`, `BC`, `BCTC`, `BS`, `BTT`, `DKKH`, `GBCO`, `GCKH`, `GCN`, `GKSDĐ`, `HOC_BA_THCS`, `LLTP2`, `QDCC`, `QDXN`, `QSDĐ`, `THE_HS`, `THUE_MON_BAI`, `THUE_TNDN`, `TLCC`, `TLKS` |
+| `shared_core` | Thuật ngữ dùng chung (Shared Core) | `BANG`, `BC`, `BCTC`, `BS`, `BTT`, `DKKH`, `GBCO`, `GCKH`, `GCN`, `GKSDĐ`, `HOC_BA_THCS`, `LLTP2`, `QDCC`, `QDXN`, `QSDD`, `QSDĐ`, `THE_HS`, `THUE_MON_BAI`, `THUE_TNDN`, `TLCC`, `TLKS` |
 | `birth_certificates` | Giấy khai sinh & Trích lục | `BC`, `BS`, `BTP/HT-2006-KS.1`, `GKSDĐ`, `HEALTH_FACILITY`, `TLKS`, `TP/HT 3` |
-| `marriage_certificates` | Giấy chứng nhận Kết hôn | `DKKH`, `GCKH`, `TLKH`, `TP/HT6` |
+| `marriage_certificates` | Kết hôn & Tình trạng Hôn nhân | `DKKH`, `GCKH`, `TLKH`, `TP/HT6`, `XNTTHN` |
 | `civil_status_corrections` | Cải chính Hộ tịch | `QDCC`, `TLCC` |
 | `police_checks` | Lý lịch Tư pháp số 2 | `LLTP2` |
-| `education_military_finance_land` | Giáo dục, Quân đội, Tài chính & Đất đai | `BANG`, `BTT`, `GBCO`, `QDXN`, `QSDĐ` |
+| `education_military_finance_land` | Giáo dục, Quân đội, Tài chính & Đất đai | `BANG`, `BTT`, `GBCO`, `QDXN`, `QSDD`, `QSDĐ` |
 | `financial_statements_and_tax` | Báo cáo Tài chính & Thuế | `BCTC`, `THUE_MON_BAI`, `THUE_TNDN` |
 | `cards_and_certificates` | Thẻ, Chứng nhận & Học bạ | `BHYT`, `GCN`, `HOC_BA_THCS`, `THE_HS` |
+| `corporate_and_passports` | Hồ sơ Doanh nghiệp & Hộ chiếu | `CORP_CERT`, `PASSPORT`, `REG_DIRECTORS` |
 | `us_legal_and_medical` | Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE) | `BC`, `GKSDĐ`, `HEALTH_FACILITY`, `TLKS`, `US_COURT_TX`, `US_MARRIAGE_MD`, `US_MARRIAGE_UT` |
 
 ## Documentation

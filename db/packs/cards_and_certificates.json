@@ -70,13 +70,13 @@
     {
       "id": "card-bo-sung-ho-so-xin-visa-du-lich-o-canada-to-supplement-the-ap",
       "vi": "Bổ sung hồ sơ xin visa du lịch ở Canada.",
-      "en": "To supplement the application documents for a Canadian tourist visa.",
+      "en": "Submitting additional documents for a Canadian tourist visa.",
       "doc_types": [
         "GCN"
       ],
       "doc_year": "2026",
       "form_code": "Số 12/GCN-THSG",
-      "form_variant": "Giấy chứng nhận học sinh (2026)",
+      "form_variant": "Giấy chứng nhận học sinh (2026) - Bản dịch cập nhật",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -87,16 +87,16 @@
           "doc_types": [
             "GCN"
           ],
-          "form_variant": "Giấy chứng nhận học sinh (2026)",
+          "form_variant": "Giấy chứng nhận học sinh (2026) - Bản dịch cập nhật",
           "form_code": "Số 12/GCN-THSG",
           "doc_year": "2026",
           "status": "verified_sample",
-          "source": "sample:gcn_hs_2026",
-          "notes": "Cụm lý do xin cấp visa du lịch trên Giấy chứng nhận học sinh (2026)."
+          "source": "sample:gcn_hs_2026_rev2",
+          "notes": "Cập nhật bản dịch mới trong bộ hồ sơ GCN bản dịch (Batch 4, thay To supplement the application documents... -> Submitting additional documents...)."
         }
       ],
-      "notes": "Cụm lý do xin cấp visa du lịch trên Giấy chứng nhận học sinh (2026).",
-      "source": "sample:gcn_hs_2026"
+      "notes": "Cập nhật bản dịch mới trong bộ hồ sơ GCN bản dịch (Batch 4, thay To supplement the application documents... -> Submitting additional documents...).",
+      "source": "sample:gcn_hs_2026_rev2"
     },
     {
       "id": "card-gia-tri-su-dung-tu-ngay-valid-from",

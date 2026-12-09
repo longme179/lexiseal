@@ -324,6 +324,54 @@
       "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
+      "id": "bc-nam-sinh-year-of-birth",
+      "vi": "Năm sinh:",
+      "en": "Year of birth:",
+      "doc_types": [
+        "BC",
+        "QSDD"
+      ],
+      "doc_year": "2016, 2023, 2026",
+      "form_code": "BTP/KS/20920 | TT 23/2014/TT-BTNMT",
+      "form_variant": "Dùng chung 2 biểu mẫu",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "common",
+        "date-time",
+        "personal-info",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2026, BTP/KS/20920)",
+          "form_code": "BTP/KS/20920",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "sample:ic_print_ready",
+          "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent year/date of birth label."
+        },
+        {
+          "doc_types": [
+            "QSDD"
+          ],
+          "form_variant": "Giấy chứng nhận QSDĐ, QSHNƠ và TSKGLVĐ (2016, biến động 2023)",
+          "form_code": "TT 23/2014/TT-BTNMT",
+          "doc_year": "2016, 2023",
+          "status": "verified_sample",
+          "source": "sample:qsdd_yenly_2016_2023",
+          "notes": "Nhãn năm sinh trên Giấy chứng nhận QSDĐ."
+        }
+      ],
+      "notes": "Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent year/date of birth label. | Nhãn năm sinh trên Giấy chứng nhận QSDĐ.",
+      "source": "sample:ic_print_ready; sample:qsdd_yenly_2016_2023"
+    },
+    {
       "id": "bc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
       "vi": "TM. UỶ BAN NHÂN DÂN",
       "en": "ON BEHALF OF THE PEOPLE'S COMMITTEE",
@@ -1694,19 +1742,22 @@
       "vi": "CHỨNG NHẬN SAO Y BẢN CHÍNH",
       "en": "CERTIFIED TRUE COPY OF THE ORIGINAL",
       "doc_types": [
+        "BC",
         "BS",
         "QSDĐ",
         "TP/HT 3"
       ],
-      "doc_year": "1993, 2026",
-      "form_code": "Mẫu 01-SCT/BS | Mẫu TP/HT 3",
-      "form_variant": "Dùng chung 2 biểu mẫu",
+      "doc_year": "1993, 1995, 2026",
+      "form_code": "Mẫu 01-SCT/BS | Mẫu TP/HT 3 | TP/HT 3",
+      "form_variant": "Dùng chung 3 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "civil-status",
         "common",
         "copy-status",
-        "legal-basis"
+        "legal-basis",
+        "seal"
       ],
       "occurrences": [
         {
@@ -1731,10 +1782,22 @@
           "status": "verified_sample",
           "source": "media_1796625275145_3df496b6.docx",
           "notes": "Cụm chứng thực sao y bản chính"
+        },
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh (Bản sao, 1995)",
+          "form_code": "TP/HT 3",
+          "doc_year": "1995",
+          "status": "verified_sample",
+          "source": "sample:gks_yenly_1995",
+          "notes": "Lời chứng sao y bản chính trên GKS 1995."
         }
       ],
-      "notes": "Kèm Cert. No., Book No., Date | Cụm chứng thực sao y bản chính",
-      "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx; media_1796625275145_3df496b6.docx"
+      "notes": "Kèm Cert. No., Book No., Date | Cụm chứng thực sao y bản chính | Lời chứng sao y bản chính trên GKS 1995.",
+      "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx; media_1796625275145_3df496b6.docx; sample:gks_yenly_1995"
     },
     {
       "id": "tlks-ho-va-ten-surname-middle-name-",

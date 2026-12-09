@@ -1,0 +1,2166 @@
+{
+  "pack_id": "corporate_and_passports",
+  "name": "Hồ sơ Doanh nghiệp & Hộ chiếu",
+  "entries": [
+    {
+      "id": "corp-cer-1-quoc-gia-vung-lanh-tho-1-country",
+      "vi": "1. Quốc gia/vùng lãnh thổ:",
+      "en": "1. Country:",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 1."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 1.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-10-chu-ky-10-signature",
+      "vi": "10. Chữ ký:",
+      "en": "10. Signature:",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 10."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 10.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-2-do-nguoi-sau-ky-2-has-been-signed-by",
+      "vi": "2. do người sau ký",
+      "en": "2. has been signed by",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 2."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 2.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-3-voi-tu-cach-la-3-acting-in-the-capa",
+      "vi": "3. với tư cách là",
+      "en": "3. acting in the capacity of",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 3."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 3.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-4-co-con-dau-dau-dong-cua-4-bears-the-seal-sta",
+      "vi": "4. có con dấu/dấu đóng của",
+      "en": "4. bears the seal / stamp of",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 4."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 4.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-5-tai-5-at",
+      "vi": "5. tại",
+      "en": "5. at",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 5."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 5.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-6-ngay-6-the",
+      "vi": "6. ngày",
+      "en": "6. the",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 6."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 6.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-7-boi-7-by",
+      "vi": "7. bởi",
+      "en": "7. by",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 7."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 7.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-8-so-8-no",
+      "vi": "8. Số",
+      "en": "8. No",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 8."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 8.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-9-con-dau-dau-dong-9-seal-stamp",
+      "vi": "9. Con dấu/dấu đóng:",
+      "en": "9. Seal / stamp:",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 9."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille field 9.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-apostille-cong-uoc-la-hay-ngay-5-thang-10-nam-19-apostille-convention",
+      "vi": "APOSTILLE (Công ước La Hay ngày 5 tháng 10 năm 1961)",
+      "en": "APOSTILLE (Convention de La Haye du 5 octobre 1961)",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille title."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille title.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-apostille-nay-chi-chung-nhan-tinh-xac-thuc-cua-c-this-apostille-only-",
+      "vi": "Apostille này chỉ chứng nhận tính xác thực của chữ ký, tư cách của người đã ký văn bản công và, khi thích hợp, con dấu hoặc dấu đóng được sử dụng trên văn bản công đó. Apostille này không chứng nhận nội dung của văn bản được cấp Apostille.",
+      "en": "This Apostille only certifies the authenticity of the signature and the capacity of the person who has signed the public document, and, where appropriate, the identity of the seal or stamp which the public document bears. This Apostille does not certify the content of the document for which it was issued.",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille disclaimer."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille disclaimer.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-chung-nhan-certified",
+      "vi": "Chứng nhận",
+      "en": "Certified",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille section header."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille section header.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-co-quan-dang-ky-doanh-nghiep-cua-quan-dao-virgin-the-registrar-of-cor",
+      "vi": "CƠ QUAN ĐĂNG KÝ DOANH NGHIỆP của Quần đảo Virgin thuộc Anh NAY CHỨNG NHẬN rằng, theo Đạo luật về Công ty Kinh doanh BVI năm 2004, sau khi đã đáp ứng tất cả các yêu cầu của Đạo luật về việc thành lập công ty,",
+      "en": "The REGISTRAR of CORPORATE AFFAIRS, of the British Virgin Islands HEREBY CERTIFIES, that pursuant to the BVI Business Companies Act, 2004, all the requirements of the Act in respect of incorporation having been complied with,",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2011",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI Registrar certification clause."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI Registrar certification clause.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-cong-chung-vien-notary-public",
+      "vi": "Công chứng viên",
+      "en": "Notary Public",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary title."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary title.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-dao-luat-ve-cong-ty-kinh-doanh-bvi-nam-2004-bvi-business-compani",
+      "vi": "ĐẠO LUẬT VỀ CÔNG TY KINH DOANH BVI NĂM 2004",
+      "en": "BVI BUSINESS COMPANIES ACT, 2004",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2011",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI governing statute."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI governing statute.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-de-lam-chung-cho-viec-nay-toi-da-ky-ten-va-dong--in-testimony-whereof",
+      "vi": "Để làm chứng cho việc này, tôi đã ký tên và đóng dấu công chứng của mình",
+      "en": "In Testimony whereof I have hereunto subscribed my name and affixed my Seal of Office",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary testimonium clause."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary testimonium clause.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-duoc-co-quan-co-tham-quyen-hop-phap-chinh-thuc-c-by-lawful-authority-",
+      "vi": "được cơ quan có thẩm quyền hợp pháp chính thức công nhận, cấp phép và đã tuyên thệ, đang hành nghề tại Hồng Kông, Đặc khu Hành chính của Cộng hòa Nhân dân Trung Hoa, nay Chứng nhận rằng bản sao đính kèm là bản sao đúng với bản gốc.",
+      "en": "by lawful authority duly Admitted, Authorised and Sworn, Practising in Hong Kong, Special Administrative Region of the People's Republic of China do hereby Certify that the enclosed copy is a true copy of its original.",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary true-copy certification clause."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary true-copy certification clause.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-duoc-thanh-lap-tai-quan-dao-virgin-thuoc-anh-voi-is-incorporated-in-t",
+      "vi": "được thành lập tại QUẦN ĐẢO VIRGIN THUỘC ANH với tư cách là CÔNG TY KINH DOANH BVI",
+      "en": "is incorporated in the BRITISH VIRGIN ISLANDS as a BVI BUSINESS COMPANY",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2011",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI incorporation status phrase."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI incorporation status phrase.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-giay-chung-nhan-thanh-lap-cong-ty-dieu-7-certificate-of-incor",
+      "vi": "GIẤY CHỨNG NHẬN THÀNH LẬP CÔNG TY (ĐIỀU 7)",
+      "en": "CERTIFICATE OF INCORPORATION (SECTION 7)",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2011",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI COI title."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI COI title.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-kinh-gui-tat-ca-nhung-ai-nhan-duoc-van-ban-nay-to-all-to-whom-these",
+      "vi": "Kính gửi tất cả những ai nhận được văn bản này",
+      "en": "To All to whom these presents shall come",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary salutation."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Notary salutation.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-lanh-tho-quan-dao-virgin-thuoc-anh-territory-of-the-bri",
+      "vi": "LÃNH THỔ QUẦN ĐẢO VIRGIN THUỘC ANH",
+      "en": "TERRITORY OF THE BRITISH VIRGIN ISLANDS",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2011",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI territory header."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI territory header.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-ma-so-cong-ty-bvi-bvi-company-number",
+      "vi": "MÃ SỐ CÔNG TY BVI:",
+      "en": "BVI COMPANY NUMBER:",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2011",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI company number label."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI company number label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-ma-tham-chieu-reference-code",
+      "vi": "Mã tham chiếu:",
+      "en": "Reference Code",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille reference code label."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille reference code label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-pho-chanh-luc-su-cap-cao-toa-an-cap-cao-senior-deputy-regist",
+      "vi": "Phó Chánh lục sự cấp cao, Tòa án Cấp cao",
+      "en": "Senior Deputy Registrar, High Court",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille signatory title."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille signatory title.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-thay-mat-co-quan-dang-ky-doanh-nghiep-for-registrar-of-cor",
+      "vi": "Thay mặt CƠ QUAN ĐĂNG KÝ DOANH NGHIỆP",
+      "en": "for REGISTRAR OF CORPORATE AFFAIRS",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2011",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI Registrar signatory line."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI Registrar signatory line.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-toa-an-cap-cao-high-court",
+      "vi": "Tòa án Cấp cao",
+      "en": "High Court",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Issuing court."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Issuing court.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-cer-van-ban-cong-nay-this-public-document",
+      "vi": "Văn bản công này",
+      "en": "This public document",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "doc_year": "2026",
+      "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "apostille",
+        "bvi",
+        "corporate",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+          "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille header."
+        }
+      ],
+      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): Apostille header.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-co-quan-cap-authority",
+      "vi": "CƠ QUAN CẤP",
+      "en": "AUTHORITY",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Issuing authority field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Issuing authority field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-cuc-quan-ly-xuat-nhap-canh-dac-khu-hanh-chinh-ho-immigration-departme",
+      "vi": "CỤC QUẢN LÝ XUẤT NHẬP CẢNH, ĐẶC KHU HÀNH CHÍNH HỒNG KÔNG",
+      "en": "IMMIGRATION DEPARTMENT, HONG KONG SPECIAL ADMINISTRATIVE REGION",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Issuing authority name."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Issuing authority name.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-dac-khu-hanh-chinh-hong-kong-cong-hoa-nhan-dan-t-hong-kong-special-ad",
+      "vi": "ĐẶC KHU HÀNH CHÍNH HỒNG KÔNG, CỘNG HÒA NHÂN DÂN TRUNG HOA",
+      "en": "HONG KONG SPECIAL ADMINISTRATIVE REGION, PEOPLE'S REPUBLIC OF CHINA",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Issuing region header."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Issuing region header.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ghi-chu-observations",
+      "vi": "GHI CHÚ",
+      "en": "OBSERVATIONS",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Observations page header."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Observations page header.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-gioi-tinh-sex",
+      "vi": "GIỚI TÍNH",
+      "en": "SEX",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Sex field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Sex field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ho-chieu-passport",
+      "vi": "HỘ CHIẾU",
+      "en": "PASSPORT",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Document title."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Document title.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ho-surname",
+      "vi": "HỌ",
+      "en": "SURNAME",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Surname field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Surname field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-loai-type",
+      "vi": "LOẠI",
+      "en": "TYPE",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Passport type field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Passport type field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ma-quoc-gia-cap-code-of-issuing-stat",
+      "vi": "MÃ QUỐC GIA CẤP",
+      "en": "CODE OF ISSUING STATE",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Issuing state code field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Issuing state code field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ngay-cap-date-of-issue",
+      "vi": "NGÀY CẤP",
+      "en": "DATE OF ISSUE",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Date of issue field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Date of issue field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ngay-het-han-date-of-expiry",
+      "vi": "NGÀY HẾT HẠN",
+      "en": "DATE OF EXPIRY",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Date of expiry field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Date of expiry field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ngay-sinh-date-of-birth",
+      "vi": "NGÀY SINH",
+      "en": "DATE OF BIRTH",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Date of birth field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Date of birth field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-noi-sinh-place-of-birth",
+      "vi": "NƠI SINH",
+      "en": "PLACE OF BIRTH",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Place of birth field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Place of birth field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-quoc-tich-nationality",
+      "vi": "QUỐC TỊCH",
+      "en": "NATIONALITY",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Nationality field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Nationality field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-so-ho-chieu-passport-no",
+      "vi": "SỐ HỘ CHIẾU",
+      "en": "PASSPORT NO.",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Passport number field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Passport number field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "passport-ten-given-names",
+      "vi": "TÊN",
+      "en": "GIVEN NAMES",
+      "doc_types": [
+        "PASSPORT"
+      ],
+      "doc_year": "2024",
+      "form_code": "HKSAR-PASSPORT-2024",
+      "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "hksar",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PASSPORT"
+          ],
+          "form_variant": "Hộ chiếu Đặc khu Hành chính Hồng Kông (HKSAR Passport)",
+          "form_code": "HKSAR-PASSPORT-2024",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "HKSAR Passport (en->vi, 2024): Given names field."
+        }
+      ],
+      "notes": "HKSAR Passport (en->vi, 2024): Given names field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-dia-chi-bang-tieng-anh-address-in-english",
+      "vi": "Địa chỉ bằng tiếng Anh",
+      "en": "Address in English",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Corporate director address field."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Corporate director address field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-dia-chi-cu-tru-thuong-xuyen-usual-residential-ad",
+      "vi": "Địa chỉ cư trú thường xuyên",
+      "en": "Usual Residential Address",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Usual residential address field."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Usual residential address field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-dia-chi-tong-dat-van-ban-address-of-service-o",
+      "vi": "Địa chỉ tống đạt văn bản",
+      "en": "Address of Service of Documents",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Address of service field."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Address of service field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-giam-doc-du-khuyet-reserve-director",
+      "vi": "Giám đốc dự khuyết",
+      "en": "Reserve Director",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Reserve director checkbox label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Reserve director checkbox label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-ho-ten-day-du-bang-tieng-anh-va-quoc-tich-full-name-in-english",
+      "vi": "Họ tên đầy đủ bằng tiếng Anh và quốc tịch",
+      "en": "Full Name in English and Nationality",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Director name & nationality field."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Director name & nationality field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-ngay-bo-nhiem-date-of-appointment",
+      "vi": "NGÀY BỔ NHIỆM",
+      "en": "DATE OF APPOINTMENT",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Date of appointment label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Date of appointment label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-ngay-cham-dut-chuc-vu-date-of-cessation",
+      "vi": "NGÀY CHẤM DỨT CHỨC VỤ",
+      "en": "DATE OF CESSATION",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Date of cessation label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Date of cessation label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-ngay-co-hieu-luc-effective-date",
+      "vi": "Ngày có hiệu lực",
+      "en": "Effective Date",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Effective date column."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Effective date column.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-ngay-va-noi-sinh-date-and-place-of-bi",
+      "vi": "Ngày và nơi sinh",
+      "en": "Date and Place of Birth",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Director DOB & POB field."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Director DOB & POB field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-so-cong-ty-company-no",
+      "vi": "SỐ CÔNG TY",
+      "en": "COMPANY NO.",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Company number label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Company number label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-so-cong-ty-tai-bvi-bvi-company-no",
+      "vi": "Số công ty tại BVI:",
+      "en": "BVI Company No.",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Corporate director BVI number label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Corporate director BVI number label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-so-dang-ky-giam-doc-register-of-director",
+      "vi": "SỔ ĐĂNG KÝ GIÁM ĐỐC",
+      "en": "REGISTER OF DIRECTORS",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Document title."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Document title.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-so-ho-chieu-hong-kong-hong-kong-passport-n",
+      "vi": "Số hộ chiếu Hồng Kông:",
+      "en": "Hong Kong Passport No.",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): HK passport label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): HK passport label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-so-the-can-cuoc-hong-kong-hong-kong-identity-c",
+      "vi": "Số thẻ căn cước Hồng Kông:",
+      "en": "Hong Kong Identity Card No.",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): HKID label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): HKID label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-ten-bang-tieng-anh-name-in-english",
+      "vi": "Tên bằng tiếng Anh",
+      "en": "Name in English",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Corporate director name field."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Corporate director name field.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-ten-cong-ty-company-name",
+      "vi": "TÊN CÔNG TY",
+      "en": "COMPANY NAME",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Company name label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Company name label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-thay-doi-thong-tin-cua-giam-doc-changes-in-director-",
+      "vi": "THAY ĐỔI THÔNG TIN CỦA GIÁM ĐỐC",
+      "en": "CHANGES IN DIRECTOR'S PARTICULARS",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Particulars changes section header."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Particulars changes section header.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-thong-tin-dinh-danh-identification",
+      "vi": "Thông tin định danh",
+      "en": "Identification",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Identification column header."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Identification column header.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-to-so-folio-no",
+      "vi": "TỜ SỐ",
+      "en": "FOLIO NO.",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Folio number label."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Folio number label.",
+      "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "reg-dire-vi-du-so-the-can-cuoc-so-ho-chieu-so-cong-ty-khu-eg-identity-card-no-",
+      "vi": "Ví dụ: Số thẻ căn cước / Số hộ chiếu / Số công ty, khu vực tài phán và ngày hết hạn (nếu có).",
+      "en": "Eg. Identity Card No. / Passport No. / Company No.; Jurisdiction; and Expiry Date if any.",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "doc_year": "2025",
+      "form_code": "BREGDIR0902 / BREGDIR1512",
+      "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "bvi",
+        "corporate",
+        "governance",
+        "register-of-directors"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "form_variant": "Sổ đăng ký Giám đốc (BVI Register of Directors)",
+          "form_code": "BREGDIR0902 / BREGDIR1512",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "sample:corp_passport_2026",
+          "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Identification guidance note."
+        }
+      ],
+      "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Identification guidance note.",
+      "source": "sample:corp_passport_2026"
+    }
+  ]
+}

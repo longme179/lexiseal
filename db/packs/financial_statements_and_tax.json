@@ -5283,13 +5283,13 @@
     {
       "id": "bctc-nguoi-lap-bieu-prepared-by",
       "vi": "Người lập biểu",
-      "en": "Prepared by",
+      "en": "Made by",
       "doc_types": [
         "BCTC"
       ],
       "doc_year": "2024, 2025",
       "form_code": "B 01-DN / B 02-DN / B 03-DN",
-      "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC)",
+      "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC) - Bản dịch cập nhật",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -5301,16 +5301,16 @@
           "doc_types": [
             "BCTC"
           ],
-          "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC)",
+          "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC) - Bản dịch cập nhật",
           "form_code": "B 01-DN / B 02-DN / B 03-DN",
           "doc_year": "2024, 2025",
           "status": "verified_sample",
-          "source": "sample:bctc_2024_2025",
-          "notes": "Chức danh người lập biểu trên BCTC (cũng dịch: Made by)."
+          "source": "sample:bctc_2025_rev2",
+          "notes": "Cập nhật bản dịch mới trong bộ hồ sơ BCTC bản dịch (Batch 4, thay Prepared by -> Made by)."
         }
       ],
-      "notes": "Chức danh người lập biểu trên BCTC (cũng dịch: Made by).",
-      "source": "sample:bctc_2024_2025"
+      "notes": "Cập nhật bản dịch mới trong bộ hồ sơ BCTC bản dịch (Batch 4, thay Prepared by -> Made by).",
+      "source": "sample:bctc_2025_rev2"
     },
     {
       "id": "bctc-nguoi-nop-thue-taxpayer",
@@ -5402,13 +5402,13 @@
     {
       "id": "bctc-so-chung-chi-hanh-nghe-certificate-in-pract",
       "vi": "- Số chứng chỉ hành nghề;",
-      "en": "Certificate in practice no.:",
+      "en": "- Practising Certificate No.;",
       "doc_types": [
         "BCTC"
       ],
       "doc_year": "2024, 2025",
       "form_code": "B 01-DN / B 02-DN / B 03-DN",
-      "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC)",
+      "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC) - Bản dịch cập nhật",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -5420,16 +5420,16 @@
           "doc_types": [
             "BCTC"
           ],
-          "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC)",
+          "form_variant": "Báo cáo tài chính doanh nghiệp (TT 200/2014/TT-BTC) - Bản dịch cập nhật",
           "form_code": "B 01-DN / B 02-DN / B 03-DN",
           "doc_year": "2024, 2025",
           "status": "verified_sample",
-          "source": "sample:bctc_2024_2025",
-          "notes": "Dòng thông tin số chứng chỉ hành nghề kế toán."
+          "source": "sample:bctc_2025_rev2",
+          "notes": "Cập nhật bản dịch mới trong bộ hồ sơ BCTC bản dịch (Batch 4, thay Certificate in practice no.: -> Practising Certificate No.;)."
         }
       ],
-      "notes": "Dòng thông tin số chứng chỉ hành nghề kế toán.",
-      "source": "sample:bctc_2024_2025"
+      "notes": "Cập nhật bản dịch mới trong bộ hồ sơ BCTC bản dịch (Batch 4, thay Certificate in practice no.: -> Practising Certificate No.;).",
+      "source": "sample:bctc_2025_rev2"
     },
     {
       "id": "bctc-so-cuoi-nam-closing-balance",

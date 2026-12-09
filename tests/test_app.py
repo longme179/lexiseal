@@ -340,8 +340,8 @@ class TestLiveHttpAndLiveDb(unittest.TestCase):
 
         status, meta = self._get_json("/api/meta")
         self.assertEqual(status, 200)
-        self.assertGreaterEqual(meta["total_entries"], 719)
-        self.assertEqual(len(meta["packs"]), 9)
+        self.assertGreaterEqual(meta["total_entries"], 836)
+        self.assertEqual(len(meta["packs"]), 10)
         self.assertGreater(len(meta["tags"]), 0)
         self.assertIn("os_paths", meta["storage"])
         self.assertIn("windows", meta["storage"]["os_paths"])
