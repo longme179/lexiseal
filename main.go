@@ -23,7 +23,7 @@ import (
 	"time"
 )
 
-//go:embed static/index.html assets/logo.svg db/manifest.json db/packs/*.json
+//go:embed static/index.html assets/logo.svg assets/fonts/* db/manifest.json db/packs/*.json
 var embeddedFS embed.FS
 
 const maxBodyBytes = 10 * 1024 * 1024 // 10 MB
@@ -221,6 +221,38 @@ func newRouter(store *DictStore) http.Handler {
 		w.Header().Set("Cache-Control", "no-store")
 		w.WriteHeader(http.StatusOK)
 		_, _ = w.Write(svgBytes)
+	})
+
+	mux.HandleFunc("/assets/fonts/", func(w http.ResponseWriter, r *http.Request) {
+		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
+			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
+			return
+		}
+		name := strings.TrimPrefix(r.URL.Path, "/assets/fonts/")
+		if name == "" || strings.ContainsAny(name, `/\`) || strings.Contains(name, "..") {
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": "Font not found"})
+			return
+		}
+		var contentType string
+		switch {
+		case strings.HasSuffix(name, ".woff2"):
+			contentType = "font/woff2"
+		case strings.HasSuffix(name, ".ttf"):
+			contentType = "font/ttf"
+		default:
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": "Font not found"})
+			return
+		}
+		fontBytes, err := embeddedFS.ReadFile("assets/fonts/" + name)
+		if err != nil {
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": "Font not found"})
+			return
+		}
+		w.Header().Set("Content-Type", contentType)
+		w.Header().Set("Cache-Control", "public, max-age=31536000, immutable")
+		w.WriteHeader(http.StatusOK)
+		_, _ = w.Write(fontBytes)
 	})
 
 	mux.HandleFunc("/api/health", func(w http.ResponseWriter, r *http.Request) {

@@ -303,6 +303,38 @@ func TestHTTPEndpoints(t *testing.T) {
 		t.Fatal("expected <svg in /assets/logo.svg response")
 	}
 
+	// Bundled Be Vietnam Pro font serving & security checks
+	resp, err = http.Get(ts.URL + "/assets/fonts/BeVietnamPro-Regular.woff2")
+	if err != nil || resp.StatusCode != http.StatusOK {
+		t.Fatalf("GET /assets/fonts/BeVietnamPro-Regular.woff2 failed: resp=%v err=%v", resp, err)
+	}
+	if ct := resp.Header.Get("Content-Type"); ct != "font/woff2" {
+		t.Fatalf("expected font/woff2 content-type, got %q", ct)
+	}
+	if cc := resp.Header.Get("Cache-Control"); !strings.Contains(cc, "immutable") {
+		t.Fatalf("expected immutable cache-control, got %q", cc)
+	}
+	fontBytes, _ := io.ReadAll(resp.Body)
+	_ = resp.Body.Close()
+	if len(fontBytes) < 1000 || string(fontBytes[:4]) != "wOF2" {
+		t.Fatalf("expected valid woff2 body, got %d bytes", len(fontBytes))
+	}
+
+	for _, badFontPath := range []string{"/assets/fonts/OFL.txt", "/assets/fonts/..%2Flogo.svg", "/assets/fonts/"} {
+		resp, err = http.Get(ts.URL + badFontPath)
+		if err != nil || resp.StatusCode != http.StatusNotFound {
+			t.Fatalf("expected 404 on %s, got resp=%v err=%v", badFontPath, resp, err)
+		}
+		_ = resp.Body.Close()
+	}
+
+	reqPostFont, _ := http.NewRequest(http.MethodPost, ts.URL+"/assets/fonts/BeVietnamPro-Regular.woff2", nil)
+	resp, err = http.DefaultClient.Do(reqPostFont)
+	if err != nil || resp.StatusCode != http.StatusMethodNotAllowed || resp.Header.Get("Allow") != "GET" {
+		t.Fatalf("expected 405 with Allow: GET on POST font, got resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
 	resp, err = http.Get(ts.URL + "/api/meta")
 	if err != nil || resp.StatusCode != http.StatusOK {
 		t.Fatalf("GET /api/meta failed: %v", err)

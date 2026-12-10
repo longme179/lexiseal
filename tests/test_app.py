@@ -338,6 +338,19 @@ class TestLiveHttpAndLiveDb(unittest.TestCase):
             svg = resp.read().decode("utf-8")
             self.assertIn("<svg", svg)
 
+        with _DIRECT_OPENER.open(f"{self.base_url}/assets/fonts/BeVietnamPro-Regular.woff2") as resp:
+            self.assertEqual(resp.status, 200)
+            self.assertEqual(resp.headers.get("Content-Type"), "font/woff2")
+            self.assertIn("immutable", resp.headers.get("Cache-Control", ""))
+            font_bytes = resp.read()
+            self.assertGreater(len(font_bytes), 1000)
+            self.assertTrue(font_bytes.startswith(b"wOF2"))
+
+        for bad_font in ("/assets/fonts/OFL.txt", "/assets/fonts/..%2Flogo.svg", "/assets/fonts/"):
+            with self.assertRaises(HTTPError) as ctx:
+                _DIRECT_OPENER.open(f"{self.base_url}{bad_font}")
+            self.assertEqual(ctx.exception.code, 404)
+
         status, meta = self._get_json("/api/meta")
         self.assertEqual(status, 200)
         self.assertGreaterEqual(meta["total_entries"], 836)

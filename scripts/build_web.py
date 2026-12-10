@@ -26,6 +26,9 @@ def main() -> int:
     shutil.copy2(ROOT_DIR / "static" / "index.html", WEB_DIST / "index.html")
     (WEB_DIST / "assets").mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT_DIR / "assets" / "logo.svg", WEB_DIST / "assets" / "logo.svg")
+    fonts_dir = ROOT_DIR / "assets" / "fonts"
+    if fonts_dir.is_dir():
+        shutil.copytree(fonts_dir, WEB_DIST / "assets" / "fonts")
 
     shutil.copytree(db_dir, WEB_DIST / "db")
     print(f"Built static web bundle at {WEB_DIST}")

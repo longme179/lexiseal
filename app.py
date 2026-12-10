@@ -1189,11 +1189,12 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
             body: bytes,
             content_type: str,
             extra_headers: dict[str, str] | None = None,
+            cache_control: str = "no-store",
         ) -> None:
             self.send_response(status)
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(body)))
-            self.send_header("Cache-Control", "no-store")
+            self.send_header("Cache-Control", cache_control)
             if extra_headers:
                 for k, v in extra_headers.items():
                     self.send_header(k, v)
@@ -1256,6 +1257,34 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                         HTTPStatus.OK,
                         logo_path.read_bytes(),
                         "image/svg+xml; charset=utf-8",
+                    )
+                elif path.startswith("/assets/fonts/"):
+                    font_name = unquote(path[len("/assets/fonts/"):])
+                    if (
+                        not font_name
+                        or "/" in font_name
+                        or "\\" in font_name
+                        or ".." in font_name
+                    ):
+                        self._send_json(HTTPStatus.NOT_FOUND, {"error": "Font not found"})
+                        return
+                    if font_name.endswith(".woff2"):
+                        content_type = "font/woff2"
+                    elif font_name.endswith(".ttf"):
+                        content_type = "font/ttf"
+                    else:
+                        self._send_json(HTTPStatus.NOT_FOUND, {"error": "Font not found"})
+                        return
+                    fonts_root = (ASSETS_DIR / "fonts").resolve()
+                    font_path = (fonts_root / font_name).resolve()
+                    if not font_path.is_relative_to(fonts_root) or not font_path.is_file():
+                        self._send_json(HTTPStatus.NOT_FOUND, {"error": "Font not found"})
+                        return
+                    self._send_bytes(
+                        HTTPStatus.OK,
+                        font_path.read_bytes(),
+                        content_type,
+                        cache_control="public, max-age=31536000, immutable",
                     )
                 elif path == "/api/health":
                     self._send_json(HTTPStatus.OK, {"status": "ok"})
