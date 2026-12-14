@@ -3244,7 +3244,8 @@
       "vi": "Thượng tá",
       "en": "Sen. Lt. Col.",
       "doc_types": [
-        "QDXN"
+        "QDXN",
+        "SO_HO_KHAU"
       ],
       "doc_year": "2015",
       "form_code": "QĐ Xuất ngũ",
@@ -3253,6 +3254,7 @@
       "status": "corpus",
       "tags": [
         "court",
+        "household-book",
         "signature"
       ],
       "occurrences": [
@@ -3266,9 +3268,20 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Xác nhận dùng Sen. Lt. Col. cho chức danh Thượng tá."
         }
       ],
-      "notes": "",
+      "notes": "Ưu tiên dùng Sen. Lt. Col. (thống nhất với Sổ hộ khẩu 2009 và mẫu 2015).",
       "source": "translation_algorithm.md"
     },
     {
@@ -4022,7 +4035,7 @@
           "notes": "Loại đất ở tại nông thôn (ONT)."
         }
       ],
-      "notes": "Loại đất ở tại nông thôn (ONT).",
+      "notes": "Loại đất ở tại nông thôn (ONT). Áp dụng cho mẫu QSDĐ năm 2016, 2023 (mẫu 2026 dùng Rural residential land (RRL)).",
       "source": "sample:qsdd_yenly_2016_2023"
     },
     {
@@ -6069,6 +6082,38 @@
           "doc_year": "1997",
           "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
           "notes": "Giới phẩm Tỳ kheo ni."
+        }
+      ]
+    },
+    {
+      "id": "educ-dat-o-tai-nong-thon-2026",
+      "vi": "Đất ở tại nông thôn",
+      "en": "Rural residential land (RRL)",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "dat-dai",
+        "qsdd-2026"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Loại đất ONT trên mẫu QSDĐ năm 2026 (mẫu 2016, 2023 dùng Residential land in rural area).",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Mẫu QSDĐ 2026."
         }
       ]
     }

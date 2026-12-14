@@ -514,14 +514,14 @@
     },
     {
       "id": "corp-cer-dao-luat-ve-cong-ty-kinh-doanh-bvi-nam-2004-bvi-business-compani",
-      "vi": "ĐẠO LUẬT VỀ CÔNG TY KINH DOANH BVI NĂM 2004",
+      "vi": "ĐẠO LUẬT CÔNG TY KINH DOANH BVI NĂM 2004",
       "en": "BVI BUSINESS COMPANIES ACT, 2004",
       "doc_types": [
         "CORP_CERT"
       ],
-      "doc_year": "2011",
+      "doc_year": "2026",
       "form_code": "BVI-COI-S7 / HK-APOSTILLE-1961",
-      "form_variant": "Giấy chứng nhận thành lập công ty (BVI) & Apostille (Hồng Kông)",
+      "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu 2026)",
       "direction_origin": "en->vi",
       "status": "verified_sample",
       "tags": [
@@ -541,9 +541,20 @@
           "status": "verified_sample",
           "source": "sample:corp_passport_2026",
           "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI governing statute."
+        },
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu)",
+          "form_code": "CORP_CERT",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+          "notes": "Bản đối chiếu 2026."
         }
       ],
-      "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI governing statute.",
+      "notes": "Đã cập nhật theo Bản đối chiếu 2026 (thay cho bản cũ ĐẠO LUẬT VỀ CÔNG TY KINH DOANH BVI NĂM 2004).",
       "source": "sample:corp_passport_2026"
     },
     {
@@ -3802,6 +3813,102 @@
           "doc_year": "2026",
           "source": "batch-dec14/Bankruptcy_Petition_2026",
           "notes": "Tiêu đề danh mục chứng cứ nộp kèm đơn lên Tòa án."
+        }
+      ]
+    },
+    {
+      "id": "corp-so-dinh-danh-ca-nhan-can-cuoc",
+      "vi": "Số định danh cá nhân:",
+      "en": "Personal identification number:",
+      "doc_types": [
+        "CAN_CUOC"
+      ],
+      "tags": [
+        "can-cuoc",
+        "dinh-danh"
+      ],
+      "form_variant": "Thẻ Căn cước 2026",
+      "doc_year": "2026",
+      "form_code": "CAN_CUOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Biến thể riêng in trên Thẻ Căn cước 2026 (GKS/LLTP2 dùng Personal identification no.:).",
+      "source": "batch-dec14/Identity_Card_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CAN_CUOC"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thẻ Căn cước 2026",
+          "form_code": "CAN_CUOC",
+          "doc_year": "2026",
+          "source": "batch-dec14/Identity_Card_2026",
+          "notes": "Nhãn in trên Thẻ Căn cước 2026."
+        }
+      ]
+    },
+    {
+      "id": "corp-noi-dang-ky-khai-sinh-can-cuoc",
+      "vi": "Nơi đăng ký khai sinh:",
+      "en": "Place of birth:",
+      "doc_types": [
+        "CAN_CUOC"
+      ],
+      "tags": [
+        "can-cuoc",
+        "dinh-danh"
+      ],
+      "form_variant": "Thẻ Căn cước 2026",
+      "doc_year": "2026",
+      "form_code": "CAN_CUOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nhãn song ngữ in sẵn ở mặt sau Thẻ Căn cước 2026 (GKS/LLTP2 dùng Place of birth registration:).",
+      "source": "batch-dec14/Identity_Card_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CAN_CUOC"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thẻ Căn cước 2026",
+          "form_code": "CAN_CUOC",
+          "doc_year": "2026",
+          "source": "batch-dec14/Identity_Card_2026",
+          "notes": "Nhãn song ngữ in sẵn trên Thẻ Căn cước 2026."
+        }
+      ]
+    },
+    {
+      "id": "corp-so-dang-ky-cong-ty-bvi",
+      "vi": "SỐ ĐĂNG KÝ CÔNG TY BVI:",
+      "en": "BVI COMPANY NUMBER:",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu 2026)",
+      "doc_year": "2026",
+      "form_code": "CORP_CERT",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Biến thể Bản đối chiếu 2026 (song song với biến thể MÃ SỐ CÔNG TY BVI: năm 2011).",
+      "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu)",
+          "form_code": "CORP_CERT",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+          "notes": "Bản đối chiếu 2026."
         }
       ]
     }
