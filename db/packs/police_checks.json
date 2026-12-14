@@ -1202,7 +1202,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "can-cu-phap-ly",
         "criminal-record",
+        "ly-lich-tu-phap",
         "mps-2026",
         "police-check",
         "print-ready"
@@ -1218,6 +1220,17 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 2 (Decree 216/2026/ND-CP)."
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Phiếu LLTP số 2 (Bộ Công an 2026)",
+          "form_code": "07/2026/LLTP",
+          "doc_year": "2026",
+          "source": "batch-dec14/LLTP2_2026",
+          "notes": "Căn cứ pháp lý mới trên mẫu LLTP số 2 năm 2026."
         }
       ],
       "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Legal basis 2 (Decree 216/2026/ND-CP).",
@@ -1705,6 +1718,8 @@
       "status": "definitive",
       "tags": [
         "criminal-record",
+        "ly-lich-tu-phap",
+        "mau-2026",
         "mps-2026",
         "police-check",
         "print-ready"
@@ -1720,6 +1735,17 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Form code footer."
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Phiếu LLTP số 2 (Bộ Công an 2026)",
+          "form_code": "07/2026/LLTP",
+          "doc_year": "2026",
+          "source": "batch-dec14/LLTP2_2026",
+          "notes": "Mã biểu mẫu Phiếu Lý lịch tư pháp số 2 mới ban hành năm 2026."
         }
       ],
       "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Form code footer.",
@@ -2100,7 +2126,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "chuc-danh",
         "criminal-record",
+        "ly-lich-tu-phap",
         "mps-2026",
         "police-check",
         "print-ready"
@@ -2116,6 +2144,17 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Division head title (PV06)."
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Phiếu LLTP số 2 (Bộ Công an 2026)",
+          "form_code": "07/2026/LLTP",
+          "doc_year": "2026",
+          "source": "batch-dec14/LLTP2_2026",
+          "notes": "Chức danh người ký cấp Phiếu LLTP số 2 thuộc Công an tỉnh/thành phố."
         }
       ],
       "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Division head title (PV06).",
@@ -2134,7 +2173,9 @@
       "direction_origin": "vi->en",
       "status": "definitive",
       "tags": [
+        "chuc-danh",
         "criminal-record",
+        "ly-lich-tu-phap",
         "mps-2026",
         "police-check",
         "print-ready"
@@ -2150,6 +2191,17 @@
           "status": "definitive",
           "source": "sample:ic_print_ready",
           "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Delegated signatory title (MPS)."
+        },
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Phiếu LLTP số 2 (Bộ Công an 2026)",
+          "form_code": "07/2026/LLTP",
+          "doc_year": "2026",
+          "source": "batch-dec14/LLTP2_2026",
+          "notes": "Ký thừa ủy quyền Giám đốc Công an tỉnh/thành phố."
         }
       ],
       "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Delegated signatory title (MPS).",
@@ -2188,6 +2240,806 @@
       ],
       "notes": "Print-ready IC(1) Police Check #2 (Mẫu số 07/2026/LLTP): Certification heading.",
       "source": "sample:ic_print_ready"
+    },
+    {
+      "id": "poli-toa-an-nhan-dan-huyen",
+      "vi": "TÒA ÁN NHÂN DÂN HUYỆN",
+      "en": "PEOPLE'S COURT OF DISTRICT",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cơ quan xét xử sơ thẩm cấp huyện (đảo tên huyện ra trước District).",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Cơ quan xét xử sơ thẩm cấp huyện (đảo tên huyện ra trước District)."
+        }
+      ]
+    },
+    {
+      "id": "poli-nhan-danh-nuoc-cong-hoa-xa-hoi-chu-nghia-vie",
+      "vi": "NHÂN DANH NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "en": "IN THE NAME OF THE SOCIALIST REPUBLIC OF VIETNAM",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề tuyên án chuẩn của Tòa án nhân dân Việt Nam.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Tiêu đề tuyên án chuẩn của Tòa án nhân dân Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "poli-voi-hoi-dong-xet-xu-so-tham",
+      "vi": "Với Hội đồng xét xử sơ thẩm:",
+      "en": "With the first-instance trial panel comprising:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mở đầu thành phần Hội đồng xét xử sơ thẩm.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Mở đầu thành phần Hội đồng xét xử sơ thẩm."
+        }
+      ]
+    },
+    {
+      "id": "poli-tham-phan-chu-toa-phien-toa",
+      "vi": "Thẩm phán - Chủ tọa phiên tòa:",
+      "en": "Judge - Presiding Judge:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "chuc-danh",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh Thẩm phán chủ tọa phiên tòa.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Chức danh Thẩm phán chủ tọa phiên tòa."
+        }
+      ]
+    },
+    {
+      "id": "poli-hoi-tham-nhan-dan",
+      "vi": "Hội thẩm nhân dân:",
+      "en": "People's Assessors:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "chuc-danh",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Thành viên Hội đồng xét xử sơ thẩm.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Thành viên Hội đồng xét xử sơ thẩm."
+        }
+      ]
+    },
+    {
+      "id": "poli-thu-ky-phien-toa",
+      "vi": "Thư ký phiên tòa:",
+      "en": "Court Clerk at the hearing:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "chuc-danh",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Thư ký ghi biên bản tại phiên tòa.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Thư ký ghi biên bản tại phiên tòa."
+        }
+      ]
+    },
+    {
+      "id": "poli-thu-ky-toa-an",
+      "vi": "Thư ký Tòa án",
+      "en": "Court Clerk",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "chuc-danh",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh Thư ký Tòa án.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Chức danh Thư ký Tòa án."
+        }
+      ]
+    },
+    {
+      "id": "poli-trinh-do-hoc-van",
+      "vi": "Trình độ học vấn:",
+      "en": "Educational level:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ly-lich",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Viết tắt TĐHV trong bản án hình sự.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Viết tắt TĐHV trong bản án hình sự."
+        }
+      ]
+    },
+    {
+      "id": "poli-tien-an-tien-su",
+      "vi": "Tiền án, tiền sự:",
+      "en": "Previous convictions, record of administrative sanctions:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Phân biệt tiền án (previous convictions) và tiền sự (administrative sanctions).",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Phân biệt tiền án (previous convictions) và tiền sự (administrative sanctions)."
+        }
+      ]
+    },
+    {
+      "id": "poli-tam-giam",
+      "vi": "Tạm giam:",
+      "en": "Pre-trial detention:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Thời gian tạm giam bị cáo trước khi xét xử.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Thời gian tạm giam bị cáo trước khi xét xử."
+        }
+      ]
+    },
+    {
+      "id": "poli-nguoi-bi-hai",
+      "vi": "Người bị hại:",
+      "en": "Victim:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Người bị hại trong vụ án hình sự.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Người bị hại trong vụ án hình sự."
+        }
+      ]
+    },
+    {
+      "id": "poli-giam-ho-cho-bi-hai",
+      "vi": "Giám hộ cho bị hại:",
+      "en": "Guardian of the victim:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Người giám hộ hợp pháp cho bị hại chưa thành niên.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Người giám hộ hợp pháp cho bị hại chưa thành niên."
+        }
+      ]
+    },
+    {
+      "id": "poli-nhan-thay",
+      "vi": "NHẬN THẤY",
+      "en": "FACTS OF THE CASE",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề phần nội dung vụ án trong bản án Việt Nam.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Tiêu đề phần nội dung vụ án trong bản án Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "poli-xet-thay",
+      "vi": "XÉT THẤY",
+      "en": "THE COURT FINDS",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề phần nhận định của Hội đồng xét xử.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Tiêu đề phần nhận định của Hội đồng xét xử."
+        }
+      ]
+    },
+    {
+      "id": "poli-vi-cac-le-tren",
+      "vi": "Vì các lẽ trên,",
+      "en": "For the foregoing reasons,",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cụm chuyển tiếp trước phần Quyết định của bản án.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Cụm chuyển tiếp trước phần Quyết định của bản án."
+        }
+      ]
+    },
+    {
+      "id": "poli-vien-kiem-sat-nhan-dan",
+      "vi": "Viện kiểm sát nhân dân",
+      "en": "People's Procuracy",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "toa-an",
+        "tu-phap"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cơ quan công tố Việt Nam (VKS / Viện kiểm sát).",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Cơ quan công tố Việt Nam (VKS / Viện kiểm sát)."
+        }
+      ]
+    },
+    {
+      "id": "poli-ban-cao-trang",
+      "vi": "Bản cáo trạng",
+      "en": "Indictment",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Văn bản truy tố của Viện kiểm sát.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Văn bản truy tố của Viện kiểm sát."
+        }
+      ]
+    },
+    {
+      "id": "poli-bo-luat-hinh-su",
+      "vi": "Bộ luật Hình sự",
+      "en": "Penal Code",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Viết tắt BLHS trong bản án hình sự.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Viết tắt BLHS trong bản án hình sự."
+        }
+      ]
+    },
+    {
+      "id": "poli-ve-trach-nhiem-dan-su",
+      "vi": "Về trách nhiệm dân sự:",
+      "en": "As to civil liability:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục xem xét bồi thường/trách nhiệm dân sự trong bản án hình sự.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Mục xem xét bồi thường/trách nhiệm dân sự trong bản án hình sự."
+        }
+      ]
+    },
+    {
+      "id": "poli-xu-phat",
+      "vi": "Xử phạt:",
+      "en": "Sentence:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục tuyên mức hình phạt trong phần Quyết định.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Mục tuyên mức hình phạt trong phần Quyết định."
+        }
+      ]
+    },
+    {
+      "id": "poli-ve-an-phi",
+      "vi": "Về án phí:",
+      "en": "Court fees:",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục quyết định án phí hình sự sơ thẩm.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Mục quyết định án phí hình sự sơ thẩm."
+        }
+      ]
+    },
+    {
+      "id": "poli-an-phi-hinh-su-so-tham",
+      "vi": "án phí hình sự sơ thẩm",
+      "en": "first-instance criminal court fees",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "hinh-su",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Viết tắt án phí HSST.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Viết tắt án phí HSST."
+        }
+      ]
+    },
+    {
+      "id": "poli-sao-luc",
+      "vi": "SAO LỤC",
+      "en": "CERTIFIED EXTRACT",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "chung-thuc",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006 (sao lục 2024)",
+      "doc_year": "2024",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Dấu sao lục bản án do Chánh văn phòng Tòa án ký.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006 (sao lục 2024)",
+          "form_code": "HSST",
+          "doc_year": "2024",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Dấu sao lục bản án do Chánh văn phòng Tòa án ký."
+        }
+      ]
+    },
+    {
+      "id": "poli-tm-hoi-dong-xet-xu-so-tham",
+      "vi": "TM. HỘI ĐỒNG XÉT XỬ SƠ THẨM",
+      "en": "ON BEHALF OF THE FIRST-INSTANCE TRIAL PANEL",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "ban-an",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Khối ký thay mặt Hội đồng xét xử sơ thẩm.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Khối ký thay mặt Hội đồng xét xử sơ thẩm."
+        }
+      ]
+    },
+    {
+      "id": "poli-chu-toa-phien-toa",
+      "vi": "CHỦ TỌA PHIÊN TÒA",
+      "en": "PRESIDING JUDGE",
+      "doc_types": [
+        "BAN_AN_HSST"
+      ],
+      "tags": [
+        "chuc-danh",
+        "toa-an"
+      ],
+      "form_variant": "Bản án hình sự sơ thẩm 2006",
+      "doc_year": "2006",
+      "form_code": "HSST",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh Chủ tọa phiên tòa ở phần chữ ký bản án.",
+      "source": "batch-dec14/Ban an so 06",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BAN_AN_HSST"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bản án hình sự sơ thẩm 2006",
+          "form_code": "HSST",
+          "doc_year": "2006",
+          "source": "batch-dec14/Ban an so 06",
+          "notes": "Chức danh Chủ tọa phiên tòa ở phần chữ ký bản án."
+        }
+      ]
     }
   ]
 }

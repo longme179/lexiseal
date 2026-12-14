@@ -2157,6 +2157,216 @@
       ],
       "notes": "",
       "source": "media_1796625275145_bf2c7e35.docx; translation_algorithm.md"
+    },
+    {
+      "id": "shar-trung-tam-phuc-vu-hanh-chinh-cong",
+      "vi": "TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG",
+      "en": "PUBLIC ADMINISTRATIVE SERVICE CENTER",
+      "doc_types": [
+        "BC",
+        "CAN_CUOC",
+        "PASSPORT",
+        "QSDĐ",
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "chung-thuc",
+        "hanh-chinh-cong"
+      ],
+      "form_variant": "Mẫu chứng thực sao y 2026",
+      "doc_year": "2026",
+      "form_code": "SCT/BS",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cơ quan chứng thực bản sao cấp xã/phường theo mô hình mới 2026.",
+      "source": "batch-dec14/CAN CUOC & QSDD 2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "CAN_CUOC",
+            "PASSPORT",
+            "QSDĐ",
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu chứng thực sao y 2026",
+          "form_code": "SCT/BS",
+          "doc_year": "2026",
+          "source": "batch-dec14/CAN CUOC & QSDD 2026",
+          "notes": "Cơ quan chứng thực bản sao cấp xã/phường theo mô hình mới 2026."
+        }
+      ]
+    },
+    {
+      "id": "shar-kinh-gui-cac-ben-co-lien-quan",
+      "vi": "Kính gửi các bên có liên quan:",
+      "en": "To Whom it May Concern:",
+      "doc_types": [
+        "SOA_FSA"
+      ],
+      "tags": [
+        "hanh-chinh",
+        "thu-xac-nhan"
+      ],
+      "form_variant": "Thư xác nhận chuẩn tiếng Anh",
+      "doc_year": "2026",
+      "form_code": "SOA_FSA",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Lời chào mở đầu thư xác nhận không ghi tên người nhận cụ thể.",
+      "source": "batch-dec14/SOA_FSA_Verification_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SOA_FSA"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận chuẩn tiếng Anh",
+          "form_code": "SOA_FSA",
+          "doc_year": "2026",
+          "source": "batch-dec14/SOA_FSA_Verification_2026",
+          "notes": "Lời chào mở đầu thư xác nhận không ghi tên người nhận cụ thể."
+        }
+      ]
+    },
+    {
+      "id": "shar-rieng-tu-va-bao-mat",
+      "vi": "Riêng tư và Bảo mật",
+      "en": "Private and Confidential",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "bao-mat",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Đánh dấu bảo mật trên thư xác nhận ngân hàng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Đánh dấu bảo mật trên thư xác nhận ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "shar-kinh-thua-quy-ong-ba",
+      "vi": "Kính thưa Quý Ông/Bà,",
+      "en": "Dear Sir/ Madam,",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "thu-tin"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Lời chào trang trọng trong thư tín doanh nghiệp/ngân hàng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Lời chào trang trọng trong thư tín doanh nghiệp/ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "shar-hop-thu-buu-dien",
+      "vi": "Hộp thư bưu điện",
+      "en": "P.O. Box",
+      "doc_types": [
+        "BANKRUPTCY",
+        "BANK_CONFIRM",
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "dia-chi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "Hồ sơ doanh nghiệp BVI (Bản đối chiếu)",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cách dịch chuẩn P.O. Box / P. O. Box trong địa chỉ quốc tế.",
+      "source": "batch-dec14/BVI_Corporate_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY",
+            "BANK_CONFIRM",
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Hồ sơ doanh nghiệp BVI (Bản đối chiếu)",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Corporate_2026",
+          "notes": "Cách dịch chuẩn P.O. Box / P. O. Box trong địa chỉ quốc tế."
+        }
+      ]
+    },
+    {
+      "id": "shar-quan-dao-virgin-thuoc-anh",
+      "vi": "Quần đảo Virgin thuộc Anh",
+      "en": "British Virgin Islands",
+      "doc_types": [
+        "BANKRUPTCY",
+        "BANK_CONFIRM",
+        "CORP_CERT",
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "dia-danh",
+        "doanh-nghiep"
+      ],
+      "form_variant": "Hồ sơ doanh nghiệp BVI (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "CORP_CERT",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tên tiếng Việt chuẩn của British Virgin Islands.",
+      "source": "batch-dec14/BVI_Corporate_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY",
+            "BANK_CONFIRM",
+            "CORP_CERT",
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Hồ sơ doanh nghiệp BVI (Bản đối chiếu)",
+          "form_code": "CORP_CERT",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Corporate_2026",
+          "notes": "Tên tiếng Việt chuẩn của British Virgin Islands."
+        }
+      ]
     }
   ]
 }

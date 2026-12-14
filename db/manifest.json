@@ -8,20 +8,28 @@
       "file": "packs/shared_core.json",
       "doc_types": [
         "BANG",
+        "BANKRUPTCY",
+        "BANK_CONFIRM",
         "BC",
         "BCTC",
         "BS",
         "BTP/HT-2006-KS.1",
         "BTT",
+        "CAN_CUOC",
+        "CORP_CERT",
         "DKKH",
         "GBCO",
         "GCKH",
         "GKSDĐ",
         "LLTP2",
+        "PASSPORT",
         "QDCC",
         "QDXN",
         "QSDD",
         "QSDĐ",
+        "REG_MEMBERS",
+        "SOA_FSA",
+        "SO_TIET_KIEM",
         "THUE_MON_BAI",
         "THUE_TNDN",
         "TLCC",
@@ -37,13 +45,19 @@
       "description": "Biểu mẫu khai sinh bản chính/bản sao, trích lục, định danh và mẫu 1993/2008.",
       "file": "packs/birth_certificates.json",
       "doc_types": [
+        "BAN_AN_HSST",
         "BC",
         "BS",
         "BTP/HT-2006-KS.1",
         "GCKH",
         "GKSDĐ",
+        "GKS_1964",
+        "GKS_BACK",
         "HEALTH_FACILITY",
+        "THV_HT",
         "TLKS",
+        "TLKS_1970",
+        "TLKT",
         "TP/HT 3"
       ]
     },
@@ -53,9 +67,12 @@
       "description": "Giấy chứng nhận kết hôn, đăng ký kết hôn, trích lục kết hôn và giấy xác nhận tình trạng hôn nhân (XNTTHN).",
       "file": "packs/marriage_certificates.json",
       "doc_types": [
+        "CAN_CUOC",
         "DKKH",
         "GCKH",
         "TLKH",
+        "TLKS_1970",
+        "TLKT",
         "TP/HT6",
         "XNTTHN"
       ]
@@ -66,8 +83,11 @@
       "description": "Quyết định cải chính và Trích lục cải chính hộ tịch.",
       "file": "packs/civil_status_corrections.json",
       "doc_types": [
+        "GCT",
         "QDCC",
-        "TLCC"
+        "SO_HO_KHAU",
+        "TLCC",
+        "TLKT"
       ]
     },
     {
@@ -76,6 +96,7 @@
       "description": "Phiếu Lý lịch Tư pháp số 2 (Police Check # 2 - Mẫu 2026).",
       "file": "packs/police_checks.json",
       "doc_types": [
+        "BAN_AN_HSST",
         "LLTP2"
       ]
     },
@@ -86,11 +107,17 @@
       "file": "packs/education_military_finance_land.json",
       "doc_types": [
         "BANG",
+        "BANG_PHAT_HOC",
+        "BANKRUPTCY",
         "BTT",
         "GBCO",
+        "HKD",
         "QDXN",
         "QSDD",
-        "QSDĐ"
+        "QSDĐ",
+        "SOA_FSA",
+        "SO_TIET_KIEM",
+        "TON_GIAO"
       ]
     },
     {
@@ -122,9 +149,14 @@
       "description": "Giấy chứng nhận đăng ký doanh nghiệp (BVI/HK), Apostille, Sổ đăng ký Giám đốc và Hộ chiếu.",
       "file": "packs/corporate_and_passports.json",
       "doc_types": [
+        "BANKRUPTCY",
+        "BANK_CONFIRM",
+        "CAN_CUOC",
         "CORP_CERT",
         "PASSPORT",
-        "REG_DIRECTORS"
+        "REG_DIRECTORS",
+        "REG_MEMBERS",
+        "SO_HO_KHAU"
       ]
     },
     {

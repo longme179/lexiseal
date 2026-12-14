@@ -314,8 +314,11 @@
       "vi": "Nơi cư trú:",
       "en": "Place of residence:",
       "doc_types": [
+        "CAN_CUOC",
         "DKKH",
         "GCKH",
+        "TLKS_1970",
+        "TLKT",
         "XNTTHN"
       ],
       "doc_year": "2026",
@@ -325,7 +328,9 @@
       "status": "definitive",
       "tags": [
         "address",
+        "can-cuoc",
         "civil-status",
+        "cu-tru",
         "marriage",
         "personal-info",
         "print-ready"
@@ -353,6 +358,19 @@
           "status": "verified_sample",
           "source": "sample:xntthn_yenly_2026",
           "notes": "Nhãn nơi cư trú trên XNTTHN."
+        },
+        {
+          "doc_types": [
+            "CAN_CUOC",
+            "TLKS_1970",
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thẻ Căn cước 2026",
+          "form_code": "CAN_CUOC",
+          "doc_year": "2026",
+          "source": "batch-dec14/Identity_Card_2026",
+          "notes": "Trường Nơi cư trú ở mặt sau Thẻ Căn cước mới."
         }
       ],
       "notes": "Print-ready IC(1) Marriage Certificate (2026): Place of residence label. | Nhãn nơi cư trú trên XNTTHN.",

@@ -732,6 +732,7 @@
         "apostille",
         "bvi",
         "corporate",
+        "doanh-nghiep",
         "notarization"
       ],
       "occurrences": [
@@ -745,6 +746,17 @@
           "status": "verified_sample",
           "source": "sample:corp_passport_2026",
           "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI territory header."
+        },
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu)",
+          "form_code": "CORP_CERT",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+          "notes": "Tiêu đề lãnh thổ trên Giấy chứng nhận thành lập BVI."
         }
       ],
       "notes": "BVI Certificate of Incorporation / HK Apostille (en->vi): BVI territory header.",
@@ -2099,7 +2111,8 @@
       "vi": "TỜ SỐ",
       "en": "FOLIO NO.",
       "doc_types": [
-        "REG_DIRECTORS"
+        "REG_DIRECTORS",
+        "SO_HO_KHAU"
       ],
       "doc_year": "2025",
       "form_code": "BREGDIR0902 / BREGDIR1512",
@@ -2109,7 +2122,9 @@
       "tags": [
         "bvi",
         "corporate",
+        "cu-tru",
         "governance",
+        "ho-khau",
         "register-of-directors"
       ],
       "occurrences": [
@@ -2123,6 +2138,17 @@
           "status": "verified_sample",
           "source": "sample:corp_passport_2026",
           "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Folio number label."
+        },
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Số tờ trong Sổ đăng ký thường trú."
         }
       ],
       "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Folio number label.",
@@ -2161,6 +2187,1623 @@
       ],
       "notes": "BVI Register of Directors (en->vi, BREGDIR0902 / BREGDIR1512): Identification guidance note.",
       "source": "sample:corp_passport_2026"
+    },
+    {
+      "id": "corp-the-can-cuoc",
+      "vi": "THẺ CĂN CƯỚC",
+      "en": "IDENTITY CARD",
+      "doc_types": [
+        "CAN_CUOC"
+      ],
+      "tags": [
+        "can-cuoc",
+        "dinh-danh"
+      ],
+      "form_variant": "Thẻ Căn cước mới (Luật Căn cước 2023 / cấp 2026)",
+      "doc_year": "2026",
+      "form_code": "CAN_CUOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên gọi Thẻ Căn cước mới (thay cho Căn cước công dân).",
+      "source": "batch-dec14/Identity_Card_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CAN_CUOC"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thẻ Căn cước mới (Luật Căn cước 2023 / cấp 2026)",
+          "form_code": "CAN_CUOC",
+          "doc_year": "2026",
+          "source": "batch-dec14/Identity_Card_2026",
+          "notes": "Tên gọi Thẻ Căn cước mới (thay cho Căn cước công dân)."
+        }
+      ]
+    },
+    {
+      "id": "corp-khong-thoi-han",
+      "vi": "Không thời hạn",
+      "en": "Indefinite",
+      "doc_types": [
+        "CAN_CUOC"
+      ],
+      "tags": [
+        "can-cuoc",
+        "dinh-danh"
+      ],
+      "form_variant": "Thẻ Căn cước 2026",
+      "doc_year": "2026",
+      "form_code": "CAN_CUOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Giá trị sử dụng không thời hạn (từ đủ 60 tuổi trở lên).",
+      "source": "batch-dec14/Identity_Card_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CAN_CUOC"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thẻ Căn cước 2026",
+          "form_code": "CAN_CUOC",
+          "doc_year": "2026",
+          "source": "batch-dec14/Identity_Card_2026",
+          "notes": "Giá trị sử dụng không thời hạn (từ đủ 60 tuổi trở lên)."
+        }
+      ]
+    },
+    {
+      "id": "corp-giay-chung-nhan-thanh-lap",
+      "vi": "GIẤY CHỨNG NHẬN THÀNH LẬP",
+      "en": "CERTIFICATE OF INCORPORATION",
+      "doc_types": [
+        "BANKRUPTCY",
+        "CORP_CERT"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "CORP_CERT",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Giấy chứng nhận thành lập công ty.",
+      "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY",
+            "CORP_CERT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu)",
+          "form_code": "CORP_CERT",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+          "notes": "Tiêu đề Giấy chứng nhận thành lập công ty."
+        }
+      ]
+    },
+    {
+      "id": "corp-co-quan-dang-ky-doanh-nghiep",
+      "vi": "CƠ QUAN ĐĂNG KÝ DOANH NGHIỆP",
+      "en": "REGISTRAR OF CORPORATE AFFAIRS",
+      "doc_types": [
+        "CORP_CERT",
+        "REG_DIRECTORS",
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "bvi",
+        "co-quan",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Corporate Filings (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "CORP_CERT",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cơ quan đăng ký doanh nghiệp thuộc Ủy ban Dịch vụ Tài chính BVI.",
+      "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT",
+            "REG_DIRECTORS",
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Corporate Filings (Bản đối chiếu)",
+          "form_code": "CORP_CERT",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+          "notes": "Cơ quan đăng ký doanh nghiệp thuộc Ủy ban Dịch vụ Tài chính BVI."
+        }
+      ]
+    },
+    {
+      "id": "corp-cong-ty-kinh-doanh-bvi",
+      "vi": "CÔNG TY KINH DOANH BVI",
+      "en": "BVI BUSINESS COMPANY",
+      "doc_types": [
+        "CORP_CERT"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "CORP_CERT",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Loại hình pháp nhân công ty kinh doanh BVI.",
+      "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Certificate of Incorporation (Bản đối chiếu)",
+          "form_code": "CORP_CERT",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Cert_Incorporation_2026",
+          "notes": "Loại hình pháp nhân công ty kinh doanh BVI."
+        }
+      ]
+    },
+    {
+      "id": "corp-tai-khoan-vang-lai-bang-usd",
+      "vi": "TÀI KHOẢN VÃNG LAI BẰNG USD",
+      "en": "USD CURRENT ACCOUNT",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "doanh-nghiep",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Loại tài khoản vãng lai USD.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Loại tài khoản vãng lai USD."
+        }
+      ]
+    },
+    {
+      "id": "corp-so-tai-khoan-ghi-no",
+      "vi": "Số tài khoản ghi nợ",
+      "en": "Debit account no",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "giao-dich",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột bảng chi tiết giao dịch ngân hàng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cột bảng chi tiết giao dịch ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "corp-so-tien-ghi-no",
+      "vi": "Số tiền ghi nợ",
+      "en": "Debit amount",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "giao-dich",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột bảng chi tiết giao dịch ngân hàng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cột bảng chi tiết giao dịch ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "corp-ngay-ghi-no",
+      "vi": "Ngày ghi nợ",
+      "en": "Debit date",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "giao-dich",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột bảng chi tiết giao dịch ngân hàng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cột bảng chi tiết giao dịch ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "corp-ten-nguoi-nhan-thanh-toan",
+      "vi": "Tên người nhận thanh toán",
+      "en": "Payee name",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "giao-dich",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột bảng chi tiết giao dịch ngân hàng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cột bảng chi tiết giao dịch ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "corp-ma-ngan-hang-cua-nguoi-nhan-thanh-toan",
+      "vi": "Mã ngân hàng của người nhận thanh toán",
+      "en": "Payee bank code",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "giao-dich",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột mã SWIFT/ngân hàng người thụ hưởng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cột mã SWIFT/ngân hàng người thụ hưởng."
+        }
+      ]
+    },
+    {
+      "id": "corp-so-tai-khoan-cua-nguoi-nhan-thanh-toan",
+      "vi": "Số tài khoản của người nhận thanh toán",
+      "en": "Payee account no",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "giao-dich",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột số tài khoản người nhận thanh toán.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cột số tài khoản người nhận thanh toán."
+        }
+      ]
+    },
+    {
+      "id": "corp-noi-dung-thanh-toan",
+      "vi": "Nội dung thanh toán",
+      "en": "Payment details",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "giao-dich",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột diễn giải nội dung chuyển khoản.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cột diễn giải nội dung chuyển khoản."
+        }
+      ]
+    },
+    {
+      "id": "corp-giai-ngan-lan-dau",
+      "vi": "Giải ngân lần đầu",
+      "en": "First drawdown",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "hop-dong-vay",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Đợt giải ngân đầu tiên theo hợp đồng vay.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Đợt giải ngân đầu tiên theo hợp đồng vay."
+        }
+      ]
+    },
+    {
+      "id": "corp-giai-ngan-lan-cuoi",
+      "vi": "Giải ngân lần cuối",
+      "en": "Final drawdown",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "hop-dong-vay",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Đợt giải ngân cuối cùng theo hợp đồng vay.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Đợt giải ngân cuối cùng theo hợp đồng vay."
+        }
+      ]
+    },
+    {
+      "id": "corp-quan-ly-khach-hang",
+      "vi": "Quản lý khách hàng",
+      "en": "Client Manager",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "chuc-danh",
+        "ngan-hang"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Chức danh người ký thư xác nhận tại ngân hàng.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Chức danh người ký thư xác nhận tại ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "corp-de-tranh-hieu-nham",
+      "vi": "Để tránh hiểu nhầm,",
+      "en": "For the avoidance of doubt,",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "hop-dong",
+        "phap-ly"
+      ],
+      "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+      "doc_year": "2026",
+      "form_code": "BANK_CONFIRM",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cụm từ pháp lý chuẩn trong điều khoản miễn trừ trách nhiệm.",
+      "source": "batch-dec14/Bank_Confirmation_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận ngân hàng (Bản đối chiếu)",
+          "form_code": "BANK_CONFIRM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bank_Confirmation_2026",
+          "notes": "Cụm từ pháp lý chuẩn trong điều khoản miễn trừ trách nhiệm."
+        }
+      ]
+    },
+    {
+      "id": "corp-uy-ban-dich-vu-tai-chinh-bvi",
+      "vi": "ỦY BAN DỊCH VỤ TÀI CHÍNH BVI",
+      "en": "BVI FINANCIAL SERVICES COMMISSION",
+      "doc_types": [
+        "CORP_CERT",
+        "REG_DIRECTORS",
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "bvi",
+        "co-quan",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Directors / Members (Bản đối chiếu)",
+      "doc_year": "2025",
+      "form_code": "REG_DIRECTORS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cơ quan quản lý dịch vụ tài chính BVI (FSC).",
+      "source": "batch-dec14/BVI_ROD_ROM_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "CORP_CERT",
+            "REG_DIRECTORS",
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Directors / Members (Bản đối chiếu)",
+          "form_code": "REG_DIRECTORS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_ROD_ROM_2025",
+          "notes": "Cơ quan quản lý dịch vụ tài chính BVI (FSC)."
+        }
+      ]
+    },
+    {
+      "id": "corp-so-dang-ky-thanh-vien",
+      "vi": "SỔ ĐĂNG KÝ THÀNH VIÊN",
+      "en": "REGISTER OF MEMBERS",
+      "doc_types": [
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Sổ đăng ký cổ đông/thành viên của công ty BVI.",
+      "source": "batch-dec14/BVI_Register_Members_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Register_Members_2025",
+          "notes": "Sổ đăng ký cổ đông/thành viên của công ty BVI."
+        }
+      ]
+    },
+    {
+      "id": "corp-loai-dang-ky",
+      "vi": "Loại đăng ký",
+      "en": "Register Type",
+      "doc_types": [
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Loại sổ đăng ký (Private / Public).",
+      "source": "batch-dec14/BVI_Register_Members_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Register_Members_2025",
+          "notes": "Loại sổ đăng ký (Private / Public)."
+        }
+      ]
+    },
+    {
+      "id": "corp-ma-thanh-vien",
+      "vi": "Mã thành viên",
+      "en": "Member No.",
+      "doc_types": [
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột mã số thành viên trên Sổ đăng ký thành viên.",
+      "source": "batch-dec14/BVI_Register_Members_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Register_Members_2025",
+          "notes": "Cột mã số thành viên trên Sổ đăng ký thành viên."
+        }
+      ]
+    },
+    {
+      "id": "corp-thong-tin-co-phan",
+      "vi": "Thông tin cổ phần",
+      "en": "Share Information",
+      "doc_types": [
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "co-phan",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột thông tin cổ phần trên Sổ đăng ký thành viên.",
+      "source": "batch-dec14/BVI_Register_Members_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Register_Members_2025",
+          "notes": "Cột thông tin cổ phần trên Sổ đăng ký thành viên."
+        }
+      ]
+    },
+    {
+      "id": "corp-so-luong-co-phan",
+      "vi": "Số lượng cổ phần",
+      "en": "No. of Shares",
+      "doc_types": [
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "co-phan",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cột số lượng cổ phần nắm giữ.",
+      "source": "batch-dec14/BVI_Register_Members_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Register_Members_2025",
+          "notes": "Cột số lượng cổ phần nắm giữ."
+        }
+      ]
+    },
+    {
+      "id": "corp-ngay-ghi-vao-so",
+      "vi": "Ngày ghi vào sổ",
+      "en": "Date Entered",
+      "doc_types": [
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Ngày ghi tên thành viên vào sổ đăng ký.",
+      "source": "batch-dec14/BVI_Register_Members_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Register_Members_2025",
+          "notes": "Ngày ghi tên thành viên vào sổ đăng ký."
+        }
+      ]
+    },
+    {
+      "id": "corp-ngay-cham-dut",
+      "vi": "Ngày chấm dứt",
+      "en": "Date Ceased",
+      "doc_types": [
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members",
+      "doc_year": "2025",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Ngày chấm dứt tư cách thành viên.",
+      "source": "batch-dec14/BVI_Register_Members_2025",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2025",
+          "source": "batch-dec14/BVI_Register_Members_2025",
+          "notes": "Ngày chấm dứt tư cách thành viên."
+        }
+      ]
+    },
+    {
+      "id": "corp-co-phan-pho-thong",
+      "vi": "Cổ phần phổ thông",
+      "en": "Ordinary shares",
+      "doc_types": [
+        "BANKRUPTCY",
+        "REG_MEMBERS"
+      ],
+      "tags": [
+        "co-phan",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Members & Bankruptcy Petition",
+      "doc_year": "2026",
+      "form_code": "REG_MEMBERS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Loại cổ phần phổ thông (Ordinary / Ordinary shares).",
+      "source": "batch-dec14/BVI_Bankruptcy_ROM_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY",
+            "REG_MEMBERS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Members & Bankruptcy Petition",
+          "form_code": "REG_MEMBERS",
+          "doc_year": "2026",
+          "source": "batch-dec14/BVI_Bankruptcy_ROM_2026",
+          "notes": "Loại cổ phần phổ thông (Ordinary / Ordinary shares)."
+        }
+      ]
+    },
+    {
+      "id": "corp-giam-doc-la-ca-nhan",
+      "vi": "GIÁM ĐỐC LÀ CÁ NHÂN",
+      "en": "INDIVIDUAL DIRECTORS",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+      "doc_year": "2024",
+      "form_code": "REG_DIRECTORS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Mục Giám đốc cá nhân trên Sổ đăng ký Giám đốc BVI.",
+      "source": "batch-dec14/BVI_Register_Directors_2024",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+          "form_code": "REG_DIRECTORS",
+          "doc_year": "2024",
+          "source": "batch-dec14/BVI_Register_Directors_2024",
+          "notes": "Mục Giám đốc cá nhân trên Sổ đăng ký Giám đốc BVI."
+        }
+      ]
+    },
+    {
+      "id": "corp-dia-chi-nhan-van-ban",
+      "vi": "Địa chỉ nhận văn bản",
+      "en": "Service Address",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+      "doc_year": "2024",
+      "form_code": "REG_DIRECTORS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Địa chỉ tống đạt/nhận văn bản chính thức của Giám đốc.",
+      "source": "batch-dec14/BVI_Register_Directors_2024",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+          "form_code": "REG_DIRECTORS",
+          "doc_year": "2024",
+          "source": "batch-dec14/BVI_Register_Directors_2024",
+          "notes": "Địa chỉ tống đạt/nhận văn bản chính thức của Giám đốc."
+        }
+      ]
+    },
+    {
+      "id": "corp-dia-chi-cu-tru",
+      "vi": "Địa chỉ cư trú",
+      "en": "Residential Address",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+      "doc_year": "2024",
+      "form_code": "REG_DIRECTORS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Địa chỉ thường trú/cư trú của Giám đốc.",
+      "source": "batch-dec14/BVI_Register_Directors_2024",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+          "form_code": "REG_DIRECTORS",
+          "doc_year": "2024",
+          "source": "batch-dec14/BVI_Register_Directors_2024",
+          "notes": "Địa chỉ thường trú/cư trú của Giám đốc."
+        }
+      ]
+    },
+    {
+      "id": "corp-ngay-thoi-chuc",
+      "vi": "Ngày thôi chức",
+      "en": "Cease Date",
+      "doc_types": [
+        "REG_DIRECTORS"
+      ],
+      "tags": [
+        "bvi",
+        "doanh-nghiep"
+      ],
+      "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+      "doc_year": "2024",
+      "form_code": "REG_DIRECTORS",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Ngày chấm dứt chức vụ Giám đốc.",
+      "source": "batch-dec14/BVI_Register_Directors_2024",
+      "occurrences": [
+        {
+          "doc_types": [
+            "REG_DIRECTORS"
+          ],
+          "status": "verified_sample",
+          "form_variant": "BVI Register of Directors (Bản đối chiếu)",
+          "form_code": "REG_DIRECTORS",
+          "doc_year": "2024",
+          "source": "batch-dec14/BVI_Register_Directors_2024",
+          "notes": "Ngày chấm dứt chức vụ Giám đốc."
+        }
+      ]
+    },
+    {
+      "id": "corp-don-yeu-cau-ap-dung-thu-tuc-pha-san-doanh-ng",
+      "vi": "ĐƠN YÊU CẦU ÁP DỤNG THỦ TỤC PHÁ SẢN DOANH NGHIỆP",
+      "en": "APPLICATION FOR COMMENCEMENT OF ENTERPRISE BANKRUPTCY PROCEEDINGS",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "doanh-nghiep",
+        "pha-san",
+        "toa-an"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản (Luật Phục hồi, Phá sản 2025)",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tiêu đề đơn yêu cầu mở/áp dụng thủ tục phá sản doanh nghiệp.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản (Luật Phục hồi, Phá sản 2025)",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Tiêu đề đơn yêu cầu mở/áp dụng thủ tục phá sản doanh nghiệp."
+        }
+      ]
+    },
+    {
+      "id": "corp-toa-an-nhan-dan-khu-vuc",
+      "vi": "Tòa án nhân dân khu vực",
+      "en": "People's Court of Region",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "toa-an"
+      ],
+      "form_variant": "Mô hình Tòa án nhân dân khu vực 2025-2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tên gọi Tòa án nhân dân khu vực mới (VD: TAND khu vực 1 - TP.HCM).",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mô hình Tòa án nhân dân khu vực 2025-2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Tên gọi Tòa án nhân dân khu vực mới (VD: TAND khu vực 1 - TP.HCM)."
+        }
+      ]
+    },
+    {
+      "id": "corp-doanh-nghiep-bi-yeu-cau-ap-dung-thu-tuc-pha-",
+      "vi": "Doanh nghiệp bị yêu cầu áp dụng thủ tục phá sản:",
+      "en": "Enterprise subject to request for commencement of bankruptcy proceedings:",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "doanh-nghiep",
+        "pha-san"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Trường khai doanh nghiệp bị yêu cầu phá sản.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Trường khai doanh nghiệp bị yêu cầu phá sản."
+        }
+      ]
+    },
+    {
+      "id": "corp-mat-kha-nang-thanh-toan",
+      "vi": "mất khả năng thanh toán",
+      "en": "insolvent",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "tai-chinh"
+      ],
+      "form_variant": "Luật Phục hồi, Phá sản 2025",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tình trạng doanh nghiệp mất khả năng thanh toán sau 06 tháng quá hạn.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Luật Phục hồi, Phá sản 2025",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Tình trạng doanh nghiệp mất khả năng thanh toán sau 06 tháng quá hạn."
+        }
+      ]
+    },
+    {
+      "id": "corp-luat-phuc-hoi-pha-san-2025",
+      "vi": "Luật Phục Hồi, Phá Sản 2025",
+      "en": "2025 Law on Recovery and Bankruptcy",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "phap-luat"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tên gọi đạo luật Phục hồi, Phá sản năm 2025.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Tên gọi đạo luật Phục hồi, Phá sản năm 2025."
+        }
+      ]
+    },
+    {
+      "id": "corp-chu-no-co-bao-dam-mot-phan",
+      "vi": "chủ nợ có bảo đảm một phần",
+      "en": "partially secured creditor",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "tai-chinh"
+      ],
+      "form_variant": "Luật Phục hồi, Phá sản 2025",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Chủ nợ có tài sản bảo đảm có giá trị thấp hơn khoản nợ.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Luật Phục hồi, Phá sản 2025",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Chủ nợ có tài sản bảo đảm có giá trị thấp hơn khoản nợ."
+        }
+      ]
+    },
+    {
+      "id": "corp-chu-no-khong-co-bao-dam",
+      "vi": "chủ nợ không có bảo đảm",
+      "en": "unsecured creditor",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "tai-chinh"
+      ],
+      "form_variant": "Luật Phục hồi, Phá sản 2025",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Chủ nợ không có tài sản bảo đảm.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Luật Phục hồi, Phá sản 2025",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Chủ nợ không có tài sản bảo đảm."
+        }
+      ]
+    },
+    {
+      "id": "corp-hop-dong-vay",
+      "vi": "Hợp Đồng Vay",
+      "en": "Loan Agreement",
+      "doc_types": [
+        "BANKRUPTCY",
+        "BANK_CONFIRM"
+      ],
+      "tags": [
+        "hop-dong",
+        "tai-chinh"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Hợp đồng vay vốn doanh nghiệp.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY",
+            "BANK_CONFIRM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Hợp đồng vay vốn doanh nghiệp."
+        }
+      ]
+    },
+    {
+      "id": "corp-thoa-thuan-bo-sung",
+      "vi": "Thỏa thuận bổ sung",
+      "en": "Side letter",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "hop-dong",
+        "phap-ly"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Thư/thỏa thuận bổ sung kèm theo Hợp đồng vay.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Thư/thỏa thuận bổ sung kèm theo Hợp đồng vay."
+        }
+      ]
+    },
+    {
+      "id": "corp-thoa-thuan-gia-han-hop-dong-vay",
+      "vi": "Thỏa Thuận Gia Hạn Hợp Đồng Vay",
+      "en": "Extension Agreement to the Loan Agreement",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "hop-dong",
+        "tai-chinh"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Thỏa thuận gia hạn thời hạn trả nợ khoản vay.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Thỏa thuận gia hạn thời hạn trả nợ khoản vay."
+        }
+      ]
+    },
+    {
+      "id": "corp-du-no-goc",
+      "vi": "Dư Nợ Gốc",
+      "en": "Outstanding Principal",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "tai-chinh"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Số tiền nợ gốc còn lại phải thanh toán.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Số tiền nợ gốc còn lại phải thanh toán."
+        }
+      ]
+    },
+    {
+      "id": "corp-du-no-lai",
+      "vi": "Dư Nợ Lãi",
+      "en": "Outstanding Interest",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "tai-chinh"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Số tiền nợ lãi còn lại phải thanh toán.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Số tiền nợ lãi còn lại phải thanh toán."
+        }
+      ]
+    },
+    {
+      "id": "corp-khoan-no-qua-han",
+      "vi": "Khoản Nợ Quá Hạn",
+      "en": "Overdue Debt",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "tai-chinh"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tổng dư nợ đã quá hạn thanh toán.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Tổng dư nợ đã quá hạn thanh toán."
+        }
+      ]
+    },
+    {
+      "id": "corp-tai-san-bao-dam",
+      "vi": "Tài Sản Bảo Đảm",
+      "en": "Collateral",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "tai-chinh"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tài sản thế chấp/cầm cố bảo đảm cho khoản vay.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Tài sản thế chấp/cầm cố bảo đảm cho khoản vay."
+        }
+      ]
+    },
+    {
+      "id": "corp-hop-dong-the-chap-co-phan",
+      "vi": "Hợp Đồng Thế Chấp Cổ Phần",
+      "en": "Share Pledge Agreement",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "co-phan",
+        "hop-dong"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Hợp đồng cầm cố/thế chấp cổ phần bảo đảm khoản vay.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Hợp đồng cầm cố/thế chấp cổ phần bảo đảm khoản vay."
+        }
+      ]
+    },
+    {
+      "id": "corp-cuc-dang-ky-giao-dich-bao-dam-va-boi-thuong-",
+      "vi": "Cục Đăng ký giao dịch bảo đảm và Bồi thường nhà nước",
+      "en": "Department of Secured Transaction Registration and State Compensation",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "co-quan",
+        "phap-ly"
+      ],
+      "form_variant": "Bộ Tư pháp Việt Nam (2026)",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cục trực thuộc Bộ Tư pháp quản lý đăng ký biện pháp bảo đảm.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bộ Tư pháp Việt Nam (2026)",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Cục trực thuộc Bộ Tư pháp quản lý đăng ký biện pháp bảo đảm."
+        }
+      ]
+    },
+    {
+      "id": "corp-van-ban-chung-nhan-dang-ky-bien-phap-bao-dam",
+      "vi": "Văn bản chứng nhận đăng ký biện pháp bảo đảm, thông báo xử lý bảo đảm",
+      "en": "Certificates of registration of security interests and notices of security enforcement",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "phap-ly",
+        "tai-chinh"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Giấy chứng nhận đăng ký giao dịch bảo đảm.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Giấy chứng nhận đăng ký giao dịch bảo đảm."
+        }
+      ]
+    },
+    {
+      "id": "corp-quan-tai-vien-doanh-nghiep-quan-ly-thanh-ly-",
+      "vi": "Quản tài viên/Doanh nghiệp quản lý, thanh lý tài sản",
+      "en": "Liquidator/Asset Management and Liquidation Enterprise",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "chuc-danh",
+        "pha-san"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Quản tài viên hoặc doanh nghiệp quản lý, thanh lý tài sản phá sản.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Quản tài viên hoặc doanh nghiệp quản lý, thanh lý tài sản phá sản."
+        }
+      ]
+    },
+    {
+      "id": "corp-phieu-cung-cap-thong-tin-doanh-nghiep",
+      "vi": "Phiếu cung cấp thông tin doanh nghiệp",
+      "en": "Enterprise information extract",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "doanh-nghiep",
+        "phap-ly"
+      ],
+      "form_variant": "Sở Tài chính TP.HCM (2026)",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Phiếu trích lục thông tin đăng ký doanh nghiệp do Sở Tài chính cấp.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sở Tài chính TP.HCM (2026)",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Phiếu trích lục thông tin đăng ký doanh nghiệp do Sở Tài chính cấp."
+        }
+      ]
+    },
+    {
+      "id": "corp-danh-muc-tai-lieu-chung-cu-kem-theo-don-yeu-",
+      "vi": "Danh mục tài liệu, chứng cứ kèm theo đơn yêu cầu gồm có:",
+      "en": "List of documents and evidence accompanying the application:",
+      "doc_types": [
+        "BANKRUPTCY"
+      ],
+      "tags": [
+        "pha-san",
+        "toa-an"
+      ],
+      "form_variant": "Đơn yêu cầu phá sản 2026",
+      "doc_year": "2026",
+      "form_code": "BANKRUPTCY",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tiêu đề danh mục chứng cứ nộp kèm đơn lên Tòa án.",
+      "source": "batch-dec14/Bankruptcy_Petition_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Đơn yêu cầu phá sản 2026",
+          "form_code": "BANKRUPTCY",
+          "doc_year": "2026",
+          "source": "batch-dec14/Bankruptcy_Petition_2026",
+          "notes": "Tiêu đề danh mục chứng cứ nộp kèm đơn lên Tòa án."
+        }
+      ]
     }
   ]
 }

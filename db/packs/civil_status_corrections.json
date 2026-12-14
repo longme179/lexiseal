@@ -848,6 +848,744 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "civi-giay-chung-tu",
+      "vi": "GIẤY CHỨNG TỬ",
+      "en": "DEATH CERTIFICATE",
+      "doc_types": [
+        "GCT"
+      ],
+      "tags": [
+        "ho-tich",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Giấy chứng tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Tiêu đề Giấy chứng tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-giay-bao-tu-giay-to-thay-cho-giay-bao-tu",
+      "vi": "Giấy báo tử/Giấy tờ thay cho Giấy báo tử",
+      "en": "Death Notice/Alternative Document of Death Notice",
+      "doc_types": [
+        "GCT"
+      ],
+      "tags": [
+        "ho-tich",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Căn cứ cấp Giấy chứng tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Căn cứ cấp Giấy chứng tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-noi-thuong-tru-tam-tru-cuoi-cung-truoc-khi-c",
+      "vi": "Nơi thường trú/tạm trú cuối cùng trước khi chết:",
+      "en": "The last permanent/temporary residence before death:",
+      "doc_types": [
+        "GCT"
+      ],
+      "tags": [
+        "ho-tich",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Trường nơi cư trú cuối cùng trên Giấy chứng tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Trường nơi cư trú cuối cùng trên Giấy chứng tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-da-chet-vao-luc",
+      "vi": "Đã chết vào lúc",
+      "en": "Deceased at",
+      "doc_types": [
+        "GCT"
+      ],
+      "tags": [
+        "ho-tich",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Thời điểm qua đời trên Giấy chứng tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Thời điểm qua đời trên Giấy chứng tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-noi-chet",
+      "vi": "Nơi chết:",
+      "en": "Place of death:",
+      "doc_types": [
+        "GCT",
+        "TLKT"
+      ],
+      "tags": [
+        "ho-tich",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Địa điểm qua đời trên Giấy chứng tử / Trích lục khai tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT",
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Địa điểm qua đời trên Giấy chứng tử / Trích lục khai tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-nguyen-nhan-chet",
+      "vi": "Nguyên nhân chết:",
+      "en": "Cause of death:",
+      "doc_types": [
+        "GCT"
+      ],
+      "tags": [
+        "ho-tich",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Nguyên nhân qua đời trên Giấy chứng tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Nguyên nhân qua đời trên Giấy chứng tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-nguoi-di-khai-tu",
+      "vi": "Người đi khai tử",
+      "en": "INFORMANT",
+      "doc_types": [
+        "GCT"
+      ],
+      "tags": [
+        "ho-tich",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Người đi khai tử ký tên trên Giấy chứng tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Người đi khai tử ký tên trên Giấy chứng tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-sao-tu-so-dang-ky-khai-tu",
+      "vi": "Sao từ Sổ đăng ký khai tử",
+      "en": "Copied from the Death Register",
+      "doc_types": [
+        "GCT"
+      ],
+      "tags": [
+        "chung-thuc",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+      "doc_year": "2008",
+      "form_code": "BTP/HT-2006-KT.1.a",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Dòng xác nhận bản sao từ sổ đăng ký khai tử.",
+      "source": "batch-dec14/Death_Cert_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu BTP/HT-2006-KT.1.a",
+          "form_code": "BTP/HT-2006-KT.1.a",
+          "doc_year": "2008",
+          "source": "batch-dec14/Death_Cert_2008",
+          "notes": "Dòng xác nhận bản sao từ sổ đăng ký khai tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-trich-luc-bo-khai-tu",
+      "vi": "TRÍCH LỤC BỘ KHAI TỬ",
+      "en": "THE EXTRACT OF THE DEATH CERTIFICATE",
+      "doc_types": [
+        "TLKT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu VNCH 1971-1973",
+      "doc_year": "1973",
+      "form_code": "TLKT",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Trích lục bộ khai tử thời trước 1975.",
+      "source": "batch-dec14/Death_Register_Extract_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1971-1973",
+          "form_code": "TLKT",
+          "doc_year": "1973",
+          "source": "batch-dec14/Death_Register_Extract_1973",
+          "notes": "Tiêu đề Trích lục bộ khai tử thời trước 1975."
+        }
+      ]
+    },
+    {
+      "id": "civi-ten-ho-nguoi-chet",
+      "vi": "Tên họ người chết",
+      "en": "Full name of the Deceased",
+      "doc_types": [
+        "TLKT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu VNCH 1971-1973",
+      "doc_year": "1973",
+      "form_code": "TLKT",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Trường họ tên người quá cố trên trích lục bộ khai tử.",
+      "source": "batch-dec14/Death_Register_Extract_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1971-1973",
+          "form_code": "TLKT",
+          "doc_year": "1973",
+          "source": "batch-dec14/Death_Register_Extract_1973",
+          "notes": "Trường họ tên người quá cố trên trích lục bộ khai tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-ngay-tu-tran",
+      "vi": "Ngày từ trần",
+      "en": "Date of death",
+      "doc_types": [
+        "TLKT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu VNCH 1971-1973",
+      "doc_year": "1973",
+      "form_code": "TLKT",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ngày mất trên trích lục bộ khai tử.",
+      "source": "batch-dec14/Death_Register_Extract_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1971-1973",
+          "form_code": "TLKT",
+          "doc_year": "1973",
+          "source": "batch-dec14/Death_Register_Extract_1973",
+          "notes": "Ngày mất trên trích lục bộ khai tử."
+        }
+      ]
+    },
+    {
+      "id": "civi-ten-ho-nguoi-hon-phoi",
+      "vi": "Tên họ người hôn phối",
+      "en": "Full name of the partner",
+      "doc_types": [
+        "TLKT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-tu"
+      ],
+      "form_variant": "Mẫu VNCH 1971-1973",
+      "doc_year": "1973",
+      "form_code": "TLKT",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên vợ/chồng của người quá cố trên trích lục khai tử cũ.",
+      "source": "batch-dec14/Death_Register_Extract_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1971-1973",
+          "form_code": "TLKT",
+          "doc_year": "1973",
+          "source": "batch-dec14/Death_Register_Extract_1973",
+          "notes": "Tên vợ/chồng của người quá cố trên trích lục khai tử cũ."
+        }
+      ]
+    },
+    {
+      "id": "civi-trich-luc-y-ban-chanh",
+      "vi": "TRÍCH LỤC Y BẢN CHÁNH",
+      "en": "A CERTIFIED TRUE EXTRACT FROM THE ORIGINAL",
+      "doc_types": [
+        "TLKT"
+      ],
+      "tags": [
+        "chung-thuc",
+        "ho-tich-cu"
+      ],
+      "form_variant": "Mẫu VNCH 1971-1973",
+      "doc_year": "1973",
+      "form_code": "TLKT",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Xác nhận trích lục y bản chánh trên hồ sơ hộ tịch cũ.",
+      "source": "batch-dec14/Death_Register_Extract_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1971-1973",
+          "form_code": "TLKT",
+          "doc_year": "1973",
+          "source": "batch-dec14/Death_Register_Extract_1973",
+          "notes": "Xác nhận trích lục y bản chánh trên hồ sơ hộ tịch cũ."
+        }
+      ]
+    },
+    {
+      "id": "civi-vien-chuc-ho-tich",
+      "vi": "Viên chức hộ tịch",
+      "en": "Civil status commissioner",
+      "doc_types": [
+        "TLKT"
+      ],
+      "tags": [
+        "chuc-danh",
+        "ho-tich-cu"
+      ],
+      "form_variant": "Mẫu VNCH 1971-1973",
+      "doc_year": "1973",
+      "form_code": "TLKT",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh người ký trích lục hộ tịch trước 1975.",
+      "source": "batch-dec14/Death_Register_Extract_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1971-1973",
+          "form_code": "TLKT",
+          "doc_year": "1973",
+          "source": "batch-dec14/Death_Register_Extract_1973",
+          "notes": "Chức danh người ký trích lục hộ tịch trước 1975."
+        }
+      ]
+    },
+    {
+      "id": "civi-so-ho-khau",
+      "vi": "SỔ HỘ KHẨU",
+      "en": "FAMILY RECORD BOOK",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Sổ hộ khẩu do Công an cấp.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Tiêu đề Sổ hộ khẩu do Công an cấp."
+        }
+      ]
+    },
+    {
+      "id": "civi-ho-va-ten-chu-ho",
+      "vi": "Họ và tên chủ hộ:",
+      "en": "Full name of the householder:",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Trường chủ hộ trên trang bìa Sổ hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Trường chủ hộ trên trang bìa Sổ hộ khẩu."
+        }
+      ]
+    },
+    {
+      "id": "civi-ho-so-ho-khau-so",
+      "vi": "Hồ sơ hộ khẩu số:",
+      "en": "Family record book file no.:",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Số hồ sơ lưu trữ hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Số hồ sơ lưu trữ hộ khẩu."
+        }
+      ]
+    },
+    {
+      "id": "civi-so-dang-ky-thuong-tru-so",
+      "vi": "Sổ đăng ký thường trú số:",
+      "en": "Permanent residence book no.:",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Số sổ đăng ký thường trú trên Sổ hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Số sổ đăng ký thường trú trên Sổ hộ khẩu."
+        }
+      ]
+    },
+    {
+      "id": "civi-chu-ho",
+      "vi": "CHỦ HỘ",
+      "en": "HOUSEHOLDER",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề trang thông tin Chủ hộ trong Sổ hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Tiêu đề trang thông tin Chủ hộ trong Sổ hộ khẩu."
+        }
+      ]
+    },
+    {
+      "id": "civi-chuyen-den-ngay",
+      "vi": "Chuyển đến ngày:",
+      "en": "Date of moving in:",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ngày đăng ký chuyển đến trong Sổ hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Ngày đăng ký chuyển đến trong Sổ hộ khẩu."
+        }
+      ]
+    },
+    {
+      "id": "civi-noi-thuong-tru-truoc-khi-chuyen-den",
+      "vi": "Nơi thường trú trước khi chuyển đến:",
+      "en": "Former permanent residence before moving in:",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Địa chỉ thường trú cũ trước khi chuyển hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Địa chỉ thường trú cũ trước khi chuyển hộ khẩu."
+        }
+      ]
+    },
+    {
+      "id": "civi-ly-do-xoa-dang-ky-thuong-tru",
+      "vi": "Lý do xóa đăng ký thường trú:",
+      "en": "Reasons for canceling permanent residence registration:",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "cu-tru",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục ghi chú xóa đăng ký thường trú trong Sổ hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Mục ghi chú xóa đăng ký thường trú trong Sổ hộ khẩu."
+        }
+      ]
+    },
+    {
+      "id": "civi-can-bo-dang-ky",
+      "vi": "CÁN BỘ ĐĂNG KÝ",
+      "en": "REGISTRAR",
+      "doc_types": [
+        "SO_HO_KHAU"
+      ],
+      "tags": [
+        "chuc-danh",
+        "ho-khau"
+      ],
+      "form_variant": "Sổ hộ khẩu 2009",
+      "doc_year": "2009",
+      "form_code": "SO_HO_KHAU",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cán bộ đăng ký hộ khẩu.",
+      "source": "batch-dec14/Household_Book_2009",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_HO_KHAU"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hộ khẩu 2009",
+          "form_code": "SO_HO_KHAU",
+          "doc_year": "2009",
+          "source": "batch-dec14/Household_Book_2009",
+          "notes": "Cán bộ đăng ký hộ khẩu."
+        }
+      ]
     }
   ]
 }
