@@ -652,6 +652,26 @@ func TestGoldenVectorsAndSecurityHeaders(t *testing.T) {
 			Raw     string `json:"raw"`
 			Escaped string `json:"escaped"`
 		} `json:"csv_roundtrip_cases"`
+		ImportRestoreCases []struct {
+			Name      string `json:"name"`
+			RepoEntry struct {
+				ID     string `json:"id"`
+				PackID string `json:"pack_id"`
+				VI     string `json:"vi"`
+				EN     string `json:"en"`
+			} `json:"repo_entry"`
+			BackupBundle       json.RawMessage `json:"backup_bundle"`
+			ExpectedAdded      int             `json:"expected_added"`
+			ExpectedSkipped    int             `json:"expected_skipped"`
+			FollowupMerge      json.RawMessage `json:"followup_merge"`
+			ExpectedAfterMerge *struct {
+				ID      string `json:"id"`
+				VI      string `json:"vi"`
+				EN      string `json:"en"`
+				Notes   string `json:"notes"`
+				DocYear string `json:"doc_year"`
+			} `json:"expected_after_merge"`
+		} `json:"import_restore_cases"`
 	}
 	if err := json.Unmarshal(raw, &gv); err != nil {
 		t.Fatalf("failed parsing golden_vectors.json: %v", err)
@@ -682,6 +702,48 @@ func TestGoldenVectorsAndSecurityHeaders(t *testing.T) {
 		}
 		if back := csvUnescapeCell(esc); back != c.Raw {
 			t.Fatalf("csvUnescapeCell(%q) = %q, want %q", esc, back, c.Raw)
+		}
+	}
+
+	// Verify import_restore_cases (overrides staged before pack import loop)
+	for _, rc := range gv.ImportRestoreCases {
+		rTmp := t.TempDir()
+		rDB := filepath.Join(rTmp, "db")
+		rUser := filepath.Join(rTmp, "user-data")
+		if err := os.MkdirAll(filepath.Join(rDB, "packs"), 0o755); err != nil {
+			t.Fatalf("%s: mkdir failed: %v", rc.Name, err)
+		}
+		manifestRaw, _ := json.Marshal(map[string]any{
+			"schema_version": "2.0",
+			"packs":          []map[string]any{{"id": rc.RepoEntry.PackID, "name": rc.RepoEntry.PackID, "file": "packs/" + rc.RepoEntry.PackID + ".json"}},
+		})
+		packRaw, _ := json.Marshal(map[string]any{
+			"pack_id": rc.RepoEntry.PackID,
+			"name":    rc.RepoEntry.PackID,
+			"entries": []map[string]any{{"id": rc.RepoEntry.ID, "vi": rc.RepoEntry.VI, "en": rc.RepoEntry.EN, "status": "definitive"}},
+		})
+		_ = os.WriteFile(filepath.Join(rDB, "manifest.json"), manifestRaw, 0o644)
+		_ = os.WriteFile(filepath.Join(rDB, "packs", rc.RepoEntry.PackID+".json"), packRaw, 0o644)
+
+		rStore, err := NewDictStore(rDB, rUser)
+		if err != nil {
+			t.Fatalf("%s: NewDictStore failed: %v", rc.Name, err)
+		}
+		sum, err := rStore.ImportData("json", rc.BackupBundle, "merge", "")
+		if err != nil {
+			t.Fatalf("%s: ImportData backup failed: %v", rc.Name, err)
+		}
+		if sum.Added != rc.ExpectedAdded || sum.Skipped != rc.ExpectedSkipped {
+			t.Fatalf("%s: got added=%d skipped=%d, want added=%d skipped=%d", rc.Name, sum.Added, sum.Skipped, rc.ExpectedAdded, rc.ExpectedSkipped)
+		}
+		if len(rc.FollowupMerge) > 0 && rc.ExpectedAfterMerge != nil {
+			if _, err := rStore.ImportData("json", rc.FollowupMerge, "merge", ""); err != nil {
+				t.Fatalf("%s: followup merge failed: %v", rc.Name, err)
+			}
+			got := rStore.entriesByID[rc.ExpectedAfterMerge.ID].entry
+			if got.VI != rc.ExpectedAfterMerge.VI || got.EN != rc.ExpectedAfterMerge.EN || got.Notes != rc.ExpectedAfterMerge.Notes || got.DocYear != rc.ExpectedAfterMerge.DocYear {
+				t.Fatalf("%s: after merge got %+v, want %+v", rc.Name, got, *rc.ExpectedAfterMerge)
+			}
 		}
 	}
 

@@ -571,6 +571,34 @@ class TestAuditStoreAndScriptsRegression(unittest.TestCase):
         for c in gv["csv_roundtrip_cases"]:
             self.assertEqual(app.DictStore._csv_unescape_cell(c["escaped"]), c["raw"])
 
+        # Golden import_restore_cases (overrides staged before pack import loop)
+        for rc in gv["import_restore_cases"]:
+            with tempfile.TemporaryDirectory() as tmp:
+                db_dir = Path(tmp) / "db"
+                user_dir = Path(tmp) / "user-data"
+                (db_dir / "packs").mkdir(parents=True)
+                re_entry = rc["repo_entry"]
+                (db_dir / "manifest.json").write_text(
+                    json.dumps({"schema_version": "2.0", "packs": [{"id": re_entry["pack_id"], "name": re_entry["pack_id"], "file": f"packs/{re_entry['pack_id']}.json"}]}),
+                    encoding="utf-8",
+                )
+                (db_dir / "packs" / f"{re_entry['pack_id']}.json").write_text(
+                    json.dumps({"pack_id": re_entry["pack_id"], "name": re_entry["pack_id"], "entries": [{"id": re_entry["id"], "vi": re_entry["vi"], "en": re_entry["en"], "status": "definitive"}]}),
+                    encoding="utf-8",
+                )
+                rstore = app.DictStore(db_dir, user_dir=user_dir)
+                rsum = rstore.import_data("json", json.dumps(rc["backup_bundle"]), mode="merge")
+                self.assertEqual(rsum["added"], rc["expected_added"], rc["name"])
+                self.assertEqual(rsum["skipped"], rc["expected_skipped"], rc["name"])
+                if rc.get("followup_merge") and rc.get("expected_after_merge"):
+                    rstore.import_data("json", json.dumps(rc["followup_merge"]), mode="merge")
+                    exp = rc["expected_after_merge"]
+                    got = rstore._entries_by_id[exp["id"]][2]
+                    self.assertEqual(got["vi"], exp["vi"], rc["name"])
+                    self.assertEqual(got["en"], exp["en"], rc["name"])
+                    self.assertEqual(got["notes"], exp["notes"], rc["name"])
+                    self.assertEqual(got["doc_year"], exp["doc_year"], rc["name"])
+
         # L1 merge updates + L3 CSV round-trip
         with tempfile.TemporaryDirectory() as tmp:
             db_dir = Path(tmp) / "db"

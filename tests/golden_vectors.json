@@ -21,5 +21,79 @@
     { "raw": "@sum", "escaped": "'@sum" },
     { "raw": "'s-Gravenhage", "escaped": "'s-Gravenhage" },
     { "raw": "Normal text", "escaped": "Normal text" }
+  ],
+  "import_restore_cases": [
+    {
+      "name": "restore_disabled_default_entry_with_same_pair_override",
+      "repo_entry": { "id": "bc-1", "pack_id": "birth_certificates", "vi": "Bản chính", "en": "Original" },
+      "backup_bundle": {
+        "packs": [
+          {
+            "pack_id": "user_custom",
+            "entries": [
+              {
+                "id": "usr-bc-1-override",
+                "vi": "Bản chính",
+                "en": "Original",
+                "notes": "Custom user note",
+                "source": "user_override",
+                "status": "definitive"
+              }
+            ]
+          }
+        ],
+        "overrides": {
+          "disabled_defaults": ["bc-1"],
+          "disabled_default_packs": []
+        }
+      },
+      "expected_added": 1,
+      "expected_skipped": 0,
+      "followup_merge": {
+        "pack_id": "user_custom",
+        "entries": [
+          {
+            "id": "usr-bc-1-override",
+            "vi": "Bản chính (sửa)",
+            "en": "Original (edited)",
+            "notes": "Updated custom note",
+            "doc_year": "2026"
+          }
+        ]
+      },
+      "expected_after_merge": {
+        "id": "usr-bc-1-override",
+        "vi": "Bản chính (sửa)",
+        "en": "Original (edited)",
+        "notes": "Updated custom note",
+        "doc_year": "2026"
+      }
+    },
+    {
+      "name": "restore_disabled_default_pack_with_same_pair_override",
+      "repo_entry": { "id": "bc-2", "pack_id": "birth_certificates", "vi": "(Bản chính)", "en": "(The Original)" },
+      "backup_bundle": {
+        "packs": [
+          {
+            "pack_id": "user_custom",
+            "entries": [
+              {
+                "id": "usr-bc-2-pack-override",
+                "vi": "(Bản chính)",
+                "en": "(The Original)",
+                "notes": "Override while whole default pack disabled",
+                "status": "verified_sample"
+              }
+            ]
+          }
+        ],
+        "overrides": {
+          "disabled_defaults": [],
+          "disabled_default_packs": ["birth_certificates"]
+        }
+      },
+      "expected_added": 1,
+      "expected_skipped": 0
+    }
   ]
 }

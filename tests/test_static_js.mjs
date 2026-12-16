@@ -268,4 +268,29 @@ await api.loadUserDataFromFolder(mockFolderB);
 assert.equal(state.userPacks.length, 0, "Switching to folder without packs/ must clear stale userPacks");
 assert.deepEqual(Array.from(state.overrides.disabled_defaults), ["bc-2"]);
 
+// 11. Golden import_restore_cases (overrides staged before pack import loop)
+for (const rc of golden.import_restore_cases) {
+  state.repoPacks = [{
+    id: rc.repo_entry.pack_id,
+    name: rc.repo_entry.pack_id,
+    origin: "repo_default",
+    entries: [api.indexEntry({ id: rc.repo_entry.id, vi: rc.repo_entry.vi, en: rc.repo_entry.en, status: "definitive" })],
+  }];
+  state.userPacks = [];
+  state.overrides = { disabled_defaults: [], disabled_default_packs: [] };
+  const rRes = await api.staticImport({ format: "json", mode: "merge", pack_id: "", content: JSON.stringify(rc.backup_bundle) });
+  assert.equal(rRes.added, rc.expected_added, `${rc.name}: expected added=${rc.expected_added}, got ${rRes.added}`);
+  assert.equal(rRes.skipped, rc.expected_skipped, `${rc.name}: expected skipped=${rc.expected_skipped}, got ${rRes.skipped}`);
+  if (rc.followup_merge && rc.expected_after_merge) {
+    await api.staticImport({ format: "json", mode: "merge", pack_id: "", content: JSON.stringify(rc.followup_merge) });
+    const exp = rc.expected_after_merge;
+    const got = state.userPacks.flatMap((p) => p.entries).find((e) => e.id === exp.id);
+    assert.ok(got, `${rc.name}: expected entry ${exp.id}`);
+    assert.equal(got.vi, exp.vi, `${rc.name}: vi`);
+    assert.equal(got.en, exp.en, `${rc.name}: en`);
+    assert.equal(got.notes, exp.notes, `${rc.name}: notes`);
+    assert.equal(got.doc_year, exp.doc_year, `${rc.name}: doc_year`);
+  }
+}
+
 console.log("ALL STATIC JS REGRESSION TESTS PASSED!");

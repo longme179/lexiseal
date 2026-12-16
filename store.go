@@ -1784,6 +1784,29 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 		return p
 	}
 
+	stagedDisabledDefaults := make(map[string]bool, len(s.disabledDefaults))
+	stagedDisabledDefaultPacks := make(map[string]bool, len(s.disabledDefaultPacks))
+	if incomingOverrides == nil || mode != "replace" {
+		for k, v := range s.disabledDefaults {
+			stagedDisabledDefaults[k] = v
+		}
+		for k, v := range s.disabledDefaultPacks {
+			stagedDisabledDefaultPacks[k] = v
+		}
+	}
+	if incomingOverrides != nil {
+		for _, id := range incomingOverrides.DisabledDefaults {
+			if v := NormalizeNFC(id); v != "" {
+				stagedDisabledDefaults[v] = true
+			}
+		}
+		for _, pid := range incomingOverrides.DisabledDefaultPacks {
+			if v := NormalizeNFC(pid); v != "" {
+				stagedDisabledDefaultPacks[v] = true
+			}
+		}
+	}
+
 	hasStagedActivePair := func(vi, en, excludeID string) (string, bool) {
 		vKey := strings.ToLower(NormalizeNFC(vi))
 		eKey := strings.ToLower(NormalizeNFC(en))
@@ -1791,7 +1814,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			if excludeID != "" && eid == excludeID {
 				continue
 			}
-			if ref.origin == OriginRepoDefault && (s.disabledDefaultPacks[ref.packID] || s.disabledDefaults[eid]) {
+			if ref.origin == OriginRepoDefault && (stagedDisabledDefaultPacks[ref.packID] || stagedDisabledDefaults[eid]) {
 				continue
 			}
 			if ref.idx.viNFCLower == vKey && ref.idx.enNFCLower == eKey {
@@ -1953,20 +1976,8 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 	}
 
 	if incomingOverrides != nil {
-		if mode == "replace" {
-			s.disabledDefaults = make(map[string]bool)
-			s.disabledDefaultPacks = make(map[string]bool)
-		}
-		for _, id := range incomingOverrides.DisabledDefaults {
-			if v := NormalizeNFC(id); v != "" {
-				s.disabledDefaults[v] = true
-			}
-		}
-		for _, pid := range incomingOverrides.DisabledDefaultPacks {
-			if v := NormalizeNFC(pid); v != "" {
-				s.disabledDefaultPacks[v] = true
-			}
-		}
+		s.disabledDefaults = stagedDisabledDefaults
+		s.disabledDefaultPacks = stagedDisabledDefaultPacks
 		if err := s.saveOverridesLocked(); err != nil {
 			_ = s.reloadLocked()
 			return ImportSummary{}, err

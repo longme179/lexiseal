@@ -1196,6 +1196,16 @@ class DictStore:
                 staged_pack_origin[pid] = ORIGIN_USER
                 return pack
 
+            staged_disabled_defaults = set() if (incoming_overrides is not None and mode == "replace") else set(self._disabled_defaults)
+            staged_disabled_default_packs = set() if (incoming_overrides is not None and mode == "replace") else set(self._disabled_default_packs)
+            if incoming_overrides is not None:
+                staged_disabled_defaults.update(
+                    nfc(x) for x in (incoming_overrides.get("disabled_defaults") or []) if nfc(x)
+                )
+                staged_disabled_default_packs.update(
+                    nfc(x) for x in (incoming_overrides.get("disabled_default_packs") or []) if nfc(x)
+                )
+
             def has_staged_active_pair(vi: str, en: str, exclude_id: str = "") -> str | None:
                 vi_key = nfc(vi).lower()
                 en_key = nfc(en).lower()
@@ -1203,7 +1213,7 @@ class DictStore:
                     if exclude_id and eid_k == exclude_id:
                         continue
                     if nfc(e_k["vi"]).lower() == vi_key and nfc(e_k["en"]).lower() == en_key:
-                        if o_k == ORIGIN_USER or not self._is_entry_disabled(p_k, o_k, eid_k):
+                        if o_k == ORIGIN_USER or (p_k not in staged_disabled_default_packs and eid_k not in staged_disabled_defaults):
                             return eid_k
                 return None
 
@@ -1318,15 +1328,8 @@ class DictStore:
                     self._sync_user_manifest_and_save()
 
                 if incoming_overrides is not None:
-                    if mode == "replace":
-                        self._disabled_defaults.clear()
-                        self._disabled_default_packs.clear()
-                    self._disabled_defaults.update(
-                        nfc(x) for x in (incoming_overrides.get("disabled_defaults") or []) if nfc(x)
-                    )
-                    self._disabled_default_packs.update(
-                        nfc(x) for x in (incoming_overrides.get("disabled_default_packs") or []) if nfc(x)
-                    )
+                    self._disabled_defaults = staged_disabled_defaults
+                    self._disabled_default_packs = staged_disabled_default_packs
                     self._save_overrides()
             except OSError:
                 self.reload()
