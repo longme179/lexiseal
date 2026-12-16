@@ -710,8 +710,8 @@ class DictStore:
             raise ValidationError(f"Invalid direction '{direction}'. Use auto, vi-en, or en-vi.")
         if limit < 1:
             limit = 200
-        elif limit > 1000:
-            limit = 1000
+        elif limit > 5000:
+            limit = 5000
 
         q_clean_raw = nfc(q)
         q_fold = fold_text(q_clean_raw)
@@ -840,10 +840,12 @@ class DictStore:
         return pack
 
     def _has_active_pair(self, vi: str, en: str, exclude_id: str = "") -> str | None:
+        vi_key = nfc(vi).lower()
+        en_key = nfc(en).lower()
         for eid, (pid, origin, entry) in self._entries_by_id.items():
             if eid == exclude_id:
                 continue
-            if entry["vi"] == vi and entry["en"] == en:
+            if nfc(entry["vi"]).lower() == vi_key and nfc(entry["en"]).lower() == en_key:
                 if origin == ORIGIN_USER or not self._is_entry_disabled(pid, origin, eid):
                     return eid
         return None
@@ -1054,8 +1056,25 @@ class DictStore:
             return buf.getvalue().encode("utf-8-sig")
 
     @staticmethod
-    def _merge_entries(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[str, Any]:
+    def _csv_unescape_cell(val: Any) -> Any:
+        if isinstance(val, str) and len(val) >= 2 and val[0] == "'" and val[1] in ("=", "+", "-", "@", "\t", "\r"):
+            return val[1:]
+        return val
+
+    @staticmethod
+    def _merge_entries(
+        existing: dict[str, Any],
+        incoming: dict[str, Any],
+        is_id_match: bool = False,
+    ) -> dict[str, Any]:
         merged = dict(existing)
+        if is_id_match:
+            if incoming.get("vi"):
+                merged["vi"] = incoming["vi"]
+            if incoming.get("en"):
+                merged["en"] = incoming["en"]
+        if incoming.get("direction_origin"):
+            merged["direction_origin"] = incoming["direction_origin"]
         merged["doc_types"] = normalize_doc_types(existing.get("doc_types", []) + incoming.get("doc_types", []))
         merged["tags"] = normalize_tags(existing.get("tags", []) + incoming.get("tags", []))
         if incoming.get("occurrences"):
@@ -1065,7 +1084,7 @@ class DictStore:
         if STATUS_RANK.get(incoming.get("status", ""), 0) > STATUS_RANK.get(existing.get("status", ""), 0):
             merged["status"] = incoming["status"]
         for k in ("form_variant", "doc_year", "form_code", "notes", "source"):
-            if not merged.get(k) and incoming.get(k):
+            if incoming.get(k):
                 merged[k] = incoming[k]
         return merged
 
@@ -1141,11 +1160,11 @@ class DictStore:
                 if not reader.fieldnames or "vi" not in reader.fieldnames or "en" not in reader.fieldnames:
                     raise ValidationError("CSV must include 'vi' and 'en' columns.")
                 for row in reader:
-                    pid = nfc(row.get("pack_id") or target_pack_id) or DEFAULT_USER_PACK_ID
+                    row_copy = {k: self._csv_unescape_cell(v) for k, v in row.items() if k is not None}
+                    pid = nfc(row_copy.get("pack_id") or target_pack_id) or DEFAULT_USER_PACK_ID
                     self._validate_pack_id_in_dir(self.user_packs_dir, pid)
                     if pid not in incoming_packs:
                         incoming_packs[pid] = {"name": pid, "entries": []}
-                    row_copy = dict(row)
                     if "doc_types" in row_copy and isinstance(row_copy["doc_types"], str):
                         row_copy["doc_types"] = [x for x in row_copy["doc_types"].split("|") if x.strip()]
                     incoming_packs[pid]["entries"].append(row_copy)
@@ -1174,9 +1193,13 @@ class DictStore:
                 staged_pack_origin[pid] = ORIGIN_USER
                 return pack
 
-            def has_staged_active_pair(vi: str, en: str) -> str | None:
+            def has_staged_active_pair(vi: str, en: str, exclude_id: str = "") -> str | None:
+                vi_key = nfc(vi).lower()
+                en_key = nfc(en).lower()
                 for eid_k, (p_k, o_k, e_k) in staged_entries_by_id.items():
-                    if e_k["vi"] == vi and e_k["en"] == en:
+                    if exclude_id and eid_k == exclude_id:
+                        continue
+                    if nfc(e_k["vi"]).lower() == vi_key and nfc(e_k["en"]).lower() == en_key:
                         if o_k == ORIGIN_USER or not self._is_entry_disabled(p_k, o_k, eid_k):
                             return eid_k
                 return None
@@ -1233,7 +1256,12 @@ class DictStore:
                             raise ConflictError(
                                 f"Entry id '{eid}' already exists in pack '{owner_pid}'."
                             )
-                        merged = self._merge_entries(owner_entry, norm_e)
+                        merged = self._merge_entries(owner_entry, norm_e, is_id_match=True)
+                        conflict_id = has_staged_active_pair(merged["vi"], merged["en"], exclude_id=eid)
+                        if conflict_id:
+                            raise ConflictError(
+                                f"Entry pair ({merged['vi']!r}, {merged['en']!r}) already exists as '{conflict_id}'."
+                            )
                         entries_list = staged_packs[dest_pid]["entries"]
                         for idx, existing_e in enumerate(entries_list):
                             if existing_e["id"] == eid:
@@ -1252,7 +1280,7 @@ class DictStore:
                                 skipped += 1
                                 continue
                             if dup_pid == dest_pid:
-                                merged = self._merge_entries(dup_entry, norm_e)
+                                merged = self._merge_entries(dup_entry, norm_e, is_id_match=False)
                                 entries_list = staged_packs[dest_pid]["entries"]
                                 for idx, existing_e in enumerate(entries_list):
                                     if existing_e["id"] == dup_id:
@@ -1368,6 +1396,14 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(body)))
             self.send_header("Cache-Control", cache_control)
+            self.send_header("X-Content-Type-Options", "nosniff")
+            self.send_header("X-Frame-Options", "DENY")
+            self.send_header("Referrer-Policy", "strict-origin-when-cross-origin")
+            self.send_header("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+            self.send_header(
+                "Content-Security-Policy",
+                "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+            )
             if extra_headers:
                 for k, v in extra_headers.items():
                     self.send_header(k, v)
@@ -1434,6 +1470,29 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                         "text/html; charset=utf-8",
                         head_only=head_only,
                     )
+                elif path.startswith("/static/"):
+                    asset_name = unquote(path[len("/static/"):])
+                    if not asset_name or "/" in asset_name or "\\" in asset_name or ".." in asset_name:
+                        self._send_json(HTTPStatus.NOT_FOUND, {"error": "Asset not found"}, head_only=head_only)
+                        return
+                    if asset_name.endswith(".css"):
+                        content_type = "text/css; charset=utf-8"
+                    elif asset_name.endswith(".js"):
+                        content_type = "application/javascript; charset=utf-8"
+                    else:
+                        self._send_json(HTTPStatus.NOT_FOUND, {"error": "Asset not found"}, head_only=head_only)
+                        return
+                    static_root = STATIC_DIR.resolve()
+                    asset_path = (static_root / asset_name).resolve()
+                    if not asset_path.is_relative_to(static_root) or not asset_path.is_file():
+                        self._send_json(HTTPStatus.NOT_FOUND, {"error": "Asset not found"}, head_only=head_only)
+                        return
+                    self._send_bytes(
+                        HTTPStatus.OK,
+                        asset_path.read_bytes(),
+                        content_type,
+                        head_only=head_only,
+                    )
                 elif path == "/assets/logo.svg":
                     logo_path = ASSETS_DIR / "logo.svg"
                     if not logo_path.exists():
@@ -1486,8 +1545,8 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                         limit = 200
                     if limit < 1:
                         limit = 200
-                    elif limit > 1000:
-                        limit = 1000
+                    elif limit > 5000:
+                        limit = 5000
                     inc_raw = qparam("include_disabled", "false").lower()
                     include_disabled = inc_raw in ("true", "1", "yes")
                     res = store.search(
@@ -1504,9 +1563,10 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 elif path == "/api/export":
                     fmt = qparam("format", "json").lower()
                     pack_id = qparam("pack", "all") or "all"
+                    safe_pid = re.sub(r"[^A-Za-z0-9_.-]", "_", pack_id)
                     if fmt == "json":
                         data = store.export_json(pack_id)
-                        filename = f"lexiseal-{pack_id}.json"
+                        filename = f"lexiseal-{safe_pid}.json"
                         self._send_json(
                             HTTPStatus.OK,
                             data,
@@ -1515,7 +1575,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                         )
                     elif fmt == "csv":
                         csv_bytes = store.export_csv(pack_id)
-                        filename = f"lexiseal-{pack_id}.csv"
+                        filename = f"lexiseal-{safe_pid}.csv"
                         self._send_bytes(
                             HTTPStatus.OK,
                             csv_bytes,
@@ -1545,7 +1605,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
             if not self._check_api_security(path, require_json=True):
                 return
             try:
-                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/"):
+                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
                     self._send_method_not_allowed("GET, HEAD")
                     return
                 if path.startswith("/api/entries/"):
@@ -1602,7 +1662,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 if path in ("/api/entries", "/api/import", "/api/defaults/toggle"):
                     self._send_method_not_allowed("POST")
                     return
-                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/"):
+                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
                     self._send_method_not_allowed("GET, HEAD")
                     return
                 if not path.startswith("/api/entries/"):
@@ -1625,7 +1685,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 if path in ("/api/entries", "/api/import", "/api/defaults/toggle"):
                     self._send_method_not_allowed("POST")
                     return
-                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/"):
+                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
                     self._send_method_not_allowed("GET, HEAD")
                     return
                 if not path.startswith("/api/entries/"):

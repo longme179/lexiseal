@@ -601,4 +601,122 @@ func TestAuditRegressionEdgeCases(t *testing.T) {
 	if err != nil || resDiac.Total == 0 || resDiac.Results[0].MatchedSide != "en" {
 		t.Fatalf("expected EN exact match to beat VI substring match, got %+v err=%v", resDiac, err)
 	}
+
+	// L1: ID-matched merge updates non-empty vi/en/notes/doc_year while preserving existing non-empty fields when incoming is empty
+	updateBundle := `{"pack_id":"multi_p","entries":[{"id":"mp-1","vi":"Một mới","en":"One updated","notes":"Ghi chú mới","doc_year":"2026"}]}`
+	if _, err := store.ImportData("json", []byte(updateBundle), "merge", ""); err != nil {
+		t.Fatalf("L1 ID-matched merge update failed: %v", err)
+	}
+	gotMP1 := store.entriesByID["mp-1"].entry
+	if gotMP1.VI != "Một mới" || gotMP1.EN != "One updated" || gotMP1.Notes != "Ghi chú mới" || gotMP1.DocYear != "2026" {
+		t.Fatalf("L1 merge did not update fields: %+v", gotMP1)
+	}
+	// Empty notes on subsequent merge must not clobber existing notes
+	keepBundle := `{"pack_id":"multi_p","entries":[{"id":"mp-1","vi":"Một mới","en":"One updated","notes":""}]}`
+	if _, err := store.ImportData("json", []byte(keepBundle), "merge", ""); err != nil {
+		t.Fatalf("L1 preserve notes merge failed: %v", err)
+	}
+	if store.entriesByID["mp-1"].entry.Notes != "Ghi chú mới" {
+		t.Fatalf("L1 merge clobbered notes with empty string: %q", store.entriesByID["mp-1"].entry.Notes)
+	}
+
+	// L3: CSV Export -> Import round-trip restores leading = + - @ without stray apostrophe
+	roundTripBytes, err := store.ExportCSV("user_custom")
+	if err != nil {
+		t.Fatalf("ExportCSV round-trip failed: %v", err)
+	}
+	if _, err := store.ImportData("csv", roundTripBytes, "replace", "user_custom"); err != nil {
+		t.Fatalf("ImportData CSV round-trip failed: %v", err)
+	}
+	if got := store.entriesByID["csv-edge"].entry.VI; got != `=HYPERLINK("http://evil")` {
+		t.Fatalf("L3 CSV round-trip corrupted leading '=': got %q", got)
+	}
+}
+
+func TestGoldenVectorsAndSecurityHeaders(t *testing.T) {
+	raw, err := os.ReadFile(filepath.Join("tests", "golden_vectors.json"))
+	if err != nil {
+		t.Fatalf("failed reading tests/golden_vectors.json: %v", err)
+	}
+	var gv struct {
+		FoldCases []struct {
+			Input         string `json:"input"`
+			ExpectedFold  string `json:"expected_fold"`
+			ExpectedClean string `json:"expected_clean"`
+		} `json:"fold_cases"`
+		TagCases []struct {
+			Input    []string `json:"input"`
+			Expected []string `json:"expected"`
+		} `json:"tag_cases"`
+		CSVCases []struct {
+			Raw     string `json:"raw"`
+			Escaped string `json:"escaped"`
+		} `json:"csv_roundtrip_cases"`
+	}
+	if err := json.Unmarshal(raw, &gv); err != nil {
+		t.Fatalf("failed parsing golden_vectors.json: %v", err)
+	}
+	for _, c := range gv.FoldCases {
+		if got := FoldText(c.Input); got != c.ExpectedFold {
+			t.Fatalf("FoldText(%q) = %q, want %q", c.Input, got, c.ExpectedFold)
+		}
+		if got := CleanFold(FoldText(c.Input)); got != c.ExpectedClean {
+			t.Fatalf("CleanFold(%q) = %q, want %q", c.Input, got, c.ExpectedClean)
+		}
+	}
+	for _, c := range gv.TagCases {
+		got := NormalizeTags(c.Input)
+		if len(got) != len(c.Expected) {
+			t.Fatalf("NormalizeTags(%v) = %v, want %v", c.Input, got, c.Expected)
+		}
+		for i := range got {
+			if got[i] != c.Expected[i] {
+				t.Fatalf("NormalizeTags[%d] = %q, want %q", i, got[i], c.Expected[i])
+			}
+		}
+	}
+	for _, c := range gv.CSVCases {
+		esc := csvSafeCell(c.Raw)
+		if esc != c.Escaped {
+			t.Fatalf("csvSafeCell(%q) = %q, want %q", c.Raw, esc, c.Escaped)
+		}
+		if back := csvUnescapeCell(esc); back != c.Raw {
+			t.Fatalf("csvUnescapeCell(%q) = %q, want %q", esc, back, c.Raw)
+		}
+	}
+
+	// Verify S1 security headers & /static/ assets on router
+	tmpDir := t.TempDir()
+	dbDir := filepath.Join(tmpDir, "db")
+	userDir := filepath.Join(tmpDir, "user-data")
+	if err := seedDBFromEmbed(dbDir); err != nil {
+		t.Fatalf("seedDBFromEmbed failed: %v", err)
+	}
+	store, err := NewDictStore(dbDir, userDir)
+	if err != nil {
+		t.Fatalf("NewDictStore failed: %v", err)
+	}
+	ts := httptest.NewServer(newRouter(store))
+	defer ts.Close()
+
+	for _, p := range []string{"/", "/static/styles.css", "/static/app.js"} {
+		resp, err := http.Get(ts.URL + p)
+		if err != nil {
+			t.Fatalf("GET %s failed: %v", p, err)
+		}
+		_ = resp.Body.Close()
+		if resp.StatusCode != http.StatusOK {
+			t.Fatalf("GET %s status = %d, want 200", p, resp.StatusCode)
+		}
+		if resp.Header.Get("X-Content-Type-Options") != "nosniff" {
+			t.Fatalf("GET %s missing X-Content-Type-Options", p)
+		}
+		if resp.Header.Get("X-Frame-Options") != "DENY" {
+			t.Fatalf("GET %s missing X-Frame-Options", p)
+		}
+		csp := resp.Header.Get("Content-Security-Policy")
+		if !strings.Contains(csp, "script-src 'self'") || strings.Contains(csp, "unsafe-inline") {
+			t.Fatalf("GET %s unexpected CSP: %q", p, csp)
+		}
+	}
 }

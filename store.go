@@ -943,8 +943,8 @@ func (s *DictStore) Search(q, direction, docType, packID, status, tag string, in
 	if limit < 1 {
 		limit = 200
 	}
-	if limit > 1000 {
-		limit = 1000
+	if limit > 5000 {
+		limit = 5000
 	}
 
 	qCleanRaw := NormalizeNFC(q)
@@ -1464,6 +1464,16 @@ func csvSafeCell(s string) string {
 	return s
 }
 
+func csvUnescapeCell(s string) string {
+	if len(s) >= 2 && s[0] == '\'' {
+		switch s[1] {
+		case '=', '+', '-', '@', '\t', '\r':
+			return s[1:]
+		}
+	}
+	return s
+}
+
 func (s *DictStore) ExportCSV(packID string) ([]byte, error) {
 	s.mu.RLock()
 	defer s.mu.RUnlock()
@@ -1532,7 +1542,18 @@ func (s *DictStore) ExportCSV(packID string) ([]byte, error) {
 	return buf.Bytes(), nil
 }
 
-func mergeEntries(existing, incoming Entry) Entry {
+func mergeEntries(existing, incoming Entry, isIDMatch bool) Entry {
+	if isIDMatch {
+		if incoming.VI != "" {
+			existing.VI = incoming.VI
+		}
+		if incoming.EN != "" {
+			existing.EN = incoming.EN
+		}
+	}
+	if incoming.DirectionOrigin != "" {
+		existing.DirectionOrigin = incoming.DirectionOrigin
+	}
 	existing.DocTypes = normalizeDocTypes(append(append([]string(nil), existing.DocTypes...), incoming.DocTypes...))
 	existing.Tags = NormalizeTags(append(append([]string(nil), existing.Tags...), incoming.Tags...))
 	if len(incoming.Occurrences) > 0 {
@@ -1543,19 +1564,19 @@ func mergeEntries(existing, incoming Entry) Entry {
 	if statusRank[incoming.Status] > statusRank[existing.Status] {
 		existing.Status = incoming.Status
 	}
-	if existing.FormVariant == "" {
+	if incoming.FormVariant != "" {
 		existing.FormVariant = incoming.FormVariant
 	}
-	if existing.DocYear == "" {
+	if incoming.DocYear != "" {
 		existing.DocYear = incoming.DocYear
 	}
-	if existing.FormCode == "" {
+	if incoming.FormCode != "" {
 		existing.FormCode = incoming.FormCode
 	}
-	if existing.Notes == "" {
+	if incoming.Notes != "" {
 		existing.Notes = incoming.Notes
 	}
-	if existing.Source == "" {
+	if incoming.Source != "" {
 		existing.Source = incoming.Source
 	}
 	return existing
@@ -1674,7 +1695,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			if !ok || idx >= len(row) {
 				return ""
 			}
-			return row[idx]
+			return csvUnescapeCell(row[idx])
 		}
 		for {
 			row, err := r.Read()
@@ -1762,10 +1783,13 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 		return p
 	}
 
-	hasStagedActivePair := func(vi, en string) (string, bool) {
+	hasStagedActivePair := func(vi, en, excludeID string) (string, bool) {
 		vKey := strings.ToLower(NormalizeNFC(vi))
 		eKey := strings.ToLower(NormalizeNFC(en))
 		for eid, ref := range stagedEntriesByID {
+			if excludeID != "" && eid == excludeID {
+				continue
+			}
 			if ref.origin == OriginRepoDefault && (s.disabledDefaultPacks[ref.packID] || s.disabledDefaults[eid]) {
 				continue
 			}
@@ -1848,7 +1872,10 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 				if ref.packID != destPID {
 					return ImportSummary{}, &ConflictError{Msg: fmt.Sprintf("Entry id '%s' already exists in pack '%s'.", ne.ID, ref.packID)}
 				}
-				merged := mergeEntries(ref.entry, ne)
+				merged := mergeEntries(ref.entry, ne, true)
+				if dupID, dupPair := hasStagedActivePair(merged.VI, merged.EN, ne.ID); dupPair {
+					return ImportSummary{}, &ConflictError{Msg: fmt.Sprintf("Entry pair (%q, %q) already exists as '%s'.", merged.VI, merged.EN, dupID)}
+				}
 				upack := stagedPacks[destPID]
 				for i := range upack.Entries {
 					if upack.Entries[i].ID == ne.ID {
@@ -1866,14 +1893,14 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			}
 
 			// Dedup by (vi, en) pair
-			if dupID, dupPair := hasStagedActivePair(ne.VI, ne.EN); dupPair {
+			if dupID, dupPair := hasStagedActivePair(ne.VI, ne.EN, ""); dupPair {
 				dupRef := stagedEntriesByID[dupID]
 				if dupRef.origin == OriginRepoDefault {
 					skipped++
 					continue
 				}
 				if dupRef.packID == destPID {
-					merged := mergeEntries(dupRef.entry, ne)
+					merged := mergeEntries(dupRef.entry, ne, false)
 					upack := stagedPacks[destPID]
 					for i := range upack.Entries {
 						if upack.Entries[i].ID == dupID {

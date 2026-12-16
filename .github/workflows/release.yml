@@ -23,16 +23,24 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
 
       - name: Validate database
         run: python3 scripts/validate_db.py db
 
       - name: Run Go tests
-        run: go test -v ./...
+        run: go test -race -v ./...
 
       - name: Run Python tests
         run: python3 -m unittest discover -s tests -v
+
+      - name: Run Static JS tests
+        run: node tests/test_static_js.mjs
 
       - name: Build cross-platform binaries
         run: bash scripts/build_release.sh

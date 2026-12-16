@@ -9,6 +9,7 @@ import (
 	"fmt"
 	"io"
 	"io/fs"
+	"mime"
 	"net"
 	"net/http"
 	"net/url"
@@ -23,10 +24,13 @@ import (
 	"time"
 )
 
-//go:embed static/index.html assets/logo.svg assets/fonts/* db/manifest.json db/packs/*.json
+//go:embed static/* assets/logo.svg assets/fonts/* db/manifest.json db/packs/*.json
 var embeddedFS embed.FS
 
-const maxBodyBytes = 10 * 1024 * 1024 // 10 MB
+const (
+	maxBodyBytes = 10 * 1024 * 1024 // 10 MB
+	strictCSP    = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+)
 
 func writeEmbedFileAtomic(embedPath, dest string) error {
 	if _, err := os.Stat(dest); err == nil {
@@ -231,6 +235,38 @@ func newRouter(store *DictStore) http.Handler {
 	mux.HandleFunc("/", serveIndex)
 	mux.HandleFunc("/index.html", serveIndex)
 
+	mux.HandleFunc("/static/", func(w http.ResponseWriter, r *http.Request) {
+		if r.Method != http.MethodGet {
+			w.Header().Set("Allow", "GET")
+			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
+			return
+		}
+		name := strings.TrimPrefix(r.URL.Path, "/static/")
+		if name == "" || strings.ContainsAny(name, `/\`) || strings.Contains(name, "..") {
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": "Asset not found"})
+			return
+		}
+		var contentType string
+		switch {
+		case strings.HasSuffix(name, ".css"):
+			contentType = "text/css; charset=utf-8"
+		case strings.HasSuffix(name, ".js"):
+			contentType = "application/javascript; charset=utf-8"
+		default:
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": "Asset not found"})
+			return
+		}
+		assetBytes, err := embeddedFS.ReadFile("static/" + name)
+		if err != nil {
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": "Asset not found"})
+			return
+		}
+		w.Header().Set("Content-Type", contentType)
+		w.Header().Set("Cache-Control", "no-store")
+		w.WriteHeader(http.StatusOK)
+		_, _ = w.Write(assetBytes)
+	})
+
 	mux.HandleFunc("/assets/logo.svg", func(w http.ResponseWriter, r *http.Request) {
 		if r.Method != http.MethodGet {
 			w.Header().Set("Allow", "GET")
@@ -310,8 +346,8 @@ func newRouter(store *DictStore) http.Handler {
 			if parsed, err := strconv.Atoi(lStr); err == nil {
 				if parsed < 1 {
 					limit = 200
-				} else if parsed > 1000 {
-					limit = 1000
+				} else if parsed > 5000 {
+					limit = 5000
 				} else {
 					limit = parsed
 				}
@@ -358,7 +394,7 @@ func newRouter(store *DictStore) http.Handler {
 				handleStoreError(w, err)
 				return
 			}
-			w.Header().Set("Content-Disposition", fmt.Sprintf(`attachment; filename="lexiseal-%s.json"`, packID))
+			w.Header().Set("Content-Disposition", mime.FormatMediaType("attachment", map[string]string{"filename": fmt.Sprintf("lexiseal-%s.json", packID)}))
 			writeJSON(w, http.StatusOK, data)
 		case "csv":
 			csvBytes, err := store.ExportCSV(packID)
@@ -368,7 +404,7 @@ func newRouter(store *DictStore) http.Handler {
 			}
 			w.Header().Set("Content-Type", "text/csv; charset=utf-8")
 			w.Header().Set("Cache-Control", "no-store")
-			w.Header().Set("Content-Disposition", fmt.Sprintf(`attachment; filename="lexiseal-%s.csv"`, packID))
+			w.Header().Set("Content-Disposition", mime.FormatMediaType("attachment", map[string]string{"filename": fmt.Sprintf("lexiseal-%s.csv", packID)}))
 			w.WriteHeader(http.StatusOK)
 			_, _ = w.Write(csvBytes)
 		default:
@@ -532,6 +568,11 @@ func isLoopbackHost(hostPort string) bool {
 
 func withLocalSecurity(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("X-Content-Type-Options", "nosniff")
+		w.Header().Set("X-Frame-Options", "DENY")
+		w.Header().Set("Referrer-Policy", "strict-origin-when-cross-origin")
+		w.Header().Set("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+		w.Header().Set("Content-Security-Policy", strictCSP)
 		if strings.HasPrefix(r.URL.Path, "/api/") {
 			if !isLoopbackHost(r.Host) {
 				writeJSON(w, http.StatusForbidden, map[string]string{"error": "Forbidden host header."})

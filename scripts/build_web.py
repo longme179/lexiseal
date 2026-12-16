@@ -23,7 +23,17 @@ def main() -> int:
         shutil.rmtree(WEB_DIST)
     WEB_DIST.mkdir(parents=True, exist_ok=True)
 
-    shutil.copy2(ROOT_DIR / "static" / "index.html", WEB_DIST / "index.html")
+    index_html = (ROOT_DIR / "static" / "index.html").read_text(encoding="utf-8")
+    runtime_meta = '  <meta name="lexiseal-runtime" content="static" />\n'
+    if 'name="lexiseal-runtime"' not in index_html:
+        index_html = index_html.replace("</head>", f"{runtime_meta}</head>", 1)
+    (WEB_DIST / "index.html").write_text(index_html, encoding="utf-8")
+
+    (WEB_DIST / "static").mkdir(parents=True, exist_ok=True)
+    for asset_name in ("styles.css", "app.js"):
+        asset_src = ROOT_DIR / "static" / asset_name
+        if asset_src.is_file():
+            shutil.copy2(asset_src, WEB_DIST / "static" / asset_name)
     (WEB_DIST / "assets").mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT_DIR / "assets" / "logo.svg", WEB_DIST / "assets" / "logo.svg")
     fonts_dir = ROOT_DIR / "assets" / "fonts"

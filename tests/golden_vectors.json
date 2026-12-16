@@ -1,0 +1,25 @@
+{
+  "fold_cases": [
+    { "input": "ĐĂNG KÝ LẠI", "expected_fold": "dang ky lai", "expected_clean": "dang ky lai" },
+    { "input": "Giấy khai sinh", "expected_fold": "giay khai sinh", "expected_clean": "giay khai sinh" },
+    { "input": "Giâ\u0301y khai sinh", "expected_fold": "giay khai sinh", "expected_clean": "giay khai sinh" },
+    { "input": "Huyê\u0323n Tam Phu\u0301", "expected_fold": "huyen tam phu", "expected_clean": "huyen tam phu" },
+    { "input": "RE-REGISTRATION", "expected_fold": "re-registration", "expected_clean": "re registration" },
+    { "input": "(BẢN CHÍNH)", "expected_fold": "(ban chinh)", "expected_clean": "ban chinh" },
+    { "input": "TP/HT-2006", "expected_fold": "tp/ht-2006", "expected_clean": "tp ht 2006" }
+  ],
+  "tag_cases": [
+    {
+      "input": ["civil/status", "--foo_bar--", "Bản chính (2026)", "civil/status"],
+      "expected": ["civil-status", "foo-bar", "ban-chinh-2026"]
+    }
+  ],
+  "csv_roundtrip_cases": [
+    { "raw": "=1+1", "escaped": "'=1+1" },
+    { "raw": "+84-901", "escaped": "'+84-901" },
+    { "raw": "- Bản chính", "escaped": "'- Bản chính" },
+    { "raw": "@sum", "escaped": "'@sum" },
+    { "raw": "'s-Gravenhage", "escaped": "'s-Gravenhage" },
+    { "raw": "Normal text", "escaped": "Normal text" }
+  ]
+}

@@ -548,11 +548,80 @@ class TestAuditStoreAndScriptsRegression(unittest.TestCase):
             with self.assertRaises(ValueError):
                 mac_mod.build_universal(p1, p2, pout)
 
-        # 3. build_web never leaks db/user-data into web_dist/db
+        # 3. build_web never leaks db/user-data into web_dist/db and injects static runtime meta
         spec_b = importlib.util.spec_from_file_location("build_web", APP_ROOT / "scripts" / "build_web.py")
         bw_mod = importlib.util.module_from_spec(spec_b)
         spec_b.loader.exec_module(bw_mod)
+        self.assertEqual(bw_mod.main(), 0)
         self.assertFalse((APP_ROOT / "web_dist" / "db" / "user-data").exists())
+        self.assertTrue((APP_ROOT / "web_dist" / "static" / "styles.css").is_file())
+        self.assertTrue((APP_ROOT / "web_dist" / "static" / "app.js").is_file())
+        built_html = (APP_ROOT / "web_dist" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('name="lexiseal-runtime" content="static"', built_html)
+
+    def test_golden_vectors_l1_l3_and_security_headers(self) -> None:
+        # Shared golden vectors
+        gv = json.loads((APP_ROOT / "tests" / "golden_vectors.json").read_text(encoding="utf-8"))
+        for c in gv["fold_cases"]:
+            self.assertEqual(app.fold_text(c["input"]), c["expected_fold"])
+            self.assertEqual(app.clean_fold(app.fold_text(c["input"])), c["expected_clean"])
+        for c in gv["tag_cases"]:
+            self.assertEqual(app.normalize_tags(c["input"]), c["expected"])
+        for c in gv["csv_roundtrip_cases"]:
+            self.assertEqual(app.DictStore._csv_unescape_cell(c["escaped"]), c["raw"])
+
+        # L1 merge updates + L3 CSV round-trip
+        with tempfile.TemporaryDirectory() as tmp:
+            db_dir = Path(tmp) / "db"
+            user_dir = Path(tmp) / "user-data"
+            seed_temp_db(db_dir)
+            store = app.DictStore(db_dir, user_dir=user_dir)
+            store.create_entry({"id": "py-m1", "pack_id": "user_custom", "vi": "- Mục gốc", "en": "=SUM(1)", "notes": "Old note"})
+            # L1 update non-empty fields on ID match
+            store.import_data(
+                "json",
+                json.dumps({"pack_id": "user_custom", "entries": [{"id": "py-m1", "vi": "- Mục mới", "en": "=SUM(2)", "notes": "New note", "doc_year": "2026"}]}),
+                mode="merge",
+            )
+            e = store._entries_by_id["py-m1"][2]
+            self.assertEqual(e["vi"], "- Mục mới")
+            self.assertEqual(e["en"], "=SUM(2)")
+            self.assertEqual(e["notes"], "New note")
+            self.assertEqual(e["doc_year"], "2026")
+            # L3 CSV Export -> Import lossless round-trip
+            csv_bytes = store.export_csv("user_custom")
+            self.assertIn("'- Mục mới", csv_bytes.decode("utf-8-sig"))
+            store.import_data("csv", csv_bytes, mode="replace", target_pack_id="user_custom")
+            e2 = store._entries_by_id["py-m1"][2]
+            self.assertEqual(e2["vi"], "- Mục mới")
+            self.assertEqual(e2["en"], "=SUM(2)")
+
+        # S1 security headers & /static/ assets on Python HTTP server
+        import http.client
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_dir = Path(tmp) / "db"
+            seed_temp_db(db_dir)
+            srv = app.create_server("127.0.0.1", 0, db_dir)
+            port = srv.server_address[1]
+            th = threading.Thread(target=srv.serve_forever, daemon=True)
+            th.start()
+            try:
+                for path_url in ("/", "/static/styles.css", "/static/app.js"):
+                    conn = http.client.HTTPConnection("127.0.0.1", port, timeout=5)
+                    conn.request("GET", path_url)
+                    resp = conn.getresponse()
+                    _ = resp.read()
+                    self.assertEqual(resp.status, 200, path_url)
+                    self.assertEqual(resp.getheader("X-Content-Type-Options"), "nosniff")
+                    self.assertEqual(resp.getheader("X-Frame-Options"), "DENY")
+                    csp = resp.getheader("Content-Security-Policy") or ""
+                    self.assertIn("script-src 'self'", csp)
+                    self.assertNotIn("unsafe-inline", csp)
+                    conn.close()
+            finally:
+                srv.shutdown()
+                srv.server_close()
 
 
 if __name__ == "__main__":
