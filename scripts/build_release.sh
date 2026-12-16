@@ -32,6 +32,10 @@ python3 "$ROOT_DIR/scripts/make_macos_universal.py" \
   "$DIST_DIR/lexiseal-darwin-arm64" \
   "$DIST_DIR/lexiseal-darwin-universal"
 
-(cd "$DIST_DIR" && sha256sum lexiseal-* > SHA256SUMS.txt)
+if command -v sha256sum >/dev/null 2>&1; then
+  (cd "$DIST_DIR" && sha256sum lexiseal-* > SHA256SUMS.txt)
+else
+  (cd "$DIST_DIR" && shasum -a 256 lexiseal-* > SHA256SUMS.txt)
+fi
 echo "Release build complete:"
 ls -lh "$DIST_DIR"

@@ -405,4 +405,200 @@ func TestHTTPEndpoints(t *testing.T) {
 		t.Fatalf("expected 400 on path traversal, got resp=%v err=%v", resp, err)
 	}
 	_ = resp.Body.Close()
+
+	// CSRF / DNS rebinding / Content-Type guards
+	reqBadHost, _ := http.NewRequest(http.MethodGet, ts.URL+"/api/meta", nil)
+	reqBadHost.Host = "evil.example.com:8765"
+	resp, err = http.DefaultClient.Do(reqBadHost)
+	if err != nil || resp.StatusCode != http.StatusForbidden {
+		t.Fatalf("expected 403 on non-loopback Host header, got resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
+	reqCrossSite, _ := http.NewRequest(http.MethodPost, ts.URL+"/api/entries", strings.NewReader(`{"vi":"a","en":"b"}`))
+	reqCrossSite.Header.Set("Content-Type", "application/json")
+	reqCrossSite.Header.Set("Sec-Fetch-Site", "cross-site")
+	resp, err = http.DefaultClient.Do(reqCrossSite)
+	if err != nil || resp.StatusCode != http.StatusForbidden {
+		t.Fatalf("expected 403 on cross-site Sec-Fetch-Site, got resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
+	reqBadOrigin, _ := http.NewRequest(http.MethodPost, ts.URL+"/api/entries", strings.NewReader(`{"vi":"a","en":"b"}`))
+	reqBadOrigin.Header.Set("Content-Type", "application/json")
+	reqBadOrigin.Header.Set("Origin", "https://evil.example.com")
+	resp, err = http.DefaultClient.Do(reqBadOrigin)
+	if err != nil || resp.StatusCode != http.StatusForbidden {
+		t.Fatalf("expected 403 on cross-origin Origin, got resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
+	reqPlainCT, _ := http.NewRequest(http.MethodPost, ts.URL+"/api/entries", strings.NewReader(`{"vi":"a","en":"b"}`))
+	reqPlainCT.Header.Set("Content-Type", "text/plain")
+	resp, err = http.DefaultClient.Do(reqPlainCT)
+	if err != nil || resp.StatusCode != http.StatusUnsupportedMediaType {
+		t.Fatalf("expected 415 on text/plain POST, got resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
+	// Percent sign in entry ID must round-trip cleanly through PUT & DELETE (no double PathUnescape)
+	pctCreate := `{"id":"tax-10%","pack_id":"user_custom","vi":"Thuế 10%","en":"Tax 10%","status":"session_verified"}`
+	resp, err = http.Post(ts.URL+"/api/entries", "application/json", strings.NewReader(pctCreate))
+	if err != nil || resp.StatusCode != http.StatusCreated {
+		t.Fatalf("POST percent ID failed: resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
+	reqPctPut, _ := http.NewRequest(http.MethodPut, ts.URL+"/api/entries/"+url.PathEscape("tax-10%"), strings.NewReader(`{"en":"VAT 10%"}`))
+	reqPctPut.Header.Set("Content-Type", "application/json")
+	resp, err = http.DefaultClient.Do(reqPctPut)
+	if err != nil || resp.StatusCode != http.StatusOK {
+		t.Fatalf("PUT percent ID failed: resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
+	reqPctDel, _ := http.NewRequest(http.MethodDelete, ts.URL+"/api/entries/"+url.PathEscape("tax-10%"), nil)
+	resp, err = http.DefaultClient.Do(reqPctDel)
+	if err != nil || resp.StatusCode != http.StatusOK {
+		t.Fatalf("DELETE percent ID failed: resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+
+	// '..' in entry ID must be rejected on create (aligned with PUT/DELETE)
+	resp, err = http.Post(ts.URL+"/api/entries", "application/json", strings.NewReader(`{"id":"bad..id","vi":"X","en":"Y"}`))
+	if err != nil || resp.StatusCode != http.StatusBadRequest {
+		t.Fatalf("expected 400 on '..' entry id create, got resp=%v err=%v", resp, err)
+	}
+	_ = resp.Body.Close()
+}
+
+func TestAuditRegressionEdgeCases(t *testing.T) {
+	// Bug #3: Standard Unicode NFD (dot-below U+0323 before circumflex/breve U+0302/U+0306)
+	nfdCases := [][2]string{
+		{"Vie\u0323\u0302t Nam", "Việt Nam"},
+		{"LA\u0323\u0302P", "LẬP"},
+		{"ca\u0323\u0306p", "cặp"},
+		{"bo\u0323\u0302", "bộ"},
+		{"MO\u0323\u0302T", "MỘT"},
+	}
+	for _, tc := range nfdCases {
+		if got := NormalizeNFC(tc[0]); got != tc[1] {
+			t.Fatalf("NormalizeNFC(%q) = %q, want %q", tc[0], got, tc[1])
+		}
+	}
+
+	// Bug #12: NormalizeTags parity with Python (non-alnum -> '-')
+	tags := NormalizeTags([]string{"civil/status", "--foo_bar--", "Bản chính (2026)"})
+	wantTags := []string{"civil-status", "foo-bar", "ban-chinh-2026"}
+	if strings.Join(tags, ",") != strings.Join(wantTags, ",") {
+		t.Fatalf("NormalizeTags = %v, want %v", tags, wantTags)
+	}
+
+	tmpDir := t.TempDir()
+	dbDir, err := resolveAndSeedDB(filepath.Join(tmpDir, "db"))
+	if err != nil {
+		t.Fatalf("seed failed: %v", err)
+	}
+	store, err := NewDictStore(dbDir, filepath.Join(tmpDir, "user-data"))
+	if err != nil {
+		t.Fatalf("NewDictStore failed: %v", err)
+	}
+
+	// Bug #16: Reserved pack IDs 'all' and 'user' rejected
+	for _, badPack := range []string{"all", "user"} {
+		if _, err := store.CreateEntry(EntryPayload{PackID: badPack, VI: "Thử " + badPack, EN: "Test " + badPack}); err == nil {
+			t.Fatalf("expected error creating entry in reserved pack %q", badPack)
+		}
+	}
+
+	// Bug #11: UpdateEntry must not create phantom pack or ignore bad JSON field types
+	created, err := store.CreateEntry(EntryPayload{PackID: "user_custom", VI: "Mục gốc", EN: "Root Entry", Status: "corpus"})
+	if err != nil {
+		t.Fatalf("CreateEntry failed: %v", err)
+	}
+	if _, err := store.UpdateEntry(created.ID, map[string]json.RawMessage{
+		"pack_id": json.RawMessage(`"ghost_pack"`),
+		"vi":      json.RawMessage(`""`),
+	}); err == nil {
+		t.Fatal("expected ValidationError on empty vi")
+	}
+	for _, pm := range store.GetMeta().Packs {
+		if pm.ID == "ghost_pack" {
+			t.Fatal("phantom pack 'ghost_pack' leaked after failed UpdateEntry")
+		}
+	}
+	if _, err := store.UpdateEntry(created.ID, map[string]json.RawMessage{
+		"status": json.RawMessage(`123`),
+	}); err == nil {
+		t.Fatal("expected ValidationError on numeric status in UpdateEntry")
+	}
+
+	// Bug #2: Atomic ImportData rollback on replace-mode error
+	badReplaceBundle := `{"packs":[{"pack_id":"user_custom","entries":[{"id":"ok-1","vi":"Hợp lệ","en":"Valid"},{"id":"bad-2","vi":"","en":"Missing VI"}]}]}`
+	if _, err := store.ImportData("json", []byte(badReplaceBundle), "replace", ""); err == nil {
+		t.Fatal("expected ImportData error on empty vi")
+	}
+	if _, ok := store.entriesByID[created.ID]; !ok {
+		t.Fatal("existing user_custom entry was wiped despite failed replace import")
+	}
+
+	// Bug #5 / #14: Duplicate pack_id in JSON bundle accumulates both packs
+	dupBundle := `{"packs":[{"pack_id":"multi_p","entries":[{"id":"mp-1","vi":"Một","en":"One"}]},{"pack_id":"multi_p","entries":[{"id":"mp-2","vi":"Hai","en":"Two"}]}]}`
+	sum, err := store.ImportData("json", []byte(dupBundle), "merge", "")
+	if err != nil || sum.Added != 2 {
+		t.Fatalf("expected 2 entries from duplicate pack_id bundle, got sum=%+v err=%v", sum, err)
+	}
+
+	// Bug #9: Re-importing same entry with occurrences must not duplicate occurrences
+	occBundle := `{"packs":[{"pack_id":"multi_p","entries":[{"id":"mp-1","vi":"Một","en":"One","occurrences":[{"doc_types":["BC"],"status":"corpus","doc_year":"2026"}]}]}]}`
+	if _, err := store.ImportData("json", []byte(occBundle), "merge", ""); err != nil {
+		t.Fatalf("first occ import failed: %v", err)
+	}
+	if _, err := store.ImportData("json", []byte(occBundle), "merge", ""); err != nil {
+		t.Fatalf("second occ import failed: %v", err)
+	}
+	if got := len(store.entriesByID["mp-1"].entry.Occurrences); got != 1 {
+		t.Fatalf("expected 1 deduplicated occurrence, got %d", got)
+	}
+
+	// Bug #15: CSV formula neutralization & comma-in-doc_type round-trip
+	if _, err := store.CreateEntry(EntryPayload{
+		ID:       "csv-edge",
+		PackID:   "user_custom",
+		VI:       "=HYPERLINK(\"http://evil\")",
+		EN:       "Formula Test",
+		DocTypes: []string{"Form A, B"},
+	}); err != nil {
+		t.Fatalf("CreateEntry csv-edge failed: %v", err)
+	}
+	csvBytes, err := store.ExportCSV("user_custom")
+	if err != nil {
+		t.Fatalf("ExportCSV failed: %v", err)
+	}
+	if !strings.Contains(string(csvBytes), "'=HYPERLINK") {
+		t.Fatalf("expected formula-neutralized CSV cell, got: %s", string(csvBytes))
+	}
+	// Comma inside single doc_type should survive CSV import without splitting on ','
+	csvComma := "id,pack_id,vi,en,doc_types\r\ncsv-comma,multi_p,\"Mục dấu phẩy\",\"Comma Item\",\"Form A, B\"\r\n"
+	if _, err := store.ImportData("csv", []byte(csvComma), "merge", ""); err != nil {
+		t.Fatalf("CSV comma doc_type import failed: %v", err)
+	}
+	dts := store.entriesByID["csv-comma"].entry.DocTypes
+	if len(dts) != 1 || dts[0] != "Form A, B" {
+		t.Fatalf("expected single doc_type 'Form A, B', got %v", dts)
+	}
+
+	// Bug #11 (Go low): diacriticsInQ must not downgrade a higher-tier EN exact match to VI substring match
+	if _, err := store.CreateEntry(EntryPayload{
+		ID:     "en-exact-diac",
+		PackID: "user_custom",
+		VI:     "cửa hàng café lớn",
+		EN:     "café",
+	}); err != nil {
+		t.Fatalf("CreateEntry en-exact-diac failed: %v", err)
+	}
+	resDiac, err := store.Search("café", "auto", "", "user_custom", "", "", false, 10)
+	if err != nil || resDiac.Total == 0 || resDiac.Results[0].MatchedSide != "en" {
+		t.Fatalf("expected EN exact match to beat VI substring match, got %+v err=%v", resDiac, err)
+	}
 }

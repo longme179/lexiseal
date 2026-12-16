@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 FAT_MAGIC = 0xCAFEBABE
+MH_MAGIC_64 = 0xFEEDFACF
 CPU_TYPE_X86_64 = 0x01000007
 CPU_SUBTYPE_X86_64_ALL = 3
 CPU_TYPE_ARM64 = 0x0100000C
@@ -20,9 +21,21 @@ def align_up(value: int, alignment: int = PAGE_SIZE) -> int:
     return (value + alignment - 1) & ~(alignment - 1)
 
 
+def validate_macho_slice(data: bytes, expected_cputype: int, label: str) -> None:
+    if len(data) < 8:
+        raise ValueError(f"{label}: file too small to be a 64-bit Mach-O binary ({len(data)} bytes)")
+    magic, cputype = struct.unpack("<II", data[:8])
+    if magic != MH_MAGIC_64:
+        raise ValueError(f"{label}: invalid Mach-O 64-bit magic 0x{magic:08x} (expected 0x{MH_MAGIC_64:08x})")
+    if cputype != expected_cputype:
+        raise ValueError(f"{label}: unexpected Mach-O cputype 0x{cputype:08x} (expected 0x{expected_cputype:08x})")
+
+
 def build_universal(amd64_path: Path, arm64_path: Path, out_path: Path) -> None:
     amd64_bytes = amd64_path.read_bytes()
     arm64_bytes = arm64_path.read_bytes()
+    validate_macho_slice(amd64_bytes, CPU_TYPE_X86_64, str(amd64_path))
+    validate_macho_slice(arm64_bytes, CPU_TYPE_ARM64, str(arm64_path))
 
     header_size = 8 + 2 * 20  # fat_header (8) + 2 * fat_arch (20 each)
     offset_amd64 = align_up(header_size)

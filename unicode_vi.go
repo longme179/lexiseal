@@ -138,10 +138,6 @@ func NormalizeNFC(s string) string {
 			continue
 		}
 		if len(out) > 0 && isCombiningMark(r) {
-			if composed, ok := composePair[[2]rune{out[len(out)-1], r}]; ok {
-				out[len(out)-1] = composed
-				continue
-			}
 			if i+1 < len(runes) && (runes[i+1] == '\u0302' || runes[i+1] == '\u0306' || runes[i+1] == '\u031B') {
 				if mid, ok := composePair[[2]rune{out[len(out)-1], runes[i+1]}]; ok {
 					if composed, ok2 := composePair[[2]rune{mid, r}]; ok2 {
@@ -150,6 +146,10 @@ func NormalizeNFC(s string) string {
 						continue
 					}
 				}
+			}
+			if composed, ok := composePair[[2]rune{out[len(out)-1], r}]; ok {
+				out[len(out)-1] = composed
+				continue
 			}
 		}
 		out = append(out, r)
@@ -264,7 +264,7 @@ func NormalizeTags(raw []string) []string {
 			if (r >= 'a' && r <= 'z') || (r >= '0' && r <= '9') {
 				b.WriteRune(r)
 				lastDash = false
-			} else if (r == '-' || r == '_' || r == ' ') && b.Len() > 0 && !lastDash {
+			} else if b.Len() > 0 && !lastDash {
 				b.WriteByte('-')
 				lastDash = true
 			}

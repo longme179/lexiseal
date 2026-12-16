@@ -928,6 +928,7 @@
     const ENTRY_ID_RE = /^[^\s/\\]{1,128}$/;
     const TAG_RE = /^[a-z0-9][a-z0-9-]{0,47}$/;
     const RESERVED_PACK_IDS = new Set([
+      "all", "user",
       "con", "prn", "aux", "nul",
       "com1", "com2", "com3", "com4", "com5", "com6", "com7", "com8", "com9",
       "lpt1", "lpt2", "lpt3", "lpt4", "lpt5", "lpt6", "lpt7", "lpt8", "lpt9",
@@ -960,6 +961,8 @@
       meta: null,
       results: [],
       debounceTimer: null,
+      searchSeq: 0,
+      searchAbort: null,
       // Static Web Mode in-memory store
       repoManifest: null,
       repoPacks: [], // [{ id, name, description, entries, origin: "repo_default" }]
@@ -990,7 +993,7 @@
     function foldText(text) {
       if (!text) return "";
       const norm = String(text)
-        .replace(/[\u200B\uFEFF]/g, "")
+        .replace(/[\u200B-\u200D\uFEFF]/g, "")
         .replace(/\u00A0/g, " ")
         .replace(/[\u2013\u2014]/g, "-")
         .replace(/[\u2018\u2019]/g, "'")
@@ -1005,7 +1008,7 @@
     function cleanFoldText(text) {
       const f = foldText(text);
       if (!f) return "";
-      return f.replace(/[()[\]{}:.,;!?'"]/g, " ").trim().split(/\s+/).filter(Boolean).join(" ");
+      return f.replace(/[()[\]{}:.,;!?'\"\-/]/g, " ").trim().split(/\s+/).filter(Boolean).join(" ");
     }
 
     function tokenize(folded) {
@@ -1031,7 +1034,7 @@
       const seen = new Set();
       const out = [];
       for (const item of items) {
-        const slug = foldText(item).replace(/\s+/g, "-").replace(/[^a-z0-9-]/g, "");
+        const slug = foldText(item).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
         if (slug && TAG_RE.test(slug) && !seen.has(slug)) {
           seen.add(slug);
           out.push(slug);
@@ -1096,7 +1099,7 @@
 
     async function api(url, opts = {}) {
       const res = await fetch(url, opts);
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
       return data;
     }
@@ -1123,6 +1126,30 @@
 
     // --- Static Web Mode Persistence (File System Access API + localStorage) ---
 
+    let persistChain = Promise.resolve();
+
+    function isValidLoadedEntry(e) {
+      return Boolean(e && typeof e === "object" && typeof e.vi === "string" && typeof e.en === "string" && e.vi.trim() && e.en.trim());
+    }
+
+    function snapshotStaticUserData() {
+      return {
+        userPacks: state.userPacks.map((p) => ({
+          ...p,
+          entries: (p.entries || []).map((e) => indexEntry(JSON.parse(JSON.stringify(e)))),
+        })),
+        overrides: {
+          disabled_defaults: [...(state.overrides.disabled_defaults || [])],
+          disabled_default_packs: [...(state.overrides.disabled_default_packs || [])],
+        },
+      };
+    }
+
+    function restoreStaticUserData(snap) {
+      state.userPacks = snap.userPacks;
+      state.overrides = snap.overrides;
+    }
+
     function loadUserDataFromLocalStorage() {
       try {
         const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
@@ -1130,13 +1157,22 @@
         const parsed = JSON.parse(raw);
         if (parsed && typeof parsed === "object") {
           if (Array.isArray(parsed.userPacks)) {
-            state.userPacks = parsed.userPacks.map((p) => ({
-              id: nfc(p.id || p.pack_id),
-              name: nfc(p.name) || nfc(p.id || p.pack_id),
-              description: nfc(p.description),
-              entries: Array.isArray(p.entries) ? p.entries.map((e) => indexEntry(e)) : [],
-              origin: "user",
-            })).filter((p) => isValidPackId(p.id));
+            const seenPids = new Set();
+            const cleaned = [];
+            for (const p of parsed.userPacks) {
+              if (!p || typeof p !== "object") continue;
+              const pid = nfc(p.id || p.pack_id);
+              if (!isValidPackId(pid) || isRepoPackId(pid) || seenPids.has(pid)) continue;
+              seenPids.add(pid);
+              cleaned.push({
+                id: pid,
+                name: nfc(p.name) || pid,
+                description: nfc(p.description),
+                entries: Array.isArray(p.entries) ? p.entries.filter(isValidLoadedEntry).map((e) => indexEntry(e)) : [],
+                origin: "user",
+              });
+            }
+            state.userPacks = cleaned;
           }
           if (parsed.overrides && typeof parsed.overrides === "object") {
             state.overrides = {
@@ -1154,15 +1190,17 @@
       }
     }
 
-    function saveUserDataToLocalStorage() {
+    function saveUserDataToLocalStorage(throwOnQuota = false) {
       try {
         const payload = {
           userPacks: state.userPacks,
           overrides: state.overrides,
         };
         localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(payload));
-      } catch {
-        // Ignore quota errors
+      } catch (err) {
+        if (throwOnQuota) {
+          throw new Error("Bộ nhớ trình duyệt (localStorage) đã đầy. Hãy kết nối thư mục cục bộ hoặc Export Backup JSON để lưu dữ liệu.");
+        }
       }
     }
 
@@ -1173,11 +1211,22 @@
       await writable.close();
     }
 
-    async function persistStaticUserData() {
-      saveUserDataToLocalStorage();
-      if (!state.dirHandle) return;
-      await writeJsonToDir(state.dirHandle, "overrides.json", state.overrides);
-      const packsDir = await state.dirHandle.getDirectoryHandle("packs", { create: true });
+    async function ensureDirWritePermission(dirHandle) {
+      if (typeof dirHandle.queryPermission === "function") {
+        let perm = await dirHandle.queryPermission({ mode: "readwrite" });
+        if (perm !== "granted" && typeof dirHandle.requestPermission === "function") {
+          perm = await dirHandle.requestPermission({ mode: "readwrite" });
+        }
+        if (perm !== "granted") {
+          throw new Error("Không có quyền ghi vào thư mục đã chọn. Hãy chọn lại thư mục.");
+        }
+      }
+    }
+
+    async function writeAllUserDataToHandle(handle) {
+      await ensureDirWritePermission(handle);
+      await writeJsonToDir(handle, "overrides.json", state.overrides);
+      const packsDir = await handle.getDirectoryHandle("packs", { create: true });
       for (const p of state.userPacks) {
         await writeJsonToDir(packsDir, `${p.id}.json`, {
           pack_id: p.id,
@@ -1188,26 +1237,45 @@
       }
     }
 
+    function persistStaticUserData(handleOverride = null) {
+      const run = async () => {
+        const targetHandle = handleOverride || state.dirHandle;
+        if (targetHandle) {
+          await writeAllUserDataToHandle(targetHandle);
+          saveUserDataToLocalStorage(false);
+        } else {
+          saveUserDataToLocalStorage(true);
+        }
+      };
+      const next = persistChain.then(run, run);
+      persistChain = next.catch(() => {});
+      return next;
+    }
+
     async function loadUserDataFromFolder(dirHandle) {
       let foundAny = false;
+      let loadedOverrides = { disabled_defaults: [], disabled_default_packs: [] };
       try {
         const ovHandle = await dirHandle.getFileHandle("overrides.json");
         const ovFile = await ovHandle.getFile();
         const ovJson = JSON.parse(await ovFile.text());
-        state.overrides = {
-          disabled_defaults: Array.isArray(ovJson.disabled_defaults)
-            ? ovJson.disabled_defaults.map(nfc).filter(Boolean)
-            : [],
-          disabled_default_packs: Array.isArray(ovJson.disabled_default_packs)
-            ? ovJson.disabled_default_packs.map(nfc).filter(Boolean)
-            : [],
-        };
-        foundAny = true;
+        if (ovJson && typeof ovJson === "object") {
+          loadedOverrides = {
+            disabled_defaults: Array.isArray(ovJson.disabled_defaults)
+              ? ovJson.disabled_defaults.map(nfc).filter(Boolean)
+              : [],
+            disabled_default_packs: Array.isArray(ovJson.disabled_default_packs)
+              ? ovJson.disabled_default_packs.map(nfc).filter(Boolean)
+              : [],
+          };
+          foundAny = true;
+        }
       } catch {
         // No overrides.json yet
       }
 
       const loadedPacks = [];
+      const seenPids = new Set();
       try {
         const packsDir = await dirHandle.getDirectoryHandle("packs");
         for await (const [name, handle] of packsDir.entries()) {
@@ -1215,13 +1283,15 @@
             try {
               const f = await handle.getFile();
               const data = JSON.parse(await f.text());
+              if (!data || typeof data !== "object") continue;
               const pid = nfc(data.pack_id || name.replace(/\.json$/i, ""));
-              if (isValidPackId(pid) && !isRepoPackId(pid)) {
+              if (isValidPackId(pid) && !isRepoPackId(pid) && !seenPids.has(pid)) {
+                seenPids.add(pid);
                 loadedPacks.push({
                   id: pid,
                   name: nfc(data.name) || pid,
                   description: nfc(data.description),
-                  entries: Array.isArray(data.entries) ? data.entries.map((e) => indexEntry(e)) : [],
+                  entries: Array.isArray(data.entries) ? data.entries.filter(isValidLoadedEntry).map((e) => indexEntry(e)) : [],
                   origin: "user",
                 });
                 foundAny = true;
@@ -1236,11 +1306,12 @@
       }
 
       if (foundAny) {
-        if (loadedPacks.length > 0) state.userPacks = loadedPacks;
-        saveUserDataToLocalStorage();
+        state.userPacks = loadedPacks;
+        state.overrides = loadedOverrides;
+        saveUserDataToLocalStorage(false);
       } else {
         // Empty folder: seed it with current localStorage user data
-        await persistStaticUserData();
+        await persistStaticUserData(dirHandle);
       }
     }
 
@@ -1328,10 +1399,10 @@
     function scoreFieldIndexed(qFold, qCleanFold, qNfcLower, qTokens, tFold, tCleanFold, tNfcLower, tTokens) {
       if (!tFold && !tCleanFold) return null;
       if (tFold === qFold) {
-        return [4, tNfcLower === qNfcLower ? 1.0 : 0.0];
+        return [4, tNfcLower === qNfcLower ? 1.0 : 0.5];
       }
       if (qCleanFold && tCleanFold === qCleanFold) {
-        return [4, 0.5];
+        return [4, 0.0];
       }
       if (tFold.startsWith(qFold) || (qCleanFold && tCleanFold.startsWith(qCleanFold))) {
         return [3, -tFold.length];
@@ -1367,7 +1438,7 @@
       const dtFilter = nfc(doc_type);
       const packFilter = nfc(pack);
       const statusFilter = nfc(status);
-      const tagFilter = foldText(tag);
+      const tagFilter = normalizeTags([tag])[0] || "";
       const diacriticsInQ = hasVietnameseDiacritics(qClean);
 
       const disabledEntries = new Set(state.overrides.disabled_defaults);
@@ -1419,7 +1490,10 @@
           let bestScore;
           let matchedSide;
           if (viScore && enScore) {
-            if (diacriticsInQ || compareScorePair(viScore, enScore) >= 0) {
+            const viBetter = viScore[0] > enScore[0] || (
+              viScore[0] === enScore[0] && (diacriticsInQ || viScore[1] >= enScore[1])
+            );
+            if (viBetter) {
               bestScore = viScore;
               matchedSide = "vi";
             } else {
@@ -1475,7 +1549,38 @@
       return ids;
     }
 
+    function normalizeOccurrencesStatic(raw) {
+      if (!Array.isArray(raw) || raw.length === 0) return undefined;
+      const out = [];
+      const seen = new Set();
+      for (const occ of raw) {
+        if (!occ || typeof occ !== "object") continue;
+        const st = nfc(occ.status || "corpus");
+        if (!VALID_STATUSES.includes(st)) {
+          throw new Error(`status occurrence không hợp lệ: ${st}`);
+        }
+        const norm = {
+          doc_types: normalizeDocTypes(occ.doc_types),
+          form_variant: nfc(occ.form_variant),
+          form_code: nfc(occ.form_code),
+          doc_year: nfc(occ.doc_year),
+          status: st,
+          source: nfc(occ.source),
+          notes: nfc(occ.notes),
+        };
+        const key = `${norm.doc_types.join("\x1f")}\x1e${norm.form_variant}\x1e${norm.form_code}\x1e${norm.doc_year}\x1e${norm.status}\x1e${norm.source}\x1e${norm.notes}`;
+        if (!seen.has(key)) {
+          seen.add(key);
+          out.push(norm);
+        }
+      }
+      return out.length ? out : undefined;
+    }
+
     function normalizeStaticEntry(payload, packId, existingIds) {
+      if (!payload || typeof payload !== "object") {
+        throw new Error("Mục từ phải là đối tượng JSON hợp lệ.");
+      }
       const vi = nfc(payload.vi);
       const en = nfc(payload.en);
       if (!vi || !en) throw new Error("Cả 'vi' và 'en' đều bắt buộc.");
@@ -1495,8 +1600,8 @@
       let id = nfc(payload.id);
       if (!id) {
         id = slugifyId(packId, vi || en, existingIds || new Set());
-      } else if (!ENTRY_ID_RE.test(id)) {
-        throw new Error("ID mục từ không hợp lệ (không chứa khoảng trắng hoặc / \\).");
+      } else if (!ENTRY_ID_RE.test(id) || id.includes("..")) {
+        throw new Error("ID mục từ không hợp lệ (không chứa khoảng trắng, '..' hoặc / \\).");
       }
 
       return indexEntry({
@@ -1510,7 +1615,7 @@
         form_code: nfc(payload.form_code),
         direction_origin: dirOrigin,
         status,
-        occurrences: Array.isArray(payload.occurrences) ? payload.occurrences : undefined,
+        occurrences: normalizeOccurrencesStatic(payload.occurrences),
         notes: nfc(payload.notes),
         source: nfc(payload.source),
       });
@@ -1571,9 +1676,15 @@
         throw new Error("Cặp (vi, en) này đã tồn tại trong từ điển. Hãy tắt mục mặc định trước nếu muốn tạo bản ghi đè cá nhân.");
       }
 
+      const snap = snapshotStaticUserData();
       const pack = ensureUserPack(pid);
       pack.entries.push(entry);
-      await persistStaticUserData();
+      try {
+        await persistStaticUserData();
+      } catch (err) {
+        restoreStaticUserData(snap);
+        throw err;
+      }
       return entry;
     }
 
@@ -1599,10 +1710,15 @@
 
       let newPid = nfc(payload.pack_id) || foundPack.id;
       if (isRepoPackId(newPid)) newPid = foundPack.id;
+      if (!isValidPackId(newPid)) throw new Error(`pack_id không hợp lệ: ${newPid}`);
 
       const oldEntry = foundPack.entries[foundIdx];
       const updated = normalizeStaticEntry({ ...oldEntry, ...payload, id: eid }, newPid);
+      if (hasActivePairConflict(updated.vi, updated.en, eid)) {
+        throw new Error("Cặp (vi, en) này đã tồn tại trong từ điển.");
+      }
 
+      const snap = snapshotStaticUserData();
       if (newPid === foundPack.id) {
         foundPack.entries[foundIdx] = updated;
       } else {
@@ -1610,7 +1726,12 @@
         const dest = ensureUserPack(newPid);
         dest.entries.push(updated);
       }
-      await persistStaticUserData();
+      try {
+        await persistStaticUserData();
+      } catch (err) {
+        restoreStaticUserData(snap);
+        throw err;
+      }
       return updated;
     }
 
@@ -1624,8 +1745,14 @@
       for (const p of state.userPacks) {
         const idx = (p.entries || []).findIndex((e) => e.id === eid);
         if (idx !== -1) {
+          const snap = snapshotStaticUserData();
           p.entries.splice(idx, 1);
-          await persistStaticUserData();
+          try {
+            await persistStaticUserData();
+          } catch (err) {
+            restoreStaticUserData(snap);
+            throw err;
+          }
           return;
         }
       }
@@ -1633,6 +1760,7 @@
     }
 
     async function staticToggleDefault(body) {
+      const snap = snapshotStaticUserData();
       if (body.reset_all) {
         state.overrides.disabled_defaults = [];
         state.overrides.disabled_default_packs = [];
@@ -1649,14 +1777,22 @@
         else set.delete(pid);
         state.overrides.disabled_default_packs = Array.from(set);
       }
-      await persistStaticUserData();
+      try {
+        await persistStaticUserData();
+      } catch (err) {
+        restoreStaticUserData(snap);
+        throw err;
+      }
       return { ...state.overrides };
     }
 
     // --- CSV & JSON Export/Import Helpers for Static Web Mode ---
 
     function csvEscape(val) {
-      const s = String(val ?? "");
+      let s = String(val ?? "");
+      if (s && /^[=+\-@\t\r]/.test(s)) {
+        s = "'" + s;
+      }
       if (s.includes('"') || s.includes(",") || s.includes("\n") || s.includes("\r")) {
         return `"${s.replace(/"/g, '""')}"`;
       }
@@ -1706,19 +1842,23 @@
           } else {
             field += ch;
           }
-        } else if (ch === '"') {
+        } else if (ch === '"' && field.length === 0) {
           inQuotes = true;
         } else if (ch === ",") {
           row.push(field);
           field = "";
-        } else if (ch === "\n") {
+        } else if (ch === "\r" || ch === "\n") {
+          if (ch === "\r" && clean[i + 1] === "\n") i += 1;
           row.push(field);
           if (row.some((c) => c.trim() !== "")) rows.push(row);
           row = [];
           field = "";
-        } else if (ch !== "\r") {
+        } else {
           field += ch;
         }
+      }
+      if (inQuotes) {
+        throw new Error("Tệp CSV lỗi cú pháp: dấu ngoặc kép chưa được đóng.");
       }
       if (field.length > 0 || row.length > 0) {
         row.push(field);
@@ -1807,26 +1947,33 @@
       let incomingOverrides = null;
 
       if (format === "json") {
-        const parsed = JSON.parse(content);
+        const cleanJson = String(content || "").replace(/^\uFEFF/, "");
+        const parsed = JSON.parse(cleanJson);
+        if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+          throw new Error("Định dạng JSON không hợp lệ (cần đối tượng chứa 'packs' hoặc 'entries').");
+        }
+        if (parsed.overrides && typeof parsed.overrides === "object") {
+          incomingOverrides = parsed.overrides;
+        }
         if (Array.isArray(parsed.packs)) {
-          incomingPacks = parsed.packs.map((p) => ({
-            id: nfc(p.pack_id || p.id),
-            name: nfc(p.name),
-            description: nfc(p.description),
-            entries: Array.isArray(p.entries) ? p.entries : [],
-          }));
-          if (parsed.overrides && typeof parsed.overrides === "object") {
-            incomingOverrides = parsed.overrides;
-          }
+          incomingPacks = parsed.packs.map((p) => {
+            if (!p || typeof p !== "object") throw new Error("Gói dữ liệu trong 'packs' không hợp lệ.");
+            return {
+              id: nfc(p.pack_id || p.id),
+              name: nfc(p.name),
+              description: nfc(p.description),
+              entries: Array.isArray(p.entries) ? p.entries : [],
+            };
+          });
         } else if (Array.isArray(parsed.entries)) {
-          const pid = nfc(parsed.pack_id || pack_id || "user_custom");
+          const pid = nfc(pack_id || parsed.pack_id || parsed.id || "user_custom");
           incomingPacks = [{
             id: pid,
             name: nfc(parsed.name || pid),
             description: nfc(parsed.description),
             entries: parsed.entries,
           }];
-        } else {
+        } else if (!incomingOverrides) {
           throw new Error("Định dạng JSON không hợp lệ (cần 'packs' hoặc 'entries').");
         }
       } else {
@@ -1836,7 +1983,11 @@
         for (const r of rows) {
           const pid = nfc(r.pack_id || pack_id || "user_custom");
           if (!byPack.has(pid)) byPack.set(pid, []);
-          byPack.get(pid).push(r);
+          const rowCopy = { ...r };
+          if (typeof rowCopy.doc_types === "string") {
+            rowCopy.doc_types = rowCopy.doc_types.split("|").map((x) => nfc(x)).filter(Boolean);
+          }
+          byPack.get(pid).push(rowCopy);
         }
         incomingPacks = Array.from(byPack.entries()).map(([id, entries]) => ({
           id,
@@ -1846,22 +1997,48 @@
         }));
       }
 
+      // Stage all mutations on a snapshot so validation/persistence errors never corrupt state.
+      const prevSnap = snapshotStaticUserData();
+      const staged = snapshotStaticUserData();
+      const ensureStagedPack = (pid, name = "") => {
+        let pack = staged.userPacks.find((p) => p.id === pid);
+        if (!pack) {
+          pack = {
+            id: pid,
+            name: name || (pid === "user_custom" ? "Mục từ cá nhân" : pid),
+            description: pid === "user_custom" ? "Mục từ do người dùng thêm hoặc nhân bản" : "",
+            entries: [],
+            origin: "user",
+          };
+          staged.userPacks.push(pack);
+        } else if (name && name !== pid && pack.name === pid) {
+          pack.name = name;
+        }
+        return pack;
+      };
+
+      const existingIds = new Set();
+      for (const p of state.repoPacks) {
+        for (const e of p.entries || []) existingIds.add(e.id);
+      }
+      for (const p of staged.userPacks) {
+        for (const e of p.entries || []) existingIds.add(e.id);
+      }
+
       let added = 0;
       let updated = 0;
-      const existingIds = staticAllIdsSet();
+      const clearedPacks = new Set();
 
       for (const inc of incomingPacks) {
         let targetPid = inc.id || "user_custom";
-        if (isRepoPackId(targetPid)) {
+        if (isRepoPackId(targetPid) || !isValidPackId(targetPid)) {
           targetPid = "user_custom";
         }
-        if (!isValidPackId(targetPid)) {
-          targetPid = "user_custom";
-        }
-        const dest = ensureUserPack(targetPid, inc.name);
-        if (mode === "replace") {
+        const dest = ensureStagedPack(targetPid, inc.name);
+        if (mode === "replace" && !clearedPacks.has(targetPid)) {
           for (const old of dest.entries) existingIds.delete(old.id);
           dest.entries = [];
+          clearedPacks.add(targetPid);
         }
         for (const rawEntry of inc.entries) {
           const norm = normalizeStaticEntry(rawEntry, targetPid, existingIds);
@@ -1877,15 +2054,21 @@
             const prev = dest.entries[idx];
             const mergedDocTypes = normalizeDocTypes([...(prev.doc_types || []), ...(norm.doc_types || [])]);
             const mergedTags = normalizeTags([...(prev.tags || []), ...(norm.tags || [])]);
-            const mergedOcc = Array.isArray(prev.occurrences) || Array.isArray(norm.occurrences)
-              ? [...(prev.occurrences || []), ...(norm.occurrences || [])]
-              : undefined;
+            const mergedOcc = normalizeOccurrencesStatic([...(prev.occurrences || []), ...(norm.occurrences || [])]);
+            const mergedStatus = (STATUS_RANK[norm.status] || 0) > (STATUS_RANK[prev.status] || 0)
+              ? norm.status
+              : prev.status;
             dest.entries[idx] = indexEntry({
               ...prev,
-              ...norm,
               id: prev.id,
               doc_types: mergedDocTypes,
               tags: mergedTags,
+              status: mergedStatus,
+              form_variant: prev.form_variant || norm.form_variant,
+              doc_year: prev.doc_year || norm.doc_year,
+              form_code: prev.form_code || norm.form_code,
+              notes: prev.notes || norm.notes,
+              source: prev.source || norm.source,
               occurrences: mergedOcc,
             });
             updated += 1;
@@ -1903,19 +2086,29 @@
       }
 
       if (incomingOverrides) {
+        if (mode === "replace") {
+          staged.overrides.disabled_defaults = [];
+          staged.overrides.disabled_default_packs = [];
+        }
         if (Array.isArray(incomingOverrides.disabled_defaults)) {
-          const s = new Set(state.overrides.disabled_defaults);
-          incomingOverrides.disabled_defaults.forEach((id) => s.add(nfc(id)));
-          state.overrides.disabled_defaults = Array.from(s);
+          const s = new Set(staged.overrides.disabled_defaults);
+          incomingOverrides.disabled_defaults.map(nfc).filter(Boolean).forEach((id) => s.add(id));
+          staged.overrides.disabled_defaults = Array.from(s);
         }
         if (Array.isArray(incomingOverrides.disabled_default_packs)) {
-          const s = new Set(state.overrides.disabled_default_packs);
-          incomingOverrides.disabled_default_packs.forEach((id) => s.add(nfc(id)));
-          state.overrides.disabled_default_packs = Array.from(s);
+          const s = new Set(staged.overrides.disabled_default_packs);
+          incomingOverrides.disabled_default_packs.map(nfc).filter(Boolean).forEach((id) => s.add(id));
+          staged.overrides.disabled_default_packs = Array.from(s);
         }
       }
 
-      await persistStaticUserData();
+      restoreStaticUserData(staged);
+      try {
+        await persistStaticUserData();
+      } catch (err) {
+        restoreStaticUserData(prevSnap);
+        throw err;
+      }
       const totalEntries = getAllStaticPacks().reduce((acc, p) => acc + (p.entries || []).length, 0);
       return { added, updated, total_entries: totalEntries };
     }
@@ -1984,36 +2177,52 @@
     }
 
     async function runSearch() {
+      const seq = ++state.searchSeq;
+      if (state.searchAbort) {
+        state.searchAbort.abort();
+        state.searchAbort = null;
+      }
+
       const q = el("searchInput").value.trim();
       el("btnClear").classList.toggle("visible", q.length > 0);
       const includeDisabled = el("chkIncludeDisabled").checked;
 
       let data;
-      if (state.mode === "local") {
-        const params = new URLSearchParams({
-          q,
-          dir: state.dir,
-          doc_type: el("filterDocType").value,
-          pack: el("filterPack").value,
-          status: el("filterStatus").value,
-          tag: el("filterTag").value,
-          include_disabled: includeDisabled ? "true" : "false",
-          limit: "250",
-        });
-        data = await api(`/api/search?${params.toString()}`);
-      } else {
-        data = staticSearch({
-          q,
-          dir: state.dir,
-          doc_type: el("filterDocType").value,
-          pack: el("filterPack").value,
-          status: el("filterStatus").value,
-          tag: el("filterTag").value,
-          include_disabled: includeDisabled,
-          limit: 250,
-        });
+      try {
+        if (state.mode === "local") {
+          const controller = new AbortController();
+          state.searchAbort = controller;
+          const params = new URLSearchParams({
+            q,
+            dir: state.dir,
+            doc_type: el("filterDocType").value,
+            pack: el("filterPack").value,
+            status: el("filterStatus").value,
+            tag: el("filterTag").value,
+            include_disabled: includeDisabled ? "true" : "false",
+            limit: "250",
+          });
+          data = await api(`/api/search?${params.toString()}`, { signal: controller.signal });
+        } else {
+          data = staticSearch({
+            q,
+            dir: state.dir,
+            doc_type: el("filterDocType").value,
+            pack: el("filterPack").value,
+            status: el("filterStatus").value,
+            tag: el("filterTag").value,
+            include_disabled: includeDisabled,
+            limit: 250,
+          });
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+        if (seq !== state.searchSeq) return;
+        el("resultSummary").textContent = `Lỗi tra cứu: ${err.message || "Không thể kết nối máy chủ."}`;
+        return;
       }
 
+      if (seq !== state.searchSeq) return;
       state.results = data.results;
       const shown = data.results.length;
       el("resultSummary").textContent = q
@@ -2054,7 +2263,9 @@
         : "";
       const packBadge = `<span class="badge">${escapeHtml(item.pack_name || item.pack_id)}</span>`;
 
-      const occList = Array.isArray(item.occurrences) ? item.occurrences : [];
+      const occList = Array.isArray(item.occurrences)
+        ? item.occurrences.filter((occ) => occ && typeof occ === "object")
+        : [];
       const occHtml = occList.length > 1
         ? `
           <details class="occurrences-details">
@@ -2124,8 +2335,8 @@
 
       const groups = new Map();
       state.results.forEach((item) => {
-        const keyText = item.matched_side === "en" ? item.en : item.vi;
-        const normKey = keyText.trim().toLowerCase();
+        const keyText = String((item.matched_side === "en" ? item.en : item.vi) ?? "");
+        const normKey = nfc(keyText).toLowerCase();
         if (!groups.has(normKey)) {
           groups.set(normKey, { label: keyText, items: [] });
         }
@@ -2301,9 +2512,12 @@
         const text = copyBtn.dataset.copy;
         try {
           await navigator.clipboard.writeText(text);
-          const orig = copyBtn.textContent;
+          if (!copyBtn.dataset.origLabel) copyBtn.dataset.origLabel = copyBtn.textContent;
+          clearTimeout(copyBtn._copyTimer);
           copyBtn.textContent = "Đã chép!";
-          setTimeout(() => (copyBtn.textContent = orig), 1200);
+          copyBtn._copyTimer = setTimeout(() => {
+            copyBtn.textContent = copyBtn.dataset.origLabel;
+          }, 1200);
         } catch {
           prompt("Sao chép cụm từ:", text);
         }
@@ -2312,12 +2526,16 @@
 
       const toggleBtn = e.target.closest(".toggle-default-btn");
       if (toggleBtn) {
+        if (toggleBtn.disabled) return;
         const id = toggleBtn.dataset.id;
         const currentlyDisabled = toggleBtn.dataset.disabled === "1";
+        toggleBtn.disabled = true;
         try {
           await toggleDefault({ entry_id: id, disabled: !currentlyDisabled });
         } catch (err) {
           alert(err.message);
+        } finally {
+          toggleBtn.disabled = false;
         }
         return;
       }
@@ -2338,8 +2556,10 @@
 
       const delBtn = e.target.closest(".del-btn");
       if (delBtn) {
+        if (delBtn.disabled) return;
         const id = delBtn.dataset.id;
         if (!confirm(`Xoá mục từ "${id}"?`)) return;
+        delBtn.disabled = true;
         try {
           if (state.mode === "local") {
             await api(`/api/entries/${encodeURIComponent(id)}`, { method: "DELETE" });
@@ -2350,6 +2570,8 @@
           await runSearch();
         } catch (err) {
           alert(err.message);
+        } finally {
+          delBtn.disabled = false;
         }
       }
     });
@@ -2359,6 +2581,8 @@
 
     el("entryForm").addEventListener("submit", async (e) => {
       e.preventDefault();
+      const submitBtn = e.target.querySelector('button[type="submit"]');
+      if (submitBtn && submitBtn.disabled) return;
       const mode = el("fMode").value;
       const payload = {
         pack_id: el("fPack").value,
@@ -2375,6 +2599,7 @@
         source: el("fSource").value.trim(),
         notes: el("fNotes").value.trim(),
       };
+      if (submitBtn) submitBtn.disabled = true;
       try {
         if (state.mode === "local") {
           if (mode === "edit") {
@@ -2403,6 +2628,8 @@
       } catch (err) {
         el("entryMsg").textContent = err.message;
         el("entryMsg").className = "msg-banner err";
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
       }
     });
 
@@ -2429,12 +2656,15 @@
       }
     });
     el("btnDoImport").addEventListener("click", async () => {
+      const btn = el("btnDoImport");
+      if (btn.disabled) return;
       const file = el("ioFile").files[0];
       if (!file) {
         el("ioMsg").textContent = "Vui lòng chọn tệp JSON hoặc CSV.";
         el("ioMsg").className = "msg-banner err";
         return;
       }
+      btn.disabled = true;
       try {
         const content = await file.text();
         const packVal = el("ioPack").value;
@@ -2458,6 +2688,8 @@
       } catch (err) {
         el("ioMsg").textContent = err.message;
         el("ioMsg").className = "msg-banner err";
+      } finally {
+        btn.disabled = false;
       }
     });
 
@@ -2475,10 +2707,13 @@
         el("storageMsg").className = "msg-banner err";
         return;
       }
+      const btn = el("btnPickFolder");
+      if (btn.disabled) return;
+      btn.disabled = true;
       try {
         const handle = await window.showDirectoryPicker({ mode: "readwrite" });
-        state.dirHandle = handle;
         await loadUserDataFromFolder(handle);
+        state.dirHandle = handle;
         await loadMeta();
         await runSearch();
         el("storageMsg").textContent = `Đã kết nối thư mục "${handle.name}". Mọi thay đổi sẽ lưu trực tiếp vào overrides.json và packs/*.json.`;
@@ -2487,6 +2722,8 @@
         if (err && err.name === "AbortError") return;
         el("storageMsg").textContent = err.message || "Không thể mở thư mục.";
         el("storageMsg").className = "msg-banner err";
+      } finally {
+        btn.disabled = false;
       }
     });
 
@@ -2536,9 +2773,12 @@
         const text = targetEl ? targetEl.textContent : "";
         try {
           await navigator.clipboard.writeText(text);
-          const orig = btn.textContent;
+          if (!btn.dataset.origLabel) btn.dataset.origLabel = btn.textContent;
+          clearTimeout(btn._copyTimer);
           btn.textContent = "Đã chép!";
-          setTimeout(() => (btn.textContent = orig), 1200);
+          btn._copyTimer = setTimeout(() => {
+            btn.textContent = btn.dataset.origLabel;
+          }, 1200);
         } catch {
           prompt("Sao chép đường dẫn:", text);
         }
@@ -2547,18 +2787,24 @@
 
     el("defaultPacksManager").addEventListener("click", async (e) => {
       const btn = e.target.closest(".toggle-pack-btn");
-      if (!btn) return;
+      if (!btn || btn.disabled) return;
       const packId = btn.dataset.pack;
       const currentlyDisabled = btn.dataset.disabled === "1";
+      btn.disabled = true;
       try {
         await toggleDefault({ pack_id: packId, disabled: !currentlyDisabled });
       } catch (err) {
         el("storageMsg").textContent = err.message;
         el("storageMsg").className = "msg-banner err";
+      } finally {
+        btn.disabled = false;
       }
     });
 
     el("btnResetDefaults").addEventListener("click", async () => {
+      const btn = el("btnResetDefaults");
+      if (btn.disabled) return;
+      btn.disabled = true;
       try {
         await toggleDefault({ reset_all: true });
         el("storageMsg").textContent = "Đã bật lại toàn bộ mục từ và gói mặc định.";
@@ -2566,14 +2812,24 @@
       } catch (err) {
         el("storageMsg").textContent = err.message;
         el("storageMsg").className = "msg-banner err";
+      } finally {
+        btn.disabled = false;
       }
     });
 
     document.addEventListener("keydown", (e) => {
-      if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
-        e.preventDefault();
-        el("searchInput").focus();
+      if (e.key !== "/") return;
+      const active = document.activeElement;
+      if (
+        !active ||
+        ["INPUT", "TEXTAREA", "SELECT"].includes(active.tagName) ||
+        active.isContentEditable ||
+        document.querySelector(".modal-backdrop.open")
+      ) {
+        return;
       }
+      e.preventDefault();
+      el("searchInput").focus();
     });
 
     // Init

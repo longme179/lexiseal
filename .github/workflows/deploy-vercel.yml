@@ -10,6 +10,10 @@ on:
       - "AGENTS.md"
   workflow_dispatch:
 
+concurrency:
+  group: deploy-vercel-prod
+  cancel-in-progress: false
+
 jobs:
   test-and-deploy:
     runs-on: ubuntu-latest

@@ -30,7 +30,12 @@ def main() -> int:
     if fonts_dir.is_dir():
         shutil.copytree(fonts_dir, WEB_DIST / "assets" / "fonts")
 
-    shutil.copytree(db_dir, WEB_DIST / "db")
+    (WEB_DIST / "db" / "packs").mkdir(parents=True, exist_ok=True)
+    shutil.copy2(db_dir / "manifest.json", WEB_DIST / "db" / "manifest.json")
+    for pack_file in sorted((db_dir / "packs").glob("*.json")):
+        if pack_file.name.startswith(".tmp_"):
+            continue
+        shutil.copy2(pack_file, WEB_DIST / "db" / "packs" / pack_file.name)
     print(f"Built static web bundle at {WEB_DIST}")
     return 0
 

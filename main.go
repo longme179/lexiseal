@@ -28,49 +28,74 @@ var embeddedFS embed.FS
 
 const maxBodyBytes = 10 * 1024 * 1024 // 10 MB
 
+func writeEmbedFileAtomic(embedPath, dest string) error {
+	if _, err := os.Stat(dest); err == nil {
+		return nil // Do not overwrite existing files
+	}
+	data, err := embeddedFS.ReadFile(embedPath)
+	if err != nil {
+		return err
+	}
+	if err := os.MkdirAll(filepath.Dir(dest), 0o755); err != nil {
+		return err
+	}
+	tmpFile, err := os.CreateTemp(filepath.Dir(dest), ".tmp_seed_*")
+	if err != nil {
+		return err
+	}
+	tmpName := tmpFile.Name()
+	if _, err := tmpFile.Write(data); err != nil {
+		_ = tmpFile.Close()
+		_ = os.Remove(tmpName)
+		return err
+	}
+	if err := tmpFile.Close(); err != nil {
+		_ = os.Remove(tmpName)
+		return err
+	}
+	if err := os.Rename(tmpName, dest); err != nil {
+		_ = os.Remove(tmpName)
+		return err
+	}
+	return nil
+}
+
 func seedDBFromEmbed(targetDBDir string) error {
 	packsDir := filepath.Join(targetDBDir, "packs")
 	if err := os.MkdirAll(packsDir, 0o755); err != nil {
 		return err
 	}
-	return fs.WalkDir(embeddedFS, "db", func(path string, d fs.DirEntry, err error) error {
+	var nonManifest []string
+	var manifestPath string
+	if err := fs.WalkDir(embeddedFS, "db", func(path string, d fs.DirEntry, err error) error {
+		if err != nil || d.IsDir() {
+			return err
+		}
+		if path == "db/manifest.json" {
+			manifestPath = path
+		} else {
+			nonManifest = append(nonManifest, path)
+		}
+		return nil
+	}); err != nil {
+		return err
+	}
+	// Write all packs first, then manifest.json last so an interrupted seed is retried.
+	for _, p := range nonManifest {
+		rel, err := filepath.Rel("db", p)
 		if err != nil {
 			return err
 		}
-		if d.IsDir() {
-			return nil
-		}
-		rel, err := filepath.Rel("db", path)
-		if err != nil {
+		if err := writeEmbedFileAtomic(p, filepath.Join(targetDBDir, rel)); err != nil {
 			return err
 		}
-		dest := filepath.Join(targetDBDir, rel)
-		if _, err := os.Stat(dest); err == nil {
-			return nil // Do not overwrite existing files
-		}
-		data, err := embeddedFS.ReadFile(path)
-		if err != nil {
+	}
+	if manifestPath != "" {
+		if err := writeEmbedFileAtomic(manifestPath, filepath.Join(targetDBDir, "manifest.json")); err != nil {
 			return err
 		}
-		if err := os.MkdirAll(filepath.Dir(dest), 0o755); err != nil {
-			return err
-		}
-		tmpFile, err := os.CreateTemp(filepath.Dir(dest), ".tmp_seed_*")
-		if err != nil {
-			return err
-		}
-		tmpName := tmpFile.Name()
-		if _, err := tmpFile.Write(data); err != nil {
-			_ = tmpFile.Close()
-			_ = os.Remove(tmpName)
-			return err
-		}
-		if err := tmpFile.Close(); err != nil {
-			_ = os.Remove(tmpName)
-			return err
-		}
-		return os.Rename(tmpName, dest)
-	})
+	}
+	return nil
 }
 
 func fileExists(p string) bool {
@@ -454,9 +479,8 @@ func newRouter(store *DictStore) http.Handler {
 	})
 
 	mux.HandleFunc("/api/entries/", func(w http.ResponseWriter, r *http.Request) {
-		rawID := strings.TrimPrefix(r.URL.Path, "/api/entries/")
-		entryID, err := url.PathUnescape(rawID)
-		if err != nil || strings.TrimSpace(entryID) == "" || strings.ContainsAny(entryID, "/\\") || strings.Contains(entryID, "..") {
+		entryID := strings.TrimPrefix(r.URL.Path, "/api/entries/")
+		if strings.TrimSpace(entryID) == "" || strings.ContainsAny(entryID, "/\\") || strings.Contains(entryID, "..") {
 			handleStoreError(w, &ValidationError{Msg: "Invalid entry id."})
 			return
 		}
@@ -491,7 +515,50 @@ func newRouter(store *DictStore) http.Handler {
 		}
 	})
 
-	return mux
+	return withLocalSecurity(mux)
+}
+
+func isLoopbackHost(hostPort string) bool {
+	if hostPort == "" {
+		return true
+	}
+	h := hostPort
+	if parsedHost, _, err := net.SplitHostPort(hostPort); err == nil {
+		h = parsedHost
+	}
+	h = strings.ToLower(strings.Trim(h, "[]"))
+	return h == "localhost" || h == "127.0.0.1" || h == "::1"
+}
+
+func withLocalSecurity(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if strings.HasPrefix(r.URL.Path, "/api/") {
+			if !isLoopbackHost(r.Host) {
+				writeJSON(w, http.StatusForbidden, map[string]string{"error": "Forbidden host header."})
+				return
+			}
+			if sfs := strings.ToLower(strings.TrimSpace(r.Header.Get("Sec-Fetch-Site"))); sfs != "" && sfs != "same-origin" && sfs != "none" {
+				writeJSON(w, http.StatusForbidden, map[string]string{"error": "Cross-site API requests are forbidden."})
+				return
+			}
+			if origin := strings.TrimSpace(r.Header.Get("Origin")); origin != "" {
+				u, err := url.Parse(origin)
+				if err != nil || !isLoopbackHost(u.Host) || (r.Host != "" && !strings.EqualFold(u.Host, r.Host)) {
+					writeJSON(w, http.StatusForbidden, map[string]string{"error": "Cross-origin API requests are forbidden."})
+					return
+				}
+			}
+			if r.Method == http.MethodPost || r.Method == http.MethodPut {
+				ct := strings.ToLower(strings.TrimSpace(r.Header.Get("Content-Type")))
+				mediaType := strings.TrimSpace(strings.Split(ct, ";")[0])
+				if mediaType != "application/json" {
+					writeJSON(w, http.StatusUnsupportedMediaType, map[string]string{"error": "Content-Type must be application/json."})
+					return
+				}
+			}
+		}
+		next.ServeHTTP(w, r)
+	})
 }
 
 func openBrowser(targetURL string) {

@@ -320,6 +320,9 @@ func validatePackIDInDir(packsDir, packID string) (string, error) {
 		return "", &ValidationError{Msg: fmt.Sprintf("Invalid pack_id '%s'. Must match ^[a-z0-9][a-z0-9_-]{0,63}$.", packID)}
 	}
 	base := strings.ToLower(strings.TrimSuffix(pid, ".json"))
+	if base == "all" || base == "user" {
+		return "", &ValidationError{Msg: fmt.Sprintf("Invalid pack_id '%s': reserved bundle selector.", packID)}
+	}
 	if windowsReservedNames[base] {
 		return "", &ValidationError{Msg: fmt.Sprintf("Invalid pack_id '%s': reserved OS filename.", packID)}
 	}
@@ -421,17 +424,25 @@ func parsePipeOrComma(s string) []string {
 	return strings.Split(s, sep)
 }
 
-func normalizeOccurrences(raw []Occurrence) []Occurrence {
+func occurrenceKey(o Occurrence) string {
+	return strings.Join(o.DocTypes, "\x1f") + "\x1e" + o.FormVariant + "\x1e" + o.FormCode + "\x1e" + o.DocYear + "\x1e" + o.Status + "\x1e" + o.Source + "\x1e" + o.Notes
+}
+
+func normalizeOccurrences(raw []Occurrence) ([]Occurrence, error) {
 	if len(raw) == 0 {
-		return []Occurrence{}
+		return []Occurrence{}, nil
 	}
 	out := make([]Occurrence, 0, len(raw))
+	seen := make(map[string]bool, len(raw))
 	for _, o := range raw {
 		st := NormalizeNFC(o.Status)
 		if st == "" {
 			st = "corpus"
 		}
-		out = append(out, Occurrence{
+		if _, ok := statusRank[st]; !ok {
+			return nil, &ValidationError{Msg: fmt.Sprintf("Invalid occurrence status '%s'.", st)}
+		}
+		norm := Occurrence{
 			DocTypes:    normalizeDocTypes(o.DocTypes),
 			FormVariant: NormalizeNFC(o.FormVariant),
 			FormCode:    NormalizeNFC(o.FormCode),
@@ -439,9 +450,14 @@ func normalizeOccurrences(raw []Occurrence) []Occurrence {
 			Status:      st,
 			Source:      NormalizeNFC(o.Source),
 			Notes:       NormalizeNFC(o.Notes),
-		})
+		}
+		key := occurrenceKey(norm)
+		if !seen[key] {
+			seen[key] = true
+			out = append(out, norm)
+		}
 	}
-	return out
+	return out, nil
 }
 
 func normalizeEntry(raw Entry, packID string, existingIDs map[string]struct{}) (Entry, error) {
@@ -460,7 +476,7 @@ func normalizeEntry(raw Entry, packID string, existingIDs map[string]struct{}) (
 			return Entry{}, &ValidationError{Msg: "Field 'id' must be non-empty."}
 		}
 		eid = SlugifyID(packID, vi, existingIDs)
-	} else if !entryIDRe.MatchString(eid) {
+	} else if !entryIDRe.MatchString(eid) || strings.Contains(eid, "..") {
 		return Entry{}, &ValidationError{Msg: fmt.Sprintf("Invalid entry id '%s'.", eid)}
 	}
 
@@ -483,6 +499,11 @@ func normalizeEntry(raw Entry, packID string, existingIDs map[string]struct{}) (
 		return Entry{}, &ValidationError{Msg: fmt.Sprintf("Invalid status '%s'.", status)}
 	}
 
+	occs, err := normalizeOccurrences(raw.Occurrences)
+	if err != nil {
+		return Entry{}, err
+	}
+
 	return Entry{
 		ID:              eid,
 		VI:              vi,
@@ -496,7 +517,7 @@ func normalizeEntry(raw Entry, packID string, existingIDs map[string]struct{}) (
 		Status:          status,
 		Notes:           NormalizeNFC(raw.Notes),
 		Source:          NormalizeNFC(raw.Source),
-		Occurrences:     normalizeOccurrences(raw.Occurrences),
+		Occurrences:     occs,
 	}, nil
 }
 
@@ -609,6 +630,10 @@ func loadLayerPacks(
 func (s *DictStore) Reload() error {
 	s.mu.Lock()
 	defer s.mu.Unlock()
+	return s.reloadLocked()
+}
+
+func (s *DictStore) reloadLocked() error {
 
 	loadedPacks := make(map[string]*PackFile)
 	var packOrder []string
@@ -1009,8 +1034,8 @@ func (s *DictStore) Search(q, direction, docType, packID, status, tag string, in
 			var bestSub float64
 			var matchedSide string
 			if viOK && enOK {
-				viBetterOrEqual := viTier > enTier || (viTier == enTier && viSub >= enSub)
-				if diacriticsInQ || viBetterOrEqual {
+				viBetter := viTier > enTier || (viTier == enTier && (diacriticsInQ || viSub >= enSub))
+				if viBetter {
 					bestTier, bestSub, matchedSide = viTier, viSub, "vi"
 				} else {
 					bestTier, bestSub, matchedSide = enTier, enSub, "en"
@@ -1198,7 +1223,10 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 
 	if raw, ok := rawMap["pack_id"]; ok {
 		var v string
-		if err := json.Unmarshal(raw, &v); err == nil && NormalizeNFC(v) != "" {
+		if err := json.Unmarshal(raw, &v); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'pack_id' must be a string."}
+		}
+		if NormalizeNFC(v) != "" {
 			newPID = NormalizeNFC(v)
 		}
 	}
@@ -1210,13 +1238,16 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 	if _, err := validatePackIDInDir(s.userPacksDir, newPID); err != nil {
 		return SearchResult{}, err
 	}
-	s.ensureUserPackLocked(newPID, "")
 
 	if raw, ok := rawMap["vi"]; ok {
-		_ = json.Unmarshal(raw, &merged.VI)
+		if err := json.Unmarshal(raw, &merged.VI); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'vi' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["en"]; ok {
-		_ = json.Unmarshal(raw, &merged.EN)
+		if err := json.Unmarshal(raw, &merged.EN); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'en' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["doc_types"]; ok {
 		var dts []string
@@ -1226,6 +1257,8 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 			var dtStr string
 			if err := json.Unmarshal(raw, &dtStr); err == nil {
 				merged.DocTypes = parsePipeOrComma(dtStr)
+			} else {
+				return SearchResult{}, &ValidationError{Msg: "Field 'doc_types' must be an array of strings or a string."}
 			}
 		}
 	}
@@ -1237,32 +1270,50 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 			var tgStr string
 			if err := json.Unmarshal(raw, &tgStr); err == nil {
 				merged.Tags = parsePipeOrComma(tgStr)
+			} else {
+				return SearchResult{}, &ValidationError{Msg: "Field 'tags' must be an array of strings or a string."}
 			}
 		}
 	}
 	if raw, ok := rawMap["form_variant"]; ok {
-		_ = json.Unmarshal(raw, &merged.FormVariant)
+		if err := json.Unmarshal(raw, &merged.FormVariant); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'form_variant' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["doc_year"]; ok {
-		_ = json.Unmarshal(raw, &merged.DocYear)
+		if err := json.Unmarshal(raw, &merged.DocYear); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'doc_year' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["form_code"]; ok {
-		_ = json.Unmarshal(raw, &merged.FormCode)
+		if err := json.Unmarshal(raw, &merged.FormCode); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'form_code' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["direction_origin"]; ok {
-		_ = json.Unmarshal(raw, &merged.DirectionOrigin)
+		if err := json.Unmarshal(raw, &merged.DirectionOrigin); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'direction_origin' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["status"]; ok {
-		_ = json.Unmarshal(raw, &merged.Status)
+		if err := json.Unmarshal(raw, &merged.Status); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'status' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["notes"]; ok {
-		_ = json.Unmarshal(raw, &merged.Notes)
+		if err := json.Unmarshal(raw, &merged.Notes); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'notes' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["source"]; ok {
-		_ = json.Unmarshal(raw, &merged.Source)
+		if err := json.Unmarshal(raw, &merged.Source); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'source' must be a string."}
+		}
 	}
 	if raw, ok := rawMap["occurrences"]; ok {
-		_ = json.Unmarshal(raw, &merged.Occurrences)
+		if err := json.Unmarshal(raw, &merged.Occurrences); err != nil {
+			return SearchResult{}, &ValidationError{Msg: "Field 'occurrences' must be an array of occurrence objects."}
+		}
 	}
 	merged.ID = eid
 
@@ -1274,6 +1325,8 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 		return SearchResult{}, &ConflictError{Msg: fmt.Sprintf("Entry pair (%q, %q) already exists as '%s'.", updated.VI, updated.EN, dupID)}
 	}
 
+	s.ensureUserPackLocked(newPID, "")
+
 	if newPID == oldPID {
 		entries := s.packs[oldPID].Entries
 		for i := range entries {
@@ -1284,6 +1337,7 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 		}
 		s.entriesByID[eid] = entryRef{packID: oldPID, origin: OriginUser, entry: updated, idx: buildSearchIndex(updated)}
 		if err := s.saveUserPackLocked(oldPID); err != nil {
+			_ = s.reloadLocked()
 			return SearchResult{}, err
 		}
 	} else {
@@ -1297,15 +1351,18 @@ func (s *DictStore) UpdateEntry(entryID string, rawMap map[string]json.RawMessag
 		s.packs[oldPID].Entries = filtered
 		s.packs[newPID].Entries = append(s.packs[newPID].Entries, updated)
 		s.entriesByID[eid] = entryRef{packID: newPID, origin: OriginUser, entry: updated, idx: buildSearchIndex(updated)}
-		if err := s.saveUserPackLocked(oldPID); err != nil {
+		if err := s.saveUserPackLocked(newPID); err != nil {
+			_ = s.reloadLocked()
 			return SearchResult{}, err
 		}
-		if err := s.saveUserPackLocked(newPID); err != nil {
+		if err := s.saveUserPackLocked(oldPID); err != nil {
+			_ = s.reloadLocked()
 			return SearchResult{}, err
 		}
 	}
 
 	if err := s.syncUserManifestAndSaveLocked(); err != nil {
+		_ = s.reloadLocked()
 		return SearchResult{}, err
 	}
 	return SearchResult{Entry: updated, PackID: newPID, PackName: s.packs[newPID].Name, Origin: OriginUser}, nil
@@ -1397,6 +1454,16 @@ func (s *DictStore) ExportJSON(packID string) (any, error) {
 	}, nil
 }
 
+func csvSafeCell(s string) string {
+	if s != "" {
+		switch s[0] {
+		case '=', '+', '-', '@', '\t', '\r':
+			return "'" + s
+		}
+	}
+	return s
+}
+
 func (s *DictStore) ExportCSV(packID string) ([]byte, error) {
 	s.mu.RLock()
 	defer s.mu.RUnlock()
@@ -1439,19 +1506,19 @@ func (s *DictStore) ExportCSV(packID string) ([]byte, error) {
 				st = "corpus"
 			}
 			row := []string{
-				e.ID,
-				pid,
-				e.VI,
-				e.EN,
-				strings.Join(e.DocTypes, "|"),
-				strings.Join(e.Tags, "|"),
-				e.FormVariant,
-				e.DocYear,
-				e.FormCode,
-				dir,
-				st,
-				e.Notes,
-				e.Source,
+				csvSafeCell(e.ID),
+				csvSafeCell(pid),
+				csvSafeCell(e.VI),
+				csvSafeCell(e.EN),
+				csvSafeCell(strings.Join(e.DocTypes, "|")),
+				csvSafeCell(strings.Join(e.Tags, "|")),
+				csvSafeCell(e.FormVariant),
+				csvSafeCell(e.DocYear),
+				csvSafeCell(e.FormCode),
+				csvSafeCell(dir),
+				csvSafeCell(st),
+				csvSafeCell(e.Notes),
+				csvSafeCell(e.Source),
 			}
 			if err := w.Write(row); err != nil {
 				return nil, err
@@ -1469,10 +1536,15 @@ func mergeEntries(existing, incoming Entry) Entry {
 	existing.DocTypes = normalizeDocTypes(append(append([]string(nil), existing.DocTypes...), incoming.DocTypes...))
 	existing.Tags = NormalizeTags(append(append([]string(nil), existing.Tags...), incoming.Tags...))
 	if len(incoming.Occurrences) > 0 {
-		existing.Occurrences = normalizeOccurrences(append(append([]Occurrence(nil), existing.Occurrences...), incoming.Occurrences...))
+		if occs, err := normalizeOccurrences(append(append([]Occurrence(nil), existing.Occurrences...), incoming.Occurrences...)); err == nil {
+			existing.Occurrences = occs
+		}
 	}
 	if statusRank[incoming.Status] > statusRank[existing.Status] {
 		existing.Status = incoming.Status
+	}
+	if existing.FormVariant == "" {
+		existing.FormVariant = incoming.FormVariant
 	}
 	if existing.DocYear == "" {
 		existing.DocYear = incoming.DocYear
@@ -1482,6 +1554,9 @@ func mergeEntries(existing, incoming Entry) Entry {
 	}
 	if existing.Notes == "" {
 		existing.Notes = incoming.Notes
+	}
+	if existing.Source == "" {
+		existing.Source = incoming.Source
 	}
 	return existing
 }
@@ -1547,8 +1622,13 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 				if name == "" {
 					name = pid
 				}
-				incoming[pid] = &incomingPack{name: name, entries: p.Entries}
-				incomingOrder = append(incomingOrder, pid)
+				if _, ok := incoming[pid]; !ok {
+					incoming[pid] = &incomingPack{name: name}
+					incomingOrder = append(incomingOrder, pid)
+				} else if name != "" && incoming[pid].name == pid {
+					incoming[pid].name = name
+				}
+				incoming[pid].entries = append(incoming[pid].entries, p.Entries...)
 			}
 		} else if probe.Entries != nil {
 			pid := NormalizeNFC(targetPackID)
@@ -1618,7 +1698,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 				ID:              getCol(row, "id"),
 				VI:              getCol(row, "vi"),
 				EN:              getCol(row, "en"),
-				DocTypes:        parsePipeOrComma(getCol(row, "doc_types")),
+				DocTypes:        strings.Split(getCol(row, "doc_types"), "|"),
 				Tags:            parsePipeOrComma(getCol(row, "tags")),
 				FormVariant:     getCol(row, "form_variant"),
 				DocYear:         getCol(row, "doc_year"),
@@ -1638,11 +1718,94 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 	s.mu.Lock()
 	defer s.mu.Unlock()
 
+	// Stage all mutations in cloned maps so any validation/conflict error leaves store untouched.
+	stagedPacks := make(map[string]*PackFile, len(s.packs))
+	for k, v := range s.packs {
+		cp := *v
+		cp.Entries = append([]Entry(nil), v.Entries...)
+		stagedPacks[k] = &cp
+	}
+	stagedOrder := append([]string(nil), s.packOrder...)
+	stagedOrigin := make(map[string]string, len(s.packOrigin))
+	for k, v := range s.packOrigin {
+		stagedOrigin[k] = v
+	}
+	stagedEntriesByID := make(map[string]entryRef, len(s.entriesByID))
+	for k, v := range s.entriesByID {
+		stagedEntriesByID[k] = v
+	}
+
+	ensureStagedUserPack := func(pid, name string) *PackFile {
+		if p, ok := stagedPacks[pid]; ok && stagedOrigin[pid] == OriginUser {
+			return p
+		}
+		if name == "" {
+			if pid == DefaultUserPackID {
+				name = DefaultUserPackName
+			} else {
+				name = pid
+			}
+		}
+		p := &PackFile{PackID: pid, Name: name, Entries: []Entry{}}
+		stagedPacks[pid] = p
+		stagedOrigin[pid] = OriginUser
+		found := false
+		for _, id := range stagedOrder {
+			if id == pid {
+				found = true
+				break
+			}
+		}
+		if !found {
+			stagedOrder = append(stagedOrder, pid)
+		}
+		return p
+	}
+
+	hasStagedActivePair := func(vi, en string) (string, bool) {
+		vKey := strings.ToLower(NormalizeNFC(vi))
+		eKey := strings.ToLower(NormalizeNFC(en))
+		for eid, ref := range stagedEntriesByID {
+			if ref.origin == OriginRepoDefault && (s.disabledDefaultPacks[ref.packID] || s.disabledDefaults[eid]) {
+				continue
+			}
+			if ref.idx.viNFCLower == vKey && ref.idx.enNFCLower == eKey {
+				return eid, true
+			}
+		}
+		return "", false
+	}
+
 	added := 0
 	updated := 0
 	skipped := 0
 	touchedSet := make(map[string]bool)
 	var touched []string
+	clearedPacks := make(map[string]bool)
+
+	if mode == "replace" {
+		for _, origPID := range incomingOrder {
+			if s.repoPackIDs[origPID] {
+				continue
+			}
+			pdata := incoming[origPID]
+			pack := ensureStagedUserPack(origPID, pdata.name)
+			if pdata.name != "" && pdata.name != origPID {
+				pack.Name = pdata.name
+			}
+			if !clearedPacks[origPID] {
+				for _, oldE := range pack.Entries {
+					delete(stagedEntriesByID, oldE.ID)
+				}
+				pack.Entries = []Entry{}
+				clearedPacks[origPID] = true
+			}
+			if !touchedSet[origPID] {
+				touchedSet[origPID] = true
+				touched = append(touched, origPID)
+			}
+		}
+	}
 
 	for _, origPID := range incomingOrder {
 		pdata := incoming[origPID]
@@ -1654,22 +1817,19 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			destName = ""
 		}
 
-		var pack *PackFile
 		if !isRepoPack {
-			pack = s.ensureUserPackLocked(destPID, destName)
+			pack := ensureStagedUserPack(destPID, destName)
 			if destName != "" && destName != destPID {
 				pack.Name = destName
 			}
-			if mode == "replace" {
-				for _, oldE := range pack.Entries {
-					delete(s.entriesByID, oldE.ID)
-				}
-				pack.Entries = []Entry{}
+			if !touchedSet[destPID] {
+				touchedSet[destPID] = true
+				touched = append(touched, destPID)
 			}
 		}
 
-		existingIDs := make(map[string]struct{}, len(s.entriesByID))
-		for k := range s.entriesByID {
+		existingIDs := make(map[string]struct{}, len(stagedEntriesByID))
+		for k := range stagedEntriesByID {
 			existingIDs[k] = struct{}{}
 		}
 
@@ -1680,7 +1840,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			}
 			existingIDs[ne.ID] = struct{}{}
 
-			if ref, dup := s.entriesByID[ne.ID]; dup {
+			if ref, dup := stagedEntriesByID[ne.ID]; dup {
 				if ref.origin == OriginRepoDefault {
 					skipped++
 					continue
@@ -1689,14 +1849,14 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 					return ImportSummary{}, &ConflictError{Msg: fmt.Sprintf("Entry id '%s' already exists in pack '%s'.", ne.ID, ref.packID)}
 				}
 				merged := mergeEntries(ref.entry, ne)
-				upack := s.packs[destPID]
+				upack := stagedPacks[destPID]
 				for i := range upack.Entries {
 					if upack.Entries[i].ID == ne.ID {
 						upack.Entries[i] = merged
 						break
 					}
 				}
-				s.entriesByID[ne.ID] = entryRef{packID: destPID, origin: OriginUser, entry: merged, idx: buildSearchIndex(merged)}
+				stagedEntriesByID[ne.ID] = entryRef{packID: destPID, origin: OriginUser, entry: merged, idx: buildSearchIndex(merged)}
 				updated++
 				if !touchedSet[destPID] {
 					touchedSet[destPID] = true
@@ -1706,22 +1866,22 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			}
 
 			// Dedup by (vi, en) pair
-			if dupID, dupPair := s.hasActivePairLocked(ne.VI, ne.EN, ""); dupPair {
-				dupRef := s.entriesByID[dupID]
+			if dupID, dupPair := hasStagedActivePair(ne.VI, ne.EN); dupPair {
+				dupRef := stagedEntriesByID[dupID]
 				if dupRef.origin == OriginRepoDefault {
 					skipped++
 					continue
 				}
 				if dupRef.packID == destPID {
 					merged := mergeEntries(dupRef.entry, ne)
-					upack := s.packs[destPID]
+					upack := stagedPacks[destPID]
 					for i := range upack.Entries {
 						if upack.Entries[i].ID == dupID {
 							upack.Entries[i] = merged
 							break
 						}
 					}
-					s.entriesByID[dupID] = entryRef{packID: destPID, origin: OriginUser, entry: merged, idx: buildSearchIndex(merged)}
+					stagedEntriesByID[dupID] = entryRef{packID: destPID, origin: OriginUser, entry: merged, idx: buildSearchIndex(merged)}
 					updated++
 					if !touchedSet[destPID] {
 						touchedSet[destPID] = true
@@ -1733,20 +1893,10 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 				continue
 			}
 
-			upack := s.ensureUserPackLocked(destPID, destName)
+			upack := ensureStagedUserPack(destPID, destName)
 			upack.Entries = append(upack.Entries, ne)
-			s.entriesByID[ne.ID] = entryRef{packID: destPID, origin: OriginUser, entry: ne, idx: buildSearchIndex(ne)}
+			stagedEntriesByID[ne.ID] = entryRef{packID: destPID, origin: OriginUser, entry: ne, idx: buildSearchIndex(ne)}
 			added++
-			if !touchedSet[destPID] {
-				touchedSet[destPID] = true
-				touched = append(touched, destPID)
-			}
-		}
-
-		if touchedSet[destPID] || (!isRepoPack && pack != nil) {
-			if err := s.saveUserPackLocked(destPID); err != nil {
-				return ImportSummary{}, err
-			}
 			if !touchedSet[destPID] {
 				touchedSet[destPID] = true
 				touched = append(touched, destPID)
@@ -1754,8 +1904,22 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 		}
 	}
 
+	// Commit staged state to memory, then persist atomically with reload fallback on disk error.
+	s.packs = stagedPacks
+	s.packOrder = stagedOrder
+	s.packOrigin = stagedOrigin
+	s.entriesByID = stagedEntriesByID
+
+	for _, pid := range touched {
+		if err := s.saveUserPackLocked(pid); err != nil {
+			_ = s.reloadLocked()
+			return ImportSummary{}, err
+		}
+	}
+
 	if len(touched) > 0 {
 		if err := s.syncUserManifestAndSaveLocked(); err != nil {
+			_ = s.reloadLocked()
 			return ImportSummary{}, err
 		}
 	}
@@ -1776,6 +1940,7 @@ func (s *DictStore) ImportData(fmtName string, rawBytes []byte, mode, targetPack
 			}
 		}
 		if err := s.saveOverridesLocked(); err != nil {
+			_ = s.reloadLocked()
 			return ImportSummary{}, err
 		}
 	}

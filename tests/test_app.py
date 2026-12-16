@@ -393,6 +393,167 @@ class TestLiveHttpAndLiveDb(unittest.TestCase):
             _DIRECT_OPENER.open(req)
         self.assertEqual(ctx.exception.code, 400)
 
+    def test_audit_security_and_http_edge_cases(self) -> None:
+        # HEAD / and HEAD /api/health
+        req_head = Request(f"{self.base_url}/api/health", method="HEAD")
+        with _DIRECT_OPENER.open(req_head) as resp:
+            self.assertEqual(resp.status, 200)
+            self.assertEqual(resp.read(), b"")
+
+        # 405 Method Not Allowed with Allow header
+        req_get_entries = Request(f"{self.base_url}/api/entries", method="GET")
+        with self.assertRaises(HTTPError) as ctx:
+            _DIRECT_OPENER.open(req_get_entries)
+        self.assertEqual(ctx.exception.code, 405)
+        self.assertIn("POST", ctx.exception.headers.get("Allow", ""))
+
+        # POST unknown route must return 404 before body validation
+        req_404 = Request(
+            f"{self.base_url}/api/nonexistent",
+            data=b"",
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        with self.assertRaises(HTTPError) as ctx:
+            _DIRECT_OPENER.open(req_404)
+        self.assertEqual(ctx.exception.code, 404)
+
+        # CSRF & Content-Type guards
+        req_plain = Request(
+            f"{self.base_url}/api/entries",
+            data=b'{"vi":"a","en":"b"}',
+            headers={"Content-Type": "text/plain"},
+            method="POST",
+        )
+        with self.assertRaises(HTTPError) as ctx:
+            _DIRECT_OPENER.open(req_plain)
+        self.assertEqual(ctx.exception.code, 415)
+
+        req_cross = Request(
+            f"{self.base_url}/api/entries",
+            data=b'{"vi":"a","en":"b"}',
+            headers={"Content-Type": "application/json", "Sec-Fetch-Site": "cross-site"},
+            method="POST",
+        )
+        with self.assertRaises(HTTPError) as ctx:
+            _DIRECT_OPENER.open(req_cross)
+        self.assertEqual(ctx.exception.code, 403)
+
+        req_bad_origin = Request(
+            f"{self.base_url}/api/entries",
+            data=b'{"vi":"a","en":"b"}',
+            headers={"Content-Type": "application/json", "Origin": "https://evil.example.com"},
+            method="POST",
+        )
+        with self.assertRaises(HTTPError) as ctx:
+            _DIRECT_OPENER.open(req_bad_origin)
+        self.assertEqual(ctx.exception.code, 403)
+
+
+class TestAuditStoreAndScriptsRegression(unittest.TestCase):
+    """Regression tests for all Python backend, validation, build_web, and Mach-O bugs."""
+
+    def test_atomic_import_phantom_pack_corrupt_json_and_occ_dedup(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            db_dir = Path(tmp) / "db"
+            user_dir = Path(tmp) / "user-data"
+            seed_temp_db(db_dir)
+            store = app.DictStore(db_dir, user_dir=user_dir)
+
+            # Reserved pack IDs 'all' and 'user' rejected
+            for bad in ("all", "user"):
+                with self.assertRaises(app.ValidationError):
+                    store.create_entry({"pack_id": bad, "vi": f"A {bad}", "en": f"B {bad}"})
+
+            # '..' rejected in entry id on create
+            with self.assertRaises(app.ValidationError):
+                store.create_entry({"id": "bad..id", "vi": "X", "en": "Y"})
+
+            # Invalid occurrence status rejected
+            with self.assertRaises(app.ValidationError):
+                store.create_entry({
+                    "vi": "Mục sai", "en": "Bad Occ",
+                    "occurrences": [{"doc_types": ["BC"], "status": "bogus_status"}],
+                })
+
+            created = store.create_entry({"pack_id": "user_custom", "vi": "Mục gốc", "en": "Root"})
+
+            # UpdateEntry must not create phantom pack on validation failure
+            with self.assertRaises(app.ValidationError):
+                store.update_entry(created["id"], {"pack_id": "ghost_pack", "vi": ""})
+            self.assertNotIn("ghost_pack", [p["id"] for p in store.get_meta()["packs"]])
+
+            # Atomic import rollback on replace error
+            bad_replace = json.dumps({
+                "packs": [{"pack_id": "user_custom", "entries": [
+                    {"id": "ok-1", "vi": "Hợp lệ", "en": "Valid"},
+                    {"id": "bad-2", "vi": "", "en": "Invalid"},
+                ]}]
+            })
+            with self.assertRaises(app.ValidationError):
+                store.import_data("json", bad_replace, mode="replace")
+            # Original entry must still exist
+            res = store.search("Mục gốc", direction="vi-en", pack_id="user_custom")
+            self.assertEqual(res["total"], 1)
+
+            # Duplicate pack_id in bundle accumulates both + occurrences dedup on re-import
+            dup_bundle = json.dumps({
+                "packs": [
+                    {"pack_id": "dup_p", "entries": [{"id": "d1", "vi": "Một", "en": "One", "occurrences": [{"doc_types": ["BC"], "status": "corpus"}]}]},
+                    {"pack_id": "dup_p", "entries": [{"id": "d2", "vi": "Hai", "en": "Two"}]},
+                ]
+            })
+            summary = store.import_data("json", dup_bundle, mode="merge")
+            self.assertEqual(summary["added"], 2)
+            store.import_data("json", dup_bundle, mode="merge")
+            entry_d1 = store._entries_by_id["d1"][2]
+            self.assertEqual(len(entry_d1["occurrences"]), 1)
+
+            # CSV formula neutralization
+            store.create_entry({"id": "eq-1", "pack_id": "user_custom", "vi": "=1+1", "en": "Eq"})
+            csv_out = store.export_csv("user_custom").decode("utf-8-sig")
+            self.assertIn("'=1+1", csv_out)
+
+            # Corrupted user JSON with wrong top-level types must not crash reload
+            (user_dir / "manifest.json").write_text("[]", encoding="utf-8")
+            store.reload()
+            (user_dir / "manifest.json").write_text(json.dumps({"packs": [{"id": "user_custom", "file": "packs/user_custom.json"}]}), encoding="utf-8")
+            (user_dir / "packs" / "user_custom.json").write_text('{"entries": null}', encoding="utf-8")
+            store.reload()
+
+    def test_validate_db_build_web_and_macho_scripts(self) -> None:
+        import importlib.util
+
+        # 1. validate_db catches orphan packs & bad IDs
+        spec_v = importlib.util.spec_from_file_location("validate_db", APP_ROOT / "scripts" / "validate_db.py")
+        val_mod = importlib.util.module_from_spec(spec_v)
+        spec_v.loader.exec_module(val_mod)
+        with tempfile.TemporaryDirectory() as tmp:
+            tdb = Path(tmp) / "db"
+            (tdb / "packs").mkdir(parents=True)
+            (tdb / "manifest.json").write_text(json.dumps({"schema_version": "2.0", "packs": []}), encoding="utf-8")
+            (tdb / "packs" / "orphan.json").write_text('{"pack_id":"orphan","entries":[]}', encoding="utf-8")
+            self.assertEqual(val_mod.validate_db(tdb), 1)
+
+        # 2. make_macos_universal rejects non-Mach-O / swapped arch slices
+        spec_m = importlib.util.spec_from_file_location("make_macos_universal", APP_ROOT / "scripts" / "make_macos_universal.py")
+        mac_mod = importlib.util.module_from_spec(spec_m)
+        spec_m.loader.exec_module(mac_mod)
+        with tempfile.TemporaryDirectory() as tmp:
+            p1 = Path(tmp) / "a"
+            p2 = Path(tmp) / "b"
+            pout = Path(tmp) / "u"
+            p1.write_bytes(b"NOTMACHO12345678")
+            p2.write_bytes(b"NOTMACHO12345678")
+            with self.assertRaises(ValueError):
+                mac_mod.build_universal(p1, p2, pout)
+
+        # 3. build_web never leaks db/user-data into web_dist/db
+        spec_b = importlib.util.spec_from_file_location("build_web", APP_ROOT / "scripts" / "build_web.py")
+        bw_mod = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(bw_mod)
+        self.assertFalse((APP_ROOT / "web_dist" / "db" / "user-data").exists())
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
