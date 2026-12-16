@@ -147,18 +147,6 @@
       gap: 8px;
       flex-wrap: wrap;
     }
-    .mode-pill {
-      font-size: 0.68rem;
-      font-weight: 600;
-      padding: 2px 9px;
-      border-radius: 999px;
-      background: var(--primary-soft);
-      color: var(--primary);
-      border: 1px solid rgba(20, 83, 62, 0.16);
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      font-variant-numeric: tabular-nums;
-    }
     .brand p {
       margin: 2px 0 0;
       font-size: 0.8rem;
@@ -1001,10 +989,7 @@
       <div class="brand">
         <img src="/assets/logo.svg" alt="LexiSeal" class="brand-logo" />
         <div>
-          <h1>
-            LexiSeal
-            <span class="mode-pill" id="modeBadge">Đang kết nối...</span>
-          </h1>
+          <h1>LexiSeal</h1>
           <p id="statsLine">Từ điển Thuật ngữ Pháp lý &amp; Hộ tịch Song ngữ Anh ↔ Việt</p>
         </div>
       </div>
@@ -2490,21 +2475,9 @@
 
     // --- UI Data Loading & Rendering ---
 
-    function updateModeHeader() {
-      const badge = el("modeBadge");
-      if (state.mode === "local") {
-        badge.textContent = "Local Binary";
-      } else if (state.dirHandle) {
-        badge.textContent = `Web · 📁 ${state.dirHandle.name}`;
-      } else {
-        badge.textContent = "Web · Browser Storage";
-      }
-    }
-
     async function loadMeta() {
       const meta = state.mode === "local" ? await api("/api/meta") : buildStaticMeta();
       state.meta = meta;
-      updateModeHeader();
 
       el("statsLine").textContent = `${meta.total_entries} mục từ · ${meta.packs.length} gói dữ liệu · ${meta.doc_types.length} loại văn bản`;
 
