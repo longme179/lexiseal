@@ -558,6 +558,7 @@ class TestAuditStoreAndScriptsRegression(unittest.TestCase):
         self.assertTrue((APP_ROOT / "web_dist" / "static" / "app.js").is_file())
         built_html = (APP_ROOT / "web_dist" / "index.html").read_text(encoding="utf-8")
         self.assertIn('name="lexiseal-runtime" content="static"', built_html)
+        self.assertIn('name="lexiseal-version" content="v', built_html)
 
     def test_golden_vectors_l1_l3_and_security_headers(self) -> None:
         # Shared golden vectors

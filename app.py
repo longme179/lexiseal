@@ -646,7 +646,10 @@ class DictStore:
                         "origin": self._pack_origin.get(pid, ORIGIN_REPO_DEFAULT),
                     }
                 )
+            version_file = Path(__file__).resolve().parent / "VERSION"
+            app_version = version_file.read_text(encoding="utf-8").strip() if version_file.is_file() else "dev"
             return {
+                "app_version": app_version,
                 "schema_version": self._repo_manifest.get("schema_version", "2.0"),
                 "total_entries": len(self._entries_by_id),
                 "packs": packs_out,

@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import sys
@@ -10,6 +11,23 @@ from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 WEB_DIST = ROOT_DIR / "web_dist"
+
+
+def resolve_deploy_version() -> str:
+    version_file = ROOT_DIR / "VERSION"
+    ver = version_file.read_text(encoding="utf-8").strip() if version_file.is_file() else "dev"
+    sha = (os.environ.get("VERCEL_GIT_COMMIT_SHA") or os.environ.get("GITHUB_SHA") or "").strip()[:7]
+    if not sha:
+        res = subprocess.run(
+            ["git", "rev-parse", "--short", "HEAD"],
+            cwd=str(ROOT_DIR),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode == 0:
+            sha = res.stdout.strip()[:7]
+    return f"{ver} · {sha}" if sha else ver
 
 
 def main() -> int:
@@ -24,9 +42,13 @@ def main() -> int:
     WEB_DIST.mkdir(parents=True, exist_ok=True)
 
     index_html = (ROOT_DIR / "static" / "index.html").read_text(encoding="utf-8")
-    runtime_meta = '  <meta name="lexiseal-runtime" content="static" />\n'
+    deploy_version = resolve_deploy_version()
+    injected_meta = (
+        '  <meta name="lexiseal-runtime" content="static" />\n'
+        f'  <meta name="lexiseal-version" content="{deploy_version}" />\n'
+    )
     if 'name="lexiseal-runtime"' not in index_html:
-        index_html = index_html.replace("</head>", f"{runtime_meta}</head>", 1)
+        index_html = index_html.replace("</head>", f"{injected_meta}</head>", 1)
     (WEB_DIST / "index.html").write_text(index_html, encoding="utf-8")
 
     (WEB_DIST / "static").mkdir(parents=True, exist_ok=True)

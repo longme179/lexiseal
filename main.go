@@ -24,8 +24,19 @@ import (
 	"time"
 )
 
-//go:embed static/* assets/logo.svg assets/fonts/* db/manifest.json db/packs/*.json
+//go:embed VERSION static/* assets/logo.svg assets/fonts/* db/manifest.json db/packs/*.json
 var embeddedFS embed.FS
+
+func embeddedAppVersion() string {
+	raw, err := embeddedFS.ReadFile("VERSION")
+	if err != nil {
+		return "dev"
+	}
+	if v := strings.TrimSpace(string(raw)); v != "" {
+		return v
+	}
+	return "dev"
+}
 
 const (
 	maxBodyBytes = 10 * 1024 * 1024 // 10 MB
@@ -331,7 +342,9 @@ func newRouter(store *DictStore) http.Handler {
 			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
 			return
 		}
-		writeJSON(w, http.StatusOK, store.GetMeta())
+		meta := store.GetMeta()
+		meta.AppVersion = embeddedAppVersion()
+		writeJSON(w, http.StatusOK, meta)
 	})
 
 	mux.HandleFunc("/api/search", func(w http.ResponseWriter, r *http.Request) {

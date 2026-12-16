@@ -159,6 +159,7 @@ type StorageInfo struct {
 }
 
 type MetaResponse struct {
+	AppVersion           string      `json:"app_version,omitempty"`
 	SchemaVersion        string      `json:"schema_version"`
 	TotalEntries         int         `json:"total_entries"`
 	Packs                []MetaPack  `json:"packs"`

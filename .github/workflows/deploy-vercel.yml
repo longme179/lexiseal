@@ -68,6 +68,6 @@ jobs:
             echo "::warning::VERCEL_TOKEN / VERCEL_ORG_ID / VERCEL_PROJECT_ID not set; skipping Vercel deployment."
             exit 0
           fi
-          npx --yes vercel@41 pull --yes --environment=production --token="$VERCEL_TOKEN"
-          npx --yes vercel@41 build --prod --token="$VERCEL_TOKEN"
-          npx --yes vercel@41 deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+          npx --yes vercel@69 pull --yes --environment=production --token="$VERCEL_TOKEN"
+          npx --yes vercel@69 build --prod --token="$VERCEL_TOKEN"
+          npx --yes vercel@69 deploy --prebuilt --prod --token="$VERCEL_TOKEN"

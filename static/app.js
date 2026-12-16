@@ -1432,7 +1432,11 @@ async function loadMeta() {
   const meta = state.mode === "local" ? await api("/api/meta") : buildStaticMeta();
   state.meta = meta;
 
-  el("statsLine").textContent = `${meta.total_entries} mục từ · ${meta.packs.length} gói dữ liệu · ${meta.doc_types.length} loại văn bản`;
+  const versionMeta = document.querySelector('meta[name="lexiseal-version"]');
+  const deployedVersion = (versionMeta && versionMeta.content) || meta.app_version || "";
+  if (deployedVersion) {
+    el("statsLine").textContent = `Phiên bản ${deployedVersion}`;
+  }
 
   const fillSelect = (selectEl, firstLabel, items, getVal, getLabel) => {
     const prev = selectEl.value;
