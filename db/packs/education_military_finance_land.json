@@ -41,13 +41,14 @@
       "doc_types": [
         "BANG"
       ],
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)",
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+      "doc_year": "2011, 2015",
+      "form_code": "Bằng THPT (GDTX) | Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
-        "education"
+        "education",
+        "header"
       ],
       "occurrences": [
         {
@@ -60,10 +61,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
         }
       ],
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md; dec17_thpt_2011"
     },
     {
       "id": "bang-bo-giao-duc-va-dao-tao-ministry-of-educatio",
@@ -96,6 +108,38 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-chinh-quy-full-time",
+      "vi": "Chính quy",
+      "en": "Full-time",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "enum"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
     },
     {
       "id": "bang-chuong-trinh-giao-duc-thuong-xuyen-continuing-education",
@@ -224,6 +268,71 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bang-giam-doc-so-giao-duc-va-dao-tao-director-of-the-depa",
+      "vi": "GIÁM ĐỐC SỞ GIÁO DỤC VÀ ĐÀO TẠO",
+      "en": "DIRECTOR OF THE DEPARTMENT OF EDUCATION AND TRAINING",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "education",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
+    },
+    {
+      "id": "bang-hinh-thuc-dao-tao-form-of-training",
+      "vi": "Hình thức đào tạo",
+      "en": "Form of training",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
+    },
+    {
       "id": "bang-hoc-sinh-lop-a-student-of",
       "vi": "Học sinh lớp ...",
       "en": "A student of:",
@@ -253,6 +362,135 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-hoc-sinh-truong-a-student-of",
+      "vi": "Học sinh trường",
+      "en": "A student of",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
+    },
+    {
+      "id": "bang-hoi-dong-thi-examination-board",
+      "vi": "Hội đồng thi",
+      "en": "Examination Board",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
+    },
+    {
+      "id": "bang-kha-good",
+      "vi": "Khá",
+      "en": "Good",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "enum"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
+    },
+    {
+      "id": "bang-khoa-thi-examination-date",
+      "vi": "Khóa thi",
+      "en": "Examination Date",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "education",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
     },
     {
       "id": "bang-ky-thi-ngay-the-examination-was-",
@@ -349,19 +587,52 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bang-so-hieu-serial-no",
+      "vi": "Số hiệu",
+      "en": "Serial No.",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
+    },
+    {
       "id": "bang-so-vao-so-cap-bang-ref-no-in-the-diplom",
       "vi": "Số vào sổ cấp bằng: ...",
       "en": "Ref. No. in the diploma issuance book: ...",
       "doc_types": [
         "BANG"
       ],
-      "doc_year": "2015",
-      "form_code": "Bằng THPT (GDTX)",
-      "form_variant": "Bằng tốt nghiệp THPT (GDTX)",
+      "doc_year": "2011, 2015",
+      "form_code": "Bằng THPT (GDTX) | Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
-        "education"
+        "education",
+        "field-label"
       ],
       "occurrences": [
         {
@@ -374,10 +645,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
         }
       ],
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md; dec17_thpt_2011"
     },
     {
       "id": "bang-tai-hoi-dong-thi-at-the-examination-b",
@@ -441,6 +723,68 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-truong-trung-hoc-co-so-junior-high-school",
+      "vi": "Trường Trung học cơ sở",
+      "en": "Junior High School",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
+    },
+    {
+      "id": "bang-truong-trung-hoc-pho-thong-high-school",
+      "vi": "Trường Trung học phổ thông",
+      "en": "High School",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_thpt_2011"
     },
     {
       "id": "bang-xep-loai-tot-nghiep-rank-of-graduation",
@@ -661,6 +1005,1474 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "educ-ban-giao-duc-tang-ni",
+      "vi": "BAN GIÁO DỤC TĂNG NI",
+      "en": "DIVISION OF EDUCATION FOR MONKS AND NUNS",
+      "doc_types": [
+        "BANG_PHAT_HOC"
+      ],
+      "tags": [
+        "giao-duc",
+        "ton-giao"
+      ],
+      "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
+      "doc_year": "2001",
+      "form_code": "BANG_PHAT_HOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ban Giáo dục Tăng Ni thuộc GHPGVN.",
+      "source": "batch-dec14/Buddhist_College_Diploma_2001",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG_PHAT_HOC"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
+          "form_code": "BANG_PHAT_HOC",
+          "doc_year": "2001",
+          "source": "batch-dec14/Buddhist_College_Diploma_2001",
+          "notes": "Ban Giáo dục Tăng Ni thuộc GHPGVN."
+        }
+      ]
+    },
+    {
+      "id": "educ-ban-tang-su-trung-uong",
+      "vi": "BAN TĂNG SỰ TRUNG ƯƠNG",
+      "en": "CENTRAL RELIGIOUS AFFAIRS DEPARTMENT",
+      "doc_types": [
+        "TON_GIAO"
+      ],
+      "tags": [
+        "co-quan",
+        "ton-giao"
+      ],
+      "form_variant": "Chứng nhận Giới tử 1997",
+      "doc_year": "1997",
+      "form_code": "CĐ/TS/TƯGH",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ban Tăng sự Trung ương GHPGVN.",
+      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Chứng nhận Giới tử 1997",
+          "form_code": "CĐ/TS/TƯGH",
+          "doc_year": "1997",
+          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+          "notes": "Ban Tăng sự Trung ương GHPGVN."
+        }
+      ]
+    },
+    {
+      "id": "educ-bang-ke-so-du-va-tai-tuc",
+      "vi": "BẢNG KÊ SỐ DƯ VÀ TÁI TỤC",
+      "en": "STATEMENT OF OUTSTANDING AND ROLLOVER",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Bảng theo dõi số dư và tái tục trên sổ tiết kiệm.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Bảng theo dõi số dư và tái tục trên sổ tiết kiệm."
+        }
+      ]
+    },
+    {
+      "id": "educ-cao-dang-phat-hoc",
+      "vi": "CAO ĐẲNG PHẬT HỌC",
+      "en": "COLLEGE OF BUDDHIST STUDY",
+      "doc_types": [
+        "BANG_PHAT_HOC"
+      ],
+      "tags": [
+        "giao-duc",
+        "ton-giao"
+      ],
+      "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
+      "doc_year": "2001",
+      "form_code": "BANG_PHAT_HOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Hệ đào tạo Cao đẳng Phật học.",
+      "source": "batch-dec14/Buddhist_College_Diploma_2001",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG_PHAT_HOC"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
+          "form_code": "BANG_PHAT_HOC",
+          "doc_year": "2001",
+          "source": "batch-dec14/Buddhist_College_Diploma_2001",
+          "notes": "Hệ đào tạo Cao đẳng Phật học."
+        }
+      ]
+    },
+    {
+      "id": "educ-chung-diep-tho-gioi",
+      "vi": "CHỨNG ĐIỆP THỌ GIỚI",
+      "en": "CERTIFICATE OF PRECEPTS",
+      "doc_types": [
+        "TON_GIAO"
+      ],
+      "tags": [
+        "chung-nhan",
+        "ton-giao"
+      ],
+      "form_variant": "Chứng nhận Giới tử 1997",
+      "doc_year": "1997",
+      "form_code": "CĐ/TS/TƯGH",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chứng điệp Thọ giới do Ban Tăng sự Trung ương cấp.",
+      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Chứng nhận Giới tử 1997",
+          "form_code": "CĐ/TS/TƯGH",
+          "doc_year": "1997",
+          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+          "notes": "Chứng điệp Thọ giới do Ban Tăng sự Trung ương cấp."
+        }
+      ]
+    },
+    {
+      "id": "educ-chung-nhan-gioi-tu",
+      "vi": "CHỨNG NHẬN GIỚI TỬ",
+      "en": "CERTIFICATE OF NOVICE",
+      "doc_types": [
+        "TON_GIAO"
+      ],
+      "tags": [
+        "chung-nhan",
+        "ton-giao"
+      ],
+      "form_variant": "Chứng nhận Giới tử 1997",
+      "doc_year": "1997",
+      "form_code": "CĐ/TS/TƯGH",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Trang Chứng nhận Giới tử trong Chứng điệp Thọ giới.",
+      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Chứng nhận Giới tử 1997",
+          "form_code": "CĐ/TS/TƯGH",
+          "doc_year": "1997",
+          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+          "notes": "Trang Chứng nhận Giới tử trong Chứng điệp Thọ giới."
+        }
+      ]
+    },
+    {
+      "id": "educ-chung-nhan-tang-ni",
+      "vi": "CHỨNG NHẬN TĂNG NI",
+      "en": "CERTIFICATE OF BUDDHIST MONKS AND NUNS",
+      "doc_types": [
+        "TON_GIAO"
+      ],
+      "tags": [
+        "chung-nhan",
+        "ton-giao"
+      ],
+      "form_variant": "Chứng nhận Tăng Ni 2000",
+      "doc_year": "2000",
+      "form_code": "CNTN",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Giấy Chứng nhận Tăng Ni của GHPGVN.",
+      "source": "batch-dec14/Buddhist_Clergy_Cert_2000",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Chứng nhận Tăng Ni 2000",
+          "form_code": "CNTN",
+          "doc_year": "2000",
+          "source": "batch-dec14/Buddhist_Clergy_Cert_2000",
+          "notes": "Giấy Chứng nhận Tăng Ni của GHPGVN."
+        }
+      ]
+    },
+    {
+      "id": "educ-dai-dien-cham-soc-khach-hang",
+      "vi": "Đại diện chăm sóc khách hàng",
+      "en": "Customer Service Representative",
+      "doc_types": [
+        "SOA_FSA"
+      ],
+      "tags": [
+        "chuc-danh"
+      ],
+      "form_variant": "Thư xác nhận FSA (SOA)",
+      "doc_year": "2026",
+      "form_code": "SOA_FSA",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Chức danh người ký thư xác nhận FSA.",
+      "source": "batch-dec14/SOA_FSA_Verification_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SOA_FSA"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận FSA (SOA)",
+          "form_code": "SOA_FSA",
+          "doc_year": "2026",
+          "source": "batch-dec14/SOA_FSA_Verification_2026",
+          "notes": "Chức danh người ký thư xác nhận FSA."
+        }
+      ]
+    },
+    {
+      "id": "educ-dang-ky-lan-dau",
+      "vi": "Đăng ký lần đầu:",
+      "en": "First registration:",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ngày đăng ký lần đầu của hộ kinh doanh.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Ngày đăng ký lần đầu của hộ kinh doanh."
+        }
+      ]
+    },
+    {
+      "id": "educ-dang-ky-thay-doi-lan-thu",
+      "vi": "Đăng ký thay đổi lần thứ:",
+      "en": "Registration for the amendment:",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ngày đăng ký thay đổi nội dung hộ kinh doanh.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Ngày đăng ký thay đổi nội dung hộ kinh doanh."
+        }
+      ]
+    },
+    {
+      "id": "educ-dat-o-tai-nong-thon-2026",
+      "vi": "Đất ở tại nông thôn",
+      "en": "Rural residential land (RRL)",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "dat-dai",
+        "qsdd-2026"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Loại đất ONT trên mẫu QSDĐ năm 2026 (mẫu 2016, 2023 dùng Residential land in rural area).",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Mẫu QSDĐ 2026."
+        }
+      ]
+    },
+    {
+      "id": "educ-dia-diem-kinh-doanh",
+      "vi": "Địa điểm kinh doanh:",
+      "en": "Address of the Business:",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Địa chỉ địa điểm kinh doanh của hộ kinh doanh.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Địa chỉ địa điểm kinh doanh của hộ kinh doanh."
+        }
+      ]
+    },
+    {
+      "id": "educ-giao-dich-vien",
+      "vi": "Giao dịch viên",
+      "en": "Teller",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "chuc-danh",
+        "ngan-hang"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh Giao dịch viên ngân hàng.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Chức danh Giao dịch viên ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "educ-giao-hoi-phat-giao-viet-nam",
+      "vi": "GIÁO HỘI PHẬT GIÁO VIỆT NAM",
+      "en": "VIETNAM BUDDHIST SANGHA",
+      "doc_types": [
+        "BANG_PHAT_HOC",
+        "TON_GIAO"
+      ],
+      "tags": [
+        "phat-giao",
+        "ton-giao"
+      ],
+      "form_variant": "Văn bằng & Chứng nhận GHPGVN",
+      "doc_year": "2001",
+      "form_code": "BANG_PHAT_HOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên tiếng Anh chuẩn của Giáo hội Phật giáo Việt Nam.",
+      "source": "batch-dec14/Buddhist_Certs",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG_PHAT_HOC",
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Văn bằng & Chứng nhận GHPGVN",
+          "form_code": "BANG_PHAT_HOC",
+          "doc_year": "2001",
+          "source": "batch-dec14/Buddhist_Certs",
+          "notes": "Tên tiếng Anh chuẩn của Giáo hội Phật giáo Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "educ-giay-chung-nhan-dang-ky-ho-kinh-doanh",
+      "vi": "GIẤY CHỨNG NHẬN ĐĂNG KÝ HỘ KINH DOANH",
+      "en": "CERTIFICATE OF BUSINESS HOUSEHOLD REGISTRATION",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh",
+        "tieu-de"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Giấy chứng nhận đăng ký hộ kinh doanh.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Tiêu đề Giấy chứng nhận đăng ký hộ kinh doanh."
+        }
+      ]
+    },
+    {
+      "id": "educ-giay-chung-nhan-quyen-su-dung-dat-quyen-so-h",
+      "vi": "GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT",
+      "en": "CERTIFICATE OF LAND-USE RIGHTS & THE OWNERSHIP OF LAND-ATTACHED PROPERTIES",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "dat-dai",
+        "tieu-de"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026 (có QR Code)",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên gọi chính thức của Sổ hồng mẫu mới từ 2025-2026.",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026 (có QR Code)",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Tên gọi chính thức của Sổ hồng mẫu mới từ 2025-2026."
+        }
+      ]
+    },
+    {
+      "id": "educ-hiep-hoi-dinh-phi-bao-hiem",
+      "vi": "HIỆP HỘI ĐỊNH PHÍ BẢO HIỂM",
+      "en": "Society of Actuaries",
+      "doc_types": [
+        "SOA_FSA"
+      ],
+      "tags": [
+        "bao-hiem",
+        "chung-chi-nghe-nghiep"
+      ],
+      "form_variant": "Thư xác nhận FSA (SOA)",
+      "doc_year": "2026",
+      "form_code": "SOA_FSA",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Tổ chức nghề nghiệp định phí bảo hiểm Hoa Kỳ (SOA).",
+      "source": "batch-dec14/SOA_FSA_Verification_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SOA_FSA"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận FSA (SOA)",
+          "form_code": "SOA_FSA",
+          "doc_year": "2026",
+          "source": "batch-dec14/SOA_FSA_Verification_2026",
+          "notes": "Tổ chức nghề nghiệp định phí bảo hiểm Hoa Kỳ (SOA)."
+        }
+      ]
+    },
+    {
+      "id": "educ-ho-va-ten-chu-ho-kinh-doanh",
+      "vi": "Họ và tên chủ hộ kinh doanh:",
+      "en": "Full name of the owner of the business household:",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chủ hộ kinh doanh trên GCN.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Chủ hộ kinh doanh trên GCN."
+        }
+      ]
+    },
+    {
+      "id": "educ-hoa-thuong",
+      "vi": "Hòa thượng",
+      "en": "Most Venerable",
+      "doc_types": [
+        "BANG_PHAT_HOC",
+        "TON_GIAO"
+      ],
+      "tags": [
+        "chuc-danh",
+        "ton-giao"
+      ],
+      "form_variant": "Văn bằng & Chứng nhận GHPGVN",
+      "doc_year": "2001",
+      "form_code": "BANG_PHAT_HOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Giáo phẩm Hòa thượng trong Phật giáo.",
+      "source": "batch-dec14/Buddhist_Certs",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG_PHAT_HOC",
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Văn bằng & Chứng nhận GHPGVN",
+          "form_code": "BANG_PHAT_HOC",
+          "doc_year": "2001",
+          "source": "batch-dec14/Buddhist_Certs",
+          "notes": "Giáo phẩm Hòa thượng trong Phật giáo."
+        }
+      ]
+    },
+    {
+      "id": "educ-hoi-dong-tu-van-va-ky-luat-ve-dinh-phi-bao-h",
+      "vi": "Hội đồng Tư vấn và Kỷ luật về Định phí Bảo hiểm",
+      "en": "Actuarial Board for Counseling & Discipline",
+      "doc_types": [
+        "SOA_FSA"
+      ],
+      "tags": [
+        "bao-hiem",
+        "chung-chi-nghe-nghiep"
+      ],
+      "form_variant": "Thư xác nhận FSA (SOA)",
+      "doc_year": "2026",
+      "form_code": "SOA_FSA",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Cơ quan tư vấn và kỷ luật nghề nghiệp định phí bảo hiểm (ABCD).",
+      "source": "batch-dec14/SOA_FSA_Verification_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SOA_FSA"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận FSA (SOA)",
+          "form_code": "SOA_FSA",
+          "doc_year": "2026",
+          "source": "batch-dec14/SOA_FSA_Verification_2026",
+          "notes": "Cơ quan tư vấn và kỷ luật nghề nghiệp định phí bảo hiểm (ABCD)."
+        }
+      ]
+    },
+    {
+      "id": "educ-hoi-vien-chinh-thuc-cua-hiep-hoi-dinh-phi-ba",
+      "vi": "Hội viên chính thức của Hiệp hội Định phí Bảo hiểm",
+      "en": "Fellow of the Society of Actuaries",
+      "doc_types": [
+        "SOA_FSA"
+      ],
+      "tags": [
+        "bao-hiem",
+        "chung-chi-nghe-nghiep"
+      ],
+      "form_variant": "Thư xác nhận FSA (SOA)",
+      "doc_year": "2026",
+      "form_code": "SOA_FSA",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Danh hiệu FSA (Fellow of the Society of Actuaries).",
+      "source": "batch-dec14/SOA_FSA_Verification_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SOA_FSA"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận FSA (SOA)",
+          "form_code": "SOA_FSA",
+          "doc_year": "2026",
+          "source": "batch-dec14/SOA_FSA_Verification_2026",
+          "notes": "Danh hiệu FSA (Fellow of the Society of Actuaries)."
+        }
+      ]
+    },
+    {
+      "id": "educ-kiem-soat-vien",
+      "vi": "Kiểm soát viên",
+      "en": "Supervisor",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "chuc-danh",
+        "ngan-hang"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh Kiểm soát viên ký duyệt sổ tiết kiệm.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Chức danh Kiểm soát viên ký duyệt sổ tiết kiệm."
+        }
+      ]
+    },
+    {
+      "id": "educ-ky-han",
+      "vi": "Kỳ hạn:",
+      "en": "Term:",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Kỳ hạn gửi tiết kiệm.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Kỳ hạn gửi tiết kiệm."
+        }
+      ]
+    },
+    {
+      "id": "educ-lai-suat",
+      "vi": "Lãi suất:",
+      "en": "Interest rate:",
+      "doc_types": [
+        "BANKRUPTCY",
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Lãi suất tiền gửi / khoản vay.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY",
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Lãi suất tiền gửi / khoản vay."
+        }
+      ]
+    },
+    {
+      "id": "educ-nganh-nghe-kinh-doanh",
+      "vi": "Ngành, nghề kinh doanh:",
+      "en": "Type of business lines:",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ngành nghề đăng ký của hộ kinh doanh.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Ngành nghề đăng ký của hộ kinh doanh."
+        }
+      ]
+    },
+    {
+      "id": "educ-ngay-den-han",
+      "vi": "Ngày đến hạn:",
+      "en": "Maturity date:",
+      "doc_types": [
+        "BANKRUPTCY",
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ngày đáo hạn sổ tiết kiệm / khoản vay.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANKRUPTCY",
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Ngày đáo hạn sổ tiết kiệm / khoản vay."
+        }
+      ]
+    },
+    {
+      "id": "educ-ngay-gui",
+      "vi": "Ngày gửi:",
+      "en": "Start date:",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ngày bắt đầu gửi tiết kiệm trên sổ MB Bank.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Ngày bắt đầu gửi tiết kiệm trên sổ MB Bank."
+        }
+      ]
+    },
+    {
+      "id": "educ-nguoi-su-dung-dat-chu-so-huu-tai-san-gan-lie",
+      "vi": "Người sử dụng đất, chủ sở hữu tài sản gắn liền với đất:",
+      "en": "Name of the land user and the owner of the land-attached properties:",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "dat-dai"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục 1 trên Giấy chứng nhận QSDĐ mẫu mới.",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Mục 1 trên Giấy chứng nhận QSDĐ mẫu mới."
+        }
+      ]
+    },
+    {
+      "id": "educ-pho-truong-phong",
+      "vi": "PHÓ TRƯỞNG PHÒNG",
+      "en": "DEPUTY HEAD OF THE DIVISION",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "chuc-danh",
+        "hanh-chinh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh người ký tại Phòng Tài chính - Kế hoạch.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Chức danh người ký tại Phòng Tài chính - Kế hoạch."
+        }
+      ]
+    },
+    {
+      "id": "educ-phong-tai-chinh-ke-hoach",
+      "vi": "PHÒNG TÀI CHÍNH - KẾ HOẠCH",
+      "en": "DIVISION OF FINANCE AND PLANNING",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "co-quan",
+        "ho-kinh-doanh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cơ quan cấp GCN đăng ký hộ kinh doanh thuộc UBND cấp huyện.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Cơ quan cấp GCN đăng ký hộ kinh doanh thuộc UBND cấp huyện."
+        }
+      ]
+    },
+    {
+      "id": "educ-phuong-thuc-tra-lai",
+      "vi": "Phương thức trả lãi:",
+      "en": "Payment method:",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Phương thức chi trả lãi tiền gửi tiết kiệm.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Phương thức chi trả lãi tiền gửi tiết kiệm."
+        }
+      ]
+    },
+    {
+      "id": "educ-so-do-thua-dat-va-tai-san-gan-lien-voi-dat",
+      "vi": "Sơ đồ thửa đất và tài sản gắn liền với đất",
+      "en": "Diagram of the land parcel and land-attached properties",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "dat-dai"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục 4 trên Giấy chứng nhận QSDĐ mẫu mới.",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Mục 4 trên Giấy chứng nhận QSDĐ mẫu mới."
+        }
+      ]
+    },
+    {
+      "id": "educ-tai-tuc-goc-va-lai",
+      "vi": "Tái tục gốc và lãi",
+      "en": "Principal and interest rollover",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chuyển cả tiền gốc và tiền lãi sang kỳ hạn mới.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Chuyển cả tiền gốc và tiền lãi sang kỳ hạn mới."
+        }
+      ]
+    },
+    {
+      "id": "educ-ten-ho-kinh-doanh",
+      "vi": "Tên hộ kinh doanh:",
+      "en": "Name of the Business Household:",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên hộ kinh doanh trên GCN.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Tên hộ kinh doanh trên GCN."
+        }
+      ]
+    },
+    {
+      "id": "educ-ten-san-pham",
+      "vi": "Tên sản phẩm:",
+      "en": "Product Name:",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tên sản phẩm tiết kiệm trên sổ tiết kiệm ngân hàng.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Tên sản phẩm tiết kiệm trên sổ tiết kiệm ngân hàng."
+        }
+      ]
+    },
+    {
+      "id": "educ-thong-tin-chu-so-huu-huong-loi",
+      "vi": "Thông tin chủ sở hữu hưởng lợi:",
+      "en": "Information on beneficial ownership:",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục khai báo chủ sở hữu hưởng lợi (AML/KYC).",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Mục khai báo chủ sở hữu hưởng lợi (AML/KYC)."
+        }
+      ]
+    },
+    {
+      "id": "educ-thong-tin-tai-san-gan-lien-voi-dat",
+      "vi": "Thông tin tài sản gắn liền với đất:",
+      "en": "Information of the land-attached properties:",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "dat-dai"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục 3 trên Giấy chứng nhận QSDĐ mẫu mới.",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Mục 3 trên Giấy chứng nhận QSDĐ mẫu mới."
+        }
+      ]
+    },
+    {
+      "id": "educ-thong-tin-thua-dat",
+      "vi": "Thông tin thửa đất:",
+      "en": "Information of the land parcel:",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "dat-dai"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mục 2 trên Giấy chứng nhận QSDĐ mẫu mới.",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Mục 2 trên Giấy chứng nhận QSDĐ mẫu mới."
+        }
+      ]
+    },
+    {
+      "id": "educ-thuong-toa",
+      "vi": "Thượng tọa",
+      "en": "Senior Venerable",
+      "doc_types": [
+        "TON_GIAO"
+      ],
+      "tags": [
+        "chuc-danh",
+        "ton-giao"
+      ],
+      "form_variant": "Chứng nhận Giới tử / Chứng điệp Thọ giới",
+      "doc_year": "1997",
+      "form_code": "TON_GIAO",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Giáo phẩm Thượng tọa / Ni sư trưởng lão.",
+      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Chứng nhận Giới tử / Chứng điệp Thọ giới",
+          "form_code": "TON_GIAO",
+          "doc_year": "1997",
+          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+          "notes": "Giáo phẩm Thượng tọa / Ni sư trưởng lão."
+        }
+      ]
+    },
+    {
+      "id": "educ-tra-lai-cuoi-ky",
+      "vi": "Trả lãi cuối kỳ",
+      "en": "Maturity interest payment",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Hình thức trả lãi vào ngày đáo hạn.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Hình thức trả lãi vào ngày đáo hạn."
+        }
+      ]
+    },
+    {
+      "id": "educ-truong-trung-cap-phat-hoc",
+      "vi": "TRƯỜNG TRUNG CẤP PHẬT HỌC",
+      "en": "INTERMEDIATE SCHOOL OF BUDDHIST STUDIES",
+      "doc_types": [
+        "BANG_PHAT_HOC"
+      ],
+      "tags": [
+        "giao-duc",
+        "ton-giao"
+      ],
+      "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
+      "doc_year": "2001",
+      "form_code": "BANG_PHAT_HOC",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Trường Trung cấp Phật học.",
+      "source": "batch-dec14/Buddhist_College_Diploma_2001",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG_PHAT_HOC"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
+          "form_code": "BANG_PHAT_HOC",
+          "doc_year": "2001",
+          "source": "batch-dec14/Buddhist_College_Diploma_2001",
+          "notes": "Trường Trung cấp Phật học."
+        }
+      ]
+    },
+    {
+      "id": "educ-ty-kheo-ni",
+      "vi": "Tỳ kheo ni",
+      "en": "BHIKKHUNI",
+      "doc_types": [
+        "TON_GIAO"
+      ],
+      "tags": [
+        "ton-giao"
+      ],
+      "form_variant": "Chứng nhận Giới tử 1997",
+      "doc_year": "1997",
+      "form_code": "TON_GIAO",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Giới phẩm Tỳ kheo ni.",
+      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TON_GIAO"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Chứng nhận Giới tử 1997",
+          "form_code": "TON_GIAO",
+          "doc_year": "1997",
+          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
+          "notes": "Giới phẩm Tỳ kheo ni."
+        }
+      ]
+    },
+    {
+      "id": "educ-van-phong-dang-ky-dat-dai",
+      "vi": "VĂN PHÒNG ĐĂNG KÝ ĐẤT ĐAI",
+      "en": "LAND REGISTRY OFFICE",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "tags": [
+        "co-quan",
+        "dat-dai"
+      ],
+      "form_variant": "Sổ hồng mẫu mới 2026",
+      "doc_year": "2026",
+      "form_code": "QSDĐ",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cơ quan ký cấp Giấy chứng nhận QSDĐ.",
+      "source": "batch-dec14/QSDD_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ hồng mẫu mới 2026",
+          "form_code": "QSDĐ",
+          "doc_year": "2026",
+          "source": "batch-dec14/QSDD_2026",
+          "notes": "Cơ quan ký cấp Giấy chứng nhận QSDĐ."
+        }
+      ]
+    },
+    {
+      "id": "educ-von-kinh-doanh",
+      "vi": "Vốn kinh doanh:",
+      "en": "Business capital:",
+      "doc_types": [
+        "HKD"
+      ],
+      "tags": [
+        "ho-kinh-doanh",
+        "tai-chinh"
+      ],
+      "form_variant": "GCN đăng ký hộ kinh doanh",
+      "doc_year": "2013",
+      "form_code": "HKD",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Mức vốn kinh doanh đăng ký của hộ kinh doanh.",
+      "source": "batch-dec14/HKD_2013",
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "status": "verified_sample",
+          "form_variant": "GCN đăng ký hộ kinh doanh",
+          "form_code": "HKD",
+          "doc_year": "2013",
+          "source": "batch-dec14/HKD_2013",
+          "notes": "Mức vốn kinh doanh đăng ký của hộ kinh doanh."
+        }
+      ]
+    },
+    {
+      "id": "educ-yeu-cau-dao-tao-lien-tuc-trong-chu-ky",
+      "vi": "yêu cầu đào tạo liên tục trong chu kỳ",
+      "en": "continuing education requirement cycle",
+      "doc_types": [
+        "SOA_FSA"
+      ],
+      "tags": [
+        "chung-chi-nghe-nghiep",
+        "giao-duc"
+      ],
+      "form_variant": "Thư xác nhận FSA (SOA)",
+      "doc_year": "2026",
+      "form_code": "SOA_FSA",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "notes": "Thuật ngữ tuân thủ đào tạo liên tục (CPD/CE) của SOA.",
+      "source": "batch-dec14/SOA_FSA_Verification_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SOA_FSA"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Thư xác nhận FSA (SOA)",
+          "form_code": "SOA_FSA",
+          "doc_year": "2026",
+          "source": "batch-dec14/SOA_FSA_Verification_2026",
+          "notes": "Thuật ngữ tuân thủ đào tạo liên tục (CPD/CE) của SOA."
+        }
+      ]
+    },
+    {
+      "id": "educ-yeu-cau-tai-tuc",
+      "vi": "Yêu cầu tái tục:",
+      "en": "Rollover requirement:",
+      "doc_types": [
+        "SO_TIET_KIEM"
+      ],
+      "tags": [
+        "ngan-hang",
+        "tai-chinh"
+      ],
+      "form_variant": "Sổ tiết kiệm MB Bank 2026",
+      "doc_year": "2026",
+      "form_code": "SO_TIET_KIEM",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chỉ thị tái tục khi đến hạn sổ tiết kiệm.",
+      "source": "batch-dec14/Savings_Passbook_2026",
+      "occurrences": [
+        {
+          "doc_types": [
+            "SO_TIET_KIEM"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Sổ tiết kiệm MB Bank 2026",
+          "form_code": "SO_TIET_KIEM",
+          "doc_year": "2026",
+          "source": "batch-dec14/Savings_Passbook_2026",
+          "notes": "Chỉ thị tái tục khi đến hạn sổ tiết kiệm."
+        }
+      ]
+    },
+    {
       "id": "gbco-ban-hanh-kem-theo-thong-tu-so-200-2014-tt-btc-promulgated-under-ci",
       "vi": "(Ban hành kèm theo Thông tư số 200/2014/TT-BTC ...)",
       "en": "(Promulgated under Circular No. 200/2014/TT-BTC dated December 22nd, 2014 by the Ministry of Finance)",
@@ -877,12 +2689,14 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2025",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có / Phiếu thu (Happy Citizen)",
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
+        "credit-note",
+        "field-label",
         "finance",
         "personal-info"
       ],
@@ -897,10 +2711,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco-ho-va-ten-nguoi-giao-dich-full-name-of-the-ind-2",
@@ -1192,17 +3017,19 @@
       "vi": "Mẫu số 01-TT",
       "en": "Form No. 01-TT",
       "doc_types": [
-        "GBCO"
+        "GBCO",
+        "PHIEU_THU"
       ],
       "doc_year": "2014, 2025, 2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Dùng chung 3 biểu mẫu",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 4 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
         "accounting",
         "credit-note",
         "finance",
+        "form-code",
         "header",
         "tt200-2014"
       ],
@@ -1239,10 +3066,22 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Verified sample GBCO (2025–2026, Mẫu số 01-TT): Form code."
+        },
+        {
+          "doc_types": [
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
       "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Form code. | Verified sample GBCO (2025–2026, Mẫu số 01-TT): Form code.",
-      "source": "translation_algorithm.md; sample:gbco_2025_2026"
+      "source": "translation_algorithm.md; sample:gbco_2025_2026; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco-ngay-thang-nam-date",
@@ -1350,8 +3189,8 @@
         "GBCO"
       ],
       "doc_year": "2025, 2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Dùng chung 2 biểu mẫu",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | 01-TT | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 4 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -1359,6 +3198,7 @@
         "chu-ky",
         "credit-note",
         "finance",
+        "signature",
         "tai-chinh",
         "tt200-2014"
       ],
@@ -1395,10 +3235,21 @@
           "doc_year": "2026",
           "source": "batch-dec14/GBCO_01TT_2026",
           "notes": "Cột chữ ký Người giao dịch trên Giấy báo có."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
-      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 1.",
-      "source": "translation_algorithm.md; sample:gbco_2025_2026"
+      "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Signature column 1. | Cột chữ ký Người giao dịch trên Giấy báo có.",
+      "source": "translation_algorithm.md; sample:gbco_2025_2026; batch-dec14/GBCO_01TT_2026; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco-nguoi-lap-phieu-made-by",
@@ -1489,6 +3340,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gbco-phi-dich-vu-dot-1-first-installment-of",
+      "vi": "Phí dịch vụ đợt 1",
+      "en": "First installment of the service fee",
+      "doc_types": [
+        "GBCO",
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "credit-note",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco-so-gbco-no-gbco",
@@ -1618,11 +3503,12 @@
       "vi": "((Ban hành kèm theo Thông tư số 200/2014/TT-BTC ngày 22/12/2014 của Bộ Tài chính))",
       "en": "((Promulgated under Circular No. 200/2014/TT-BTC dated December 22nd, 2014 by the Ministry of Finance))",
       "doc_types": [
-        "GBCO"
+        "GBCO",
+        "PHIEU_THU"
       ],
-      "doc_year": "2014, 2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "doc_year": "2014, 2025, 2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 3 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -1656,10 +3542,22 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Circular promulgation header."
+        },
+        {
+          "doc_types": [
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
       "notes": "Dòng căn cứ pháp lý ban hành Giấy báo có Mẫu 01-TT (TT 200/2014/TT-BTC, dùng trên mẫu 2025–2026). | Verified sample GBCO (2026, Mẫu số 01-TT): Circular promulgation header.",
-      "source": "sample:gbco_2025_2026"
+      "source": "sample:gbco_2025_2026; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco2-bo-sung-phi-dich-vu-dot-1-supplementary-paymen",
@@ -1669,8 +3567,8 @@
         "GBCO"
       ],
       "doc_year": "2025, 2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 3 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -1701,10 +3599,21 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00145)."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
       "notes": "Lý do nộp bổ sung phí dịch vụ đợt 1 trên GBCO-00006 (2025). | Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00145).",
-      "source": "sample:gbco_2025_2026"
+      "source": "sample:gbco_2025_2026; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco2-co-credit",
@@ -1781,9 +3690,9 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -1803,10 +3712,21 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Lý do nộp phí dịch vụ đợt 2 trên GBCO-00111 (2026)."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
       "notes": "Lý do nộp phí dịch vụ đợt 2 trên GBCO-00111 (2026).",
-      "source": "sample:gbco_2025_2026"
+      "source": "sample:gbco_2025_2026; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco2-phi-dich-vu-dot-3-third-installment-of",
@@ -1815,9 +3735,9 @@
       "doc_types": [
         "GBCO"
       ],
-      "doc_year": "2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -1837,10 +3757,21 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Lý do nộp phí dịch vụ đợt 3 trên GBCO-00053 (2026)."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
       "notes": "Lý do nộp phí dịch vụ đợt 3 trên GBCO-00053 (2026).",
-      "source": "sample:gbco_2025_2026"
+      "source": "sample:gbco_2025_2026; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco2-so-tien-paid-amount",
@@ -1884,8 +3815,8 @@
         "GBCO"
       ],
       "doc_year": "2025, 2026",
-      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC",
-      "form_variant": "Giấy báo có (Mẫu số 01-TT, TT 200/2014/TT-BTC)",
+      "form_code": "Mẫu số 01-TT / TT 200/2014/TT-BTC | Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Dùng chung 3 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -1916,10 +3847,21 @@
           "status": "verified_sample",
           "source": "sample:gbco_2025_2026",
           "notes": "Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00112)."
+        },
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
         }
       ],
       "notes": "Lý do nộp phí thẩm định hồ sơ trên GBCO-00181 (2025). | Verified sample GBCO (2026, Mẫu số 01-TT): Payment reason (GBCO-00112).",
-      "source": "sample:gbco_2025_2026"
+      "source": "sample:gbco_2025_2026; dec17_phieu_thu_tt200"
     },
     {
       "id": "gbco2-viet-bang-chu-written-in-words",
@@ -1956,6 +3898,170 @@
       ],
       "notes": "Nhãn số tiền viết bằng chữ trên Giấy báo có Mẫu 01-TT (2025–2026).",
       "source": "sample:gbco_2025_2026"
+    },
+    {
+      "id": "phieu-th-da-nhan-du-so-tien-viet-bang-chu-received-the-full-am",
+      "vi": "Đã nhận đủ số tiền (viết bằng chữ):",
+      "en": "Received the full amount (written in words):",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "field-label",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_phieu_thu_tt200"
+    },
+    {
+      "id": "phieu-th-ho-va-ten-nguoi-nop-tien-full-name-of-the-pay",
+      "vi": "Họ và tên người nộp tiền",
+      "en": "Full name of the payer",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "finance",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_phieu_thu_tt200"
+    },
+    {
+      "id": "phieu-th-kem-theo-chung-tu-goc-attached-documents-o",
+      "vi": "Kèm theo ... chứng từ gốc.",
+      "en": "Attached documents: ... original documents.",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "finance",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_phieu_thu_tt200"
+    },
+    {
+      "id": "phieu-th-nguoi-nop-tien-payer",
+      "vi": "Người nộp tiền",
+      "en": "Payer",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_phieu_thu_tt200"
+    },
+    {
+      "id": "phieu-th-phieu-thu-receipt",
+      "vi": "PHIẾU THU",
+      "en": "RECEIPT",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "finance",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 200/2014/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec17_phieu_thu_tt200",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_phieu_thu_tt200"
     },
     {
       "id": "qdxn-ban-chi-huy-quan-su-huyen-military-command-of-",
@@ -2934,38 +5040,6 @@
         "court",
         "legal-basis",
         "signature"
-      ],
-      "occurrences": [
-        {
-          "doc_types": [
-            "QDXN"
-          ],
-          "form_variant": "Quyết định xuất ngũ",
-          "form_code": "QĐ Xuất ngũ",
-          "doc_year": "2015",
-          "status": "corpus",
-          "source": "translation_algorithm.md",
-          "notes": ""
-        }
-      ],
-      "notes": "",
-      "source": "translation_algorithm.md"
-    },
-    {
-      "id": "qdxn-quyet-dinh-hereby-decided",
-      "vi": "QUYẾT ĐỊNH",
-      "en": "HEREBY DECIDED",
-      "doc_types": [
-        "QDXN"
-      ],
-      "doc_year": "2015",
-      "form_code": "QĐ Xuất ngũ",
-      "form_variant": "Quyết định xuất ngũ",
-      "direction_origin": "vi->en",
-      "status": "corpus",
-      "tags": [
-        "court",
-        "legal-basis"
       ],
       "occurrences": [
         {
@@ -4648,1474 +6722,6 @@
       ],
       "notes": "Cột phải bảng biến động trang 3-4.",
       "source": "sample:qsdd_yenly_2016_2023"
-    },
-    {
-      "id": "educ-hiep-hoi-dinh-phi-bao-hiem",
-      "vi": "HIỆP HỘI ĐỊNH PHÍ BẢO HIỂM",
-      "en": "Society of Actuaries",
-      "doc_types": [
-        "SOA_FSA"
-      ],
-      "tags": [
-        "bao-hiem",
-        "chung-chi-nghe-nghiep"
-      ],
-      "form_variant": "Thư xác nhận FSA (SOA)",
-      "doc_year": "2026",
-      "form_code": "SOA_FSA",
-      "direction_origin": "en->vi",
-      "status": "verified_sample",
-      "notes": "Tổ chức nghề nghiệp định phí bảo hiểm Hoa Kỳ (SOA).",
-      "source": "batch-dec14/SOA_FSA_Verification_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SOA_FSA"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Thư xác nhận FSA (SOA)",
-          "form_code": "SOA_FSA",
-          "doc_year": "2026",
-          "source": "batch-dec14/SOA_FSA_Verification_2026",
-          "notes": "Tổ chức nghề nghiệp định phí bảo hiểm Hoa Kỳ (SOA)."
-        }
-      ]
-    },
-    {
-      "id": "educ-hoi-vien-chinh-thuc-cua-hiep-hoi-dinh-phi-ba",
-      "vi": "Hội viên chính thức của Hiệp hội Định phí Bảo hiểm",
-      "en": "Fellow of the Society of Actuaries",
-      "doc_types": [
-        "SOA_FSA"
-      ],
-      "tags": [
-        "bao-hiem",
-        "chung-chi-nghe-nghiep"
-      ],
-      "form_variant": "Thư xác nhận FSA (SOA)",
-      "doc_year": "2026",
-      "form_code": "SOA_FSA",
-      "direction_origin": "en->vi",
-      "status": "verified_sample",
-      "notes": "Danh hiệu FSA (Fellow of the Society of Actuaries).",
-      "source": "batch-dec14/SOA_FSA_Verification_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SOA_FSA"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Thư xác nhận FSA (SOA)",
-          "form_code": "SOA_FSA",
-          "doc_year": "2026",
-          "source": "batch-dec14/SOA_FSA_Verification_2026",
-          "notes": "Danh hiệu FSA (Fellow of the Society of Actuaries)."
-        }
-      ]
-    },
-    {
-      "id": "educ-yeu-cau-dao-tao-lien-tuc-trong-chu-ky",
-      "vi": "yêu cầu đào tạo liên tục trong chu kỳ",
-      "en": "continuing education requirement cycle",
-      "doc_types": [
-        "SOA_FSA"
-      ],
-      "tags": [
-        "chung-chi-nghe-nghiep",
-        "giao-duc"
-      ],
-      "form_variant": "Thư xác nhận FSA (SOA)",
-      "doc_year": "2026",
-      "form_code": "SOA_FSA",
-      "direction_origin": "en->vi",
-      "status": "verified_sample",
-      "notes": "Thuật ngữ tuân thủ đào tạo liên tục (CPD/CE) của SOA.",
-      "source": "batch-dec14/SOA_FSA_Verification_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SOA_FSA"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Thư xác nhận FSA (SOA)",
-          "form_code": "SOA_FSA",
-          "doc_year": "2026",
-          "source": "batch-dec14/SOA_FSA_Verification_2026",
-          "notes": "Thuật ngữ tuân thủ đào tạo liên tục (CPD/CE) của SOA."
-        }
-      ]
-    },
-    {
-      "id": "educ-hoi-dong-tu-van-va-ky-luat-ve-dinh-phi-bao-h",
-      "vi": "Hội đồng Tư vấn và Kỷ luật về Định phí Bảo hiểm",
-      "en": "Actuarial Board for Counseling & Discipline",
-      "doc_types": [
-        "SOA_FSA"
-      ],
-      "tags": [
-        "bao-hiem",
-        "chung-chi-nghe-nghiep"
-      ],
-      "form_variant": "Thư xác nhận FSA (SOA)",
-      "doc_year": "2026",
-      "form_code": "SOA_FSA",
-      "direction_origin": "en->vi",
-      "status": "verified_sample",
-      "notes": "Cơ quan tư vấn và kỷ luật nghề nghiệp định phí bảo hiểm (ABCD).",
-      "source": "batch-dec14/SOA_FSA_Verification_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SOA_FSA"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Thư xác nhận FSA (SOA)",
-          "form_code": "SOA_FSA",
-          "doc_year": "2026",
-          "source": "batch-dec14/SOA_FSA_Verification_2026",
-          "notes": "Cơ quan tư vấn và kỷ luật nghề nghiệp định phí bảo hiểm (ABCD)."
-        }
-      ]
-    },
-    {
-      "id": "educ-dai-dien-cham-soc-khach-hang",
-      "vi": "Đại diện chăm sóc khách hàng",
-      "en": "Customer Service Representative",
-      "doc_types": [
-        "SOA_FSA"
-      ],
-      "tags": [
-        "chuc-danh"
-      ],
-      "form_variant": "Thư xác nhận FSA (SOA)",
-      "doc_year": "2026",
-      "form_code": "SOA_FSA",
-      "direction_origin": "en->vi",
-      "status": "verified_sample",
-      "notes": "Chức danh người ký thư xác nhận FSA.",
-      "source": "batch-dec14/SOA_FSA_Verification_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SOA_FSA"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Thư xác nhận FSA (SOA)",
-          "form_code": "SOA_FSA",
-          "doc_year": "2026",
-          "source": "batch-dec14/SOA_FSA_Verification_2026",
-          "notes": "Chức danh người ký thư xác nhận FSA."
-        }
-      ]
-    },
-    {
-      "id": "educ-phong-tai-chinh-ke-hoach",
-      "vi": "PHÒNG TÀI CHÍNH - KẾ HOẠCH",
-      "en": "DIVISION OF FINANCE AND PLANNING",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "co-quan",
-        "ho-kinh-doanh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cơ quan cấp GCN đăng ký hộ kinh doanh thuộc UBND cấp huyện.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Cơ quan cấp GCN đăng ký hộ kinh doanh thuộc UBND cấp huyện."
-        }
-      ]
-    },
-    {
-      "id": "educ-giay-chung-nhan-dang-ky-ho-kinh-doanh",
-      "vi": "GIẤY CHỨNG NHẬN ĐĂNG KÝ HỘ KINH DOANH",
-      "en": "CERTIFICATE OF BUSINESS HOUSEHOLD REGISTRATION",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh",
-        "tieu-de"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tiêu đề Giấy chứng nhận đăng ký hộ kinh doanh.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Tiêu đề Giấy chứng nhận đăng ký hộ kinh doanh."
-        }
-      ]
-    },
-    {
-      "id": "educ-dang-ky-lan-dau",
-      "vi": "Đăng ký lần đầu:",
-      "en": "First registration:",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ngày đăng ký lần đầu của hộ kinh doanh.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Ngày đăng ký lần đầu của hộ kinh doanh."
-        }
-      ]
-    },
-    {
-      "id": "educ-dang-ky-thay-doi-lan-thu",
-      "vi": "Đăng ký thay đổi lần thứ:",
-      "en": "Registration for the amendment:",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ngày đăng ký thay đổi nội dung hộ kinh doanh.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Ngày đăng ký thay đổi nội dung hộ kinh doanh."
-        }
-      ]
-    },
-    {
-      "id": "educ-ten-ho-kinh-doanh",
-      "vi": "Tên hộ kinh doanh:",
-      "en": "Name of the Business Household:",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tên hộ kinh doanh trên GCN.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Tên hộ kinh doanh trên GCN."
-        }
-      ]
-    },
-    {
-      "id": "educ-dia-diem-kinh-doanh",
-      "vi": "Địa điểm kinh doanh:",
-      "en": "Address of the Business:",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Địa chỉ địa điểm kinh doanh của hộ kinh doanh.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Địa chỉ địa điểm kinh doanh của hộ kinh doanh."
-        }
-      ]
-    },
-    {
-      "id": "educ-nganh-nghe-kinh-doanh",
-      "vi": "Ngành, nghề kinh doanh:",
-      "en": "Type of business lines:",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ngành nghề đăng ký của hộ kinh doanh.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Ngành nghề đăng ký của hộ kinh doanh."
-        }
-      ]
-    },
-    {
-      "id": "educ-von-kinh-doanh",
-      "vi": "Vốn kinh doanh:",
-      "en": "Business capital:",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh",
-        "tai-chinh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Mức vốn kinh doanh đăng ký của hộ kinh doanh.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Mức vốn kinh doanh đăng ký của hộ kinh doanh."
-        }
-      ]
-    },
-    {
-      "id": "educ-ho-va-ten-chu-ho-kinh-doanh",
-      "vi": "Họ và tên chủ hộ kinh doanh:",
-      "en": "Full name of the owner of the business household:",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "ho-kinh-doanh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chủ hộ kinh doanh trên GCN.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Chủ hộ kinh doanh trên GCN."
-        }
-      ]
-    },
-    {
-      "id": "educ-pho-truong-phong",
-      "vi": "PHÓ TRƯỞNG PHÒNG",
-      "en": "DEPUTY HEAD OF THE DIVISION",
-      "doc_types": [
-        "HKD"
-      ],
-      "tags": [
-        "chuc-danh",
-        "hanh-chinh"
-      ],
-      "form_variant": "GCN đăng ký hộ kinh doanh",
-      "doc_year": "2013",
-      "form_code": "HKD",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chức danh người ký tại Phòng Tài chính - Kế hoạch.",
-      "source": "batch-dec14/HKD_2013",
-      "occurrences": [
-        {
-          "doc_types": [
-            "HKD"
-          ],
-          "status": "verified_sample",
-          "form_variant": "GCN đăng ký hộ kinh doanh",
-          "form_code": "HKD",
-          "doc_year": "2013",
-          "source": "batch-dec14/HKD_2013",
-          "notes": "Chức danh người ký tại Phòng Tài chính - Kế hoạch."
-        }
-      ]
-    },
-    {
-      "id": "educ-giay-chung-nhan-quyen-su-dung-dat-quyen-so-h",
-      "vi": "GIẤY CHỨNG NHẬN QUYỀN SỬ DỤNG ĐẤT, QUYỀN SỞ HỮU TÀI SẢN GẮN LIỀN VỚI ĐẤT",
-      "en": "CERTIFICATE OF LAND-USE RIGHTS & THE OWNERSHIP OF LAND-ATTACHED PROPERTIES",
-      "doc_types": [
-        "QSDĐ"
-      ],
-      "tags": [
-        "dat-dai",
-        "tieu-de"
-      ],
-      "form_variant": "Sổ hồng mẫu mới 2026 (có QR Code)",
-      "doc_year": "2026",
-      "form_code": "QSDĐ",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tên gọi chính thức của Sổ hồng mẫu mới từ 2025-2026.",
-      "source": "batch-dec14/QSDD_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "QSDĐ"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ hồng mẫu mới 2026 (có QR Code)",
-          "form_code": "QSDĐ",
-          "doc_year": "2026",
-          "source": "batch-dec14/QSDD_2026",
-          "notes": "Tên gọi chính thức của Sổ hồng mẫu mới từ 2025-2026."
-        }
-      ]
-    },
-    {
-      "id": "educ-nguoi-su-dung-dat-chu-so-huu-tai-san-gan-lie",
-      "vi": "Người sử dụng đất, chủ sở hữu tài sản gắn liền với đất:",
-      "en": "Name of the land user and the owner of the land-attached properties:",
-      "doc_types": [
-        "QSDĐ"
-      ],
-      "tags": [
-        "dat-dai"
-      ],
-      "form_variant": "Sổ hồng mẫu mới 2026",
-      "doc_year": "2026",
-      "form_code": "QSDĐ",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Mục 1 trên Giấy chứng nhận QSDĐ mẫu mới.",
-      "source": "batch-dec14/QSDD_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "QSDĐ"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ hồng mẫu mới 2026",
-          "form_code": "QSDĐ",
-          "doc_year": "2026",
-          "source": "batch-dec14/QSDD_2026",
-          "notes": "Mục 1 trên Giấy chứng nhận QSDĐ mẫu mới."
-        }
-      ]
-    },
-    {
-      "id": "educ-thong-tin-thua-dat",
-      "vi": "Thông tin thửa đất:",
-      "en": "Information of the land parcel:",
-      "doc_types": [
-        "QSDĐ"
-      ],
-      "tags": [
-        "dat-dai"
-      ],
-      "form_variant": "Sổ hồng mẫu mới 2026",
-      "doc_year": "2026",
-      "form_code": "QSDĐ",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Mục 2 trên Giấy chứng nhận QSDĐ mẫu mới.",
-      "source": "batch-dec14/QSDD_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "QSDĐ"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ hồng mẫu mới 2026",
-          "form_code": "QSDĐ",
-          "doc_year": "2026",
-          "source": "batch-dec14/QSDD_2026",
-          "notes": "Mục 2 trên Giấy chứng nhận QSDĐ mẫu mới."
-        }
-      ]
-    },
-    {
-      "id": "educ-thong-tin-tai-san-gan-lien-voi-dat",
-      "vi": "Thông tin tài sản gắn liền với đất:",
-      "en": "Information of the land-attached properties:",
-      "doc_types": [
-        "QSDĐ"
-      ],
-      "tags": [
-        "dat-dai"
-      ],
-      "form_variant": "Sổ hồng mẫu mới 2026",
-      "doc_year": "2026",
-      "form_code": "QSDĐ",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Mục 3 trên Giấy chứng nhận QSDĐ mẫu mới.",
-      "source": "batch-dec14/QSDD_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "QSDĐ"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ hồng mẫu mới 2026",
-          "form_code": "QSDĐ",
-          "doc_year": "2026",
-          "source": "batch-dec14/QSDD_2026",
-          "notes": "Mục 3 trên Giấy chứng nhận QSDĐ mẫu mới."
-        }
-      ]
-    },
-    {
-      "id": "educ-van-phong-dang-ky-dat-dai",
-      "vi": "VĂN PHÒNG ĐĂNG KÝ ĐẤT ĐAI",
-      "en": "LAND REGISTRY OFFICE",
-      "doc_types": [
-        "QSDĐ"
-      ],
-      "tags": [
-        "co-quan",
-        "dat-dai"
-      ],
-      "form_variant": "Sổ hồng mẫu mới 2026",
-      "doc_year": "2026",
-      "form_code": "QSDĐ",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cơ quan ký cấp Giấy chứng nhận QSDĐ.",
-      "source": "batch-dec14/QSDD_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "QSDĐ"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ hồng mẫu mới 2026",
-          "form_code": "QSDĐ",
-          "doc_year": "2026",
-          "source": "batch-dec14/QSDD_2026",
-          "notes": "Cơ quan ký cấp Giấy chứng nhận QSDĐ."
-        }
-      ]
-    },
-    {
-      "id": "educ-so-do-thua-dat-va-tai-san-gan-lien-voi-dat",
-      "vi": "Sơ đồ thửa đất và tài sản gắn liền với đất",
-      "en": "Diagram of the land parcel and land-attached properties",
-      "doc_types": [
-        "QSDĐ"
-      ],
-      "tags": [
-        "dat-dai"
-      ],
-      "form_variant": "Sổ hồng mẫu mới 2026",
-      "doc_year": "2026",
-      "form_code": "QSDĐ",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Mục 4 trên Giấy chứng nhận QSDĐ mẫu mới.",
-      "source": "batch-dec14/QSDD_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "QSDĐ"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ hồng mẫu mới 2026",
-          "form_code": "QSDĐ",
-          "doc_year": "2026",
-          "source": "batch-dec14/QSDD_2026",
-          "notes": "Mục 4 trên Giấy chứng nhận QSDĐ mẫu mới."
-        }
-      ]
-    },
-    {
-      "id": "educ-ten-san-pham",
-      "vi": "Tên sản phẩm:",
-      "en": "Product Name:",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tên sản phẩm tiết kiệm trên sổ tiết kiệm ngân hàng.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Tên sản phẩm tiết kiệm trên sổ tiết kiệm ngân hàng."
-        }
-      ]
-    },
-    {
-      "id": "educ-phuong-thuc-tra-lai",
-      "vi": "Phương thức trả lãi:",
-      "en": "Payment method:",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Phương thức chi trả lãi tiền gửi tiết kiệm.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Phương thức chi trả lãi tiền gửi tiết kiệm."
-        }
-      ]
-    },
-    {
-      "id": "educ-tra-lai-cuoi-ky",
-      "vi": "Trả lãi cuối kỳ",
-      "en": "Maturity interest payment",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Hình thức trả lãi vào ngày đáo hạn.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Hình thức trả lãi vào ngày đáo hạn."
-        }
-      ]
-    },
-    {
-      "id": "educ-ky-han",
-      "vi": "Kỳ hạn:",
-      "en": "Term:",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Kỳ hạn gửi tiết kiệm.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Kỳ hạn gửi tiết kiệm."
-        }
-      ]
-    },
-    {
-      "id": "educ-lai-suat",
-      "vi": "Lãi suất:",
-      "en": "Interest rate:",
-      "doc_types": [
-        "BANKRUPTCY",
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Lãi suất tiền gửi / khoản vay.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANKRUPTCY",
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Lãi suất tiền gửi / khoản vay."
-        }
-      ]
-    },
-    {
-      "id": "educ-ngay-gui",
-      "vi": "Ngày gửi:",
-      "en": "Start date:",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ngày bắt đầu gửi tiết kiệm trên sổ MB Bank.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Ngày bắt đầu gửi tiết kiệm trên sổ MB Bank."
-        }
-      ]
-    },
-    {
-      "id": "educ-ngay-den-han",
-      "vi": "Ngày đến hạn:",
-      "en": "Maturity date:",
-      "doc_types": [
-        "BANKRUPTCY",
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ngày đáo hạn sổ tiết kiệm / khoản vay.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANKRUPTCY",
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Ngày đáo hạn sổ tiết kiệm / khoản vay."
-        }
-      ]
-    },
-    {
-      "id": "educ-thong-tin-chu-so-huu-huong-loi",
-      "vi": "Thông tin chủ sở hữu hưởng lợi:",
-      "en": "Information on beneficial ownership:",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Mục khai báo chủ sở hữu hưởng lợi (AML/KYC).",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Mục khai báo chủ sở hữu hưởng lợi (AML/KYC)."
-        }
-      ]
-    },
-    {
-      "id": "educ-yeu-cau-tai-tuc",
-      "vi": "Yêu cầu tái tục:",
-      "en": "Rollover requirement:",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chỉ thị tái tục khi đến hạn sổ tiết kiệm.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Chỉ thị tái tục khi đến hạn sổ tiết kiệm."
-        }
-      ]
-    },
-    {
-      "id": "educ-tai-tuc-goc-va-lai",
-      "vi": "Tái tục gốc và lãi",
-      "en": "Principal and interest rollover",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chuyển cả tiền gốc và tiền lãi sang kỳ hạn mới.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Chuyển cả tiền gốc và tiền lãi sang kỳ hạn mới."
-        }
-      ]
-    },
-    {
-      "id": "educ-giao-dich-vien",
-      "vi": "Giao dịch viên",
-      "en": "Teller",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "chuc-danh",
-        "ngan-hang"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chức danh Giao dịch viên ngân hàng.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Chức danh Giao dịch viên ngân hàng."
-        }
-      ]
-    },
-    {
-      "id": "educ-kiem-soat-vien",
-      "vi": "Kiểm soát viên",
-      "en": "Supervisor",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "chuc-danh",
-        "ngan-hang"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chức danh Kiểm soát viên ký duyệt sổ tiết kiệm.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Chức danh Kiểm soát viên ký duyệt sổ tiết kiệm."
-        }
-      ]
-    },
-    {
-      "id": "educ-bang-ke-so-du-va-tai-tuc",
-      "vi": "BẢNG KÊ SỐ DƯ VÀ TÁI TỤC",
-      "en": "STATEMENT OF OUTSTANDING AND ROLLOVER",
-      "doc_types": [
-        "SO_TIET_KIEM"
-      ],
-      "tags": [
-        "ngan-hang",
-        "tai-chinh"
-      ],
-      "form_variant": "Sổ tiết kiệm MB Bank 2026",
-      "doc_year": "2026",
-      "form_code": "SO_TIET_KIEM",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Bảng theo dõi số dư và tái tục trên sổ tiết kiệm.",
-      "source": "batch-dec14/Savings_Passbook_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "SO_TIET_KIEM"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ tiết kiệm MB Bank 2026",
-          "form_code": "SO_TIET_KIEM",
-          "doc_year": "2026",
-          "source": "batch-dec14/Savings_Passbook_2026",
-          "notes": "Bảng theo dõi số dư và tái tục trên sổ tiết kiệm."
-        }
-      ]
-    },
-    {
-      "id": "educ-giao-hoi-phat-giao-viet-nam",
-      "vi": "GIÁO HỘI PHẬT GIÁO VIỆT NAM",
-      "en": "VIETNAM BUDDHIST SANGHA",
-      "doc_types": [
-        "BANG_PHAT_HOC",
-        "TON_GIAO"
-      ],
-      "tags": [
-        "phat-giao",
-        "ton-giao"
-      ],
-      "form_variant": "Văn bằng & Chứng nhận GHPGVN",
-      "doc_year": "2001",
-      "form_code": "BANG_PHAT_HOC",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tên tiếng Anh chuẩn của Giáo hội Phật giáo Việt Nam.",
-      "source": "batch-dec14/Buddhist_Certs",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANG_PHAT_HOC",
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Văn bằng & Chứng nhận GHPGVN",
-          "form_code": "BANG_PHAT_HOC",
-          "doc_year": "2001",
-          "source": "batch-dec14/Buddhist_Certs",
-          "notes": "Tên tiếng Anh chuẩn của Giáo hội Phật giáo Việt Nam."
-        }
-      ]
-    },
-    {
-      "id": "educ-ban-giao-duc-tang-ni",
-      "vi": "BAN GIÁO DỤC TĂNG NI",
-      "en": "DIVISION OF EDUCATION FOR MONKS AND NUNS",
-      "doc_types": [
-        "BANG_PHAT_HOC"
-      ],
-      "tags": [
-        "giao-duc",
-        "ton-giao"
-      ],
-      "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
-      "doc_year": "2001",
-      "form_code": "BANG_PHAT_HOC",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ban Giáo dục Tăng Ni thuộc GHPGVN.",
-      "source": "batch-dec14/Buddhist_College_Diploma_2001",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANG_PHAT_HOC"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
-          "form_code": "BANG_PHAT_HOC",
-          "doc_year": "2001",
-          "source": "batch-dec14/Buddhist_College_Diploma_2001",
-          "notes": "Ban Giáo dục Tăng Ni thuộc GHPGVN."
-        }
-      ]
-    },
-    {
-      "id": "educ-cao-dang-phat-hoc",
-      "vi": "CAO ĐẲNG PHẬT HỌC",
-      "en": "COLLEGE OF BUDDHIST STUDY",
-      "doc_types": [
-        "BANG_PHAT_HOC"
-      ],
-      "tags": [
-        "giao-duc",
-        "ton-giao"
-      ],
-      "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
-      "doc_year": "2001",
-      "form_code": "BANG_PHAT_HOC",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Hệ đào tạo Cao đẳng Phật học.",
-      "source": "batch-dec14/Buddhist_College_Diploma_2001",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANG_PHAT_HOC"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
-          "form_code": "BANG_PHAT_HOC",
-          "doc_year": "2001",
-          "source": "batch-dec14/Buddhist_College_Diploma_2001",
-          "notes": "Hệ đào tạo Cao đẳng Phật học."
-        }
-      ]
-    },
-    {
-      "id": "educ-truong-trung-cap-phat-hoc",
-      "vi": "TRƯỜNG TRUNG CẤP PHẬT HỌC",
-      "en": "INTERMEDIATE SCHOOL OF BUDDHIST STUDIES",
-      "doc_types": [
-        "BANG_PHAT_HOC"
-      ],
-      "tags": [
-        "giao-duc",
-        "ton-giao"
-      ],
-      "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
-      "doc_year": "2001",
-      "form_code": "BANG_PHAT_HOC",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Trường Trung cấp Phật học.",
-      "source": "batch-dec14/Buddhist_College_Diploma_2001",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANG_PHAT_HOC"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Bằng tốt nghiệp Cao đẳng Phật học",
-          "form_code": "BANG_PHAT_HOC",
-          "doc_year": "2001",
-          "source": "batch-dec14/Buddhist_College_Diploma_2001",
-          "notes": "Trường Trung cấp Phật học."
-        }
-      ]
-    },
-    {
-      "id": "educ-hoa-thuong",
-      "vi": "Hòa thượng",
-      "en": "Most Venerable",
-      "doc_types": [
-        "BANG_PHAT_HOC",
-        "TON_GIAO"
-      ],
-      "tags": [
-        "chuc-danh",
-        "ton-giao"
-      ],
-      "form_variant": "Văn bằng & Chứng nhận GHPGVN",
-      "doc_year": "2001",
-      "form_code": "BANG_PHAT_HOC",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Giáo phẩm Hòa thượng trong Phật giáo.",
-      "source": "batch-dec14/Buddhist_Certs",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BANG_PHAT_HOC",
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Văn bằng & Chứng nhận GHPGVN",
-          "form_code": "BANG_PHAT_HOC",
-          "doc_year": "2001",
-          "source": "batch-dec14/Buddhist_Certs",
-          "notes": "Giáo phẩm Hòa thượng trong Phật giáo."
-        }
-      ]
-    },
-    {
-      "id": "educ-thuong-toa",
-      "vi": "Thượng tọa",
-      "en": "Senior Venerable",
-      "doc_types": [
-        "TON_GIAO"
-      ],
-      "tags": [
-        "chuc-danh",
-        "ton-giao"
-      ],
-      "form_variant": "Chứng nhận Giới tử / Chứng điệp Thọ giới",
-      "doc_year": "1997",
-      "form_code": "TON_GIAO",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Giáo phẩm Thượng tọa / Ni sư trưởng lão.",
-      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Chứng nhận Giới tử / Chứng điệp Thọ giới",
-          "form_code": "TON_GIAO",
-          "doc_year": "1997",
-          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-          "notes": "Giáo phẩm Thượng tọa / Ni sư trưởng lão."
-        }
-      ]
-    },
-    {
-      "id": "educ-chung-nhan-tang-ni",
-      "vi": "CHỨNG NHẬN TĂNG NI",
-      "en": "CERTIFICATE OF BUDDHIST MONKS AND NUNS",
-      "doc_types": [
-        "TON_GIAO"
-      ],
-      "tags": [
-        "chung-nhan",
-        "ton-giao"
-      ],
-      "form_variant": "Chứng nhận Tăng Ni 2000",
-      "doc_year": "2000",
-      "form_code": "CNTN",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Giấy Chứng nhận Tăng Ni của GHPGVN.",
-      "source": "batch-dec14/Buddhist_Clergy_Cert_2000",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Chứng nhận Tăng Ni 2000",
-          "form_code": "CNTN",
-          "doc_year": "2000",
-          "source": "batch-dec14/Buddhist_Clergy_Cert_2000",
-          "notes": "Giấy Chứng nhận Tăng Ni của GHPGVN."
-        }
-      ]
-    },
-    {
-      "id": "educ-chung-diep-tho-gioi",
-      "vi": "CHỨNG ĐIỆP THỌ GIỚI",
-      "en": "CERTIFICATE OF PRECEPTS",
-      "doc_types": [
-        "TON_GIAO"
-      ],
-      "tags": [
-        "chung-nhan",
-        "ton-giao"
-      ],
-      "form_variant": "Chứng nhận Giới tử 1997",
-      "doc_year": "1997",
-      "form_code": "CĐ/TS/TƯGH",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chứng điệp Thọ giới do Ban Tăng sự Trung ương cấp.",
-      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Chứng nhận Giới tử 1997",
-          "form_code": "CĐ/TS/TƯGH",
-          "doc_year": "1997",
-          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-          "notes": "Chứng điệp Thọ giới do Ban Tăng sự Trung ương cấp."
-        }
-      ]
-    },
-    {
-      "id": "educ-ban-tang-su-trung-uong",
-      "vi": "BAN TĂNG SỰ TRUNG ƯƠNG",
-      "en": "CENTRAL RELIGIOUS AFFAIRS DEPARTMENT",
-      "doc_types": [
-        "TON_GIAO"
-      ],
-      "tags": [
-        "co-quan",
-        "ton-giao"
-      ],
-      "form_variant": "Chứng nhận Giới tử 1997",
-      "doc_year": "1997",
-      "form_code": "CĐ/TS/TƯGH",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ban Tăng sự Trung ương GHPGVN.",
-      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Chứng nhận Giới tử 1997",
-          "form_code": "CĐ/TS/TƯGH",
-          "doc_year": "1997",
-          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-          "notes": "Ban Tăng sự Trung ương GHPGVN."
-        }
-      ]
-    },
-    {
-      "id": "educ-chung-nhan-gioi-tu",
-      "vi": "CHỨNG NHẬN GIỚI TỬ",
-      "en": "CERTIFICATE OF NOVICE",
-      "doc_types": [
-        "TON_GIAO"
-      ],
-      "tags": [
-        "chung-nhan",
-        "ton-giao"
-      ],
-      "form_variant": "Chứng nhận Giới tử 1997",
-      "doc_year": "1997",
-      "form_code": "CĐ/TS/TƯGH",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Trang Chứng nhận Giới tử trong Chứng điệp Thọ giới.",
-      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Chứng nhận Giới tử 1997",
-          "form_code": "CĐ/TS/TƯGH",
-          "doc_year": "1997",
-          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-          "notes": "Trang Chứng nhận Giới tử trong Chứng điệp Thọ giới."
-        }
-      ]
-    },
-    {
-      "id": "educ-ty-kheo-ni",
-      "vi": "Tỳ kheo ni",
-      "en": "BHIKKHUNI",
-      "doc_types": [
-        "TON_GIAO"
-      ],
-      "tags": [
-        "ton-giao"
-      ],
-      "form_variant": "Chứng nhận Giới tử 1997",
-      "doc_year": "1997",
-      "form_code": "TON_GIAO",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Giới phẩm Tỳ kheo ni.",
-      "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TON_GIAO"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Chứng nhận Giới tử 1997",
-          "form_code": "TON_GIAO",
-          "doc_year": "1997",
-          "source": "batch-dec14/Buddhist_Precepts_Cert_1997",
-          "notes": "Giới phẩm Tỳ kheo ni."
-        }
-      ]
-    },
-    {
-      "id": "educ-dat-o-tai-nong-thon-2026",
-      "vi": "Đất ở tại nông thôn",
-      "en": "Rural residential land (RRL)",
-      "doc_types": [
-        "QSDĐ"
-      ],
-      "tags": [
-        "dat-dai",
-        "qsdd-2026"
-      ],
-      "form_variant": "Sổ hồng mẫu mới 2026",
-      "doc_year": "2026",
-      "form_code": "QSDĐ",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Loại đất ONT trên mẫu QSDĐ năm 2026 (mẫu 2016, 2023 dùng Residential land in rural area).",
-      "source": "batch-dec14/QSDD_2026",
-      "occurrences": [
-        {
-          "doc_types": [
-            "QSDĐ"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Sổ hồng mẫu mới 2026",
-          "form_code": "QSDĐ",
-          "doc_year": "2026",
-          "source": "batch-dec14/QSDD_2026",
-          "notes": "Mẫu QSDĐ 2026."
-        }
-      ]
     }
   ]
 }

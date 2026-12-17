@@ -77,7 +77,7 @@ Copy that folder (or export/import `pack=user` JSON) to migrate your personal di
 
 ## Modular Database (`db/`)
 
-`db/manifest.json` (`schema_version: "2.0"`) indexes **10 packs** (**1,003 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
+`db/manifest.json` (`schema_version: "2.0"`) indexes **10 packs** (**1,164 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
 
 | Pack ID | Name | Document Types |
 |---|---|---|

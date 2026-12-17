@@ -102,6 +102,75 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "bc-ban-than-self-declaration",
+      "vi": "Bản thân",
+      "en": "Self-declaration",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2010, 2011, 2012",
+      "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+      "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+          "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+          "doc_year": "2010, 2011, 2012",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2010",
+          "notes": "Value of 'Quan hệ với người được khai sinh' when registering one's own birth."
+        }
+      ],
+      "notes": "Value of 'Quan hệ với người được khai sinh' when registering one's own birth.",
+      "source": "dec17_hs_ic_gks_2010"
+    },
+    {
+      "id": "bc-benh-vien-da-khoa-tinh-place-place-general-hospit",
+      "vi": "Bệnh viện Đa khoa tỉnh {place}",
+      "en": "{place} General Hospital",
+      "doc_types": [
+        "BC",
+        "BTP/HT-2006-KS.1"
+      ],
+      "doc_year": "2008, 2012",
+      "form_code": "Mẫu BTP/HT-2006-KS.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Giấy khai sinh bản chính (Mẫu BTP/HT-2006-KS.1)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "medical",
+        "placeholder",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "Giấy khai sinh bản chính (Mẫu BTP/HT-2006-KS.1)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2008, 2012",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2006",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gks_2006"
+    },
+    {
       "id": "bc-can-bo-tu-phap-ho-tich-judicial-civil-statu",
       "vi": "Cán bộ Tư pháp hộ tịch",
       "en": "Judicial – Civil Status Registrar",
@@ -716,6 +785,40 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "bc-mau-tp-ht-2010-ks-1-tt-so-08-a-2010-tt-btp-xbtp-form-tp-ht-2010-ks-1",
+      "vi": "Mẫu TP/HT-2010-KS.1 (TT số: 08.a/2010/TT-BTP) XBTP",
+      "en": "Form TP/HT-2010-KS.1 (Circular no.: 08.a/2010/TT-BTP) XBTP",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2010, 2011, 2012",
+      "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+      "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "form-code",
+        "legal-basis",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+          "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+          "doc_year": "2010, 2011, 2012",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2010",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gks_2010"
+    },
+    {
       "id": "bc-mau-tp-ht-3-form-tp-ht-3",
       "vi": "Mẫu TP/HT 3",
       "en": "Form TP/HT 3",
@@ -1094,14 +1197,17 @@
         "BC",
         "BS"
       ],
-      "doc_year": "2006",
-      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
-      "form_variant": "BTP/HT-2006-KS.1.a (Form cũ)",
+      "doc_year": "2006, 2010, 2011, 2012",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a | Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
+        "birth",
         "civil-status",
-        "copy-status"
+        "clause",
+        "copy-status",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -1115,10 +1221,21 @@
           "status": "corpus",
           "source": "translation_algorithm.md",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+          "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+          "doc_year": "2010, 2011, 2012",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2010",
+          "notes": ""
         }
       ],
       "notes": "",
-      "source": "translation_algorithm.md"
+      "source": "translation_algorithm.md; dec17_hs_ic_gks_2010"
     },
     {
       "id": "bc-so-dinh-danh-ca-nhan-personal-identificat",
@@ -1563,15 +1680,19 @@
       "en": "Copied from the Electronic Civil Status Database",
       "doc_types": [
         "BC",
+        "BS",
         "GKSDĐ"
       ],
       "doc_year": "2026",
-      "form_code": "GKS-BS / TT 04/2020/TT-BTP",
-      "form_variant": "Giấy khai sinh (Bản sao điện tử 2026)",
+      "form_code": "GKS-BS / TT 04/2020/TT-BTP | Mẫu GKS (Định danh 2026)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "copy-status"
+        "birth",
+        "clause",
+        "copy-status",
+        "print-ready"
       ],
       "occurrences": [
         {
@@ -1585,10 +1706,22 @@
           "status": "verified_sample",
           "source": "sample:gks_bs_2026",
           "notes": "Căn cứ cấp bản sao từ Cơ sở dữ liệu hộ tịch điện tử (Thông tư 04/2020/TT-BTP, mẫu 2026)."
+        },
+        {
+          "doc_types": [
+            "BS",
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (Bản sao 2026)",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec17_civil_status_2026",
+          "notes": ""
         }
       ],
       "notes": "Căn cứ cấp bản sao từ Cơ sở dữ liệu hộ tịch điện tử (Thông tư 04/2020/TT-BTP, mẫu 2026).",
-      "source": "sample:gks_bs_2026"
+      "source": "sample:gks_bs_2026; dec17_civil_status_2026"
     },
     {
       "id": "bc2-truong-phong-tu-phap-head-of-justice-divi",
@@ -1684,6 +1817,734 @@
       ],
       "notes": "Chú thích (4) mặt sau Giấy khai sinh bản sao (2026).",
       "source": "sample:gks_bs_2026"
+    },
+    {
+      "id": "birt-can-cu-ghi-chu",
+      "vi": "Căn cứ ghi chú",
+      "en": "Basis for notation",
+      "doc_types": [
+        "BC",
+        "GKS_BACK"
+      ],
+      "tags": [
+        "cai-chinh-ho-tich",
+        "khai-sinh"
+      ],
+      "form_variant": "Mặt sau Giấy khai sinh",
+      "doc_year": "2008",
+      "form_code": "GKS_BACK",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cột bảng mặt sau Giấy khai sinh.",
+      "source": "batch-dec14/Birth_Cert_Back_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKS_BACK"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mặt sau Giấy khai sinh",
+          "form_code": "GKS_BACK",
+          "doc_year": "2008",
+          "source": "batch-dec14/Birth_Cert_Back_2008",
+          "notes": "Cột bảng mặt sau Giấy khai sinh."
+        }
+      ]
+    },
+    {
+      "id": "birt-chanh-luc-su",
+      "vi": "CHÁNH LỤC SỰ",
+      "en": "CHIEF CLERK",
+      "doc_types": [
+        "THV_HT"
+      ],
+      "tags": [
+        "chuc-danh",
+        "toa-an"
+      ],
+      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
+      "doc_year": "1973",
+      "form_code": "TV",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Chức danh Chánh Lục sự ký trích lục văn kiện thế vì.",
+      "source": "batch-dec14/Substitute_Civil_Status_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "THV_HT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
+          "form_code": "TV",
+          "doc_year": "1973",
+          "source": "batch-dec14/Substitute_Civil_Status_1973",
+          "notes": "Chức danh Chánh Lục sự ký trích lục văn kiện thế vì."
+        }
+      ]
+    },
+    {
+      "id": "birt-ghi-chu-nhung-thay-doi-cai-chinh-ho-tich-xac",
+      "vi": "GHI CHÚ NHỮNG THAY ĐỔI, CẢI CHÍNH HỘ TỊCH; XÁC ĐỊNH LẠI DÂN TỘC; XÁC ĐỊNH LẠI GIỚI TÍNH; BỔ SUNG HỘ TỊCH TRONG GIẤY KHAI SINH",
+      "en": "NOTES ON CHANGES TO AND CORRECTIONS OF CIVIL STATUS INFORMATION; RE-DETERMINATION OF ETHNICITY; RE-DETERMINATION OF GENDER; ADDITIONAL INFORMATION IN THE BIRTH CERTIFICATE",
+      "doc_types": [
+        "BC",
+        "GKS_BACK"
+      ],
+      "tags": [
+        "cai-chinh-ho-tich",
+        "khai-sinh"
+      ],
+      "form_variant": "Mặt sau Giấy khai sinh",
+      "doc_year": "2008",
+      "form_code": "GKS_BACK",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề mặt sau Giấy khai sinh dùng ghi chú cải chính/bổ sung.",
+      "source": "batch-dec14/Birth_Cert_Back_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKS_BACK"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mặt sau Giấy khai sinh",
+          "form_code": "GKS_BACK",
+          "doc_year": "2008",
+          "source": "batch-dec14/Birth_Cert_Back_2008",
+          "notes": "Tiêu đề mặt sau Giấy khai sinh dùng ghi chú cải chính/bổ sung."
+        }
+      ]
+    },
+    {
+      "id": "birt-giay-the-khai-sanh",
+      "vi": "Giấy thế khai sanh",
+      "en": "Substitute Birth Certificate",
+      "doc_types": [
+        "THV_HT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-sinh"
+      ],
+      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
+      "doc_year": "1954",
+      "form_code": "TV",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Văn kiện thế vì khai sanh khi bộ sanh bị tiêu hủy.",
+      "source": "batch-dec14/Substitute_Civil_Status_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "THV_HT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
+          "form_code": "TV",
+          "doc_year": "1954",
+          "source": "batch-dec14/Substitute_Civil_Status_1973",
+          "notes": "Văn kiện thế vì khai sanh khi bộ sanh bị tiêu hủy."
+        }
+      ]
+    },
+    {
+      "id": "birt-mien-kien-thi-cua-xa-truong-va-thi-thuc-cua-",
+      "vi": "Miễn Kiến Thị của Xã Trưởng và Thị Thực của Quận Trưởng",
+      "en": "Exempt from the endorsement of the Commune Chief and the authentication of the District Chief",
+      "doc_types": [
+        "TLKS_1970"
+      ],
+      "tags": [
+        "chung-thuc",
+        "ho-tich-cu"
+      ],
+      "form_variant": "Mẫu VNCH 1970 (CV 4366/BNV/HC/29)",
+      "doc_year": "1970",
+      "form_code": "TLKS_1970",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Ghi chú miễn kiến thị/thị thực trên trích lục khai sanh 1970.",
+      "source": "batch-dec14/Birth_Register_Extract_1970",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS_1970"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1970 (CV 4366/BNV/HC/29)",
+          "form_code": "TLKS_1970",
+          "doc_year": "1970",
+          "source": "batch-dec14/Birth_Register_Extract_1970",
+          "notes": "Ghi chú miễn kiến thị/thị thực trên trích lục khai sanh 1970."
+        }
+      ]
+    },
+    {
+      "id": "birt-ngay-thang-nam-ghi-chu",
+      "vi": "Ngày, tháng, năm ghi chú",
+      "en": "Date, month and year of notation",
+      "doc_types": [
+        "BC",
+        "GKS_BACK"
+      ],
+      "tags": [
+        "cai-chinh-ho-tich",
+        "khai-sinh"
+      ],
+      "form_variant": "Mặt sau Giấy khai sinh",
+      "doc_year": "2008",
+      "form_code": "GKS_BACK",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cột bảng mặt sau Giấy khai sinh.",
+      "source": "batch-dec14/Birth_Cert_Back_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKS_BACK"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mặt sau Giấy khai sinh",
+          "form_code": "GKS_BACK",
+          "doc_year": "2008",
+          "source": "batch-dec14/Birth_Cert_Back_2008",
+          "notes": "Cột bảng mặt sau Giấy khai sinh."
+        }
+      ]
+    },
+    {
+      "id": "birt-noi-dung-ghi-chu",
+      "vi": "Nội dung ghi chú",
+      "en": "Contents of notation",
+      "doc_types": [
+        "BC",
+        "GKS_BACK"
+      ],
+      "tags": [
+        "cai-chinh-ho-tich",
+        "khai-sinh"
+      ],
+      "form_variant": "Mặt sau Giấy khai sinh",
+      "doc_year": "2008",
+      "form_code": "GKS_BACK",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Cột bảng mặt sau Giấy khai sinh.",
+      "source": "batch-dec14/Birth_Cert_Back_2008",
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKS_BACK"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mặt sau Giấy khai sinh",
+          "form_code": "GKS_BACK",
+          "doc_year": "2008",
+          "source": "batch-dec14/Birth_Cert_Back_2008",
+          "notes": "Cột bảng mặt sau Giấy khai sinh."
+        }
+      ]
+    },
+    {
+      "id": "birt-phong-luc-su",
+      "vi": "PHÒNG LỤC SỰ",
+      "en": "COURT CLERK'S OFFICE",
+      "doc_types": [
+        "THV_HT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "toa-an"
+      ],
+      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
+      "doc_year": "1973",
+      "form_code": "TV",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Phòng Lục sự Tòa Sơ thẩm.",
+      "source": "batch-dec14/Substitute_Civil_Status_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "THV_HT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
+          "form_code": "TV",
+          "doc_year": "1973",
+          "source": "batch-dec14/Substitute_Civil_Status_1973",
+          "notes": "Phòng Lục sự Tòa Sơ thẩm."
+        }
+      ]
+    },
+    {
+      "id": "birt-toa-so-tham",
+      "vi": "TÒA SƠ THẨM",
+      "en": "COURT OF FIRST INSTANCE",
+      "doc_types": [
+        "THV_HT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "toa-an"
+      ],
+      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
+      "doc_year": "1973",
+      "form_code": "TV",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tòa Sơ thẩm lưu trữ văn kiện thế vì hộ tịch.",
+      "source": "batch-dec14/Substitute_Civil_Status_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "THV_HT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
+          "form_code": "TV",
+          "doc_year": "1973",
+          "source": "batch-dec14/Substitute_Civil_Status_1973",
+          "notes": "Tòa Sơ thẩm lưu trữ văn kiện thế vì hộ tịch."
+        }
+      ]
+    },
+    {
+      "id": "birt-trich-luc-bo-khai-sanh",
+      "vi": "TRÍCH LỤC BỘ KHAI SANH",
+      "en": "EXTRACT FROM THE BIRTH REGISTER",
+      "doc_types": [
+        "TLKS_1970"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-sinh"
+      ],
+      "form_variant": "Mẫu VNCH 1955/1970",
+      "doc_year": "1970",
+      "form_code": "TLKS_1970",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề Trích lục bộ khai sanh trước 1975.",
+      "source": "batch-dec14/Birth_Register_Extract_1970",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS_1970"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1955/1970",
+          "form_code": "TLKS_1970",
+          "doc_year": "1970",
+          "source": "batch-dec14/Birth_Register_Extract_1970",
+          "notes": "Tiêu đề Trích lục bộ khai sanh trước 1975."
+        }
+      ]
+    },
+    {
+      "id": "birt-trich-luc-van-kien-the-vi-ho-tich-luu-tru-ta",
+      "vi": "TRÍCH LỤC VĂN KIỆN THẾ VÌ HỘ TỊCH LƯU TRỮ TẠI PHÒNG LỤC SỰ",
+      "en": "EXTRACT OF DOCUMENT IN LIEU OF CIVIL STATUS ARCHIVED AT THE COURT CLERK'S OFFICE",
+      "doc_types": [
+        "THV_HT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-sinh"
+      ],
+      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
+      "doc_year": "1973",
+      "form_code": "TV",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Tiêu đề trích lục văn kiện thế vì khai sanh tại Tòa sơ thẩm.",
+      "source": "batch-dec14/Substitute_Civil_Status_1973",
+      "occurrences": [
+        {
+          "doc_types": [
+            "THV_HT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
+          "form_code": "TV",
+          "doc_year": "1973",
+          "source": "batch-dec14/Substitute_Civil_Status_1973",
+          "notes": "Tiêu đề trích lục văn kiện thế vì khai sanh tại Tòa sơ thẩm."
+        }
+      ]
+    },
+    {
+      "id": "birt-trich-y-trong-bo",
+      "vi": "TRÍCH Y TRONG BỘ",
+      "en": "A TRUE EXTRACT FROM THE ORIGINAL",
+      "doc_types": [
+        "TLKS_1970"
+      ],
+      "tags": [
+        "chung-thuc",
+        "ho-tich-cu"
+      ],
+      "form_variant": "Mẫu VNCH 1970",
+      "doc_year": "1970",
+      "form_code": "TLKS_1970",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Xác nhận trích y trong bộ khai sanh.",
+      "source": "batch-dec14/Birth_Register_Extract_1970",
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS_1970"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1970",
+          "form_code": "TLKS_1970",
+          "doc_year": "1970",
+          "source": "batch-dec14/Birth_Register_Extract_1970",
+          "notes": "Xác nhận trích y trong bộ khai sanh."
+        }
+      ]
+    },
+    {
+      "id": "birt-viet-nam-cong-hoa",
+      "vi": "VIỆT NAM CỘNG HÒA",
+      "en": "REPUBLIC OF VIETNAM",
+      "doc_types": [
+        "THV_HT",
+        "TLKS_1970",
+        "TLKT"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "lich-su"
+      ],
+      "form_variant": "Hồ sơ hộ tịch trước 1975",
+      "doc_year": "1970",
+      "form_code": "TLKS_1970",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Quốc hiệu trên giấy tờ hộ tịch miền Nam trước năm 1975.",
+      "source": "batch-dec14/Pre1975_Civil_Status",
+      "occurrences": [
+        {
+          "doc_types": [
+            "THV_HT",
+            "TLKS_1970",
+            "TLKT"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Hồ sơ hộ tịch trước 1975",
+          "form_code": "TLKS_1970",
+          "doc_year": "1970",
+          "source": "batch-dec14/Pre1975_Civil_Status",
+          "notes": "Quốc hiệu trên giấy tờ hộ tịch miền Nam trước năm 1975."
+        }
+      ]
+    },
+    {
+      "id": "birt-vo-chanh-hay-vo-thu",
+      "vi": "Vợ chánh hay vợ thứ",
+      "en": "First or secondary wife",
+      "doc_types": [
+        "GKS_1964",
+        "TLKS_1970"
+      ],
+      "tags": [
+        "ho-tich-cu",
+        "khai-sinh"
+      ],
+      "form_variant": "Mẫu VNCH 1955-1970",
+      "doc_year": "1970",
+      "form_code": "TLKS_1970",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "notes": "Trường đặc thù trên giấy khai sinh trước 1975.",
+      "source": "batch-dec14/Birth_Register_Extract_1970",
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1964",
+            "TLKS_1970"
+          ],
+          "status": "verified_sample",
+          "form_variant": "Mẫu VNCH 1955-1970",
+          "form_code": "TLKS_1970",
+          "doc_year": "1970",
+          "source": "batch-dec14/Birth_Register_Extract_1970",
+          "notes": "Trường đặc thù trên giấy khai sinh trước 1975."
+        }
+      ]
+    },
+    {
+      "id": "bs-dang-ky-qua-han-late-registration",
+      "vi": "Đăng ký quá hạn",
+      "en": "Late Registration",
+      "doc_types": [
+        "BS"
+      ],
+      "doc_year": "2010, 2011, 2012",
+      "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+      "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+          "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+          "doc_year": "2010, 2011, 2012",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2010",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gks_2010"
+    },
+    {
+      "id": "bs-mau-tp-ht-2010-ks-1-a-tt-so-08-a-2010-tt-btp-form-tp-ht-2010-ks-1",
+      "vi": "Mẫu TP/HT-2010-KS.1.a (TT số 08.a/2010/TT-BTP)",
+      "en": "Form TP/HT-2010-KS.1.a (Circular No.: 08.a/2010/TT-BTP)",
+      "doc_types": [
+        "BS"
+      ],
+      "doc_year": "2010, 2011, 2012",
+      "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+      "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "form-code",
+        "legal-basis",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+          "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+          "doc_year": "2010, 2011, 2012",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2010",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gks_2010"
+    },
+    {
+      "id": "bs-nguoi-ky-ban-sao-giay-khai-sinh-the-copy-of-the-birt",
+      "vi": "NGƯỜI KÝ BẢN SAO GIẤY KHAI SINH",
+      "en": "THE COPY OF THE BIRTH CERTIFICATE IS SIGNED BY",
+      "doc_types": [
+        "BS"
+      ],
+      "doc_year": "2010, 2011, 2012",
+      "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+      "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "copy-status",
+        "print-ready",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh bản chính & bản sao (Mẫu TP/HT-2010-KS.1/KS.1.a)",
+          "form_code": "Mẫu TP/HT-2010-KS.1 / KS.1.a (TT 08.a/2010/TT-BTP)",
+          "doc_year": "2010, 2011, 2012",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2010",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gks_2010"
+    },
+    {
+      "id": "gks-1991-bao-sanh-quan-number-district-number-mate",
+      "vi": "Bảo sanh Quận {number}",
+      "en": "District {number} Maternity Hospital",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1991",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_gks_1991_tpht2"
+    },
+    {
+      "id": "gks-1991-giao-vien-teacher",
+      "vi": "Giáo viên",
+      "en": "Teacher",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1991",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_gks_1991_tpht2"
+    },
+    {
+      "id": "gks-1991-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-cu-full-name-year-of-bi",
+      "vi": "Họ, tên, tuổi, nơi thường trú, số giấy chứng minh của người đứng khai",
+      "en": "Full name, year of birth, permanent residence, ID card No. of the Birth Declarant:",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1991",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "field-label",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_gks_1991_tpht2"
+    },
+    {
+      "id": "gks-1991-mau-tp-ht-2-form-tp-ht-2",
+      "vi": "Mẫu TP/HT 2",
+      "en": "Form: TP/HT 2",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1991",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "form-code",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_gks_1991_tpht2"
+    },
+    {
+      "id": "gks-1991-tho-may-tailor",
+      "vi": "Thợ may",
+      "en": "Tailor",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1991",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_gks_1991_tpht2"
     },
     {
       "id": "gksdđ-ghi-bang-chu-viet-bang-chu-written-in-words",
@@ -2398,11 +3259,14 @@
         "BTP/HT-2006-KS.1"
       ],
       "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1",
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
+      "form_code": "Mẫu BTP/HT-2006-KS.1 | Mẫu BTP/HT-2006-KS.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
+        "birth",
+        "chuc-danh",
+        "print-ready",
         "signature"
       ],
       "occurrences": [
@@ -2417,10 +3281,21 @@
           "status": "verified_sample",
           "source": "media_1796625275145_55851458.docx",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "Giấy khai sinh bản chính (Mẫu BTP/HT-2006-KS.1)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2006",
+          "notes": ""
         }
       ],
       "notes": "",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx; dec17_hs_ic_gks_2006"
     },
     {
       "id": "ks08-chu-ky-cua-nguoi-di-khai-sinh-birth-declarant-s-si",
@@ -2431,12 +3306,14 @@
         "BTP/HT-2006-KS.1"
       ],
       "doc_year": "2008",
-      "form_code": "Mẫu BTP/HT-2006-KS.1",
-      "form_variant": "BTP/HT-2006-KS.1 (2008)",
+      "form_code": "Mẫu BTP/HT-2006-KS.1 | Mẫu BTP/HT-2006-KS.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
+        "birth",
         "civil-status",
+        "print-ready",
         "signature"
       ],
       "occurrences": [
@@ -2451,10 +3328,21 @@
           "status": "verified_sample",
           "source": "media_1796625275145_55851458.docx",
           "notes": ""
+        },
+        {
+          "doc_types": [
+            "BTP/HT-2006-KS.1"
+          ],
+          "form_variant": "Giấy khai sinh bản chính (Mẫu BTP/HT-2006-KS.1)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gks_2006",
+          "notes": ""
         }
       ],
       "notes": "",
-      "source": "media_1796625275145_55851458.docx"
+      "source": "media_1796625275145_55851458.docx; dec17_hs_ic_gks_2006"
     },
     {
       "id": "ks08-dang-ky-lai-re-registration",
@@ -3128,15 +4016,18 @@
       "vi": "Người đứng khai ký",
       "en": "Birth Declarant",
       "doc_types": [
+        "GKS_1991",
         "TP/HT 3"
       ],
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3",
-      "form_variant": "TP/HT 3 (1993)",
+      "doc_year": "1991, 1993",
+      "form_code": "Mẫu TP/HT 3 | Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "civil-status"
+        "birth",
+        "civil-status",
+        "signature"
       ],
       "occurrences": [
         {
@@ -3149,10 +4040,21 @@
           "status": "verified_sample",
           "source": "media_1796625275145_3df496b6.docx",
           "notes": "Kèm (Signed)"
+        },
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": ""
         }
       ],
       "notes": "Kèm (Signed)",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx; dec17_gks_1991_tpht2"
     },
     {
       "id": "tpht3-nguoi-me-mother",
@@ -3224,15 +4126,19 @@
       "en": "Parents' records",
       "doc_types": [
         "BS",
+        "GKS_1991",
         "TP/HT 3"
       ],
-      "doc_year": "1993",
-      "form_code": "Mẫu TP/HT 3",
-      "form_variant": "TP/HT 3 (1993)",
+      "doc_year": "1991, 1993",
+      "form_code": "Mẫu TP/HT 3 | Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Dùng chung 2 biểu mẫu",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
-        "civil-status"
+        "birth",
+        "civil-status",
+        "personal-info",
+        "table-header"
       ],
       "occurrences": [
         {
@@ -3246,10 +4152,21 @@
           "status": "verified_sample",
           "source": "media_1796625275145_3df496b6.docx",
           "notes": "Tiêu đề bảng cha mẹ"
+        },
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": ""
         }
       ],
       "notes": "Tiêu đề bảng cha mẹ",
-      "source": "media_1796625275145_3df496b6.docx"
+      "source": "media_1796625275145_3df496b6.docx; dec17_gks_1991_tpht2"
     },
     {
       "id": "tpht3-t-l-chu-tich-pp-chairperson",
@@ -3365,468 +4282,6 @@
       ],
       "notes": "Ghi năm sinh của cha/mẹ trong ô Tuổi | Dòng tuổi (năm sinh) của cha/mẹ trên mẫu TP/HT 3.",
       "source": "media_1796625275145_3df496b6.docx; sample:gks_yenly_1995"
-    },
-    {
-      "id": "birt-viet-nam-cong-hoa",
-      "vi": "VIỆT NAM CỘNG HÒA",
-      "en": "REPUBLIC OF VIETNAM",
-      "doc_types": [
-        "THV_HT",
-        "TLKS_1970",
-        "TLKT"
-      ],
-      "tags": [
-        "ho-tich-cu",
-        "lich-su"
-      ],
-      "form_variant": "Hồ sơ hộ tịch trước 1975",
-      "doc_year": "1970",
-      "form_code": "TLKS_1970",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Quốc hiệu trên giấy tờ hộ tịch miền Nam trước năm 1975.",
-      "source": "batch-dec14/Pre1975_Civil_Status",
-      "occurrences": [
-        {
-          "doc_types": [
-            "THV_HT",
-            "TLKS_1970",
-            "TLKT"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Hồ sơ hộ tịch trước 1975",
-          "form_code": "TLKS_1970",
-          "doc_year": "1970",
-          "source": "batch-dec14/Pre1975_Civil_Status",
-          "notes": "Quốc hiệu trên giấy tờ hộ tịch miền Nam trước năm 1975."
-        }
-      ]
-    },
-    {
-      "id": "birt-trich-luc-bo-khai-sanh",
-      "vi": "TRÍCH LỤC BỘ KHAI SANH",
-      "en": "EXTRACT FROM THE BIRTH REGISTER",
-      "doc_types": [
-        "TLKS_1970"
-      ],
-      "tags": [
-        "ho-tich-cu",
-        "khai-sinh"
-      ],
-      "form_variant": "Mẫu VNCH 1955/1970",
-      "doc_year": "1970",
-      "form_code": "TLKS_1970",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tiêu đề Trích lục bộ khai sanh trước 1975.",
-      "source": "batch-dec14/Birth_Register_Extract_1970",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TLKS_1970"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mẫu VNCH 1955/1970",
-          "form_code": "TLKS_1970",
-          "doc_year": "1970",
-          "source": "batch-dec14/Birth_Register_Extract_1970",
-          "notes": "Tiêu đề Trích lục bộ khai sanh trước 1975."
-        }
-      ]
-    },
-    {
-      "id": "birt-vo-chanh-hay-vo-thu",
-      "vi": "Vợ chánh hay vợ thứ",
-      "en": "First or secondary wife",
-      "doc_types": [
-        "GKS_1964",
-        "TLKS_1970"
-      ],
-      "tags": [
-        "ho-tich-cu",
-        "khai-sinh"
-      ],
-      "form_variant": "Mẫu VNCH 1955-1970",
-      "doc_year": "1970",
-      "form_code": "TLKS_1970",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Trường đặc thù trên giấy khai sinh trước 1975.",
-      "source": "batch-dec14/Birth_Register_Extract_1970",
-      "occurrences": [
-        {
-          "doc_types": [
-            "GKS_1964",
-            "TLKS_1970"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mẫu VNCH 1955-1970",
-          "form_code": "TLKS_1970",
-          "doc_year": "1970",
-          "source": "batch-dec14/Birth_Register_Extract_1970",
-          "notes": "Trường đặc thù trên giấy khai sinh trước 1975."
-        }
-      ]
-    },
-    {
-      "id": "birt-trich-y-trong-bo",
-      "vi": "TRÍCH Y TRONG BỘ",
-      "en": "A TRUE EXTRACT FROM THE ORIGINAL",
-      "doc_types": [
-        "TLKS_1970"
-      ],
-      "tags": [
-        "chung-thuc",
-        "ho-tich-cu"
-      ],
-      "form_variant": "Mẫu VNCH 1970",
-      "doc_year": "1970",
-      "form_code": "TLKS_1970",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Xác nhận trích y trong bộ khai sanh.",
-      "source": "batch-dec14/Birth_Register_Extract_1970",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TLKS_1970"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mẫu VNCH 1970",
-          "form_code": "TLKS_1970",
-          "doc_year": "1970",
-          "source": "batch-dec14/Birth_Register_Extract_1970",
-          "notes": "Xác nhận trích y trong bộ khai sanh."
-        }
-      ]
-    },
-    {
-      "id": "birt-mien-kien-thi-cua-xa-truong-va-thi-thuc-cua-",
-      "vi": "Miễn Kiến Thị của Xã Trưởng và Thị Thực của Quận Trưởng",
-      "en": "Exempt from the endorsement of the Commune Chief and the authentication of the District Chief",
-      "doc_types": [
-        "TLKS_1970"
-      ],
-      "tags": [
-        "chung-thuc",
-        "ho-tich-cu"
-      ],
-      "form_variant": "Mẫu VNCH 1970 (CV 4366/BNV/HC/29)",
-      "doc_year": "1970",
-      "form_code": "TLKS_1970",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Ghi chú miễn kiến thị/thị thực trên trích lục khai sanh 1970.",
-      "source": "batch-dec14/Birth_Register_Extract_1970",
-      "occurrences": [
-        {
-          "doc_types": [
-            "TLKS_1970"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mẫu VNCH 1970 (CV 4366/BNV/HC/29)",
-          "form_code": "TLKS_1970",
-          "doc_year": "1970",
-          "source": "batch-dec14/Birth_Register_Extract_1970",
-          "notes": "Ghi chú miễn kiến thị/thị thực trên trích lục khai sanh 1970."
-        }
-      ]
-    },
-    {
-      "id": "birt-trich-luc-van-kien-the-vi-ho-tich-luu-tru-ta",
-      "vi": "TRÍCH LỤC VĂN KIỆN THẾ VÌ HỘ TỊCH LƯU TRỮ TẠI PHÒNG LỤC SỰ",
-      "en": "EXTRACT OF DOCUMENT IN LIEU OF CIVIL STATUS ARCHIVED AT THE COURT CLERK'S OFFICE",
-      "doc_types": [
-        "THV_HT"
-      ],
-      "tags": [
-        "ho-tich-cu",
-        "khai-sinh"
-      ],
-      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
-      "doc_year": "1973",
-      "form_code": "TV",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tiêu đề trích lục văn kiện thế vì khai sanh tại Tòa sơ thẩm.",
-      "source": "batch-dec14/Substitute_Civil_Status_1973",
-      "occurrences": [
-        {
-          "doc_types": [
-            "THV_HT"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
-          "form_code": "TV",
-          "doc_year": "1973",
-          "source": "batch-dec14/Substitute_Civil_Status_1973",
-          "notes": "Tiêu đề trích lục văn kiện thế vì khai sanh tại Tòa sơ thẩm."
-        }
-      ]
-    },
-    {
-      "id": "birt-toa-so-tham",
-      "vi": "TÒA SƠ THẨM",
-      "en": "COURT OF FIRST INSTANCE",
-      "doc_types": [
-        "THV_HT"
-      ],
-      "tags": [
-        "ho-tich-cu",
-        "toa-an"
-      ],
-      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
-      "doc_year": "1973",
-      "form_code": "TV",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tòa Sơ thẩm lưu trữ văn kiện thế vì hộ tịch.",
-      "source": "batch-dec14/Substitute_Civil_Status_1973",
-      "occurrences": [
-        {
-          "doc_types": [
-            "THV_HT"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
-          "form_code": "TV",
-          "doc_year": "1973",
-          "source": "batch-dec14/Substitute_Civil_Status_1973",
-          "notes": "Tòa Sơ thẩm lưu trữ văn kiện thế vì hộ tịch."
-        }
-      ]
-    },
-    {
-      "id": "birt-phong-luc-su",
-      "vi": "PHÒNG LỤC SỰ",
-      "en": "COURT CLERK'S OFFICE",
-      "doc_types": [
-        "THV_HT"
-      ],
-      "tags": [
-        "ho-tich-cu",
-        "toa-an"
-      ],
-      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
-      "doc_year": "1973",
-      "form_code": "TV",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Phòng Lục sự Tòa Sơ thẩm.",
-      "source": "batch-dec14/Substitute_Civil_Status_1973",
-      "occurrences": [
-        {
-          "doc_types": [
-            "THV_HT"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
-          "form_code": "TV",
-          "doc_year": "1973",
-          "source": "batch-dec14/Substitute_Civil_Status_1973",
-          "notes": "Phòng Lục sự Tòa Sơ thẩm."
-        }
-      ]
-    },
-    {
-      "id": "birt-chanh-luc-su",
-      "vi": "CHÁNH LỤC SỰ",
-      "en": "CHIEF CLERK",
-      "doc_types": [
-        "THV_HT"
-      ],
-      "tags": [
-        "chuc-danh",
-        "toa-an"
-      ],
-      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
-      "doc_year": "1973",
-      "form_code": "TV",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Chức danh Chánh Lục sự ký trích lục văn kiện thế vì.",
-      "source": "batch-dec14/Substitute_Civil_Status_1973",
-      "occurrences": [
-        {
-          "doc_types": [
-            "THV_HT"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1973",
-          "form_code": "TV",
-          "doc_year": "1973",
-          "source": "batch-dec14/Substitute_Civil_Status_1973",
-          "notes": "Chức danh Chánh Lục sự ký trích lục văn kiện thế vì."
-        }
-      ]
-    },
-    {
-      "id": "birt-giay-the-khai-sanh",
-      "vi": "Giấy thế khai sanh",
-      "en": "Substitute Birth Certificate",
-      "doc_types": [
-        "THV_HT"
-      ],
-      "tags": [
-        "ho-tich-cu",
-        "khai-sinh"
-      ],
-      "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
-      "doc_year": "1954",
-      "form_code": "TV",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Văn kiện thế vì khai sanh khi bộ sanh bị tiêu hủy.",
-      "source": "batch-dec14/Substitute_Civil_Status_1973",
-      "occurrences": [
-        {
-          "doc_types": [
-            "THV_HT"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Tòa Sơ thẩm Ba Xuyên 1954/1973",
-          "form_code": "TV",
-          "doc_year": "1954",
-          "source": "batch-dec14/Substitute_Civil_Status_1973",
-          "notes": "Văn kiện thế vì khai sanh khi bộ sanh bị tiêu hủy."
-        }
-      ]
-    },
-    {
-      "id": "birt-ghi-chu-nhung-thay-doi-cai-chinh-ho-tich-xac",
-      "vi": "GHI CHÚ NHỮNG THAY ĐỔI, CẢI CHÍNH HỘ TỊCH; XÁC ĐỊNH LẠI DÂN TỘC; XÁC ĐỊNH LẠI GIỚI TÍNH; BỔ SUNG HỘ TỊCH TRONG GIẤY KHAI SINH",
-      "en": "NOTES ON CHANGES TO AND CORRECTIONS OF CIVIL STATUS INFORMATION; RE-DETERMINATION OF ETHNICITY; RE-DETERMINATION OF GENDER; ADDITIONAL INFORMATION IN THE BIRTH CERTIFICATE",
-      "doc_types": [
-        "BC",
-        "GKS_BACK"
-      ],
-      "tags": [
-        "cai-chinh-ho-tich",
-        "khai-sinh"
-      ],
-      "form_variant": "Mặt sau Giấy khai sinh",
-      "doc_year": "2008",
-      "form_code": "GKS_BACK",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Tiêu đề mặt sau Giấy khai sinh dùng ghi chú cải chính/bổ sung.",
-      "source": "batch-dec14/Birth_Cert_Back_2008",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BC",
-            "GKS_BACK"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mặt sau Giấy khai sinh",
-          "form_code": "GKS_BACK",
-          "doc_year": "2008",
-          "source": "batch-dec14/Birth_Cert_Back_2008",
-          "notes": "Tiêu đề mặt sau Giấy khai sinh dùng ghi chú cải chính/bổ sung."
-        }
-      ]
-    },
-    {
-      "id": "birt-ngay-thang-nam-ghi-chu",
-      "vi": "Ngày, tháng, năm ghi chú",
-      "en": "Date, month and year of notation",
-      "doc_types": [
-        "BC",
-        "GKS_BACK"
-      ],
-      "tags": [
-        "cai-chinh-ho-tich",
-        "khai-sinh"
-      ],
-      "form_variant": "Mặt sau Giấy khai sinh",
-      "doc_year": "2008",
-      "form_code": "GKS_BACK",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cột bảng mặt sau Giấy khai sinh.",
-      "source": "batch-dec14/Birth_Cert_Back_2008",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BC",
-            "GKS_BACK"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mặt sau Giấy khai sinh",
-          "form_code": "GKS_BACK",
-          "doc_year": "2008",
-          "source": "batch-dec14/Birth_Cert_Back_2008",
-          "notes": "Cột bảng mặt sau Giấy khai sinh."
-        }
-      ]
-    },
-    {
-      "id": "birt-noi-dung-ghi-chu",
-      "vi": "Nội dung ghi chú",
-      "en": "Contents of notation",
-      "doc_types": [
-        "BC",
-        "GKS_BACK"
-      ],
-      "tags": [
-        "cai-chinh-ho-tich",
-        "khai-sinh"
-      ],
-      "form_variant": "Mặt sau Giấy khai sinh",
-      "doc_year": "2008",
-      "form_code": "GKS_BACK",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cột bảng mặt sau Giấy khai sinh.",
-      "source": "batch-dec14/Birth_Cert_Back_2008",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BC",
-            "GKS_BACK"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mặt sau Giấy khai sinh",
-          "form_code": "GKS_BACK",
-          "doc_year": "2008",
-          "source": "batch-dec14/Birth_Cert_Back_2008",
-          "notes": "Cột bảng mặt sau Giấy khai sinh."
-        }
-      ]
-    },
-    {
-      "id": "birt-can-cu-ghi-chu",
-      "vi": "Căn cứ ghi chú",
-      "en": "Basis for notation",
-      "doc_types": [
-        "BC",
-        "GKS_BACK"
-      ],
-      "tags": [
-        "cai-chinh-ho-tich",
-        "khai-sinh"
-      ],
-      "form_variant": "Mặt sau Giấy khai sinh",
-      "doc_year": "2008",
-      "form_code": "GKS_BACK",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "notes": "Cột bảng mặt sau Giấy khai sinh.",
-      "source": "batch-dec14/Birth_Cert_Back_2008",
-      "occurrences": [
-        {
-          "doc_types": [
-            "BC",
-            "GKS_BACK"
-          ],
-          "status": "verified_sample",
-          "form_variant": "Mặt sau Giấy khai sinh",
-          "form_code": "GKS_BACK",
-          "doc_year": "2008",
-          "source": "batch-dec14/Birth_Cert_Back_2008",
-          "notes": "Cột bảng mặt sau Giấy khai sinh."
-        }
-      ]
     }
   ]
 }

@@ -495,6 +495,74 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "gckh-04-2006-qd-so-01-2006-qd-btp-xbtp-04-2006-decision-no",
+      "vi": "04/2006 (QĐ số: 01/2006/QĐ-BTP) XBTP",
+      "en": "04/2006 (Decision No.: 01/2006/QĐ-BTP) XBTP",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2006, 2007",
+      "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "form-code",
+        "legal-basis",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+          "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2006, 2007",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gkh_2006",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gkh_2006"
+    },
+    {
+      "id": "gckh-can-bo-tu-phap-ho-tich-justice-and-civil-st",
+      "vi": "Cán bộ Tư pháp hộ tịch",
+      "en": "Justice and Civil Status Officer",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2006, 2007",
+      "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "marriage",
+        "print-ready",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+          "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2006, 2007",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gkh_2006",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gkh_2006"
+    },
+    {
       "id": "gckh-chong-ky-ghi-ro-ho-ten-husband-signature-su",
       "vi": "Chồng (Ký, ghi rõ họ tên)",
       "en": "Husband (Signature, surname, middle name, and first name)",
@@ -528,6 +596,72 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-chu-ky-cua-chong-husband-s-signature",
+      "vi": "Chữ ký của chồng",
+      "en": "Husband's Signature",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2006, 2007",
+      "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "marriage",
+        "print-ready",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+          "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2006, 2007",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gkh_2006",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gkh_2006"
+    },
+    {
+      "id": "gckh-chu-ky-cua-vo-wife-s-signature",
+      "vi": "Chữ ký của vợ",
+      "en": "Wife's Signature",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2006, 2007",
+      "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "marriage",
+        "print-ready",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+          "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2006, 2007",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gkh_2006",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gkh_2006"
     },
     {
       "id": "gckh-dan-toc-chong-ethnic-group",
@@ -645,6 +779,39 @@
       "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
+      "id": "gckh-ho-chieu-so-number-do-place-cap-ngay-date-passport-no-number-i",
+      "vi": "Hộ chiếu số {number}, do {place} cấp ngày {date}",
+      "en": "Passport No. {number}, issued by {place} on {date}",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GCKH (2026)",
+      "form_variant": "Giấy tờ tùy thân (Hộ chiếu nước ngoài)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "identity",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy tờ tùy thân (Hộ chiếu nước ngoài)",
+          "form_code": "Mẫu GCKH (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec17_civil_status_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_civil_status_2026"
+    },
+    {
       "id": "gckh-ho-va-ten-chong-surname-middle-name-",
       "vi": "Họ và tên chồng",
       "en": "Surname, middle name, and first name of the Husband",
@@ -711,6 +878,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-mau-btp-ht-2006-kh-1-form-btp-ht-2006-kh",
+      "vi": "Mẫu BTP/HT-2006-KH.1",
+      "en": "Form BTP/HT-2006-KH.1",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2006, 2007",
+      "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "form-code",
+        "header",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+          "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2006, 2007",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gkh_2006",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gkh_2006"
     },
     {
       "id": "gckh-ngay-dang-ky-date-of-registration",
@@ -1051,6 +1252,39 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "gckh-quoc-tich-hoa-ky-nationality-american",
+      "vi": "Quốc tịch: Hoa Kỳ",
+      "en": "Nationality: American",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GCKH (2026)",
+      "form_variant": "Giấy chứng nhận kết hôn có yếu tố nước ngoài (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn có yếu tố nước ngoài (2026)",
+          "form_code": "Mẫu GCKH (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec17_civil_status_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_civil_status_2026"
+    },
+    {
       "id": "gckh-quyen-so-book-no",
       "vi": "Quyển số: ...",
       "en": "Book No.: ...",
@@ -1116,6 +1350,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-so-giay-cmnd-ho-chieu-id-card-passport-no",
+      "vi": "Số Giấy CMND/Hộ chiếu",
+      "en": "ID Card/Passport no.",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2006, 2007",
+      "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+      "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "identity",
+        "marriage",
+        "print-ready"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn bản chính (Mẫu BTP/HT-2006-KH.1)",
+          "form_code": "Mẫu BTP/HT-2006-KH.1 (QĐ 01/2006/QĐ-BTP)",
+          "doc_year": "2006, 2007",
+          "status": "verified_sample",
+          "source": "dec17_hs_ic_gkh_2006",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_hs_ic_gkh_2006"
     },
     {
       "id": "gckh-so-no",
@@ -1184,6 +1452,1667 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qd-ly-ho-1-cong-nhan-su-thuan-tinh-ly-hon-giua-1-to-acknowledge-the",
+      "vi": "1. Công nhận sự thuận tình ly hôn giữa:",
+      "en": "1. To acknowledge the consensual divorce between:",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-2-cong-nhan-su-thoa-thuan-cua-cac-duong-su-2-to-acknowledge-the",
+      "vi": "2. Công nhận sự thỏa thuận của các đương sự:",
+      "en": "2. To acknowledge the agreements of the litigants:",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-3-su-thoa-thuan-cua-cac-duong-su-cu-the-nhu-sau-3-the-agreements-of",
+      "vi": "3. Sự thỏa thuận của các đương sự cụ thể như sau:",
+      "en": "3. The agreements of the litigants were specifically as follows:",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-an-phi-hon-nhan-gia-dinh-so-tham-first-instance-court",
+      "vi": "án phí hôn nhân gia đình sơ thẩm",
+      "en": "first-instance court fee for the marriage and family case",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "finance",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-bi-don-defendant",
+      "vi": "Bị đơn",
+      "en": "Defendant",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-label",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-bien-ban-ghi-nhan-su-tu-nguyen-ly-hon-va-hoa-gia-minutes-of-the-ackno",
+      "vi": "Biên bản ghi nhận sự tự nguyện ly hôn và hòa giải thành",
+      "en": "Minutes of the acknowledgment of the consensual divorce and successful conciliation",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "marriage",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-bien-lai-thu-tam-ung-an-phi-le-phi-toa-an-receipt-for-advance",
+      "vi": "Biên lai thu tạm ứng án phí, lệ phí Tòa án",
+      "en": "Receipt for Advance Payment of Court Fees and Charges",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-bo-luat-to-tung-dan-su-da-sua-doi-bo-sung-nam-20-civil-procedure-code",
+      "vi": "Bộ luật Tố tụng dân sự (đã sửa đổi, bổ sung năm 2011)",
+      "en": "Civil Procedure Code (as amended and supplemented in 2011)",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-cac-duong-su-litigants",
+      "vi": "Các đương sự",
+      "en": "Litigants",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-label",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-can-cu-vao-bien-ban-ghi-nhan-su-tu-nguyen-ly-hon-based-on-the-minutes",
+      "vi": "Căn cứ vào Biên bản ghi nhận sự tự nguyện ly hôn và hòa giải thành ngày {date} về việc các đương sự đã thật sự tự nguyện ly hôn và thỏa thuận được với nhau về việc giải quyết toàn bộ vụ án về hôn nhân và gia đình thụ lý số: {number} ngày {period},",
+      "en": "Based on the Minutes of the acknowledgment of the consensual divorce and successful conciliation dated {date} on the fact that the litigants have actually consensually divorced and reached an agreement on the completed settlement of the accepted case on marriage and family No. {number} dated {period},",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "legal-basis",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": "Placeholder {period} represents the case acceptance date."
+        }
+      ],
+      "notes": "Placeholder {period} represents the case acceptance date.",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-can-cu-vao-dieu-187-va-dieu-188-cua-bo-luat-to-t-pursuant-to-articles",
+      "vi": "Căn cứ vào Điều 187 và Điều 188 của Bộ luật Tố tụng dân sự (đã sửa đổi, bổ sung năm 2011);",
+      "en": "Pursuant to Articles 187 and 188 of the Civil Procedure Code (as amended and supplemented in 2011);",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-can-cu-vao-dieu-26-luat-thi-hanh-an-dan-su-pursuant-to-article",
+      "vi": "Căn cứ vào Điều 26 Luật Thi hành án dân sự;",
+      "en": "Pursuant to Article 26 of the Law on Civil Judgment Enforcement;",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-can-cu-vao-dieu-90-cua-luat-hon-nhan-va-gia-dinh-pursuant-to-articles",
+      "vi": "Căn cứ vào Điều 90 của Luật Hôn nhân và Gia đình năm 2000;",
+      "en": "Pursuant to Articles 90 of the Law on Marriage and Family 2000;",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-can-cu-vao-phap-lenh-an-phi-le-phi-toa-an-pursuant-to-the-ordi",
+      "vi": "Căn cứ vào Pháp lệnh án phí, lệ phí Tòa án;",
+      "en": "Pursuant to the Ordinance on Court Fees and Charges;",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "finance",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-cap-duong-nuoi-con-child-support",
+      "vi": "cấp dưỡng nuôi con",
+      "en": "child support",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "finance",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-chi-cuc-thi-hanh-an-dan-su-civil-judgment-enfor",
+      "vi": "Chi cục Thi hành án dân sự",
+      "en": "Civil Judgment Enforcement Sub-department",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "header",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-co-hieu-luc-de-thi-hanh-the-decision-has-tak",
+      "vi": "CÓ HIỆU LỰC ĐỂ THI HÀNH",
+      "en": "THE DECISION HAS TAKEN LEGAL EFFECT",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "seal",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": "Rectangular ink stamp in left margin of court decision."
+        }
+      ],
+      "notes": "Rectangular ink stamp in left margin of court decision.",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-da-het-thoi-han-bay-ngay-ke-tu-ngay-lap-bien-ban-after-the-period-of",
+      "vi": "Đã hết thời hạn bảy ngày, kể từ ngày lập biên bản ghi nhận sự tự nguyện ly hôn và hòa giải thành, không có đương sự nào thay đổi ý kiến về sự thỏa thuận đó.",
+      "en": "After the period of seven days since the date of preparation of the Minutes of acknowledgement of a consensual divorce and successful reconciliation; both litigants had no changes in their minds about the aforesaid agreements.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-hai-ben-tu-thoa-thuan-khong-yeu-cau-toa-an-giai--both-parties-have-re",
+      "vi": "Hai bên tự thỏa thuận, không yêu cầu Tòa án giải quyết.",
+      "en": "Both parties have reached their own agreement and do not request the Court to resolve the matter.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-hoa-giai-thanh-successful-conciliat",
+      "vi": "hòa giải thành",
+      "en": "successful conciliation",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "marriage",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-khang-cao-khang-nghi-theo-thu-tuc-phuc-tham-appeal-or-protest-ac",
+      "vi": "kháng cáo, kháng nghị theo thủ tục phúc thẩm",
+      "en": "appeal or protest according to appellate procedures",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-luat-hon-nhan-va-gia-dinh-nam-2000-law-on-marriage-and",
+      "vi": "Luật Hôn nhân và Gia đình năm 2000",
+      "en": "Law on Marriage and Family 2000",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-luat-thi-hanh-an-dan-su-law-on-civil-judgmen",
+      "vi": "Luật Thi hành án dân sự",
+      "en": "Law on Civil Judgment Enforcement",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-luu-vt-hs-archived-in-office-a",
+      "vi": "Lưu: VT, HS.",
+      "en": "Archived in Office and case files (...)",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "signature",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-muc-cap-duong-nuoi-con-amount-of-child-supp",
+      "vi": "mức cấp dưỡng nuôi con",
+      "en": "amount of child support",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "finance",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-name-chiu-an-phi-hon-nhan-gia-dinh-so-tham-la-am-name-shall-bear-the",
+      "vi": "{name} chịu án phí hôn nhân gia đình sơ thẩm là {amount}, nhưng được trừ vào số tiền tạm ứng án phí đã nộp theo Biên lai thu tạm ứng án phí, lệ phí Tòa án số {number} ngày {date} của {authority}.",
+      "en": "{name} shall bear the first-instance court fee for the marriage and family case in the amount of {amount}, which shall be deducted from the advance court fee already paid pursuant to Receipt No. {number} for Advance Payment of Court Fees and Charges dated {date}, issued by {authority}.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "finance",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-name-duoc-quyen-tham-nom-con-khong-ai-duoc-can-t-name-has-the-right-t",
+      "vi": "{name} được quyền thăm nom con, không ai được cản trở {name} thực hiện quyền này.",
+      "en": "{name} has the right to visit the child without hindrance from anyone.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-name-duoc-quyen-truc-tiep-nuoi-tre-document-sinh-name-shall-directly",
+      "vi": "{name} được quyền trực tiếp nuôi trẻ {document} sinh ngày {date}.",
+      "en": "{name} shall directly raise the common child named {document}, born on {date}.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": "Child custody clause; {document} represents child's name placeholder."
+        }
+      ],
+      "notes": "Child custody clause; {document} represents child's name placeholder.",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-nguoi-duoc-thi-hanh-an-dan-su-civil-judgment-credi",
+      "vi": "người được thi hành án dân sự",
+      "en": "civil judgment creditor",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-nguoi-phai-thi-hanh-an-dan-su-civil-judgment-debto",
+      "vi": "người phải thi hành án dân sự",
+      "en": "civil judgment debtor",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-nguoi-truc-tiep-nuoi-con-person-directly-rais",
+      "vi": "người trực tiếp nuôi con",
+      "en": "person directly raising the child",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-nguyen-don-plaintiff",
+      "vi": "Nguyên đơn",
+      "en": "Plaintiff",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-label",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-phap-lenh-an-phi-le-phi-toa-an-ordinance-on-court-f",
+      "vi": "Pháp lệnh án phí, lệ phí Tòa án",
+      "en": "Ordinance on Court Fees and Charges",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "finance",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-quyet-dinh-cong-nhan-thuan-tinh-ly-hon-va-su-tho-decision-on-the-ackn",
+      "vi": "QUYẾT ĐỊNH CÔNG NHẬN THUẬN TÌNH LY HÔN VÀ SỰ THỎA THUẬN CỦA CÁC ĐƯƠNG SỰ",
+      "en": "DECISION ON THE ACKNOWLEDGMENT OF A CONSENSUAL DIVORCE AND AGREEMENTS OF THE LITIGANTS",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "header",
+        "marriage",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-quyet-dinh-nay-co-hieu-luc-phap-luat-ngay-sau-kh-this-decision-takes",
+      "vi": "Quyết định này có hiệu lực pháp luật ngay sau khi được ban hành và không bị kháng cáo, kháng nghị theo thủ tục phúc thẩm.",
+      "en": "This Decision takes legal effect immediately after it is promulgated and is not subject to appeal or protest according to appellate procedures.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-so-number-qdst-hngd-no-number-qdst-hngd",
+      "vi": "Số: {number}/QĐST-HNGĐ",
+      "en": "No.: {number}/QDST-HNGD",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "header",
+        "placeholder",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-tham-phan-judge",
+      "vi": "Thẩm phán",
+      "en": "JUDGE",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "court",
+        "signature",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-thoi-hieu-thi-hanh-an-statute-of-limitatio",
+      "vi": "thời hiệu thi hành án",
+      "en": "statute of limitations for judgment enforcement",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-thu-ly-so-number-tlst-hngd-ngay-date-accepted-case-on-mar",
+      "vi": "thụ lý số: {number}/TLST-HNGĐ ngày {date}",
+      "en": "accepted case on marriage and family No. {number}/TLST-HNGD dated {date}",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "placeholder",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-thuan-tinh-ly-hon-consensual-divorce",
+      "vi": "thuận tình ly hôn",
+      "en": "consensual divorce",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "marriage",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-tien-tam-ung-an-phi-advance-court-fee",
+      "vi": "tiền tạm ứng án phí",
+      "en": "advance court fee",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-toa-an-nhan-dan-quan-number-people-s-court-of-di",
+      "vi": "TÒA ÁN NHÂN DÂN QUẬN {number}",
+      "en": "PEOPLE'S COURT OF DISTRICT {number}",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "header",
+        "placeholder",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-trong-truong-hop-quyet-dinh-duoc-thi-hanh-theo-d-in-the-event-that-th",
+      "vi": "Trong trường hợp quyết định được thi hành theo Điều 2 Luật Thi hành án dân sự thì người được thi hành án dân sự, người phải thi hành án dân sự có quyền thỏa thuận thi hành án, quyền yêu cầu thi hành án, tự nguyện thi hành án hoặc bị cưỡng chế thi hành án theo quy định tại các Điều 6, 7 và 9 Luật Thi hành án dân sự; thời hiệu thi hành án được thực hiện theo quy định tại Điều 30 Luật Thi hành án dân sự.",
+      "en": "In the event that the decision and judgment are enforced according to the provisions of Article 2 of the Law on Civil Judgment Enforcement, the civil judgment debtor and the civil judgment creditor have the right to agree on judgment enforcement, to request the enforcement of the judgment, to voluntarily comply with the judgment, or to be coerced to execute judgments according to the provisions of Articles 6, 7, and 9 of the Law on Civil Judgment Enforcement; the statute of limitations for judgment enforcement shall comply with the provisions of Article 30 of the Law on Civil Judgment Enforcement.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-ve-an-phi-in-terms-of-court-fe",
+      "vi": "Về án phí:",
+      "en": "In terms of Court fee:",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-label",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-ve-con-chung-in-terms-of-common-c",
+      "vi": "Về con chung:",
+      "en": "In terms of common child(ren):",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-ve-quan-he-hon-nhan-in-terms-of-marital",
+      "vi": "Về quan hệ hôn nhân:",
+      "en": "In terms of marital relationship:",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-ve-tai-san-chung-va-no-chung-in-terms-of-common-p",
+      "vi": "Về tài sản chung và nợ chung:",
+      "en": "In terms of common property and debts:",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-vi-loi-ich-cua-con-theo-yeu-cau-cua-mot-hoac-ca--for-the-benefits-of",
+      "vi": "Vì lợi ích của con, theo yêu cầu của một hoặc cả hai bên, Tòa án có thể quyết định thay đổi người trực tiếp nuôi con, mức cấp dưỡng nuôi con.",
+      "en": "For the benefits of the child, at the request of either or both parties, the Court may decide to change the person directly raising the child and the amount of child support.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-viec-thuan-tinh-ly-hon-va-thoa-thuan-cua-cac-duo-the-divorce-by-mutua",
+      "vi": "Việc thuận tình ly hôn và thỏa thuận của các đương sự được ghi trong Biên bản ghi nhận sự tự nguyện ly hôn và hòa giải thành ngày {date} là hoàn toàn tự nguyện và không trái pháp luật, không trái đạo đức xã hội.",
+      "en": "The divorce by mutual consent and the agreements of the litigants, as recorded in the minutes of the acknowledgment of consensual divorce and successful conciliation dated {date} were completely made by their free will, did not violate the law's prohibitions, and were not contrary to societal morality.",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-xet-thay-whereas",
+      "vi": "XÉT THẤY:",
+      "en": "WHEREAS:",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2013",
+      "form_code": "Mẫu QĐST-HNGĐ (2013)",
+      "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "header",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "Quyết định công nhận thuận tình ly hôn (2013)",
+          "form_code": "Mẫu QĐST-HNGĐ (2013)",
+          "doc_year": "2013",
+          "status": "verified_sample",
+          "source": "dec17_qd_ly_hon_2013",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_qd_ly_hon_2013"
     },
     {
       "id": "tlkh-dang-ky-ket-hon-tai-place-of-marriage-re",

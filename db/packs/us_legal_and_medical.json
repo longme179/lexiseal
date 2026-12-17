@@ -3,6 +3,2455 @@
   "name": "Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE)",
   "entries": [
     {
+      "id": "us-marri-ban-sao-chung-thuc-ho-so-ho-tich-certified-copy-of-vi",
+      "vi": "BẢN SAO CHỨNG THỰC HỒ SƠ HỘ TỊCH",
+      "en": "CERTIFIED COPY OF VITAL RECORDS",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "copy-status",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ban-sao-nay-khong-co-gia-tri-neu-khong-duoc-lap--this-copy-not-valid",
+      "vi": "Bản sao này không có giá trị nếu không được lập trên mẫu có đường viền chạm khắc có con dấu và chữ ký của Lục sự – Cơ quan Đăng ký Hồ sơ",
+      "en": "This copy not valid unless prepared on engraved border displaying seal and signature of Clerk-Recorder.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "clause",
+        "copy-status",
+        "seal"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ban-tuyen-the-affidavit",
+      "vi": "BẢN TUYÊN THỆ",
+      "en": "AFFIDAVIT",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-cac-ben-da-cung-cap-cho-toi-bang-chung-thoa-dang-the-parties-proved-t",
+      "vi": "CÁC BÊN ĐÃ CUNG CẤP CHO TÔI BẰNG CHỨNG THỎA ĐÁNG ĐỂ XÁC MINH RẰNG HỌ ĐÚNG LÀ NHỮNG NGƯỜI NHƯ ĐÃ KHAI BÁO, ĐÃ TUYÊN BỐ RẰNG HỌ ĐÁP ỨNG TẤT CẢ CÁC ĐIỀU KIỆN THEO QUY ĐỊNH CỦA PHÁP LUẬT VÀ ĐÃ THANH TOÁN CÁC KHOẢN LỆ PHÍ THEO QUY ĐỊNH CỦA PHÁP LUẬT.",
+      "en": "THE PARTIES PROVED TO ME ON THE BASIS OF SATISFACTORY EVIDENCE TO BE THE PERSONS CLAIMED, HAVE DECLARED THAT THEY MEET ALL OF THE REQUIREMENTS OF THE LAW, AND HAVE PAID THE FEES PRESCRIBED BY LAW.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-cac-van-ban-chap-thuan-bat-buoc-va-ban-tuyen-the-required-consents-an",
+      "vi": "CÁC VĂN BẢN CHẤP THUẬN BẮT BUỘC VÀ BẢN TUYÊN THỆ CẦN THIẾT ĐỂ CẤP GIẤY PHÉP NÀY ĐÃ ĐƯỢC LƯU TRONG HỒ SƠ.",
+      "en": "REQUIRED CONSENTS AND AFFIDAVITS FOR THE ISSUANCE OF THIS LICENSE ARE ON FILE.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-cham-dut-quan-he-ban-doi-co-dang-ky-term-srdp",
+      "vi": "CHẤM DỨT QUAN HỆ BẠN ĐỜI CÓ ĐĂNG KÝ",
+      "en": "TERM SRDP",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": "Termination of State Registered Domestic Partnership (California)."
+        }
+      ],
+      "notes": "Termination of State Registered Domestic Partnership (California).",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chi-su-dung-muc-mau-dam-use-dark-ink-only",
+      "vi": "CHỈ SỬ DỤNG MỰC MÀU ĐẬM.",
+      "en": "USE DARK INK ONLY",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chu-ky-cua-luc-su-hoac-pho-luc-su-signature-of-clerk-o",
+      "vi": "CHỮ KÝ CỦA LỤC SỰ HOẶC PHÓ LỤC SỰ",
+      "en": "SIGNATURE OF CLERK OR DEPUTY CLERK",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "marriage",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chu-ky-cua-nguoi-cu-hanh-hon-le-signature-of-person",
+      "vi": "CHỮ KÝ CỦA NGƯỜI CỬ HÀNH HÔN LỄ",
+      "en": "SIGNATURE OF PERSON SOLEMNIZING MARRIAGE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "marriage",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chu-ky-cua-nguoi-duoc-ghi-tai-cac-muc-12a-12d-signature-of-person",
+      "vi": "CHỮ KÝ CỦA NGƯỜI ĐƯỢC GHI TẠI CÁC MỤC 12A–12D",
+      "en": "SIGNATURE OF PERSON LISTED IN FIELDS 12A-12D",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "marriage",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chu-ky-cua-nguoi-duoc-ghi-tai-cac-muc-1a-1d-signature-of-person",
+      "vi": "CHỮ KÝ CỦA NGƯỜI ĐƯỢC GHI TẠI CÁC MỤC 1A–1D",
+      "en": "SIGNATURE OF PERSON LISTED IN FIELDS 1A-1D",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "marriage",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chu-ky-cua-nguoi-lam-chung-ket-hon-signature-of-witness",
+      "vi": "CHỮ KÝ CỦA NGƯỜI LÀM CHỨNG KẾT HÔN",
+      "en": "SIGNATURE OF WITNESS",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "marriage",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chu-re-groom",
+      "vi": "Chú Rể",
+      "en": "Groom",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chuc-danh-official-title",
+      "vi": "CHỨC DANH",
+      "en": "OFFICIAL TITLE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chung-nhan-ho-tich-certification-of-vit",
+      "vi": "CHỨNG NHẬN HỘ TỊCH",
+      "en": "CERTIFICATION OF VITAL RECORD",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "header",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chung-toi-cung-cam-doan-rang-chung-toi-khong-bie-we-further-declare-t",
+      "vi": "CHÚNG TÔI CŨNG CAM ĐOAN RẰNG CHÚNG TÔI KHÔNG BIẾT CÓ BẤT KỲ TRỞ NGẠI PHÁP LÝ NÀO ĐỐI VỚI VIỆC KẾT HÔN HOẶC VIỆC CẤP GIẤY PHÉP KẾT HÔN.",
+      "en": "WE FURTHER DECLARE THAT NO LEGAL OBJECTION TO THE MARRIAGE NOR TO THE ISSUANCE OF A LICENSE IS KNOWN TO US.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chung-toi-nhung-nguoi-ky-ten-duoi-day-cam-doan-v-we-the-undersigned-d",
+      "vi": "CHÚNG TÔI, NHỮNG NGƯỜI KÝ TÊN DƯỚI ĐÂY, CAM ĐOAN VÀ CHỊU TRÁCH NHIỆM TRƯỚC PHÁP LUẬT VỀ HÀNH VI KHAI MAN THEO PHÁP LUẬT CỦA TIỂU BANG CALIFORNIA RẰNG CHÚNG TÔI HIỆN CHƯA KẾT HÔN VÀ CÁC THÔNG TIN NÊU TRÊN LÀ ĐÚNG SỰ THẬT VÀ CHÍNH XÁC THEO HIỂU BIẾT VÀ NIỀM TIN TỐT NHẤT CỦA CHÚNG TÔI.",
+      "en": "WE, THE UNDERSIGNED, DECLARE UNDER PENALTY OF PERJURY UNDER THE LAWS OF THE STATE OF CALIFORNIA THAT WE ARE UNMARRIED AND THAT THE FOREGOING INFORMATION IS TRUE AND CORRECT TO THE BEST OF OUR KNOWLEDGE AND BELIEF.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-chung-toi-xac-nhan-da-nhan-duoc-cac-thong-tin-th-we-acknowledge-recei",
+      "vi": "CHÚNG TÔI XÁC NHẬN ĐÃ NHẬN ĐƯỢC CÁC THÔNG TIN THEO YÊU CẦU TẠI ĐIỀU 358 BỘ LUẬT GIA ĐÌNH VÀ THEO ĐÂY NỘP ĐƠN XIN CẤP GIẤY PHÉP KẾT HÔN VÀ GIẤY CHỨNG NHẬN KẾT HÔN.",
+      "en": "WE ACKNOWLEDGE RECEIPT OF THE INFORMATION REQUIRED BY FAMILY CODE SECTION 358 AND HEREBY APPLY FOR A LICENSE AND CERTIFICATE OF MARRIAGE.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-co-dau-bride",
+      "vi": "Cô Dâu",
+      "en": "Bride",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-cu-hanh-hon-le-solemnize-the-marria",
+      "vi": "cử hành hôn lễ",
+      "en": "solemnize the marriage",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-cuoc-hon-nhan-quan-he-ban-doi-co-dang-ky-gan-nha-last-marriage-srdp-e",
+      "vi": "CUỘC HÔN NHÂN/QUAN HỆ BẠN ĐỜI CÓ ĐĂNG KÝ GẦN NHẤT CHẤM DỨT DO",
+      "en": "LAST MARRIAGE/SRDP ENDED BY:",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-day-la-ban-sao-trung-thuc-va-chinh-xac-cua-van-b-this-is-a-true-and-e",
+      "vi": "Đây là bản sao trung thực và chính xác của văn bản đã được đăng ký chính thức và lưu hồ sơ tại {authority}.",
+      "en": "This is a true and exact reproduction of the document officially registered and placed on file in the {authority}.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "clause",
+        "notarization",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-dia-chi-gui-lai-giay-phep-ket-hon-da-hoan-tat-return-completed-mar",
+      "vi": "ĐỊA CHỈ GỬI LẠI GIẤY PHÉP KẾT HÔN ĐÃ HOÀN TẤT",
+      "en": "RETURN COMPLETED MARRIAGE LICENSE TO (INCLUDE ADDRESS):",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-dia-chi-thanh-pho-tieu-bang-quoc-gia-va-ma-zip-address-city-state-c",
+      "vi": "ĐỊA CHỈ, THÀNH PHỐ, TIỂU BANG/QUỐC GIA, VÀ MÃ ZIP",
+      "en": "ADDRESS, CITY, STATE/COUNTRY, AND ZIP CODE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-giao-phai-to-chuc-ton-giao-neu-la-giao-si-religious-denominati",
+      "vi": "GIÁO PHÁI/TỔ CHỨC TÔN GIÁO, NẾU LÀ GIÁO SĨ",
+      "en": "RELIGIOUS DENOMINATION (IF CLERGY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-giay-phep-ket-hon-license-to-marry",
+      "vi": "GIẤY PHÉP KẾT HÔN",
+      "en": "LICENSE TO MARRY",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-giay-phep-ket-hon-va-giay-chung-nhan-ket-hon-license-and-certific",
+      "vi": "GIẤY PHÉP KẾT HÔN VÀ GIẤY CHỨNG NHẬN KẾT HÔN",
+      "en": "LICENSE AND CERTIFICATE OF MARRIAGE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "header",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-het-han-sau-ngay-thang-ngay-nam-expires-after-mm-dd",
+      "vi": "HẾT HẠN SAU NGÀY (THÁNG/NGÀY/NĂM)",
+      "en": "EXPIRES AFTER (MM/DD/CCYY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ho-hien-tai-current-last",
+      "vi": "HỌ HIỆN TẠI",
+      "en": "CURRENT LAST",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ho-khi-sinh-neu-khac-voi-muc-1c-last-name-at-birth-i",
+      "vi": "HỌ KHI SINH (NẾU KHÁC VỚI MỤC 1C)",
+      "en": "LAST NAME AT BIRTH (IF DIFFERENT THAN 1C)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ho-ten-day-du-khi-sinh-cua-cha-me-full-birth-name-of-f",
+      "vi": "HỌ TÊN ĐẦY ĐỦ KHI SINH CỦA CHA/MẸ",
+      "en": "FULL BIRTH NAME OF FATHER/PARENT",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ho-ten-day-du-khi-sinh-cua-me-cha-full-birth-name-of-m",
+      "vi": "HỌ TÊN ĐẦY ĐỦ KHI SINH CỦA MẸ/CHA",
+      "en": "FULL BIRTH NAME OF MOTHER/PARENT",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ho-ten-dem-va-ho-moi-cua-nguoi-duoc-ghi-tai-cac--new-middle-and-last",
+      "vi": "HỌ TÊN ĐỆM VÀ HỌ MỚI CỦA NGƯỜI ĐƯỢC GHI TẠI CÁC MỤC 1A–1D (NẾU CÓ) SỬ DỤNG SAU KHI KẾT HÔN (XEM MẶT SAU ĐỂ BIẾT THÊM THÔNG TIN)",
+      "en": "NEW MIDDLE AND LAST NAME OF PERSON LISTED IN 1A-1D (IF ANY) FOR USE UPON SOLEMNIZATION OF THE MARRIAGE (SEE REVERSE FOR INFORMATION)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ho-ten-moi-sau-khi-ket-hon-neu-co-new-names-if-any",
+      "vi": "HỌ TÊN MỚI SAU KHI KẾT HÔN (NẾU CÓ)",
+      "en": "NEW NAMES (IF ANY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-huy-hon-annulment",
+      "vi": "HỦY HÔN",
+      "en": "ANNULMENT",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-khong-ap-dung-n-a",
+      "vi": "KHÔNG ÁP DỤNG",
+      "en": "N/A",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "enum"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-luc-su-co-quan-dang-ky-ho-so-clerk-recorder",
+      "vi": "LỤC SỰ – CƠ QUAN ĐĂNG KÝ HỒ SƠ",
+      "en": "CLERK-RECORDER",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "civil-status",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-luc-su-quan-local-registrar",
+      "vi": "LỤC SỰ QUẬN",
+      "en": "LOCAL REGISTRAR",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "civil-status",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-luu-y-le-ket-hon-phai-duoc-cu-hanh-tai-tieu-bang-note-the-marriage-ce",
+      "vi": "LƯU Ý: LỄ KẾT HÔN PHẢI ĐƯỢC CỬ HÀNH TẠI TIỂU BANG CALIFORNIA.",
+      "en": "NOTE: THE MARRIAGE CEREMONY MUST TAKE PLACE IN THE STATE OF CALIFORNIA.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ly-hon-disso",
+      "vi": "LY HÔN",
+      "en": "DISSO",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": "California VS-117 abbreviation for Dissolution of Marriage."
+        }
+      ],
+      "notes": "California VS-117 abbreviation for Dissolution of Marriage.",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ma-zip-zip-code",
+      "vi": "MÃ ZIP",
+      "en": "ZIP CODE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-moi-su-sua-doi-hoac-tay-xoa-deu-lam-vo-hieu-giay-any-alteration-or-er",
+      "vi": "MỌI SỰ SỬA ĐỔI HOẶC TẨY XÓA ĐỀU LÀM VÔ HIỆU GIẤY CHỨNG NHẬN NÀY",
+      "en": "ANY ALTERATION OR ERASURE VOIDS THIS CERTIFICATE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "clause",
+        "footnote"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ngay-cap-date-issued",
+      "vi": "NGÀY CẤP",
+      "en": "DATE ISSUED",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "copy-status",
+        "date-time",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ngay-cap-thang-ngay-nam-issue-date-mm-dd-ccy",
+      "vi": "NGÀY CẤP (THÁNG/NGÀY/NĂM)",
+      "en": "ISSUE DATE (MM/DD/CCYY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ngay-cham-dut-thang-ngay-nam-date-ended-mm-dd-ccy",
+      "vi": "NGÀY CHẤM DỨT (THÁNG/NGÀY/NĂM)",
+      "en": "DATE ENDED (MM/DD/CCYY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ngay-duoc-tiep-nhan-de-dang-ky-date-accepted-for-re",
+      "vi": "NGÀY ĐƯỢC TIẾP NHẬN ĐỂ ĐĂNG KÝ",
+      "en": "DATE ACCEPTED FOR REGISTRATION",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "date-time",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ngay-ket-hon-thang-ngay-nam-date-of-marriage-mm",
+      "vi": "NGÀY KẾT HÔN (THÁNG/NGÀY/NĂM)",
+      "en": "DATE OF MARRIAGE (MM/DD/CCYY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ngay-sinh-thang-ngay-nam-date-of-birth-mm-dd",
+      "vi": "NGÀY SINH (THÁNG/NGÀY/NĂM)",
+      "en": "DATE OF BIRTH (MM/DD/CCYY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "field-label",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-nguoi-lam-chung-ket-hon-bat-buoc-co-mot-nguoi-to-witness-es-one-requi",
+      "vi": "NGƯỜI LÀM CHỨNG KẾT HÔN (BẮT BUỘC CÓ MỘT NGƯỜI, TỐI ĐA HAI NGƯỜI)",
+      "en": "WITNESS(ES) (ONE REQUIRED, NO MORE THAN TWO ALLOWED)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-nguoi-thu-hai-second-person-data",
+      "vi": "NGƯỜI THỨ HAI",
+      "en": "SECOND PERSON DATA",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-nguoi-thu-nhat-first-person-data",
+      "vi": "NGƯỜI THỨ NHẤT",
+      "en": "FIRST PERSON DATA",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-phai-ro-rang-de-doc-khong-duoc-tay-xoa-dung-but--must-be-legible-make",
+      "vi": "PHẢI RÕ RÀNG, DỄ ĐỌC – KHÔNG ĐƯỢC TẨY XÓA, DÙNG BÚT XÓA HOẶC CÓ BẤT KỲ SỬA ĐỔI NÀO KHÁC.",
+      "en": "MUST BE LEGIBLE - MAKE NO ERASURES, WHITEOUTS, OR OTHER ALTERATIONS",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "header",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-qua-doi-death",
+      "vi": "QUA ĐỜI",
+      "en": "DEATH",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-quan-cap-county-of-issue",
+      "vi": "QUẬN CẤP",
+      "en": "COUNTY OF ISSUE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-quan-noi-ket-hon-county-of-marriage",
+      "vi": "QUẬN NƠI KẾT HÔN",
+      "en": "COUNTY OF MARRIAGE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-so-cuoc-hon-nhan-quan-he-ban-doi-co-dang-ky-truo-prev-marriages-srdp",
+      "vi": "SỐ CUỘC HÔN NHÂN/QUAN HỆ BẠN ĐỜI CÓ ĐĂNG KÝ TRƯỚC ĐÂY",
+      "en": "# PREV. MARRIAGES/SRDP",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-so-dang-ky-dia-phuong-local-registration-n",
+      "vi": "SỐ ĐĂNG KÝ ĐỊA PHƯƠNG",
+      "en": "LOCAL REGISTRATION NUMBER",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "field-label",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-so-giay-phep-ket-hon-marriage-license-num",
+      "vi": "SỐ GIẤY PHÉP KẾT HÔN",
+      "en": "MARRIAGE LICENSE NUMBER",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-so-ho-so-cua-tieu-bang-state-file-number",
+      "vi": "SỐ HỒ SƠ CỦA TIỂU BANG",
+      "en": "STATE FILE NUMBER",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "field-label",
+        "header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-so-y-te-cong-cong-california-ho-so-ho-tich-state-of-california",
+      "vi": "SỞ Y TẾ CÔNG CỘNG CALIFORNIA – HỒ SƠ HỘ TỊCH",
+      "en": "STATE OF CALIFORNIA, DEPARTMENT OF PUBLIC HEALTH, OFFICE OF VITAL RECORDS",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "header",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ten-dem-middle",
+      "vi": "TÊN ĐỆM",
+      "en": "MIDDLE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ten-first-name",
+      "vi": "TÊN",
+      "en": "FIRST NAME",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ten-luc-su-quan-name-of-county-clerk",
+      "vi": "TÊN LỤC SỰ QUẬN",
+      "en": "NAME OF COUNTY CLERK",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ten-nguoi-cu-hanh-hon-le-danh-may-hoac-in-ro-ran-name-of-person-solem",
+      "vi": "TÊN NGƯỜI CỬ HÀNH HÔN LỄ (ĐÁNH MÁY HOẶC IN RÕ RÀNG)",
+      "en": "NAME OF PERSON SOLEMNIZING MARRIAGE (TYPE OR PRINT CLEARLY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ten-nguoi-lam-chung-ket-hon-danh-may-hoac-viet-i-name-of-person-witne",
+      "vi": "TÊN NGƯỜI LÀM CHỨNG KẾT HÔN (ĐÁNH MÁY HOẶC VIẾT IN RÕ RÀNG)",
+      "en": "NAME OF PERSON WITNESSING MARRIAGE (TYPE OR PRINT CLEARLY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-ten-phai-giong-muc-1a-first-must-be-same-a",
+      "vi": "TÊN – PHẢI GIỐNG MỤC 1A",
+      "en": "FIRST - MUST BE SAME AS 1A",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-thanh-pho-noi-ket-hon-city-town-of-marriag",
+      "vi": "THÀNH PHỐ NƠI KẾT HÔN",
+      "en": "CITY/TOWN OF MARRIAGE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-theo-day-giay-phep-va-su-cho-phep-duoc-cap-cho-b-authorization-and-li",
+      "vi": "THEO ĐÂY, GIẤY PHÉP VÀ SỰ CHO PHÉP ĐƯỢC CẤP CHO BẤT KỲ NGƯỜI NÀO ĐƯỢC PHÁP LUẬT ỦY QUYỀN HỢP LỆ THỰC HIỆN NGHI LỄ KẾT HÔN TRONG PHẠM VI TIỂU BANG CALIFORNIA ĐỂ CHÍNH THỨC CỬ HÀNH HÔN LỄ CHO NHỮNG NGƯỜI CÓ TÊN NÊU TRÊN.",
+      "en": "AUTHORIZATION AND LICENSE IS HEREBY GIVEN TO ANY PERSON DULY AUTHORIZED TO PERFORM A MARRIAGE CEREMONY WITHIN THE STATE OF CALIFORNIA TO SOLEMNIZE THE MARRIAGE OF THE ABOVE-NAMED PERSONS.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-tieu-bang-noi-sinh-neu-ngoai-hoa-ky-ghi-ten-quoc-state-of-birth-if-ou",
+      "vi": "TIỂU BANG NƠI SINH (NẾU NGOÀI HOA KỲ, GHI TÊN QUỐC GIA)",
+      "en": "STATE OF BIRTH (IF OUTSIDE U.S. ENTER COUNTRY)",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-tieu-bang-quoc-gia-noi-sinh-state-country-of-bir",
+      "vi": "TIỂU BANG/QUỐC GIA NƠI SINH",
+      "en": "STATE/COUNTRY OF BIRTH",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-tieu-bang-quoc-gia-state-country",
+      "vi": "TIỂU BANG/QUỐC GIA",
+      "en": "STATE/COUNTRY",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-toi-nguoi-ky-ten-duoi-day-bang-van-ban-nay-chung-i-the-undersigned-do",
+      "vi": "TÔI, NGƯỜI KÝ TÊN DƯỚI ĐÂY, BẰNG VĂN BẢN NÀY CHỨNG NHẬN RẰNG CÁC BÊN CÓ TÊN NÊU TRÊN DỰ ĐỊNH KẾT HÔN ĐÃ ĐÍCH THÂN CÓ MẶT TRƯỚC TÔI; HOẶC NGƯỜI THỰC HIỆN NGHI LỄ KẾT HÔN ĐÃ ĐÍCH THÂN CÓ MẶT TRƯỚC TÔI VÀ XUẤT TRÌNH BẢN TUYÊN THỆ CÓ CHỮ KÝ CỦA CÁC BÊN DỰ ĐỊNH KẾT HÔN, TRONG ĐÓ TUYÊN BỐ RẰNG MỘT HOẶC CẢ HAI BÊN KHÔNG THỂ TRỰC TIẾP CÓ MẶT VÌ LÝ DO THỂ CHẤT VÀ GIẢI TRÌNH LÝ DO TƯƠNG ỨNG, PHÙ HỢP VỚI ĐIỀU 426 BỘ LUẬT GIA ĐÌNH.",
+      "en": "I, THE UNDERSIGNED, DO HEREBY CERTIFY THAT THE ABOVE-NAMED PARTIES TO BE MARRIED HAVE PERSONALLY APPEARED BEFORE ME, OR THE PERSON PERFORMING THE CEREMONY HAS PERSONALLY APPEARED BEFORE ME AND PRESENTED AN AFFIDAVIT SIGNED BY THE PARTIES TO BE MARRIED DECLARING THAT ONE OR BOTH OF THE PARTIES ARE PHYSICALLY UNABLE TO APPEAR AND EXPLAINING THE REASONS THEREFOR IN ACCORDANCE WITH FAMILY CODE SECTION 426.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": "Printed form cites Family Code Section 426 (DOC draft had typo 420; standardized to 426 per original PDF)."
+        }
+      ],
+      "notes": "Printed form cites Family Code Section 426 (DOC draft had typo 420; standardized to 426 per original PDF).",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-toi-nguoi-ky-ten-duoi-day-tuyen-bo-duoi-hinh-pha-i-the-undersigned-de",
+      "vi": "TÔI, NGƯỜI KÝ TÊN DƯỚI ĐÂY, TUYÊN BỐ DƯỚI HÌNH PHẠT VỀ TỘI KHAI MAN THEO PHÁP LUẬT CỦA TIỂU BANG CALIFORNIA RẰNG CÁC BÊN CÓ TÊN NÊU TRÊN ĐÃ ĐƯỢC TÔI CỬ HÀNH HÔN LỄ THEO PHÁP LUẬT CỦA TIỂU BANG CALIFORNIA.",
+      "en": "I, THE UNDERSIGNED, DECLARE UNDER PENALTY OF PERJURY UNDER THE LAWS OF THE STATE OF CALIFORNIA, THAT THE ABOVE-NAMED PARTIES WERE JOINED BY ME IN MARRIAGE IN ACCORDANCE WITH THE LAWS OF THE STATE OF CALIFORNIA.",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-tuyen-bo-duoi-hinh-phat-ve-toi-khai-man-declare-under-penalt",
+      "vi": "tuyên bố dưới hình phạt về tội khai man",
+      "en": "declare under penalty of perjury",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "legal-basis",
+        "marriage"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
+      "id": "us-marri-xac-nhan-cua-nguoi-cu-hanh-hon-le-certification-of-per",
+      "vi": "XÁC NHẬN CỦA NGƯỜI CỬ HÀNH HÔN LỄ",
+      "en": "CERTIFICATION OF PERSON SOLEMNIZING MARRIAGE",
+      "doc_types": [
+        "US_MARRIAGE_CA"
+      ],
+      "doc_year": "2020",
+      "form_code": "VS-117 (01/01/2010)",
+      "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "marriage",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_MARRIAGE_CA"
+          ],
+          "form_variant": "California License and Certificate of Marriage (Orange County, VS-117)",
+          "form_code": "VS-117 (01/01/2010)",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "dec17_us_marriage_ca_vs117",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec17_us_marriage_ca_vs117"
+    },
+    {
       "id": "usmed-ban-sao-chung-thuc-ho-so-ket-hon-certified-copy-of-ma",
       "vi": "Bản sao Chứng thực Hồ sơ Kết hôn",
       "en": "Certified Copy of Marriage Record",
