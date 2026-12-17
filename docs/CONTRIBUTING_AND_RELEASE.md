@@ -2,12 +2,13 @@
 
 ## 1. Local Development Loop
 
-1. Edit Go (`main.go`, `store.go`, `unicode_vi.go`), Python (`app.py`), UI (`static/index.html`), or database (`db/`).
+1. Edit Go (`main.go`, `store.go`, `unicode_vi.go`), Python (`app.py`), UI (`static/index.html`, `static/styles.css`, `static/app.js`), or database (`db/` via `scripts/ingest_batch.py`).
 2. Run the full verification suite:
    ```bash
    python3 scripts/validate_db.py db
-   go test -v ./...
+   go test -count=1 -race ./...
    python3 -m unittest discover -s tests -v
+   node tests/test_static_js.mjs
    python3 scripts/build_web.py
    ```
 3. Manual smoke checks:
@@ -54,7 +55,8 @@ Combines `lexiseal-darwin-amd64` and `lexiseal-darwin-arm64` into a big-endian M
 
 ## 5. Release Checklist
 
+- [ ] Bump `VERSION` (and fallback version string in `static/index.html`).
 - [ ] `python3 scripts/validate_db.py db` passes with 0 errors.
-- [ ] `go test -v ./...`, `python3 -m unittest discover -s tests -v`, and `python3 scripts/build_web.py` pass.
+- [ ] `go test -count=1 -race ./...`, `python3 -m unittest discover -s tests -v`, `node tests/test_static_js.mjs`, and `python3 scripts/build_web.py` pass.
 - [ ] `bash scripts/build_release.sh` completes and `(cd dist && sha256sum -c SHA256SUMS.txt)` is 7/7 OK.
 - [ ] Tag `vX.Y.Z` created and pushed to trigger CI release.

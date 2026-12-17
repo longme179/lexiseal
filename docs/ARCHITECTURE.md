@@ -2,9 +2,9 @@
 
 ## 1. Dual-Mode & Layered Storage Design
 
-LexiSeal operates in **two runtime modes** sharing a single `static/index.html` UI:
+LexiSeal operates in **two runtime modes** sharing a single strict-CSP frontend (`static/index.html`, `static/styles.css`, `static/app.js`):
 1. **Local Binary / Server Mode** (Go binary or `python3 app.py`): Probes `GET /api/health` on startup and routes all search, CRUD, toggle, and import/export requests to `/api/*`.
-2. **Vercel Static Web Mode** (deployed from `web_dist/`): When `/api/health` is unavailable, `static/index.html` loads `/db/manifest.json` and `/db/packs/*.json` directly, runs exact-parity JS search/ranking, and persists user edits, custom packs, and `overrides.json` via the browser **File System Access API** (`window.showDirectoryPicker`) or `localStorage` fallback.
+2. **Vercel Static Web Mode** (deployed from `web_dist/`): `scripts/build_web.py` injects `<meta name="lexiseal-runtime" content="static" />` and `<meta name="lexiseal-version" ... />` so Static Web Mode skips `/api/health` completely (zero 404s), loads `/db/manifest.json` and `/db/packs/*.json` with `cache: "no-cache"` (honoring ETag/`must-revalidate`), runs exact-parity JS search/ranking, and persists user edits, custom packs, and `overrides.json` via IndexedDB-persisted **File System Access API** (`window.showDirectoryPicker`) or `localStorage` fallback.
 
 ```mermaid
 flowchart LR
@@ -64,11 +64,12 @@ When `dir=auto` matches both `vi` and `en`, `vi` is chosen if `HasVietnameseDiac
 
 | Method & Path | Query / Body | Response |
 |---|---|---|
-| `GET /` or `GET /index.html` | — | `200 OK`, `text/html; charset=utf-8` |
-| `GET /assets/logo.svg` | — | `200 OK`, `image/svg+xml; charset=utf-8` |
+| `GET /` or `GET /index.html` | — | `200 OK`, `text/html; charset=utf-8` (strict CSP, zero inline JS/CSS) |
+| `GET /static/<styles.css\|app.js>` | — | `200 OK`, CSS / JS assets |
+| `GET /assets/logo.svg`, `/assets/fonts/*` | — | `200 OK`, SVG logo & offline Be Vietnam Pro `.woff2` fonts |
 | `GET /api/health` | — | `200 OK`, `{"status":"ok"}` |
-| `GET /api/meta` | — | `200 OK`, packs, `doc_types`, `tags`, `statuses`, `directions`, `total_entries`, `storage.os_paths` |
-| `GET /api/search` | `q`, `dir` (`auto\|vi-en\|en-vi`), `doc_type`, `pack`, `status`, `tag`, `include_disabled` (`false\|true`), `limit` (`1..1000`, default `200`) | `200 OK`, `SearchResponse` |
+| `GET /api/meta` | — | `200 OK`, `app_version`, packs, `doc_types`, `tags`, `statuses`, `directions`, `total_entries`, `storage.os_paths` |
+| `GET /api/search` | `q`, `dir` (`auto\|vi-en\|en-vi`), `doc_type`, `pack`, `status`, `tag`, `include_disabled` (`false\|true`), `limit` (`1..5000`, default `200`) | `200 OK`, `SearchResponse` |
 | `POST /api/entries` | JSON entry payload (defaults to `user_custom` pack; `409 Conflict` if active `(vi, en)` exists) | `201 Created`, created `user` entry |
 | `PUT /api/entries/<id>` | Partial/full JSON fields (`user` entries only; `400` for `repo_default`) | `200 OK`, updated entry |
 | `DELETE /api/entries/<id>` | `user` entries only (`400` for `repo_default`) | `200 OK`, deleted entry |

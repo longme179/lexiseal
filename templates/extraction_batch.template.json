@@ -1,0 +1,101 @@
+{
+  "batch_meta": {
+    "batch_name": "example_template_batch",
+    "created_date": "2026-12-17",
+    "default_priority": "standard",
+    "source_summary": "Anonymized template showcasing all 6 extraction layers (header, field-label, table-header, clause, signature/seal, placeholder)"
+  },
+  "candidates": [
+    {
+      "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "en": "SOCIALIST REPUBLIC OF VIETNAM",
+      "doc_types": ["GCKH"],
+      "doc_year": "2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2",
+      "form_variant": "Giấy chứng nhận kết hôn (Mẫu 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": ["header", "civil-status", "marriage"],
+      "notes": "Layer 1 example: Document chrome / national header.",
+      "source": "template_sample_gckh"
+    },
+    {
+      "vi": "Họ, chữ đệm, tên (ghi bằng chữ in hoa)",
+      "en": "Full name (in capital letters)",
+      "doc_types": ["GCKH"],
+      "doc_year": "2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2",
+      "form_variant": "Giấy chứng nhận kết hôn (Mẫu 2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": ["field-label", "personal-info", "civil-status"],
+      "notes": "Layer 2 example: Field label with parenthetical instruction.",
+      "source": "template_sample_gckh"
+    },
+    {
+      "vi": "Số cuối năm",
+      "en": "Closing balance",
+      "doc_types": ["BCTC"],
+      "doc_year": "2014",
+      "form_code": "TT 200/2014/TT-BTC",
+      "form_variant": "Bảng cân đối kế toán (Mẫu B01-DN)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": ["table-header", "finance", "accounting"],
+      "notes": "Layer 3 example: Table column header.",
+      "source": "template_sample_bctc"
+    },
+    {
+      "vi": "Bản sao này được chứng thực đúng với bản chính.",
+      "en": "This copy is certified to be a true copy of the original.",
+      "doc_types": ["GCKH"],
+      "doc_year": "2026",
+      "form_code": "Mẫu CTC-01",
+      "form_variant": "Lời chứng sao y bản chính",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": ["clause", "notarization", "copy-status"],
+      "notes": "Layer 4 example: Full legal/certification clause.",
+      "source": "template_sample_notary"
+    },
+    {
+      "vi": "TM. ỦY BAN NHÂN DÂN / KT. CHỦ TỊCH / PHÓ CHỦ TỊCH",
+      "en": "FOR THE PEOPLE'S COMMITTEE / PP. CHAIRPERSON / VICE CHAIRPERSON",
+      "doc_types": ["GCKH"],
+      "doc_year": "2026",
+      "form_code": "Mẫu TP/HT-2010-KH.2",
+      "form_variant": "Khối ký thay",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": ["signature", "seal", "chuc-danh"],
+      "notes": "Layer 5 example: Multi-line signature and authority block.",
+      "source": "template_sample_gckh"
+    },
+    {
+      "vi": "Quyết định số {number} ngày {date} của {authority}",
+      "en": "Decision No. {number} of {authority} dated {date}",
+      "doc_types": ["QDCC"],
+      "doc_year": "2026",
+      "form_code": "Mẫu QDCC-2026",
+      "form_variant": "Mẫu câu chuẩn có biến đổi vị trí",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": ["placeholder", "clause", "civil-status"],
+      "notes": "Layer 6 example: Typed {slot} placeholders preserve swapped word order between VI and EN.",
+      "source": "template_sample_qdcc"
+    },
+    {
+      "vi": "Số: ... / Quyển số: ...",
+      "en": "No.: ... / Book No.: ...",
+      "doc_types": ["BC"],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "Giấy khai sinh định danh",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": ["placeholder", "field-label", "birth"],
+      "notes": "Layer 6 example: Standard '...' blank for same-order form fields.",
+      "source": "template_sample_bc"
+    }
+  ]
+}

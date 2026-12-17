@@ -1,0 +1,21 @@
+{
+  "resolutions": [
+    {
+      "conflict_id": "CONF-001",
+      "action": "keep_existing",
+      "note": "Keep current definitive translation in db/."
+    },
+    {
+      "conflict_id": "CONF-002",
+      "action": "overwrite_with_candidate",
+      "status": "definitive",
+      "note": "Approved newer official translation."
+    },
+    {
+      "conflict_id": "CONF-003",
+      "action": "keep_both",
+      "distinct_doc_types": ["BCTC"],
+      "note": "Keep candidate as a domain-specific variant for BCTC."
+    }
+  ]
+}

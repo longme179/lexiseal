@@ -77,7 +77,7 @@ Copy that folder (or export/import `pack=user` JSON) to migrate your personal di
 
 ## Modular Database (`db/`)
 
-`db/manifest.json` (`schema_version: "2.0"`) indexes **10 packs** (**836 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
+`db/manifest.json` (`schema_version: "2.0"`) indexes **10 packs** (**1,003 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
 
 | Pack ID | Name | Document Types |
 |---|---|---|
@@ -95,6 +95,8 @@ Copy that folder (or export/import `pack=user` JSON) to migrate your personal di
 ## Documentation
 
 - [AGENTS.md](AGENTS.md) — Guide for AI coding agents (invariants, file ownership, playbooks)
+- [docs/AI_TERMBASE_EXTRACTION_GUIDE.md](docs/AI_TERMBASE_EXTRACTION_GUIDE.md) — 6-layer extraction framework, placeholder & PII standards, and batch ingestion CLI (`scripts/ingest_batch.py`)
+- [templates/](templates/) — Candidate batch JSON, conflict resolution JSON, and agent prompt templates
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — Dual-mode architecture, layered storage, search ranking, HTTP API
 - [docs/DATABASE_SCHEMA.md](docs/DATABASE_SCHEMA.md) — `manifest.json`, pack schema, `overrides.json`, CSV contract, validation
 - [docs/CONTRIBUTING_AND_RELEASE.md](docs/CONTRIBUTING_AND_RELEASE.md) — Dev loop, cross-compilation, Vercel & GitHub Release workflows
