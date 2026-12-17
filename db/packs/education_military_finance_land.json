@@ -787,6 +787,38 @@
       "source": "dec17_thpt_2011"
     },
     {
+      "id": "bang-xep-loai-tot-nghiep-graduation-classific",
+      "vi": "Xếp loại tốt nghiệp",
+      "en": "Graduation classification",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2011",
+      "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+      "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "field-label"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "Bằng tốt nghiệp Trung học phổ thông (2011)",
+          "form_code": "Mẫu Bằng tốt nghiệp THPT (2011)",
+          "doc_year": "2011",
+          "status": "verified_sample",
+          "source": "dec17_thpt_2011",
+          "notes": "Biến thể từ Bằng THPT 2011; giữ song song cùng Rank of graduation (2015)."
+        }
+      ],
+      "notes": "Biến thể từ Bằng THPT 2011; giữ song song cùng Rank of graduation (2015).",
+      "source": "dec17_thpt_2011"
+    },
+    {
       "id": "bang-xep-loai-tot-nghiep-rank-of-graduation",
       "vi": "Xếp loại tốt nghiệp",
       "en": "Rank of graduation",
