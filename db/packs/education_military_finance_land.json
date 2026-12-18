@@ -881,6 +881,545 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "btt-bo-lao-dong-hoa-ky-u-s-department-of-la",
+      "vi": "Bộ Lao động Hoa Kỳ",
+      "en": "U.S. Department of Labor",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-cac-khoan-toi-thanh-toan-lien-quan-den-dich-vu-t-the-payments-i-have",
+      "vi": "Các khoản tôi thanh toán liên quan đến dịch vụ theo dõi, hỗ trợ, hướng dẫn hồ sơ và các khoản phí/lệ phí khác được thực hiện theo hợp đồng, thỏa thuận và chứng từ tương ứng.",
+      "en": "The payments I have made relate to application tracking, support, and guidance services, as well as other fees and charges executed in accordance with the corresponding contracts, agreements, and supporting documents.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "finance",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-chap-thuan-ho-so-hoac-cap-thi-thuc-application-approval",
+      "vi": "chấp thuận hồ sơ hoặc cấp thị thực",
+      "en": "application approval or visa issuance",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-chi-phi-chinh-phu-theo-yeu-cau-cua-chinh-phu-hoa-government-fees-as-r",
+      "vi": "chi phí chính phủ theo yêu cầu của Chính phủ Hoa Kỳ",
+      "en": "government fees as required by the U.S. Government",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-chuong-trinh-dinh-cu-lao-dong-eb-3-lao-dong-pho--eb-3-employment-base",
+      "vi": "chương trình định cư lao động EB-3 Lao động phổ thông",
+      "en": "EB-3 Employment-Based Immigration Program for Unskilled Workers",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-chuong-trinh-dinh-cu-theo-dien-viec-lam-cua-hoa--u-s-employment-based",
+      "vi": "chương trình định cư theo diện việc làm của Hoa Kỳ",
+      "en": "U.S. employment-based immigration program",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-co-hoi-phat-trien-lau-dai-long-term-developmen",
+      "vi": "cơ hội phát triển lâu dài",
+      "en": "long-term development opportunities",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-co-quan-lanh-su-hoa-ky-u-s-consular-office",
+      "vi": "Cơ quan Lãnh sự Hoa Kỳ",
+      "en": "U.S. Consular Office",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-cong-nhan-ho-tro-san-xuat-production-support-w",
+      "vi": "Công nhân Hỗ trợ Sản xuất",
+      "en": "Production Support Worker",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-cong-viec-bao-gom-ho-tro-cac-hoat-dong-san-xuat--the-job-duties-inclu",
+      "vi": "Công việc bao gồm hỗ trợ các hoạt động sản xuất, di chuyển nguyên vật liệu, giữ gìn vệ sinh khu vực làm việc và thực hiện các nhiệm vụ khác theo yêu cầu của Nhà tuyển dụng.",
+      "en": "The job duties include supporting production activities, moving materials, maintaining cleanliness in the work area, and performing other tasks as required by the Employer.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-di-chuyen-nguyen-vat-lieu-moving-materials",
+      "vi": "di chuyển nguyên vật liệu",
+      "en": "moving materials",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-dich-vu-theo-doi-ho-tro-huong-dan-ho-so-application-tracking",
+      "vi": "dịch vụ theo dõi, hỗ trợ, hướng dẫn hồ sơ",
+      "en": "application tracking, support, and guidance services",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-don-vi-cung-cap-dich-vu-tu-van-va-ho-tro-ho-so-service-provider-off",
+      "vi": "đơn vị cung cấp dịch vụ tư vấn và hỗ trợ hồ sơ",
+      "en": "service provider offering consultation and application support services",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-duong-don-applicant",
+      "vi": "đương đơn",
+      "en": "applicant",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-giu-gin-ve-sinh-khu-vuc-lam-viec-maintaining-cleanlin",
+      "vi": "giữ gìn vệ sinh khu vực làm việc",
+      "en": "maintaining cleanliness in the work area",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-ho-so-i-140-form-i-140",
+      "vi": "hồ sơ I-140",
+      "en": "Form I-140",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "form-code",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-ho-tro-cac-hoat-dong-san-xuat-supporting-productio",
+      "vi": "hỗ trợ các hoạt động sản xuất",
+      "en": "supporting production activities",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
       "id": "btt-ho-va-ten-nguoi-ky-ten",
       "vi": "Họ và tên người ký",
       "en": "(tên)",
@@ -911,6 +1450,100 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "btt-hop-dong-dich-vu-service-contract",
+      "vi": "hợp đồng dịch vụ",
+      "en": "service contract",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-ke-hoach-dai-han-long-term-plans",
+      "vi": "kế hoạch dài hạn",
+      "en": "long-term plans",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-kha-nang-thich-nghi-adaptability",
+      "vi": "khả năng thích nghi",
+      "en": "adaptability",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
     },
     {
       "id": "btt-khanh-hoa-nha-trang-november-28th-2026-dia-danh-ngay-thang-",
@@ -944,6 +1577,290 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "btt-kinh-gui-quy-quan-chuc-dear-officer",
+      "vi": "Kính gửi Quý Quan chức,",
+      "en": "Dear Officer,",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-mac-du-vi-tri-nay-khong-yeu-cau-trinh-do-chuyen--although-this-positi",
+      "vi": "Mặc dù vị trí này không yêu cầu trình độ chuyên môn cao, tôi hiểu rằng công việc đòi hỏi sức khỏe phù hợp, tinh thần trách nhiệm, tuân thủ thời gian làm việc, sẵn sàng học hỏi và tuân thủ các quy định tại nơi làm việc.",
+      "en": "Although this position does not require high professional qualifications, I understand that the job requires suitable physical health, a sense of responsibility, adherence to working hours, a willingness to learn, and compliance with workplace regulations.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-mang-xa-hoi-social-media",
+      "vi": "mạng xã hội",
+      "en": "social media",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-moi-truong-lam-viec-on-dinh-stable-working-envir",
+      "vi": "môi trường làm việc ổn định",
+      "en": "stable working environment",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-nha-tuyen-dung-bao-tro-sponsoring-employer",
+      "vi": "Nhà tuyển dụng bảo trợ",
+      "en": "sponsoring Employer",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-on-dinh-cuoc-song-stabilize-my-life",
+      "vi": "ổn định cuộc sống",
+      "en": "stabilize my life",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-org-khong-phai-la-nha-tuyen-dung-cua-toi-va-cung-org-is-neither-my-em",
+      "vi": "{org} không phải là Nhà tuyển dụng của tôi và cũng không phải là Cơ quan Chính phủ Hoa Kỳ có thẩm quyền quyết định việc chấp thuận hồ sơ hoặc cấp thị thực.",
+      "en": "{org} is neither my Employer nor a U.S. Government Agency with the authority to decide on application approval or visa issuance.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-phong-van-xin-thi-thuc-dinh-cu-immigrant-visa-inter",
+      "vi": "phỏng vấn xin thị thực định cư",
+      "en": "immigrant visa interview",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-san-sang-hoc-hoi-a-willingness-to-lea",
+      "vi": "sẵn sàng học hỏi",
+      "en": "a willingness to learn",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
       "id": "btt-sinh-ngay-born-on",
       "vi": "sinh ngày ...",
       "en": "born on ...",
@@ -973,6 +1890,70 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "btt-so-di-tru-va-nhap-tich-hoa-ky-u-s-citizenship-and",
+      "vi": "Sở Di trú và Nhập tịch Hoa Kỳ",
+      "en": "U.S. Citizenship and Immigration Services",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-suc-khoe-phu-hop-suitable-physical-he",
+      "vi": "sức khỏe phù hợp",
+      "en": "suitable physical health",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
     },
     {
       "id": "btt-ten-toi-la-my-name-is",
@@ -1006,6 +1987,392 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "btt-thien-chi-thuc-su-lam-viec-genuine-intent-to-wo",
+      "vi": "thiện chí thực sự làm việc",
+      "en": "genuine intent to work",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-thong-qua-ban-tuong-trinh-nay-toi-xin-the-hien-t-through-this-written",
+      "vi": "Thông qua bản tường trình này, tôi xin thể hiện thiện chí của mình về việc làm việc tại Hoa Kỳ cho Nhà tuyển dụng bảo trợ.",
+      "en": "Through this written statement, I would like to express my good faith regarding working in the United States for the sponsoring employer.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-thu-tuc-can-thuc-hien-sau-khi-duoc-cap-visa-procedures-to-be-car",
+      "vi": "thủ tục cần thực hiện sau khi được cấp visa",
+      "en": "procedures to be carried out after visa issuance",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-thuc-hien-cac-nhiem-vu-khac-theo-yeu-cau-cua-nha-performing-other-tas",
+      "vi": "thực hiện các nhiệm vụ khác theo yêu cầu của Nhà tuyển dụng",
+      "en": "performing other tasks as required by the Employer",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-tinh-than-trach-nhiem-a-sense-of-responsib",
+      "vi": "tinh thần trách nhiệm",
+      "en": "a sense of responsibility",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-toi-hieu-rang-co-hoi-nay-khong-chi-nham-cai-thie-i-understand-that-th",
+      "vi": "Tôi hiểu rằng cơ hội này không chỉ nhằm cải thiện tương lai cho bản thân và gia đình tôi mà còn đi kèm trách nhiệm đối với Nhà tuyển dụng và việc tuân thủ quy trình di trú của Hoa Kỳ.",
+      "en": "I understand that this opportunity is not only aimed at improving the future for myself and my family, but also comes with responsibilities toward the Employer and compliance with the U.S. immigration process.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-toi-hieu-rang-org-la-don-vi-cung-cap-dich-vu-tu--i-understand-that-or",
+      "vi": "Tôi hiểu rằng {org} là đơn vị cung cấp dịch vụ tư vấn và hỗ trợ hồ sơ theo hợp đồng dịch vụ đã ký.",
+      "en": "I understand that {org} is a service provider offering consultation and application support services in accordance with the signed service contract.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "corporate",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-toi-hieu-rang-viec-xem-xet-va-quyet-dinh-ho-so-t-i-understand-that-th",
+      "vi": "Tôi hiểu rằng việc xem xét và quyết định hồ sơ thuộc thẩm quyền của các cơ quan Chính phủ Hoa Kỳ có liên quan theo từng giai đoạn, và tôi có trách nhiệm cung cấp thông tin, tài liệu trung thực, chính xác cũng như thực hiện các yêu cầu cần thiết đối với hồ sơ của mình.",
+      "en": "I understand that the review and decision on the application fall under the authority of the relevant U.S. Government agencies at each stage, and I am responsible for providing truthful and accurate information and documents, as well as fulfilling the necessary requirements for my application.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-toi-la-duong-don-duoc-bao-tro-boi-org-theo-chuon-i-am-an-applicant-sp",
+      "vi": "Tôi là đương đơn được bảo trợ bởi {org} theo chương trình định cư lao động EB-3 Lao động phổ thông.",
+      "en": "I am an applicant sponsored by {org} under the EB-3 Employment-Based Immigration Program for Unskilled Workers.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-toi-san-sang-thuc-hien-cong-viec-mot-cach-nghiem-i-am-ready-to-perfor",
+      "vi": "Tôi sẵn sàng thực hiện công việc một cách nghiêm túc và có trách nhiệm nếu được trao cơ hội làm việc tại Hoa Kỳ.",
+      "en": "I am ready to perform the job earnestly and responsibly if given the opportunity to work in the United States.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-toi-xac-nhan-rang-tat-ca-thong-tin-trong-ban-tuo-i-confirm-that-all-i",
+      "vi": "Tôi xác nhận rằng tất cả thông tin trong bản tường trình này là đúng sự thật và chính xác theo hiểu biết tốt nhất của tôi.",
+      "en": "I confirm that all information in this written statement is true and accurate to the best of my knowledge.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "legal-basis",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-toi-xac-nhan-rang-toi-khong-thanh-toan-tien-cho--i-confirm-that-i-hav",
+      "vi": "Tôi xác nhận rằng tôi không thanh toán tiền cho Nhà tuyển dụng để mua, bảo đảm hoặc đổi lấy cơ hội việc làm nêu trên.",
+      "en": "I confirm that I have not paid any money to the Employer to buy, guarantee, or exchange for the aforementioned job opportunity.",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "finance",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
       "id": "btt-tran-trong-kinh-gui-sincerely",
       "vi": "Trân trọng / Kính gửi",
       "en": "Sincerely,",
@@ -1035,6 +2402,257 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "btt-tran-trong-sincerely",
+      "vi": "Trân trọng,",
+      "en": "Sincerely,",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-trinh-do-chuyen-mon-cao-high-professional-qu",
+      "vi": "trình độ chuyên môn cao",
+      "en": "high professional qualifications",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate",
+        "education"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-trung-tam-thi-thuc-quoc-gia-national-visa-center",
+      "vi": "Trung tâm thị thực quốc gia",
+      "en": "National Visa Center",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "header",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-tu-chu-ve-tai-chinh-achieve-financial-in",
+      "vi": "tự chủ về tài chính",
+      "en": "achieve financial independence",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-tuan-thu-cac-quy-dinh-tai-noi-lam-viec-compliance-with-work",
+      "vi": "tuân thủ các quy định tại nơi làm việc",
+      "en": "compliance with workplace regulations",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-tuan-thu-cac-quy-dinh-thu-tuc-di-tru-cua-hoa-ky-comply-with-u-s-immi",
+      "vi": "tuân thủ các quy định, thủ tục di trú của Hoa Kỳ",
+      "en": "comply with U.S. immigration regulations and procedures",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-tuan-thu-quy-trinh-di-tru-cua-hoa-ky-compliance-with-the",
+      "vi": "tuân thủ quy trình di trú của Hoa Kỳ",
+      "en": "compliance with the U.S. immigration process",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
+    },
+    {
+      "id": "btt-tuan-thu-thoi-gian-lam-viec-adherence-to-working",
+      "vi": "tuân thủ thời gian làm việc",
+      "en": "adherence to working hours",
+      "doc_types": [
+        "BTT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BTT"
+          ],
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_btt_eb3_2026"
     },
     {
       "id": "educ-ban-giao-duc-tang-ni",
@@ -3408,6 +5026,38 @@
       "source": "dec17_phieu_thu_tt200"
     },
     {
+      "id": "gbco-phi-giai-doan-2-second-installment-o",
+      "vi": "Phí giai đoạn 2",
+      "en": "Second installment of the service fee",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+      "form_variant": "Giấy báo có (TT 200/2014)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "credit-note",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "Giấy báo có (TT 200/2014)",
+          "form_code": "Mẫu số 01-TT (TT 200/2014/TT-BTC)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec18_gbco_vvn",
+          "notes": "Alternative Vietnamese wording ('phí giai đoạn 2') for second installment of service fee."
+        }
+      ],
+      "notes": "Alternative Vietnamese wording ('phí giai đoạn 2') for second installment of service fee.",
+      "source": "dec18_gbco_vvn"
+    },
+    {
       "id": "gbco-so-gbco-no-gbco",
       "vi": "Số: GBCO-...",
       "en": "No.: GBCO-...",
@@ -3932,6 +5582,72 @@
       "source": "sample:gbco_2025_2026"
     },
     {
+      "id": "phieu-th-bang-chu-in-words",
+      "vi": "Bằng chữ",
+      "en": "In words",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "field-label",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
+    },
+    {
+      "id": "phieu-th-bo-truong-bo-tai-chinh-minister-of-finance",
+      "vi": "Bộ trưởng Bộ Tài chính",
+      "en": "Minister of Finance",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "finance",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
+    },
+    {
       "id": "phieu-th-da-nhan-du-so-tien-viet-bang-chu-received-the-full-am",
       "vi": "Đã nhận đủ số tiền (viết bằng chữ):",
       "en": "Received the full amount (written in words):",
@@ -3963,6 +5679,39 @@
       ],
       "notes": "",
       "source": "dec17_phieu_thu_tt200"
+    },
+    {
+      "id": "phieu-th-don-vi-unit",
+      "vi": "Đơn vị",
+      "en": "Unit",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "field-label",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
     },
     {
       "id": "phieu-th-ho-va-ten-nguoi-nop-tien-full-name-of-the-pay",
@@ -3998,6 +5747,39 @@
       "source": "dec17_phieu_thu_tt200"
     },
     {
+      "id": "phieu-th-kem-theo-attached",
+      "vi": "Kèm theo",
+      "en": "Attached",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "field-label",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
+    },
+    {
       "id": "phieu-th-kem-theo-chung-tu-goc-attached-documents-o",
       "vi": "Kèm theo ... chứng từ gốc.",
       "en": "Attached documents: ... original documents.",
@@ -4029,6 +5811,138 @@
       ],
       "notes": "",
       "source": "dec17_phieu_thu_tt200"
+    },
+    {
+      "id": "phieu-th-kem-theo-thong-tu-so-99-2025-tt-btc-ngay-27-than-promulgated-under-ci",
+      "vi": "(Kèm theo Thông tư số 99/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)",
+      "en": "(Promulgated under Circular No. 99/2025/TT-BTC dated October 27th, 2025 by the Minister of Finance)",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "finance",
+        "header",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
+    },
+    {
+      "id": "phieu-th-ky-ho-ten-dong-dau-signature-full-name",
+      "vi": "(Ký, họ tên, đóng dấu)",
+      "en": "(Signature, full name, and seal)",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance",
+        "seal",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
+    },
+    {
+      "id": "phieu-th-ky-ho-ten-signature-and-full-n",
+      "vi": "(Ký, họ tên)",
+      "en": "(Signature and full name)",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
+    },
+    {
+      "id": "phieu-th-ly-do-reason-s",
+      "vi": "Lý do",
+      "en": "Reason(s)",
+      "doc_types": [
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025, 2026",
+      "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+      "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "field-label",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "PHIEU_THU"
+          ],
+          "form_variant": "Phiếu thu (Thông tư 99/2025/TT-BTC)",
+          "form_code": "Mẫu số 01-TT (TT 99/2025/TT-BTC)",
+          "doc_year": "2025, 2026",
+          "status": "verified_sample",
+          "source": "dec18_phieu_thu_tt99_2025",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_phieu_thu_tt99_2025"
     },
     {
       "id": "phieu-th-nguoi-nop-tien-payer",

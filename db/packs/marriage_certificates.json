@@ -664,6 +664,39 @@
       "source": "dec17_hs_ic_gkh_2006"
     },
     {
+      "id": "gckh-cmnd-number-identity-card-no-num",
+      "vi": "CMND: {number}",
+      "en": "Identity Card No. {number}",
+      "doc_types": [
+        "GCKH"
+      ],
+      "doc_year": "2019",
+      "form_code": "Mẫu GCKH (2019)",
+      "form_variant": "Giấy chứng nhận kết hôn (2019)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "identity",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn (2019)",
+          "form_code": "Mẫu GCKH (2019)",
+          "doc_year": "2019",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
       "id": "gckh-dan-toc-chong-ethnic-group",
       "vi": "Dân tộc (chồng)",
       "en": "Ethnic group",

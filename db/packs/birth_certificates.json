@@ -2348,6 +2348,39 @@
       "source": "dec17_hs_ic_gks_2010"
     },
     {
+      "id": "bs-me-de-mother",
+      "vi": "mẹ đẻ",
+      "en": "Mother",
+      "doc_types": [
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "Giấy khai sinh bản sao (Mẫu BTP/HT-2006-KS.1.a)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh bản sao (Mẫu BTP/HT-2006-KS.1.a)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
       "id": "bs-nguoi-ky-ban-sao-giay-khai-sinh-the-copy-of-the-birt",
       "vi": "NGƯỜI KÝ BẢN SAO GIẤY KHAI SINH",
       "en": "THE COPY OF THE BIRTH CERTIFICATE IS SIGNED BY",
@@ -2382,6 +2415,39 @@
       "source": "dec17_hs_ic_gks_2010"
     },
     {
+      "id": "gks-1991-5-89-qd-261-qd-ht-5-89-decision-261-qd",
+      "vi": "5/89 QĐ 261/QĐ – HT",
+      "en": "5/89 Decision 261/QĐ – HT",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "form-code",
+        "legal-basis"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
       "id": "gks-1991-bao-sanh-quan-number-district-number-mate",
       "vi": "Bảo sanh Quận {number}",
       "en": "District {number} Maternity Hospital",
@@ -2413,6 +2479,39 @@
       ],
       "notes": "",
       "source": "dec17_gks_1991_tpht2"
+    },
+    {
+      "id": "gks-1991-buon-ban-trader",
+      "vi": "Buôn bán",
+      "en": "Trader",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
     },
     {
       "id": "gks-1991-giao-vien-teacher",
@@ -2450,13 +2549,13 @@
     {
       "id": "gks-1991-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-cu-full-name-year-of-bi",
       "vi": "Họ, tên, tuổi, nơi thường trú, số giấy chứng minh của người đứng khai",
-      "en": "Full name, year of birth, permanent residence, ID card No. of the Birth Declarant:",
+      "en": "Full name, Age, Place of permanent residence, Identity Card No. of the Declarant",
       "doc_types": [
         "GKS_1991"
       ],
-      "doc_year": "1991",
+      "doc_year": "1993",
       "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
-      "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
       "direction_origin": "vi->en",
       "status": "verified_sample",
       "tags": [
@@ -2469,16 +2568,16 @@
           "doc_types": [
             "GKS_1991"
           ],
-          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
           "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
-          "doc_year": "1991",
+          "doc_year": "1993",
           "status": "verified_sample",
-          "source": "dec17_gks_1991_tpht2",
+          "source": "dec18_nbq_civil_status",
           "notes": ""
         }
       ],
       "notes": "",
-      "source": "dec17_gks_1991_tpht2"
+      "source": "dec18_nbq_civil_status"
     },
     {
       "id": "gks-1991-mau-tp-ht-2-form-tp-ht-2",
@@ -2514,6 +2613,105 @@
       "source": "dec17_gks_1991_tpht2"
     },
     {
+      "id": "gks-1991-nha-ho-sinh-thanh-pho-place-maternity-clinic-of",
+      "vi": "Nhà hộ sinh thành phố {place}",
+      "en": "Maternity Clinic of {place} City",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
+      "id": "gks-1991-noi-tro-homemaker",
+      "vi": "Nội trợ",
+      "en": "Homemaker",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
+      "id": "gks-1991-phan-khai-ve-cha-me-parents-related-reco",
+      "vi": "Phần khai về cha mẹ",
+      "en": "Parents-related records",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1993",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "personal-info",
+        "table-header"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1993 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1993",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
       "id": "gks-1991-tho-may-tailor",
       "vi": "Thợ may",
       "en": "Tailor",
@@ -2545,6 +2743,170 @@
       ],
       "notes": "",
       "source": "dec17_gks_1991_tpht2"
+    },
+    {
+      "id": "gksdd-benh-vien-da-khoa-quoc-te-org-org-international-ge",
+      "vi": "Bệnh viện đa khoa Quốc tế {org}",
+      "en": "{org} International General Hospital",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2024",
+      "form_code": "Mẫu GKS (Định danh 2024)",
+      "form_variant": "Giấy khai sinh định danh (2024)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2024)",
+          "form_code": "Mẫu GKS (Định danh 2024)",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
+      "id": "gksdd-benh-vien-dai-hoc-y-duoc-university-medical-c",
+      "vi": "Bệnh viện Đại học Y Dược",
+      "en": "University Medical Center",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2022",
+      "form_code": "Mẫu GKS (Định danh 2022)",
+      "form_variant": "Giấy khai sinh định danh (2022)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2022)",
+          "form_code": "Mẫu GKS (Định danh 2022)",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
+      "id": "gksdd-cong-an-tinh-place-public-security-of-p",
+      "vi": "Công an tỉnh {place}",
+      "en": "Public Security of {place} Province",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2022",
+      "form_code": "Mẫu GKS (Định danh 2022)",
+      "form_variant": "Giấy khai sinh định danh (2022)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2022)",
+          "form_code": "Mẫu GKS (Định danh 2022)",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
+      "id": "gksdd-giay-cmnd-so-number-cong-an-tinh-place-cap-ngay--id-card-no-number-is",
+      "vi": "Giấy CMND số {number}, Công an tỉnh {place} cấp ngày {date}",
+      "en": "ID Card No. {number}, issued by the Public Security of {place} Province on {date}",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2022",
+      "form_code": "Mẫu GKS (Định danh 2022)",
+      "form_variant": "Giấy khai sinh định danh (2022)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2022)",
+          "form_code": "Mẫu GKS (Định danh 2022)",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
+      "id": "gksdd-the-can-cuoc-cong-dan-so-number-cuc-canh-sat-qua-citizen-identity-car",
+      "vi": "Thẻ căn cước công dân số {number}, Cục Cảnh sát quản lý hành chính về trật tự xã hội cấp ngày {date}",
+      "en": "Citizen Identity Card No. {number}, issued by the Police Department for Administrative Management of Social Order on {date}",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2024",
+      "form_code": "Mẫu GKS (Định danh 2024)",
+      "form_variant": "Giấy khai sinh định danh (2024)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "Giấy khai sinh định danh (2024)",
+          "form_code": "Mẫu GKS (Định danh 2024)",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": ""
+        }
+      ],
+      "notes": "",
+      "source": "dec18_nbq_civil_status"
     },
     {
       "id": "gksdđ-ghi-bang-chu-viet-bang-chu-written-in-words",
