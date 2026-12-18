@@ -2415,6 +2415,39 @@
       "source": "dec17_hs_ic_gks_2010"
     },
     {
+      "id": "bs-sao-tu-so-dang-ky-khai-sinh-copied-from-the-birt",
+      "vi": "Sao từ sổ đăng ký khai sinh",
+      "en": "Copied from the birth registration book",
+      "doc_types": [
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "Giấy khai sinh bản sao (Mẫu BTP/HT-2006-KS.1.a)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "clause",
+        "copy-status"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BS"
+          ],
+          "form_variant": "Giấy khai sinh bản sao (Mẫu BTP/HT-2006-KS.1.a)",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "verified_sample",
+          "source": "dec18_nbq_civil_status",
+          "notes": "Biến thể Mẫu BTP/HT-2006-KS.1.a (2006); giữ song song cùng Copied from the Birth Register."
+        }
+      ],
+      "notes": "Biến thể Mẫu BTP/HT-2006-KS.1.a (2006); giữ song song cùng Copied from the Birth Register.",
+      "source": "dec18_nbq_civil_status"
+    },
+    {
       "id": "gks-1991-5-89-qd-261-qd-ht-5-89-decision-261-qd",
       "vi": "5/89 QĐ 261/QĐ – HT",
       "en": "5/89 Decision 261/QĐ – HT",
@@ -2547,6 +2580,39 @@
       "source": "dec17_gks_1991_tpht2"
     },
     {
+      "id": "gks-1991-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-1991",
+      "vi": "Họ, tên, tuổi, nơi thường trú, số giấy chứng minh của người đứng khai",
+      "en": "Full name, year of birth, permanent residence, ID card No. of the Birth Declarant:",
+      "doc_types": [
+        "GKS_1991"
+      ],
+      "doc_year": "1991",
+      "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+      "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "field-label",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKS_1991"
+          ],
+          "form_variant": "Giấy khai sinh mẫu cũ 1991 (TP/HT 2)",
+          "form_code": "Mẫu TP/HT 2 (QĐ 261/QĐ-HT)",
+          "doc_year": "1991",
+          "status": "verified_sample",
+          "source": "dec17_gks_1991_tpht2",
+          "notes": "Biến thể năm 1991 (Mẫu TP/HT 2); giữ song song cùng bản 1993."
+        }
+      ],
+      "notes": "Biến thể năm 1991 (Mẫu TP/HT 2); giữ song song cùng bản 1993.",
+      "source": "dec17_gks_1991_tpht2"
+    },
+    {
       "id": "gks-1991-ho-ten-tuoi-noi-thuong-tru-so-giay-chung-minh-cu-full-name-year-of-bi",
       "vi": "Họ, tên, tuổi, nơi thường trú, số giấy chứng minh của người đứng khai",
       "en": "Full name, Age, Place of permanent residence, Identity Card No. of the Declarant",
@@ -2576,7 +2642,7 @@
           "notes": ""
         }
       ],
-      "notes": "",
+      "notes": "Biến thể năm 1993 (Mẫu TP/HT 2); giữ song song cùng bản 1991.",
       "source": "dec18_nbq_civil_status"
     },
     {

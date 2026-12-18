@@ -852,33 +852,35 @@
     {
       "id": "btt-ban-tuong-trinh-statement",
       "vi": "BẢN TƯỜNG TRÌNH",
-      "en": "STATEMENT",
+      "en": "WRITTEN STATEMENT",
       "doc_types": [
         "BTT"
       ],
       "doc_year": "2026",
-      "form_code": "Bản tường trình",
-      "form_variant": "Bản tường trình",
+      "form_code": "Bản tường trình EB-3 (2026)",
+      "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
       "direction_origin": "vi->en",
-      "status": "corpus",
+      "status": "verified_sample",
       "tags": [
-        "address"
+        "address",
+        "clause",
+        "header"
       ],
       "occurrences": [
         {
           "doc_types": [
             "BTT"
           ],
-          "form_variant": "Bản tường trình",
-          "form_code": "Bản tường trình",
+          "form_variant": "Bản tường trình thiện chí lao động EB-3 (2026)",
+          "form_code": "Bản tường trình EB-3 (2026)",
           "doc_year": "2026",
-          "status": "corpus",
-          "source": "translation_algorithm.md",
-          "notes": ""
+          "status": "verified_sample",
+          "source": "dec18_btt_eb3_2026",
+          "notes": "Chuẩn hóa từ Bản tường trình EB-3 (2026)."
         }
       ],
-      "notes": "",
-      "source": "translation_algorithm.md"
+      "notes": "Chuẩn hóa từ Bản tường trình EB-3 (2026).",
+      "source": "dec18_btt_eb3_2026"
     },
     {
       "id": "btt-bo-lao-dong-hoa-ky-u-s-department-of-la",
