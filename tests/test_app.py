@@ -556,9 +556,18 @@ class TestAuditStoreAndScriptsRegression(unittest.TestCase):
         self.assertFalse((APP_ROOT / "web_dist" / "db" / "user-data").exists())
         self.assertTrue((APP_ROOT / "web_dist" / "static" / "styles.css").is_file())
         self.assertTrue((APP_ROOT / "web_dist" / "static" / "app.js").is_file())
+        og_dist = APP_ROOT / "web_dist" / "og-preview.jpg"
+        self.assertTrue(og_dist.is_file(), "web_dist/og-preview.jpg missing")
+        og_bytes = og_dist.read_bytes()
+        self.assertLess(len(og_bytes), 250 * 1024, "og-preview.jpg must be < 250 KB")
+        self.assertTrue(og_bytes.startswith(b"\xff\xd8"), "og-preview.jpg must be valid JPEG")
+        self.assertIn(b"\xff\xc0", og_bytes, "og-preview.jpg must be baseline JPEG (SOF0)")
+        self.assertNotIn(b"\xff\xc2", og_bytes, "og-preview.jpg must not be progressive JPEG (SOF2)")
         built_html = (APP_ROOT / "web_dist" / "index.html").read_text(encoding="utf-8")
         self.assertIn('name="lexiseal-runtime" content="static"', built_html)
         self.assertIn('name="lexiseal-version" content="v', built_html)
+        self.assertIn('property="og:image" content="https://lexiseal.vercel.app/og-preview.jpg"', built_html)
+        self.assertIn('name="twitter:card" content="summary_large_image"', built_html)
 
     def test_golden_vectors_l1_l3_and_security_headers(self) -> None:
         # Shared golden vectors
@@ -636,12 +645,16 @@ class TestAuditStoreAndScriptsRegression(unittest.TestCase):
             th = threading.Thread(target=srv.serve_forever, daemon=True)
             th.start()
             try:
-                for path_url in ("/", "/static/styles.css", "/static/app.js"):
+                for path_url in ("/", "/static/styles.css", "/static/app.js", "/og-preview.jpg"):
                     conn = http.client.HTTPConnection("127.0.0.1", port, timeout=5)
                     conn.request("GET", path_url)
                     resp = conn.getresponse()
-                    _ = resp.read()
+                    body = resp.read()
                     self.assertEqual(resp.status, 200, path_url)
+                    if path_url == "/og-preview.jpg":
+                        self.assertEqual(resp.getheader("Content-Type"), "image/jpeg")
+                        self.assertEqual(resp.getheader("Cache-Control"), "public, max-age=86400")
+                        self.assertTrue(body.startswith(b"\xff\xd8"))
                     self.assertEqual(resp.getheader("X-Content-Type-Options"), "nosniff")
                     self.assertEqual(resp.getheader("X-Frame-Options"), "DENY")
                     csp = resp.getheader("Content-Security-Policy") or ""

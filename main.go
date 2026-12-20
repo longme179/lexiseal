@@ -24,7 +24,7 @@ import (
 	"time"
 )
 
-//go:embed VERSION static/* assets/logo.svg assets/fonts/* db/manifest.json db/packs/*.json
+//go:embed VERSION static/* assets/logo.svg assets/og-preview.jpg assets/fonts/* db/manifest.json db/packs/*.json
 var embeddedFS embed.FS
 
 func embeddedAppVersion() string {
@@ -276,6 +276,25 @@ func newRouter(store *DictStore) http.Handler {
 		w.Header().Set("Cache-Control", "no-store")
 		w.WriteHeader(http.StatusOK)
 		_, _ = w.Write(assetBytes)
+	})
+
+	mux.HandleFunc("/og-preview.jpg", func(w http.ResponseWriter, r *http.Request) {
+		if r.Method != http.MethodGet && r.Method != http.MethodHead {
+			w.Header().Set("Allow", "GET, HEAD")
+			writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "Method not allowed"})
+			return
+		}
+		imgBytes, err := embeddedFS.ReadFile("assets/og-preview.jpg")
+		if err != nil {
+			writeJSON(w, http.StatusNotFound, map[string]string{"error": "Preview image not found"})
+			return
+		}
+		w.Header().Set("Content-Type", "image/jpeg")
+		w.Header().Set("Cache-Control", "public, max-age=86400")
+		w.WriteHeader(http.StatusOK)
+		if r.Method != http.MethodHead {
+			_, _ = w.Write(imgBytes)
+		}
 	})
 
 	mux.HandleFunc("/assets/logo.svg", func(w http.ResponseWriter, r *http.Request) {

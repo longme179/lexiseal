@@ -761,14 +761,26 @@ func TestGoldenVectorsAndSecurityHeaders(t *testing.T) {
 	ts := httptest.NewServer(newRouter(store))
 	defer ts.Close()
 
-	for _, p := range []string{"/", "/static/styles.css", "/static/app.js"} {
+	for _, p := range []string{"/", "/static/styles.css", "/static/app.js", "/og-preview.jpg"} {
 		resp, err := http.Get(ts.URL + p)
 		if err != nil {
 			t.Fatalf("GET %s failed: %v", p, err)
 		}
+		bodyBytes, _ := io.ReadAll(resp.Body)
 		_ = resp.Body.Close()
 		if resp.StatusCode != http.StatusOK {
 			t.Fatalf("GET %s status = %d, want 200", p, resp.StatusCode)
+		}
+		if p == "/og-preview.jpg" {
+			if resp.Header.Get("Content-Type") != "image/jpeg" {
+				t.Fatalf("GET %s Content-Type = %q, want image/jpeg", p, resp.Header.Get("Content-Type"))
+			}
+			if resp.Header.Get("Cache-Control") != "public, max-age=86400" {
+				t.Fatalf("GET %s Cache-Control = %q, want public, max-age=86400", p, resp.Header.Get("Cache-Control"))
+			}
+			if len(bodyBytes) < 100 || len(bodyBytes) >= 250*1024 || bodyBytes[0] != 0xFF || bodyBytes[1] != 0xD8 {
+				t.Fatalf("GET %s invalid JPEG payload (len=%d)", p, len(bodyBytes))
+			}
 		}
 		if resp.Header.Get("X-Content-Type-Options") != "nosniff" {
 			t.Fatalf("GET %s missing X-Content-Type-Options", p)

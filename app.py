@@ -1499,6 +1499,18 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                         content_type,
                         head_only=head_only,
                     )
+                elif path == "/og-preview.jpg":
+                    og_path = ASSETS_DIR / "og-preview.jpg"
+                    if not og_path.exists():
+                        self._send_json(HTTPStatus.NOT_FOUND, {"error": "Preview image not found"}, head_only=head_only)
+                        return
+                    self._send_bytes(
+                        HTTPStatus.OK,
+                        og_path.read_bytes(),
+                        "image/jpeg",
+                        cache_control="public, max-age=86400",
+                        head_only=head_only,
+                    )
                 elif path == "/assets/logo.svg":
                     logo_path = ASSETS_DIR / "logo.svg"
                     if not logo_path.exists():
@@ -1611,7 +1623,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
             if not self._check_api_security(path, require_json=True):
                 return
             try:
-                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
+                if path in ("/", "/index.html", "/og-preview.jpg", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
                     self._send_method_not_allowed("GET, HEAD")
                     return
                 if path.startswith("/api/entries/"):
@@ -1668,7 +1680,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 if path in ("/api/entries", "/api/import", "/api/defaults/toggle"):
                     self._send_method_not_allowed("POST")
                     return
-                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
+                if path in ("/", "/index.html", "/og-preview.jpg", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
                     self._send_method_not_allowed("GET, HEAD")
                     return
                 if not path.startswith("/api/entries/"):
@@ -1691,7 +1703,7 @@ def make_handler(store: DictStore) -> type[BaseHTTPRequestHandler]:
                 if path in ("/api/entries", "/api/import", "/api/defaults/toggle"):
                     self._send_method_not_allowed("POST")
                     return
-                if path in ("/", "/index.html", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
+                if path in ("/", "/index.html", "/og-preview.jpg", "/assets/logo.svg", "/api/health", "/api/meta", "/api/search", "/api/export") or path.startswith("/assets/fonts/") or path.startswith("/static/"):
                     self._send_method_not_allowed("GET, HEAD")
                     return
                 if not path.startswith("/api/entries/"):

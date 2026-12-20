@@ -58,6 +58,9 @@ def main() -> int:
             shutil.copy2(asset_src, WEB_DIST / "static" / asset_name)
     (WEB_DIST / "assets").mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT_DIR / "assets" / "logo.svg", WEB_DIST / "assets" / "logo.svg")
+    og_preview = ROOT_DIR / "assets" / "og-preview.jpg"
+    if og_preview.is_file():
+        shutil.copy2(og_preview, WEB_DIST / "og-preview.jpg")
     fonts_dir = ROOT_DIR / "assets" / "fonts"
     if fonts_dir.is_dir():
         shutil.copytree(fonts_dir, WEB_DIST / "assets" / "fonts")
