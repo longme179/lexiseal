@@ -3,6 +3,474 @@
   "name": "Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE)",
   "entries": [
     {
+      "id": "us-death-bac-si-physician",
+      "vi": "BÁC SĨ",
+      "en": "PHYSICIAN",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "chuc-danh",
+        "enum",
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Người chứng nhận tử vong"
+        }
+      ],
+      "notes": "Người chứng nhận tử vong",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-benh-nhan-noi-tru-inpatient",
+      "vi": "BỆNH NHÂN NỘI TRÚ",
+      "en": "INPATIENT",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "enum",
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Nơi qua đời (đã chuẩn hóa chính tả từ 'BÊNH NHÂN' trong Sample.doc)"
+        }
+      ],
+      "notes": "Nơi qua đời (đã chuẩn hóa chính tả từ 'BÊNH NHÂN' trong Sample.doc)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-can-bo-ho-tich-dia-phuong-local-registrar",
+      "vi": "Cán bộ hộ tịch địa phương",
+      "en": "Local Registrar",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "chuc-danh",
+        "field-value",
+        "khai-tu"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Chức danh ký (theo dòng chữ ký chuẩn của Sample.doc, bỏ lỗi 'CƠ QUAN...' ở bảng trên)"
+        }
+      ],
+      "notes": "Chức danh ký (theo dòng chữ ký chuẩn của Sample.doc, bỏ lỗi 'CƠ QUAN...' ở bảng trên)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-chon-cat-burial",
+      "vi": "CHÔN CẤT",
+      "en": "BURIAL",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "enum",
+        "field-value",
+        "khai-tu"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Cách thức an táng"
+        }
+      ],
+      "notes": "Cách thức an táng",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-co-yes",
+      "vi": "Có",
+      "en": "Yes",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Ô chọn Có/Không (YES — phân biệt với 'Có:' <-> 'Credit:')"
+        }
+      ],
+      "notes": "Ô chọn Có/Không (YES — phân biệt với 'Có:' <-> 'Credit:')",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-con-trai-son",
+      "vi": "Con trai",
+      "en": "Son",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "enum",
+        "field-value",
+        "khai-tu",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Mối quan hệ người khai tử (SON — CHỨNG NHẬN HỒ SƠ KHAI TỬ_Sample.doc)"
+        }
+      ],
+      "notes": "Mối quan hệ người khai tử (SON — CHỨNG NHẬN HỒ SƠ KHAI TỬ_Sample.doc)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-giam-doc-nha-tang-le-funeral-director",
+      "vi": "GIÁM ĐỐC NHÀ TANG LỄ",
+      "en": "FUNERAL DIRECTOR",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "chuc-danh",
+        "field-value",
+        "khai-tu"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Chức danh trên hồ sơ khai tử Hoa Kỳ"
+        }
+      ],
+      "notes": "Chức danh trên hồ sơ khai tử Hoa Kỳ",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-goa-phu-widowed",
+      "vi": "Góa phụ",
+      "en": "Widowed",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "enum",
+        "field-value",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Tình trạng hôn nhân (WIDOWED — nữ)"
+        }
+      ],
+      "notes": "Tình trạng hôn nhân (WIDOWED — nữ)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-khong-no",
+      "vi": "Không",
+      "en": "No",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Ô chọn Có/Không (NO)"
+        }
+      ],
+      "notes": "Ô chọn Có/Không (NO)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-khong-ro-unknown",
+      "vi": "Không rõ",
+      "en": "Unknown",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Ô thông tin không xác định (UNKNOWN)"
+        }
+      ],
+      "notes": "Ô thông tin không xác định (UNKNOWN)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-ngung-tim-ngoai-benh-vien-out-of-hospital-card",
+      "vi": "NGỪNG TIM NGOÀI BỆNH VIỆN",
+      "en": "OUT OF HOSPITAL CARDIAC ARREST",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Nguyên nhân tử vong trực tiếp (Sample.doc)"
+        }
+      ],
+      "notes": "Nguyên nhân tử vong trực tiếp (Sample.doc)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-soc-nhiem-khuan-nang-severe-septic-shock",
+      "vi": "SỐC NHIỄM KHUẨN NẶNG",
+      "en": "SEVERE SEPTIC SHOCK",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Nguyên nhân tử vong (Sample.doc)"
+        }
+      ],
+      "notes": "Nguyên nhân tử vong (Sample.doc)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-suy-ho-hap-cap-acute-respiratory-fa",
+      "vi": "SUY HÔ HẤP CẤP",
+      "en": "ACUTE RESPIRATORY FAILURE",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Nguyên nhân tử vong (Sample.doc)"
+        }
+      ],
+      "notes": "Nguyên nhân tử vong (Sample.doc)",
+      "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-tu-vong-tu-nhien-natural",
+      "vi": "TỬ VONG TỰ NHIÊN",
+      "en": "NATURAL",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2021",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "definitive",
+      "tags": [
+        "enum",
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2021",
+          "status": "definitive",
+          "source": "us_death_cert_il_sample",
+          "notes": "Cách thức tử vong"
+        }
+      ],
+      "notes": "Cách thức tử vong",
+      "source": "us_death_cert_il_sample"
+    },
+    {
       "id": "us-marri-ban-sao-chung-thuc-ho-so-ho-tich-certified-copy-of-vi",
       "vi": "BẢN SAO CHỨNG THỰC HỒ SƠ HỘ TỊCH",
       "en": "CERTIFIED COPY OF VITAL RECORDS",

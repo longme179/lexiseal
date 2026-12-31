@@ -301,6 +301,39 @@
       "source": "dec17_thpt_2011"
     },
     {
+      "id": "bang-he-bo-tuc-continuing-education",
+      "vi": "Hệ bổ túc",
+      "en": "Continuing Education Programme",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2004",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2004",
+          "status": "verified_sample",
+          "source": "bang_ptth_2004_verified",
+          "notes": "Hệ đào tạo bổ túc THPT"
+        }
+      ],
+      "notes": "Hệ đào tạo bổ túc THPT",
+      "source": "bang_ptth_2004_verified"
+    },
+    {
       "id": "bang-hinh-thuc-dao-tao-form-of-training",
       "vi": "Hình thức đào tạo",
       "en": "Form of training",
@@ -723,6 +756,72 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-trung-binh-average",
+      "vi": "Trung bình",
+      "en": "Average",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2004",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2004",
+          "status": "verified_sample",
+          "source": "bang_ptth_2004_verified",
+          "notes": "Xếp loại tốt nghiệp (bổ sung cùng 'Khá' đã có)"
+        }
+      ],
+      "notes": "Xếp loại tốt nghiệp (bổ sung cùng 'Khá' đã có)",
+      "source": "bang_ptth_2004_verified"
+    },
+    {
+      "id": "bang-truong-dao-tao-nghe-khu-vuc-place-place-regional-vocat",
+      "vi": "Trường Đào tạo nghề khu vực {place}",
+      "en": "{place} Regional Vocational Training School",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2004",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2004",
+          "status": "verified_sample",
+          "source": "bang_ptth_2004_verified",
+          "notes": "Tên cơ sở/Hội đồng thi điền trên Bằng TN PTTH"
+        }
+      ],
+      "notes": "Tên cơ sở/Hội đồng thi điền trên Bằng TN PTTH",
+      "source": "bang_ptth_2004_verified"
     },
     {
       "id": "bang-truong-trung-hoc-co-so-junior-high-school",
@@ -4193,6 +4292,39 @@
       "source": "sample:gbco_2025_2026"
     },
     {
+      "id": "gbco-coc-xuat-ho-so-deposit-for-document",
+      "vi": "Cọc xuất hồ sơ",
+      "en": "Deposit for document release",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "credit-note",
+        "field-value",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "gbco_2025_verified",
+          "notes": "Lý do nộp trên Giấy báo có (xác minh từ scan gốc)"
+        }
+      ],
+      "notes": "Lý do nộp trên Giấy báo có (xác minh từ scan gốc)",
+      "source": "gbco_2025_verified"
+    },
+    {
       "id": "gbco-cong-ty-tnhh-happy-citizen-happy-citizen-compan",
       "vi": "CÔNG TY TNHH HAPPY CITIZEN",
       "en": "HAPPY CITIZEN COMPANY LIMITED",
@@ -4994,6 +5126,40 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "gbco-phai-thu-cua-khach-hang-vnd-accounts-receivable",
+      "vi": "Phải thu của khách hàng (VND)",
+      "en": "Accounts Receivable from Customers (VND)",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "accounting",
+        "credit-note",
+        "field-value",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_tabular_2026",
+          "notes": "Tên tài khoản 1311 trên Giấy báo có dạng bảng"
+        }
+      ],
+      "notes": "Tên tài khoản 1311 trên Giấy báo có dạng bảng",
+      "source": "gbco_tabular_2026"
+    },
+    {
       "id": "gbco-phi-dich-vu-dot-1-first-installment-of",
       "vi": "Phí dịch vụ đợt 1",
       "en": "First installment of the service fee",
@@ -5584,6 +5750,233 @@
       "source": "sample:gbco_2025_2026"
     },
     {
+      "id": "hkd-ban-buon-nong-lam-san-nguyen-lieu-tru-go-tre-nua-wholesale-of-agricul",
+      "vi": "Bán buôn nông, lâm sản nguyên liệu (trừ gỗ, tre, nứa) và động vật sống",
+      "en": "Wholesale of agricultural, forestry raw materials (excluding wood, bamboo, rattan), and live animals",
+      "doc_types": [
+        "HKD"
+      ],
+      "doc_year": "2025",
+      "form_code": "VSIC 4620",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "ho-kinh-doanh"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "VSIC 4620",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "hkd_definitive_2025",
+          "notes": "Ngành nghề chuẩn VSIC 4620"
+        }
+      ],
+      "notes": "Ngành nghề chuẩn VSIC 4620",
+      "source": "hkd_definitive_2025"
+    },
+    {
+      "id": "hkd-ca-nhan-individual",
+      "vi": "Cá nhân",
+      "en": "Individual",
+      "doc_types": [
+        "HKD"
+      ],
+      "doc_year": "2025",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "enum",
+        "field-value",
+        "ho-kinh-doanh"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "hkd_definitive_2023_2025",
+          "notes": "Chủ thể thành lập hộ kinh doanh"
+        }
+      ],
+      "notes": "Chủ thể thành lập hộ kinh doanh",
+      "source": "hkd_definitive_2023_2025"
+    },
+    {
+      "id": "hkd-cat-toc-lam-dau-goi-dau-haircutting-hairdres",
+      "vi": "Cắt tóc, làm đầu, gội đầu",
+      "en": "Haircutting, hairdressing, and hair washing",
+      "doc_types": [
+        "HKD"
+      ],
+      "doc_year": "2023",
+      "form_code": "VSIC 9631",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "ho-kinh-doanh"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "VSIC 9631",
+          "doc_year": "2023",
+          "status": "definitive",
+          "source": "hkd_definitive_2023",
+          "notes": "Ngành nghề chuẩn VSIC 9631"
+        }
+      ],
+      "notes": "Ngành nghề chuẩn VSIC 9631",
+      "source": "hkd_definitive_2023"
+    },
+    {
+      "id": "hkd-chinh-main",
+      "vi": "(Chính)",
+      "en": "(Main)",
+      "doc_types": [
+        "HKD"
+      ],
+      "doc_year": "2025",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "enum",
+        "field-value",
+        "ho-kinh-doanh"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "hkd_definitive_2023_2025",
+          "notes": "Đánh dấu mã ngành nghề kinh doanh chính"
+        }
+      ],
+      "notes": "Đánh dấu mã ngành nghề kinh doanh chính",
+      "source": "hkd_definitive_2023_2025"
+    },
+    {
+      "id": "hkd-dang-ky-thay-doi-lan-thu-number-registration-for-the",
+      "vi": "Đăng ký thay đổi lần thứ {number}:",
+      "en": "Registration for the {number} amendment:",
+      "doc_types": [
+        "HKD"
+      ],
+      "doc_year": "2025",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-label",
+        "ho-kinh-doanh",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "hkd_definitive_2025",
+          "notes": "Sửa đổi đăng ký HKD (số thứ tự tiếng Anh: 02nd amendment)"
+        }
+      ],
+      "notes": "Sửa đổi đăng ký HKD (số thứ tự tiếng Anh: 02nd amendment)",
+      "source": "hkd_definitive_2025"
+    },
+    {
+      "id": "hkd-dich-vu-phuc-vu-do-uong-beverage-serving-act",
+      "vi": "Dịch vụ phục vụ đồ uống",
+      "en": "Beverage serving activities",
+      "doc_types": [
+        "HKD"
+      ],
+      "doc_year": "2023",
+      "form_code": "VSIC 5630",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "ho-kinh-doanh"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "VSIC 5630",
+          "doc_year": "2023",
+          "status": "definitive",
+          "source": "hkd_definitive_2023",
+          "notes": "Ngành nghề chuẩn VSIC 5630"
+        }
+      ],
+      "notes": "Ngành nghề chuẩn VSIC 5630",
+      "source": "hkd_definitive_2023"
+    },
+    {
+      "id": "hkd-nha-hang-va-cac-dich-vu-an-uong-phuc-vu-luu-dong-restaurants-and-mobi",
+      "vi": "Nhà hàng và các dịch vụ ăn uống phục vụ lưu động",
+      "en": "Restaurants and mobile food service activities",
+      "doc_types": [
+        "HKD"
+      ],
+      "doc_year": "2023",
+      "form_code": "VSIC 5610",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "ho-kinh-doanh"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "VSIC 5610",
+          "doc_year": "2023",
+          "status": "definitive",
+          "source": "hkd_definitive_2023",
+          "notes": "Ngành nghề chuẩn VSIC 5610"
+        }
+      ],
+      "notes": "Ngành nghề chuẩn VSIC 5610",
+      "source": "hkd_definitive_2023"
+    },
+    {
       "id": "phieu-th-bang-chu-in-words",
       "vi": "Bằng chữ",
       "en": "In words",
@@ -6078,6 +6471,74 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "qdxn-binh-nhat-private-first-class",
+      "vi": "Binh nhất",
+      "en": "Private First Class",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "enum",
+        "field-value",
+        "military"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Cấp bậc quân nhân (mặt sau còn gặp 'First Class Private')"
+        }
+      ],
+      "notes": "Cấp bậc quân nhân (mặt sau còn gặp 'First Class Private')",
+      "source": "qdxn_2008_verified"
+    },
+    {
+      "id": "qdxn-binh-nhi-private",
+      "vi": "Binh nhì",
+      "en": "Private",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "enum",
+        "field-value",
+        "military"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Cấp bậc quân nhân"
+        }
+      ],
+      "notes": "Cấp bậc quân nhân",
+      "source": "qdxn_2008_verified"
+    },
+    {
       "id": "qdxn-can-cu-luat-nghia-vu-quan-su-pursuant-to-the-law-",
       "vi": "Căn cứ Luật nghĩa vụ quân sự ...",
       "en": "Pursuant to the Law on Military Service and the Law on Officers of the Vietnam People's Army.",
@@ -6203,6 +6664,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-chien-si-soldier",
+      "vi": "Chiến sĩ",
+      "en": "Soldier",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "enum",
+        "field-value",
+        "military"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Chức vụ quân nhân"
+        }
+      ],
+      "notes": "Chức vụ quân nhân",
+      "source": "qdxn_2008_verified"
     },
     {
       "id": "qdxn-chuc-vu-position",
@@ -6400,6 +6895,41 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-dai-uy-captain",
+      "vi": "Đại úy",
+      "en": "Captain",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "enum",
+        "field-value",
+        "military",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Quân hàm sĩ quan ký (Cơ quan Tài chính)"
+        }
+      ],
+      "notes": "Quân hàm sĩ quan ký (Cơ quan Tài chính)",
+      "source": "qdxn_2008_verified"
     },
     {
       "id": "qdxn-dieu-1-dong-chi-article-1-comrade",
@@ -6623,6 +7153,73 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "qdxn-huan-luyen-chien-si-moi-new-recruit-training",
+      "vi": "Huấn luyện chiến sĩ mới",
+      "en": "New Recruit Training",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "military"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Quá trình công tác 3 tháng đầu"
+        }
+      ],
+      "notes": "Quá trình công tác 3 tháng đầu",
+      "source": "qdxn_2008_verified"
+    },
+    {
+      "id": "qdxn-khong-none",
+      "vi": "Không",
+      "en": "None",
+      "doc_types": [
+        "QDXN",
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "common",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN",
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_qdxn_2008",
+          "notes": "Ô trống 'Sử dụng chung: Không', 'Ghi chú: Không', 'Hạng: Không'"
+        }
+      ],
+      "notes": "Ô trống 'Sử dụng chung: Không', 'Ghi chú: Không', 'Hạng: Không'",
+      "source": "qsdd_definitive_qdxn_2008"
+    },
+    {
       "id": "qdxn-luong-chinh-main-salary",
       "vi": "Lương chính",
       "en": "Main salary",
@@ -6783,6 +7380,39 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "qdxn-phao-thu-2-gunner-2",
+      "vi": "Pháo thủ 2",
+      "en": "Gunner 2",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "field-value",
+        "military"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Chuyên nghiệp quân sự (CNQS)"
+        }
+      ],
+      "notes": "Chuyên nghiệp quân sự (CNQS)",
+      "source": "qdxn_2008_verified"
+    },
+    {
       "id": "qdxn-pho-chi-huy-dong-vien-va-tuyen-quan-deputy-commander-mob",
       "vi": "PHÓ CHỈ HUY / ĐỘNG VIÊN VÀ TUYỂN QUÂN",
       "en": "DEPUTY COMMANDER / MOBILIZATION AND RECRUITMENT",
@@ -6940,6 +7570,39 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-quan-doan-number-corps-number",
+      "vi": "Quân đoàn {number}",
+      "en": "Corps {number}",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "military",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Đơn vị cấp quân đoàn"
+        }
+      ],
+      "notes": "Đơn vị cấp quân đoàn",
+      "source": "qdxn_2008_verified"
     },
     {
       "id": "qdxn-quyen-loi-duoc-huong-benefits-to-be-entit",
@@ -7403,6 +8066,39 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "qdxn-tieu-doan-number-battalion-number",
+      "vi": "Tiểu đoàn {number}",
+      "en": "Battalion {number}",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "military",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Đơn vị cấp tiểu đoàn"
+        }
+      ],
+      "notes": "Đơn vị cấp tiểu đoàn",
+      "source": "qdxn_2008_verified"
+    },
+    {
       "id": "qdxn-tro-cap-doan-tu-reunion-allowance",
       "vi": "Trợ cấp đoàn tụ",
       "en": "Reunion allowance",
@@ -7500,6 +8196,39 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "qdxn-trung-doan-number-regiment-number",
+      "vi": "Trung đoàn {number}",
+      "en": "Regiment {number}",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "military",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Đơn vị cấp trung đoàn"
+        }
+      ],
+      "notes": "Đơn vị cấp trung đoàn",
+      "source": "qdxn_2008_verified"
+    },
+    {
       "id": "qdxn-trung-doan-truong-regimental-commander",
       "vi": "TRUNG ĐOÀN TRƯỞNG",
       "en": "REGIMENTAL COMMANDER",
@@ -7530,6 +8259,39 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "qdxn-trung-doan-ttg-number-tank-and-armored-reg",
+      "vi": "Trung đoàn TTG {number}",
+      "en": "Tank and Armored Regiment {number}",
+      "doc_types": [
+        "QDXN"
+      ],
+      "doc_year": "2008",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "military",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2008",
+          "status": "verified_sample",
+          "source": "qdxn_2008_verified",
+          "notes": "Trung đoàn Tăng thiết giáp"
+        }
+      ],
+      "notes": "Trung đoàn Tăng thiết giáp",
+      "source": "qdxn_2008_verified"
     },
     {
       "id": "qdxn-trung-ta-lt-col",
@@ -7905,6 +8667,73 @@
       "source": "sample:qsdd_yenly_2016_2023"
     },
     {
+      "id": "qsdd-chua-chung-nhan-quyen-so-huu-the-ownership-has-no",
+      "vi": "Chưa chứng nhận quyền sở hữu",
+      "en": "The ownership has not been certified yet.",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "clause",
+        "dat-dai",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_sample",
+          "notes": "Giá trị điền mục 2–5 trên Sổ đỏ"
+        }
+      ],
+      "notes": "Giá trị điền mục 2–5 trên Sổ đỏ",
+      "source": "qsdd_definitive_sample"
+    },
+    {
+      "id": "qsdd-chuyen-nhuong-quyen-su-dung-dat-cho-name-transferred-the-land",
+      "vi": "Chuyển nhượng quyền sử dụng đất cho {name}",
+      "en": "Transferred the land-use rights to {name}",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "clause",
+        "dat-dai",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_sample",
+          "notes": "Biến động sang tên mục IV Sổ đỏ"
+        }
+      ],
+      "notes": "Biến động sang tên mục IV Sổ đỏ",
+      "source": "qsdd_definitive_sample"
+    },
+    {
       "id": "qsdd-cmnd-so-id-card-no",
       "vi": "CMND số:",
       "en": "ID Card No.:",
@@ -7966,6 +8795,39 @@
       ],
       "notes": "Cụm từ chuẩn về nguồn gốc sử dụng đất.",
       "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-cong-nhan-qsdd-nhu-giao-dat-khong-thu-tien-su-du-the-land-use-rights",
+      "vi": "Công nhận QSDĐ như giao đất không thu tiền sử dụng đất",
+      "en": "The land-use rights were recognized as land allocation without collection of the land-use levy.",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "clause",
+        "dat-dai",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_sample",
+          "notes": "Nguồn gốc sử dụng đất nông nghiệp/cây lâu năm"
+        }
+      ],
+      "notes": "Nguồn gốc sử dụng đất nông nghiệp/cây lâu năm",
+      "source": "qsdd_definitive_sample"
     },
     {
       "id": "qsdd-d-hinh-thuc-su-dung-d-use-form",
@@ -8059,6 +8921,39 @@
       ],
       "notes": "Loại đất ở tại nông thôn (ONT). Áp dụng cho mẫu QSDĐ năm 2016, 2023 (mẫu 2026 dùng Rural residential land (RRL)).",
       "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-dat-trong-cay-lau-nam-land-for-the-cultiva",
+      "vi": "Đất trồng cây lâu năm",
+      "en": "Land for the cultivation of perennial crops",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_sample",
+          "notes": "Mục đích sử dụng đất"
+        }
+      ],
+      "notes": "Mục đích sử dụng đất",
+      "source": "qsdd_definitive_sample"
     },
     {
       "id": "qsdd-dia-chi-thuong-tru-place-of-permanent-r",
@@ -8565,6 +9460,39 @@
       "source": "sample:qsdd_yenly_2016_2023"
     },
     {
+      "id": "qsdd-su-dung-chung-common-use",
+      "vi": "Sử dụng chung",
+      "en": "Common use",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_sample",
+          "notes": "Hình thức sử dụng đất (DB chỉ có nhãn 'Sử dụng chung:' <-> 'common:')"
+        }
+      ],
+      "notes": "Hình thức sử dụng đất (DB chỉ có nhãn 'Sử dụng chung:' <-> 'common:')",
+      "source": "qsdd_definitive_sample"
+    },
+    {
       "id": "qsdd-su-dung-rieng-private",
       "vi": "Sử dụng riêng:",
       "en": "Private:",
@@ -8594,6 +9522,73 @@
       ],
       "notes": "Diện tích sử dụng riêng.",
       "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-su-dung-rieng-private-use",
+      "vi": "Sử dụng riêng",
+      "en": "Private use",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_sample",
+          "notes": "Hình thức sử dụng đất (DB chỉ có nhãn 'Sử dụng riêng:' <-> 'Private:')"
+        }
+      ],
+      "notes": "Hình thức sử dụng đất (DB chỉ có nhãn 'Sử dụng riêng:' <-> 'Private:')",
+      "source": "qsdd_definitive_sample"
+    },
+    {
+      "id": "qsdd-tang-cho-name-donated-to-name",
+      "vi": "Tặng cho {name}",
+      "en": "Donated to {name}",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "clause",
+        "dat-dai",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "qsdd_definitive_sample",
+          "notes": "Biến động tặng cho mục IV Sổ đỏ"
+        }
+      ],
+      "notes": "Biến động tặng cho mục IV Sổ đỏ",
+      "source": "qsdd_definitive_sample"
     },
     {
       "id": "qsdd-to-ban-do-so-map-sheet-no",

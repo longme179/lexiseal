@@ -121,6 +121,42 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "dkkh-ho-chieu-so-number-do-hoa-ky-cap-ngay-date-passport-no-number-t",
+      "vi": "Hộ chiếu số {number}, do Hoa Kỳ cấp ngày {date}",
+      "en": "Passport No. {number}, the United States of America issued on {date}",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2024",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "identity",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2024",
+          "status": "definitive",
+          "source": "gkh_sample_2024",
+          "notes": "Mẫu điền Hộ chiếu Hoa Kỳ (GKH_SAMPLE.docx)"
+        }
+      ],
+      "notes": "Mẫu điền Hộ chiếu Hoa Kỳ (GKH_SAMPLE.docx)",
+      "source": "gkh_sample_2024"
+    },
+    {
       "id": "dkkh-ho-chu-dem-ten-chong-surname-middle-name-",
       "vi": "Họ, chữ đệm, tên chồng:",
       "en": "Surname, middle name, and first name of the Husband:",
@@ -1283,39 +1319,6 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
-    },
-    {
-      "id": "gckh-quoc-tich-hoa-ky-nationality-american",
-      "vi": "Quốc tịch: Hoa Kỳ",
-      "en": "Nationality: American",
-      "doc_types": [
-        "GCKH"
-      ],
-      "doc_year": "2026",
-      "form_code": "Mẫu GCKH (2026)",
-      "form_variant": "Giấy chứng nhận kết hôn có yếu tố nước ngoài (2026)",
-      "direction_origin": "vi->en",
-      "status": "verified_sample",
-      "tags": [
-        "field-label",
-        "marriage",
-        "personal-info"
-      ],
-      "occurrences": [
-        {
-          "doc_types": [
-            "GCKH"
-          ],
-          "form_variant": "Giấy chứng nhận kết hôn có yếu tố nước ngoài (2026)",
-          "form_code": "Mẫu GCKH (2026)",
-          "doc_year": "2026",
-          "status": "verified_sample",
-          "source": "dec17_civil_status_2026",
-          "notes": ""
-        }
-      ],
-      "notes": "",
-      "source": "dec17_civil_status_2026"
     },
     {
       "id": "gckh-quyen-so-book-no",

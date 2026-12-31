@@ -3,6 +3,44 @@
   "name": "Thuật ngữ dùng chung (Shared Core)",
   "entries": [
     {
+      "id": "bang-dai-ta-colonel",
+      "vi": "Đại tá",
+      "en": "Colonel",
+      "doc_types": [
+        "BANG",
+        "LLTP2"
+      ],
+      "doc_year": "2004",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "common",
+        "enum",
+        "field-value",
+        "military",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG",
+            "LLTP2"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2004",
+          "status": "verified_sample",
+          "source": "bang_ptth_2004_verified",
+          "notes": "Quân hàm sĩ quan ký (LLTP2 viết tắt Col.)"
+        }
+      ],
+      "notes": "Quân hàm sĩ quan ký (LLTP2 viết tắt Col.)",
+      "source": "bang_ptth_2004_verified"
+    },
+    {
       "id": "bang-gioi-tinh-gender",
       "vi": "Giới tính",
       "en": "Gender",
@@ -179,6 +217,237 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bank-con-huyen-place-place-district",
+      "vi": "Huyện {place}",
+      "en": "{place} District",
+      "doc_types": [
+        "BANK_CONFIRM",
+        "BC",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "QDXN",
+        "QSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM",
+            "BC",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "QDXN",
+            "QSDĐ",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_multi",
+          "notes": "Đơn vị cấp huyện"
+        }
+      ],
+      "notes": "Đơn vị cấp huyện",
+      "source": "definitive_samples_multi"
+    },
+    {
+      "id": "bank-con-thi-tran-place-place-town",
+      "vi": "Thị trấn {place}",
+      "en": "{place} Town",
+      "doc_types": [
+        "BANK_CONFIRM",
+        "BC",
+        "GKSDĐ",
+        "HKD"
+      ],
+      "doc_year": "2025",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM",
+            "BC",
+            "GKSDĐ",
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "hkd_definitive_agribank_sample",
+          "notes": "Thị trấn (chuẩn 2020–2025; ghi chú biến thể cũ ĐKKH 2014: {place} Township)"
+        }
+      ],
+      "notes": "Thị trấn (chuẩn 2020–2025; ghi chú biến thể cũ ĐKKH 2014: {place} Township)",
+      "source": "hkd_definitive_agribank_sample"
+    },
+    {
+      "id": "bank-con-tinh-place-place-province",
+      "vi": "Tỉnh {place}",
+      "en": "{place} Province",
+      "doc_types": [
+        "BANK_CONFIRM",
+        "BC",
+        "DKKH",
+        "GBCO",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2",
+        "QSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM",
+            "BC",
+            "DKKH",
+            "GBCO",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2",
+            "QSDĐ",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_multi",
+          "notes": "Đơn vị cấp tỉnh"
+        }
+      ],
+      "notes": "Đơn vị cấp tỉnh",
+      "source": "definitive_samples_multi"
+    },
+    {
+      "id": "bc-ap-place-place-hamlet",
+      "vi": "Ấp {place}",
+      "en": "{place} Hamlet",
+      "doc_types": [
+        "BC",
+        "DKKH",
+        "GBCO",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "QDXN",
+        "QSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "DKKH",
+            "GBCO",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "QDXN",
+            "QSDĐ",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_multi",
+          "notes": "Đơn vị địa chỉ cấp ấp"
+        }
+      ],
+      "notes": "Đơn vị địa chỉ cấp ấp",
+      "source": "definitive_samples_multi"
+    },
+    {
+      "id": "bc-chung-minh-nhan-dan-so-number-id-card-no-number",
+      "vi": "Chứng minh nhân dân số {number}",
+      "en": "ID Card No. {number}",
+      "doc_types": [
+        "BC",
+        "GCKH",
+        "QSDĐ",
+        "TLKH"
+      ],
+      "doc_year": "2018",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "field-value",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GCKH",
+            "QSDĐ",
+            "TLKH"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2018",
+          "status": "definitive",
+          "source": "gckh_definitive_2018",
+          "notes": "Số CMND 9 số không kèm nơi cấp/ngày cấp"
+        }
+      ],
+      "notes": "Số CMND 9 số không kèm nơi cấp/ngày cấp",
+      "source": "gckh_definitive_2018"
+    },
+    {
       "id": "bc-cong-hoa-xa-hoi-chu-nghia-viet-nam-socialist-republic-o",
       "vi": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
       "en": "SOCIALIST REPUBLIC OF VIETNAM",
@@ -324,6 +593,139 @@
       "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
+      "id": "bc-hoa-chinese",
+      "vi": "Hoa",
+      "en": "Chinese",
+      "doc_types": [
+        "BC",
+        "GCKH"
+      ],
+      "doc_year": "2015",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GCKH"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2015",
+          "status": "definitive",
+          "source": "gckh_definitive_2015_gks_bs_2022",
+          "notes": "Dân tộc (xác minh trong Chung nhan ket hon_definitive sample & GKS Bản sao)"
+        }
+      ],
+      "notes": "Dân tộc (xác minh trong Chung nhan ket hon_definitive sample & GKS Bản sao)",
+      "source": "gckh_definitive_2015_gks_bs_2022"
+    },
+    {
+      "id": "bc-kinh-kinh",
+      "vi": "Kinh",
+      "en": "Kinh",
+      "doc_types": [
+        "BC",
+        "DKKH",
+        "GCKH",
+        "GCN",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2",
+        "QDCC",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "DKKH",
+            "GCKH",
+            "GCN",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2",
+            "QDCC",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_2026",
+          "notes": "Dân tộc (giữ nguyên không dịch thành Viet/Vietnamese)"
+        }
+      ],
+      "notes": "Dân tộc (giữ nguyên không dịch thành Viet/Vietnamese)",
+      "source": "definitive_samples_2026"
+    },
+    {
+      "id": "bc-nam-male",
+      "vi": "Nam",
+      "en": "Male",
+      "doc_types": [
+        "BC",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2",
+        "QDCC",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2",
+            "QDCC",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_2026",
+          "notes": "Giới tính (Sex/Gender)"
+        }
+      ],
+      "notes": "Giới tính (Sex/Gender)",
+      "source": "definitive_samples_2026"
+    },
+    {
       "id": "bc-nam-sinh-year-of-birth",
       "vi": "Năm sinh:",
       "en": "Year of birth:",
@@ -372,6 +774,305 @@
       "source": "sample:ic_print_ready; sample:qsdd_yenly_2016_2023"
     },
     {
+      "id": "bc-nu-female",
+      "vi": "Nữ",
+      "en": "Female",
+      "doc_types": [
+        "BC",
+        "BHYT",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2",
+        "TLKS",
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BHYT",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2",
+            "TLKS",
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_2026",
+          "notes": "Giới tính (Sex/Gender)"
+        }
+      ],
+      "notes": "Giới tính (Sex/Gender)",
+      "source": "definitive_samples_2026"
+    },
+    {
+      "id": "bc-phuong-number-ward-number",
+      "vi": "Phường {number}",
+      "en": "Ward {number}",
+      "doc_types": [
+        "BC",
+        "BHYT",
+        "GCKH",
+        "GKSDĐ",
+        "TLKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BHYT",
+            "GCKH",
+            "GKSDĐ",
+            "TLKH"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_multi",
+          "notes": "Phường đánh số"
+        }
+      ],
+      "notes": "Phường đánh số",
+      "source": "definitive_samples_multi"
+    },
+    {
+      "id": "bc-phuong-place-place-ward",
+      "vi": "Phường {place}",
+      "en": "{place} Ward",
+      "doc_types": [
+        "BC",
+        "DKKH",
+        "GBCO",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "DKKH",
+            "GBCO",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_2026",
+          "notes": "Phường tên chữ"
+        }
+      ],
+      "notes": "Phường tên chữ",
+      "source": "definitive_samples_2026"
+    },
+    {
+      "id": "bc-quan-number-district-number",
+      "vi": "Quận {number}",
+      "en": "District {number}",
+      "doc_types": [
+        "BC",
+        "BHYT",
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BHYT",
+            "GCKH",
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_multi",
+          "notes": "Quận đánh số"
+        }
+      ],
+      "notes": "Quận đánh số",
+      "source": "definitive_samples_multi"
+    },
+    {
+      "id": "bc-quan-place-place-district",
+      "vi": "Quận {place}",
+      "en": "{place} District",
+      "doc_types": [
+        "BC",
+        "GCKH",
+        "GKSDĐ",
+        "TLKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GCKH",
+            "GKSDĐ",
+            "TLKH"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "civil_status_verified_corpus",
+          "notes": "Quận tên chữ"
+        }
+      ],
+      "notes": "Quận tên chữ",
+      "source": "civil_status_verified_corpus"
+    },
+    {
+      "id": "bc-thanh-pho-place-place-city",
+      "vi": "Thành phố {place}",
+      "en": "{place} City",
+      "doc_types": [
+        "BC",
+        "DKKH",
+        "GBCO",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "DKKH",
+            "GBCO",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_2026",
+          "notes": "Thành phố trực thuộc TW/tỉnh"
+        }
+      ],
+      "notes": "Thành phố trực thuộc TW/tỉnh",
+      "source": "definitive_samples_2026"
+    },
+    {
+      "id": "bc-thi-xa-place-place-town",
+      "vi": "Thị xã {place}",
+      "en": "{place} Town",
+      "doc_types": [
+        "BC",
+        "GCKH",
+        "HKD"
+      ],
+      "doc_year": "2025",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GCKH",
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "hkd_scan_verified",
+          "notes": "Đơn vị thị xã trực thuộc tỉnh"
+        }
+      ],
+      "notes": "Đơn vị thị xã trực thuộc tỉnh",
+      "source": "hkd_scan_verified"
+    },
+    {
       "id": "bc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
       "vi": "TM. UỶ BAN NHÂN DÂN",
       "en": "ON BEHALF OF THE PEOPLE'S COMMITTEE",
@@ -417,6 +1118,105 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-viet-nam-vietnamese",
+      "vi": "Việt Nam",
+      "en": "Vietnamese",
+      "doc_types": [
+        "BC",
+        "DKKH",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2",
+        "QDCC",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "DKKH",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2",
+            "QDCC",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_2026",
+          "notes": "Quốc tịch (Nationality: Vietnamese)"
+        }
+      ],
+      "notes": "Quốc tịch (Nationality: Vietnamese)",
+      "source": "definitive_samples_2026"
+    },
+    {
+      "id": "bc-xa-place-place-commune",
+      "vi": "Xã {place}",
+      "en": "{place} Commune",
+      "doc_types": [
+        "BC",
+        "DKKH",
+        "GBCO",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2",
+        "QSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "DKKH",
+            "GBCO",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2",
+            "QSDĐ",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_multi",
+          "notes": "Đơn vị cấp xã"
+        }
+      ],
+      "notes": "Đơn vị cấp xã",
+      "source": "definitive_samples_multi"
     },
     {
       "id": "bc2-kt-chu-tich-pp-chairperson",
@@ -526,6 +1326,187 @@
       ],
       "notes": "Nhãn nơi cư trú của cha/mẹ trên Giấy khai sinh bản sao (1994/2025). | Nhãn nơi cư trú trên Trích lục kết hôn (2026). | Print-ready IC(1) Birth Certificate (2026, BTP/KS/20920): Parent residence label on Birth Certificate.",
       "source": "sample:gks_dung; sample:tlkh_2026; sample:ic_print_ready"
+    },
+    {
+      "id": "bhyt-lau-number-number-floor",
+      "vi": "Lầu {number}",
+      "en": "{number} Floor",
+      "doc_types": [
+        "BHYT",
+        "GBCO"
+      ],
+      "doc_year": "2025",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BHYT",
+            "GBCO"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "gbco_2025_bhyt_2019",
+          "notes": "Lầu nhà miền Nam (dùng số thứ tự tiếng Anh: 1st/02nd Floor)"
+        }
+      ],
+      "notes": "Lầu nhà miền Nam (dùng số thứ tự tiếng Anh: 1st/02nd Floor)",
+      "source": "gbco_2025_bhyt_2019"
+    },
+    {
+      "id": "dkkh-the-can-cuoc-so-number-bo-cong-an-cap-ngay-date-id-card-no-number-is",
+      "vi": "Thẻ Căn cước số {number}, Bộ Công an cấp ngày {date}",
+      "en": "ID Card No. {number}, issued by the Ministry of Public Security on {date}",
+      "doc_types": [
+        "DKKH",
+        "GKSDĐ",
+        "TLCC"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "common",
+        "field-value",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GKSDĐ",
+            "TLCC"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gksdd_dkkh_2026_verified",
+          "notes": "Luật Căn cước 2024+ (biến thể TLCC: Citizen Identity Card No. ...)"
+        }
+      ],
+      "notes": "Luật Căn cước 2024+ (biến thể TLCC: Citizen Identity Card No. ...)",
+      "source": "gksdd_dkkh_2026_verified"
+    },
+    {
+      "id": "gbco-can-ho-so-number-apartment-no-number",
+      "vi": "Căn hộ số {number}",
+      "en": "Apartment No. {number}",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_2025_2026_verified",
+          "notes": "Số căn hộ chung cư"
+        }
+      ],
+      "notes": "Số căn hộ chung cư",
+      "source": "gbco_2025_2026_verified"
+    },
+    {
+      "id": "gbco-cu-xa-place-place-residential-ar",
+      "vi": "Cư xá {place}",
+      "en": "{place} Residential Area",
+      "doc_types": [
+        "GBCO",
+        "PHIEU_THU"
+      ],
+      "doc_year": "2025",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "gbco_pt_2025_verified",
+          "notes": "Cư xá (xác minh từ scan gốc Phiếu thu/GBCO công ty)"
+        }
+      ],
+      "notes": "Cư xá (xác minh từ scan gốc Phiếu thu/GBCO công ty)",
+      "source": "gbco_pt_2025_verified"
+    },
+    {
+      "id": "gbco-duong-place-place-street",
+      "vi": "Đường {place}",
+      "en": "{place} Street",
+      "doc_types": [
+        "GBCO",
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "LLTP2"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "lltp2_definitive_2026",
+          "notes": "Tên đường phố"
+        }
+      ],
+      "notes": "Tên đường phố",
+      "source": "lltp2_definitive_2026"
     },
     {
       "id": "gbco-giam-doc-director",
@@ -670,6 +1651,262 @@
       "source": "translation_algorithm.md; sample:gbco_2025_2026; sample:bctc_2024_2025; sample:thue_tndn_2025_2026; sample:thue_mon_bai_2025"
     },
     {
+      "id": "gbco-khu-dan-cu-place-place-residential-ar",
+      "vi": "Khu dân cư {place}",
+      "en": "{place} Residential Area",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_2025_2026_verified",
+          "notes": "Khu dân cư"
+        }
+      ],
+      "notes": "Khu dân cư",
+      "source": "gbco_2025_2026_verified"
+    },
+    {
+      "id": "gbco-khu-pho-number-quarter-number",
+      "vi": "Khu phố {number}",
+      "en": "Quarter {number}",
+      "doc_types": [
+        "GBCO",
+        "GCKH",
+        "GKSDĐ",
+        "HKD",
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "GCKH",
+            "GKSDĐ",
+            "HKD",
+            "LLTP2"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "definitive_samples_2026",
+          "notes": "Khu phố đánh số (chuẩn definitive samples)"
+        }
+      ],
+      "notes": "Khu phố đánh số (chuẩn definitive samples)",
+      "source": "definitive_samples_2026"
+    },
+    {
+      "id": "gbco-nha-so-number-house-no-number",
+      "vi": "Nhà số {number}",
+      "en": "House No. {number}",
+      "doc_types": [
+        "GBCO",
+        "PHIEU_THU"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_pt_2026_verified",
+          "notes": "Tiền tố ghi rõ 'Nhà số'"
+        }
+      ],
+      "notes": "Tiền tố ghi rõ 'Nhà số'",
+      "source": "gbco_pt_2026_verified"
+    },
+    {
+      "id": "gbco-tang-number-number-floor",
+      "vi": "Tầng {number}",
+      "en": "{number} Floor",
+      "doc_types": [
+        "GBCO",
+        "PHIEU_THU"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_2025_2026_verified",
+          "notes": "Tầng nhà (dùng số thứ tự tiếng Anh: 1st/2nd/6th/14th Floor)"
+        }
+      ],
+      "notes": "Tầng nhà (dùng số thứ tự tiếng Anh: 1st/2nd/6th/14th Floor)",
+      "source": "gbco_2025_2026_verified"
+    },
+    {
+      "id": "gbco-to-number-group-number",
+      "vi": "Tổ {number}",
+      "en": "Group {number}",
+      "doc_types": [
+        "GBCO",
+        "HKD",
+        "PHIEU_THU"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "HKD",
+            "PHIEU_THU"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "hkd_definitive_gbco_2026",
+          "notes": "Đơn vị Tổ dân cư đánh số"
+        }
+      ],
+      "notes": "Đơn vị Tổ dân cư đánh số",
+      "source": "hkd_definitive_gbco_2026"
+    },
+    {
+      "id": "gbco-toa-nha-chung-cu-org-org-apartment-buildi",
+      "vi": "Tòa nhà chung cư {org}",
+      "en": "{org} Apartment Building",
+      "doc_types": [
+        "GBCO"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_2025_2026_verified",
+          "notes": "Tòa nhà chung cư"
+        }
+      ],
+      "notes": "Tòa nhà chung cư",
+      "source": "gbco_2025_2026_verified"
+    },
+    {
+      "id": "gbco-toa-nha-org-org-building",
+      "vi": "Tòa nhà {org}",
+      "en": "{org} Building",
+      "doc_types": [
+        "GBCO",
+        "PHIEU_THU"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 01-TT",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 01-TT",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_2025_2026_verified",
+          "notes": "Tên tòa nhà văn phòng/thương mại"
+        }
+      ],
+      "notes": "Tên tòa nhà văn phòng/thương mại",
+      "source": "gbco_2025_2026_verified"
+    },
+    {
       "id": "gckh-ban-chinh-the-original",
       "vi": "(BẢN CHÍNH)",
       "en": "(THE ORIGINAL)",
@@ -728,6 +1965,45 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "gckh-cuc-canh-sat-qlhc-ve-ttxh-police-department-fo",
+      "vi": "Cục Cảnh sát QLHC về TTXH",
+      "en": "Police Department for Administrative Management of Social Order",
+      "doc_types": [
+        "GCKH",
+        "GKSDĐ",
+        "HKD"
+      ],
+      "doc_year": "2025",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "co-quan",
+        "common",
+        "field-value",
+        "identity"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH",
+            "GKSDĐ",
+            "HKD"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2025",
+          "status": "verified_sample",
+          "source": "hkd_scan_verified",
+          "notes": "Dạng viết tắt phổ biến của C06 ở mục Nơi cấp"
+        }
+      ],
+      "notes": "Dạng viết tắt phổ biến của C06 ở mục Nơi cấp",
+      "source": "hkd_scan_verified"
     },
     {
       "id": "gckh-da-ky-signed",
@@ -1026,6 +2302,43 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "gckh-hoa-ky-united-states-of-ame",
+      "vi": "Hoa Kỳ",
+      "en": "United States of America",
+      "doc_types": [
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "civil-status",
+        "common",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH",
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gkh_sample_2024_gksdd_2026",
+          "notes": "Tên quốc gia trong Nơi cư trú / Quê quán (ngắn: USA)"
+        }
+      ],
+      "notes": "Tên quốc gia trong Nơi cư trú / Quê quán (ngắn: USA)",
+      "source": "gkh_sample_2024_gksdd_2026"
+    },
+    {
       "id": "gckh-ky-ghi-ro-ho-ten-chuc-vu-va-dong-dau-signature-surname-mi",
       "vi": "(Ký, ghi rõ họ tên, chức vụ và đóng dấu)",
       "en": "(Signature, surname, middle name, first name, position, and seal)",
@@ -1147,6 +2460,94 @@
       "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
+      "id": "gckh-quoc-tich-hoa-ky-nationality-american",
+      "vi": "Quốc tịch: Hoa Kỳ",
+      "en": "Nationality: American",
+      "doc_types": [
+        "DKKH",
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GCKH (2026) | Standard",
+      "form_variant": "Giấy chứng nhận kết hôn có yếu tố nước ngoài (2026)",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "civil-status",
+        "common",
+        "enum",
+        "field-label",
+        "field-value",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH"
+          ],
+          "form_variant": "Giấy chứng nhận kết hôn có yếu tố nước ngoài (2026)",
+          "form_code": "Mẫu GCKH (2026)",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "dec17_civil_status_2026",
+          "notes": ""
+        },
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH",
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "gkh_sample_2024_gksdd_2026",
+          "notes": "[Mở rộng doc_types] DB hiện có GCKH, mở rộng thêm GKSDĐ & DKKH"
+        }
+      ],
+      "notes": "[Mở rộng doc_types] DB hiện có GCKH, mở rộng thêm GKSDĐ & DKKH",
+      "source": "dec17_civil_status_2026; gkh_sample_2024_gksdd_2026"
+    },
+    {
+      "id": "gckh-so-number-no-number",
+      "vi": "Số {number}",
+      "en": "No. {number}",
+      "doc_types": [
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2024",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCKH",
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2024",
+          "status": "definitive",
+          "source": "gkh_sample_2024",
+          "notes": "Tiền tố số nhà trong địa chỉ"
+        }
+      ],
+      "notes": "Tiền tố số nhà trong địa chỉ",
+      "source": "gkh_sample_2024"
+    },
+    {
       "id": "gckh-the-can-cuoc-cong-dan-so-number-cuc-cs-qlhc-ve-t-citizen-id-card-no-n",
       "vi": "Thẻ căn cước công dân số {number}, Cục CS QLHC về trật tự xã hội cấp ngày {date}",
       "en": "Citizen ID Card No. {number}, issued by the Police Department for Administrative Management of Social Order on {date}",
@@ -1181,6 +2582,74 @@
       ],
       "notes": "",
       "source": "dec17_civil_status_2026"
+    },
+    {
+      "id": "gksdd-chung-cu-org-org-apartment",
+      "vi": "Chung cư {org}",
+      "en": "{org} Apartment",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2022",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "gksdd_2022_verified",
+          "notes": "Tên chung cư"
+        }
+      ],
+      "notes": "Tên chung cư",
+      "source": "gksdd_2022_verified"
+    },
+    {
+      "id": "gksdd-duong-so-number-street-no-number",
+      "vi": "Đường số {number}",
+      "en": "Street No. {number}",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "gksdd_definitive_2026",
+          "notes": "Đường đánh số (VD: Street No. 48)"
+        }
+      ],
+      "notes": "Đường đánh số (VD: Street No. 48)",
+      "source": "gksdd_definitive_2026"
     },
     {
       "id": "gksdđ-ban-sao-the-copy",

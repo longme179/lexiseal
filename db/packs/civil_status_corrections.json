@@ -741,6 +741,39 @@
       ]
     },
     {
+      "id": "qdcc-cai-chinh-nam-sinh-the-correction-of-th",
+      "vi": "Cải chính năm sinh",
+      "en": "The correction of the year of birth",
+      "doc_types": [
+        "QDCC"
+      ],
+      "doc_year": "2014",
+      "form_code": "Mẫu TP/HT-2010-TDCC.1.a",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "cai-chinh-ho-tich",
+        "civil-status",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QDCC"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu TP/HT-2010-TDCC.1.a",
+          "doc_year": "2014",
+          "status": "verified_sample",
+          "source": "qdcc_2014_verified",
+          "notes": "Nội dung mục 'về việc:' trong Quyết định cải chính"
+        }
+      ],
+      "notes": "Nội dung mục 'về việc:' trong Quyết định cải chính",
+      "source": "qdcc_2014_verified"
+    },
+    {
       "id": "qdcc-can-cu-luat-pursuant-to-the-law-",
       "vi": "Căn cứ Luật ...",
       "en": "Pursuant to the Law on ...",
@@ -1272,6 +1305,39 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlcc-cai-chinh-ngay-sinh-cua-nguoi-chong-thang-sinh-c-correct-the-date-of",
+      "vi": "Cải chính Ngày sinh của người chồng; Tháng sinh của người chồng;",
+      "en": "Correct the Date of birth of the husband; Month of birth of the husband;",
+      "doc_types": [
+        "TLCC"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "cai-chinh-ho-tich",
+        "civil-status",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLCC"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "tlcc_2026_verified",
+          "notes": "Nội dung mục 'Được:' trong Trích lục cải chính hộ tịch"
+        }
+      ],
+      "notes": "Nội dung mục 'Được:' trong Trích lục cải chính hộ tịch",
+      "source": "tlcc_2026_verified"
     },
     {
       "id": "tlcc-chi-tiet-tu-thanh-details-from-to",

@@ -14,7 +14,7 @@ Never extract only the obvious field labels (`Họ và tên` ↔ `Full name`). E
 | :--- | :--- | :--- | :--- |
 | **1. Document Chrome & Headers** | National motto, issuing authority banners, form codes (`Mẫu số...`), document titles, subtitles, copy status (`(BẢN CHÍNH)`, `(BẢN SAO)`), page headers/footers | Parenthetical subtitles, circular/decree references in top-right form boxes, `(Ban hành kèm theo Thông tư số ...)` | `header`, `copy-status`, `form-code` |
 | **2. Field Labels & Parentheticals** | Every printed form field label, inline instructions, checkbox/option labels | Parenthetical instructions like `(ghi bằng chữ)` / `(in words)`, `(nếu có)` / `(if any)`, `(Ký, ghi rõ họ tên)` | `personal-info`, `date-time`, `address`, `identity`, `field-label` |
-| **3. Tables, Ledgers & Enums** | Every column header, row label, subtotal/total line, accounting item code, unit, and standardized field value (gender, marital status, ethnicity, academic grade, military rank) | Footnote markers `*`, `(1)`, `(2)`, units (`Đơn vị tính: Đồng`), status enums (`Độc thân`, `Đã kết hôn`, `Không có án tích`) | `table-header`, `enum`, `accounting`, `finance`, `education` |
+| **3. Tables, Ledgers & Enums** | Every column header, row label, subtotal/total line, accounting item code, unit, and standardized field value (gender, marital status, ethnicity, academic grade, military rank) | Footnote markers `*`, `(1)`, `(2)`, units (`Đơn vị tính: Đồng`), status enums (`Độc thân`, `Đã kết hôn`, `Không có án tích`), user-filled field values & address/ID templates | `table-header`, `enum`, `field-value`, `accounting`, `finance`, `education` |
 | **4. Clauses, Sentences & Paragraphs** | Legal recitals (`Căn cứ...`), operative articles (`Điều 1...`), validity periods, alteration prohibitions, explanatory notes, footnotes | Multi-sentence disclaimers on the back of certificates, numbered footnote explanations `(1)... (2)...` | `clause`, `legal-basis`, `footnote` |
 | **5. Stamps, Seals & Signatures** | Signature blocks (`TM.`, `KT.`, `TL.`, `TUQ.`), official titles, ink stamp text, notary/translator certification blocks, Apostille text | Round red seal text, square `"ĐÃ KÝ VÀ ĐÓNG DẤU"` / `"SIGNED AND SEALED"`, translator/notary certification paragraphs | `signature`, `seal`, `notarization`, `apostille`, `chuc-danh` |
 | **6. Parameterized Templates (Placeholders)** | Boilerplate sentences/clauses containing client-specific variables (dates, names, numbers, places, authorities, amounts) | Skipping an entire legal clause just because it contains a client's name or date—always anonymize into a reusable template instead | `placeholder`, `clause` |
@@ -121,7 +121,7 @@ Every candidate fed to `scripts/ingest_batch.py` MUST provide:
 ### 5.3 Controlled Tag Vocabulary
 
 Reuse existing tags to keep UI Tag filtering clean (combine 1 domain tag + 1–2 structural tags):
-- **Structural tags**: `header`, `field-label`, `table-header`, `clause`, `placeholder`, `signature`, `seal`, `notarization`, `apostille`, `legal-basis`, `copy-status`, `footnote`, `enum`, `print-ready`, `common`
+- **Structural tags**: `header`, `field-label`, `field-value`, `table-header`, `clause`, `placeholder`, `signature`, `seal`, `notarization`, `apostille`, `legal-basis`, `copy-status`, `footnote`, `enum`, `print-ready`, `common`
 - **Content/Topic tags**: `personal-info`, `date-time`, `address`, `identity`, `chuc-danh`
 - **Domain tags**: `civil-status`, `birth`, `marriage`, `criminal-record`, `police-check`, `court`, `toa-an`, `finance`, `accounting`, `ngan-hang`, `credit-note`, `education`, `corporate`, `doanh-nghiep`, `bvi`, `hksar`, `governance`, `register-of-directors`, `medical`, `tax`, `land`, `military`
 
@@ -140,7 +140,7 @@ Reuse existing tags to keep UI Tag filtering clean (combine 1 domain tag + 1–2
 | `financial_statements_and_tax` | Financial statements & tax receipts | `BCTC`, `THUE_MON_BAI`, `THUE_TNDN` |
 | `cards_and_certificates` | Health insurance, student cards, transcripts | `BHYT`, `GCN`, `HOC_BA_THCS`, `THE_HS` |
 | `corporate_and_passports` | Corporate certs (BVI/HK), Apostille, passports, bank confirm | `BANKRUPTCY`, `BANK_CONFIRM`, `CAN_CUOC`, `CORP_CERT`, `PASSPORT`, `REG_DIRECTORS`, `REG_MEMBERS` |
-| `us_legal_and_medical` | US court/marriage & MoH medical facilities | `HEALTH_FACILITY`, `US_COURT_TX`, `US_MARRIAGE_MD`, `US_MARRIAGE_UT` |
+| `us_legal_and_medical` | US court/marriage/death & MoH medical facilities | `HEALTH_FACILITY`, `US_COURT_TX`, `US_DEATH_IL`, `US_MARRIAGE_CA`, `US_MARRIAGE_MD`, `US_MARRIAGE_UT` |
 
 **When to create a new pack**: Only when adding a substantial new document domain (typically 20+ entries) that does not fit any existing pack. Register the new pack in `db/manifest.json` (matching `^[a-z0-9][a-z0-9_-]{0,63}$`) before ingesting, or pass `target_pack` after registering it.
 

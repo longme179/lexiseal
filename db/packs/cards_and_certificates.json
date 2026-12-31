@@ -710,6 +710,40 @@
       "source": "sample:gcn_hs_2026"
     },
     {
+      "id": "gcn-tu-ngay-date-den-ngay-date-from-date-to-date",
+      "vi": "Từ ngày {date} đến ngày {date}",
+      "en": "from {date} to {date}",
+      "doc_types": [
+        "GCN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "date-time",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GCN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gcn_hoc_sinh_2026",
+          "notes": "Khoảng thời gian hiệu lực trên Giấy chứng nhận"
+        }
+      ],
+      "notes": "Khoảng thời gian hiệu lực trên Giấy chứng nhận",
+      "source": "gcn_hoc_sinh_2026"
+    },
+    {
       "id": "hoc-ba-t-ca-nam-whole-year",
       "vi": "Cả năm",
       "en": "Whole year",

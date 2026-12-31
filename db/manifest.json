@@ -13,6 +13,7 @@
         "BAN_AN_HSST",
         "BC",
         "BCTC",
+        "BHYT",
         "BS",
         "BTP/HT-2006-KS.1",
         "BTT",
@@ -21,10 +22,13 @@
         "DKKH",
         "GBCO",
         "GCKH",
+        "GCN",
         "GKSDĐ",
         "GKS_1991",
+        "HKD",
         "LLTP2",
         "PASSPORT",
+        "PHIEU_THU",
         "QDCC",
         "QDXN",
         "QD_LY_HON",
@@ -39,7 +43,8 @@
         "TLKH",
         "TLKS",
         "TP/HT 3",
-        "TP/HT6"
+        "TP/HT6",
+        "US_DEATH_IL"
       ]
     },
     {
@@ -177,6 +182,7 @@
         "HEALTH_FACILITY",
         "TLKS",
         "US_COURT_TX",
+        "US_DEATH_IL",
         "US_MARRIAGE_CA",
         "US_MARRIAGE_MD",
         "US_MARRIAGE_UT"

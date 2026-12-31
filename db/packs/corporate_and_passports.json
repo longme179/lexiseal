@@ -3,6 +3,207 @@
   "name": "Hồ sơ Doanh nghiệp & Hộ chiếu",
   "entries": [
     {
+      "id": "bank-con-chi-nhanh-place-place-branch",
+      "vi": "Chi nhánh {place}",
+      "en": "{place} Branch",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2025",
+      "form_code": "Agribank Sample",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-value",
+        "finance",
+        "ngan-hang",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Agribank Sample",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "agribank_sample_2025",
+          "notes": "Chi nhánh ngân hàng trên Xác nhận số dư"
+        }
+      ],
+      "notes": "Chi nhánh ngân hàng trên Xác nhận số dư",
+      "source": "agribank_sample_2025"
+    },
+    {
+      "id": "bank-con-khu-place-place-area",
+      "vi": "Khu {place}",
+      "en": "{place} Area",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2025",
+      "form_code": "Agribank Sample",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "field-value",
+        "ngan-hang",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Agribank Sample",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "agribank_sample_2025",
+          "notes": "Đơn vị Khu trên Agribank_SAMPLE (VD: Phuoc Hai Area)"
+        }
+      ],
+      "notes": "Đơn vị Khu trên Agribank_SAMPLE (VD: Phuoc Hai Area)",
+      "source": "agribank_sample_2025"
+    },
+    {
+      "id": "bank-con-kiem-soat-vien-controller",
+      "vi": "KIỂM SOÁT VIÊN",
+      "en": "CONTROLLER",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2025",
+      "form_code": "Agribank Sample",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "chuc-danh",
+        "field-value",
+        "ngan-hang",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Agribank Sample",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "agribank_sample_2025",
+          "notes": "Chức danh người ký Xác nhận số dư Agribank (song song 'Supervisor' của SO_TIET_KIEM)"
+        }
+      ],
+      "notes": "Chức danh người ký Xác nhận số dư Agribank (song song 'Supervisor' của SO_TIET_KIEM)",
+      "source": "agribank_sample_2025"
+    },
+    {
+      "id": "bank-con-ngay-mo-tai-khoan-account-opening-date",
+      "vi": "Ngày mở tài khoản:",
+      "en": "Account opening date:",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2025",
+      "form_code": "Agribank Sample",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "date-time",
+        "field-label",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Agribank Sample",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "agribank_sample_2025",
+          "notes": "Trường ngày mở tài khoản trên Xác nhận số dư Agribank"
+        }
+      ],
+      "notes": "Trường ngày mở tài khoản trên Xác nhận số dư Agribank",
+      "source": "agribank_sample_2025"
+    },
+    {
+      "id": "bank-con-so-du-bang-chu-balance-in-words",
+      "vi": "Số dư bằng chữ:",
+      "en": "Balance in words:",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2025",
+      "form_code": "Agribank Sample",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-label",
+        "finance",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Agribank Sample",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "agribank_sample_2025",
+          "notes": "Trường số dư bằng chữ trên Xác nhận số dư Agribank"
+        }
+      ],
+      "notes": "Trường số dư bằng chữ trên Xác nhận số dư Agribank",
+      "source": "agribank_sample_2025"
+    },
+    {
+      "id": "bank-con-so-du-bang-so-balance-in-figures",
+      "vi": "Số dư bằng số:",
+      "en": "Balance in figures:",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2025",
+      "form_code": "Agribank Sample",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "field-label",
+        "finance",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Agribank Sample",
+          "doc_year": "2025",
+          "status": "definitive",
+          "source": "agribank_sample_2025",
+          "notes": "Trường số dư bằng số trên Xác nhận số dư Agribank"
+        }
+      ],
+      "notes": "Trường số dư bằng số trên Xác nhận số dư Agribank",
+      "source": "agribank_sample_2025"
+    },
+    {
       "id": "corp-cer-1-quoc-gia-vung-lanh-tho-1-country",
       "vi": "1. Quốc gia/vùng lãnh thổ:",
       "en": "1. Country:",

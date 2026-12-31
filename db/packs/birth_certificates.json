@@ -102,6 +102,40 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "bc-authority-cap-lai-ban-chinh-ngay-date-authority-reissued-t",
+      "vi": "{authority}, cấp lại bản chính, ngày {date}",
+      "en": "{authority} reissued the original certificate on {date}",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2014",
+      "form_code": "Mẫu TP/HT-2010-KS.1",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "clause",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu TP/HT-2010-KS.1",
+          "doc_year": "2014",
+          "status": "verified_sample",
+          "source": "gks_2009_reissued_2014",
+          "notes": "Ghi chú cấp lại bản chính Giấy khai sinh"
+        }
+      ],
+      "notes": "Ghi chú cấp lại bản chính Giấy khai sinh",
+      "source": "gks_2009_reissued_2014"
+    },
+    {
       "id": "bc-ban-than-self-declaration",
       "vi": "Bản thân",
       "en": "Self-declaration",
@@ -133,6 +167,82 @@
       ],
       "notes": "Value of 'Quan hệ với người được khai sinh' when registering one's own birth.",
       "source": "dec17_hs_ic_gks_2010"
+    },
+    {
+      "id": "bc-benh-vien-da-khoa-huyen-place-place-district-gener",
+      "vi": "Bệnh viện đa khoa huyện {place}",
+      "en": "{place} District General Hospital",
+      "doc_types": [
+        "BC",
+        "HEALTH_FACILITY",
+        "TLKS"
+      ],
+      "doc_year": "2018",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "field-value",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "HEALTH_FACILITY",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2018",
+          "status": "verified_sample",
+          "source": "tlks_2018_verified",
+          "notes": "Bệnh viện đa khoa tuyến huyện"
+        }
+      ],
+      "notes": "Bệnh viện đa khoa tuyến huyện",
+      "source": "tlks_2018_verified"
+    },
+    {
+      "id": "bc-benh-vien-da-khoa-org-org-general-hospital",
+      "vi": "Bệnh viện đa khoa {org}",
+      "en": "{org} General Hospital",
+      "doc_types": [
+        "BC",
+        "GKSDĐ",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2016",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "field-value",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2016",
+          "status": "verified_sample",
+          "source": "gks_2014_2016_verified",
+          "notes": "Bệnh viện đa khoa tên riêng (VD: Vạn Hạnh)"
+        }
+      ],
+      "notes": "Bệnh viện đa khoa tên riêng (VD: Vạn Hạnh)",
+      "source": "gks_2014_2016_verified"
     },
     {
       "id": "bc-benh-vien-da-khoa-tinh-place-place-general-hospit",
@@ -171,6 +281,82 @@
       "source": "dec17_hs_ic_gks_2006"
     },
     {
+      "id": "bc-benh-vien-dai-hoc-y-duoc-co-so-number-university-medical-c",
+      "vi": "Bệnh viện Đại học Y Dược – Cơ sở {number}",
+      "en": "University Medical Center – Branch {number}",
+      "doc_types": [
+        "BC",
+        "GKSDĐ",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2023",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "field-value",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2023",
+          "status": "definitive",
+          "source": "gksdd_bs_definitive_2023",
+          "notes": "Xác minh trong definitive sample GKS Bản sao"
+        }
+      ],
+      "notes": "Xác minh trong definitive sample GKS Bản sao",
+      "source": "gksdd_bs_definitive_2023"
+    },
+    {
+      "id": "bc-benh-vien-org-org-hospital",
+      "vi": "Bệnh viện {org}",
+      "en": "{org} Hospital",
+      "doc_types": [
+        "BC",
+        "GKSDĐ",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "field-value",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "gksdd_definitive_2026",
+          "notes": "Bệnh viện tên riêng (VD: Mekong Hospital, Phương Nam Hospital)"
+        }
+      ],
+      "notes": "Bệnh viện tên riêng (VD: Mekong Hospital, Phương Nam Hospital)",
+      "source": "gksdd_definitive_2026"
+    },
+    {
       "id": "bc-can-bo-tu-phap-ho-tich-judicial-civil-statu",
       "vi": "Cán bộ Tư pháp hộ tịch",
       "en": "Judicial – Civil Status Registrar",
@@ -202,6 +388,76 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-cha-father",
+      "vi": "Cha",
+      "en": "Father",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "2014",
+      "form_code": "Mẫu TP/HT-2010-KS.1",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu TP/HT-2010-KS.1",
+          "doc_year": "2014",
+          "status": "verified_sample",
+          "source": "gks_verified_2008_2014",
+          "notes": "Quan hệ với người được khai sinh"
+        }
+      ],
+      "notes": "Quan hệ với người được khai sinh",
+      "source": "gks_verified_2008_2014"
+    },
+    {
+      "id": "bc-cha-ruot-father",
+      "vi": "Cha ruột",
+      "en": "Father",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2009",
+      "form_code": "Mẫu TP/HT-2010-KS.1",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu TP/HT-2010-KS.1",
+          "doc_year": "2009",
+          "status": "verified_sample",
+          "source": "gks_verified_2009",
+          "notes": "Quan hệ người đi khai sinh trên GKS (bản scan ghi 'Cha ruột' -> dịch 'Father')"
+        }
+      ],
+      "notes": "Quan hệ người đi khai sinh trên GKS (bản scan ghi 'Cha ruột' -> dịch 'Father')",
+      "source": "gks_verified_2009"
     },
     {
       "id": "bc-chu-tich-pho-chu-tich-vice-chairperson",
@@ -302,6 +558,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-dang-ky-dung-han-timely-registration",
+      "vi": "Đăng ký đúng hạn",
+      "en": "Timely registration",
+      "doc_types": [
+        "BC"
+      ],
+      "doc_year": "2014",
+      "form_code": "Mẫu TP/HT-2010-KS.1",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "civil-status",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu TP/HT-2010-KS.1",
+          "doc_year": "2014",
+          "status": "verified_sample",
+          "source": "gks_2014_verified",
+          "notes": "Ghi chú GKS (đối ứng 'Đăng ký quá hạn' đã có trong DB)"
+        }
+      ],
+      "notes": "Ghi chú GKS (đối ứng 'Đăng ký quá hạn' đã có trong DB)",
+      "source": "gks_2014_verified"
     },
     {
       "id": "bc-dang-ky-ngay-thang-nam-registered-on",
@@ -752,6 +1042,42 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bc-khu-place-place-quarter",
+      "vi": "Khu {place}",
+      "en": "{place} Quarter",
+      "doc_types": [
+        "BC",
+        "GKSDĐ"
+      ],
+      "doc_year": "2020",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2020",
+          "status": "verified_sample",
+          "source": "gks_bs_2020_verified",
+          "notes": "Đơn vị Khu (VD: Khu Cầu Xéo -> Cau Xeo Quarter)"
+        }
+      ],
+      "notes": "Đơn vị Khu (VD: Khu Cầu Xéo -> Cau Xeo Quarter)",
+      "source": "gks_bs_2020_verified"
+    },
+    {
       "id": "bc-ky-ghi-ro-ho-chu-dem-ten-chuc-vu-va-dong-dau-signature-full-name-",
       "vi": "(Ký, ghi rõ họ, chữ đệm, tên, chức vụ, và đóng dấu)",
       "en": "(Signature, full name, position, and seal)",
@@ -851,6 +1177,80 @@
       ],
       "notes": "Ký hiệu mẫu Giấy khai sinh năm 1995.",
       "source": "sample:gks_yenly_1995"
+    },
+    {
+      "id": "bc-me-mother",
+      "vi": "Mẹ",
+      "en": "Mother",
+      "doc_types": [
+        "BC",
+        "BS"
+      ],
+      "doc_year": "2006",
+      "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "enum",
+        "field-value",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "BS"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu BTP/HT-2006-KS.1.a",
+          "doc_year": "2006",
+          "status": "verified_sample",
+          "source": "gks_verified_2006",
+          "notes": "Quan hệ với người được khai sinh"
+        }
+      ],
+      "notes": "Quan hệ với người được khai sinh",
+      "source": "gks_verified_2006"
+    },
+    {
+      "id": "bc-ngay-day-thang-month-nam-year-the-day-day-of-month",
+      "vi": "Ngày {day}, tháng {month}, năm {year}",
+      "en": "The {day} day of {month} in {year}",
+      "doc_types": [
+        "BC",
+        "GKSDĐ",
+        "TLKS"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "date-time",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ",
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "gksdd_definitive_2026",
+          "notes": "Mẫu chuẩn mục Ghi bằng chữ (Written in words)"
+        }
+      ],
+      "notes": "Mẫu chuẩn mục Ghi bằng chữ (Written in words)",
+      "source": "gksdd_definitive_2026"
     },
     {
       "id": "bc-noi-dang-ky-khai-sinh-place-of-birth-regis",
@@ -2942,6 +3342,40 @@
       "source": "dec18_nbq_civil_status"
     },
     {
+      "id": "gksdd-thai-lan-thailand",
+      "vi": "Thái Lan",
+      "en": "Thailand",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu GKS (Định danh 2026)",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "address",
+        "civil-status",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu GKS (Định danh 2026)",
+          "doc_year": "2026",
+          "status": "definitive",
+          "source": "gksdd_definitive_2026",
+          "notes": "Tên quốc gia mục Quê quán (Homeland: Thailand)"
+        }
+      ],
+      "notes": "Tên quốc gia mục Quê quán (Homeland: Thailand)",
+      "source": "gksdd_definitive_2026"
+    },
+    {
       "id": "gksdd-the-can-cuoc-cong-dan-so-number-cuc-canh-sat-qua-citizen-identity-car",
       "vi": "Thẻ căn cước công dân số {number}, Cục Cảnh sát quản lý hành chính về trật tự xã hội cấp ngày {date}",
       "en": "Citizen Identity Card No. {number}, issued by the Police Department for Administrative Management of Social Order on {date}",
@@ -4166,6 +4600,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "tlks-thuc-hien-viec-trich-luc-tu-so-dang-ky-khai-sinh-making-the-extract-f",
+      "vi": "Thực hiện việc trích lục từ Sổ đăng ký khai sinh",
+      "en": "Making the extract from the Birth Register",
+      "doc_types": [
+        "TLKS"
+      ],
+      "doc_year": "2020",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "definitive",
+      "tags": [
+        "birth",
+        "civil-status",
+        "copy-status",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "TLKS"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2020",
+          "status": "definitive",
+          "source": "tlks_definitive_2020",
+          "notes": "Giá trị điền mục Ghi chú trên Trích lục khai sinh"
+        }
+      ],
+      "notes": "Giá trị điền mục Ghi chú trên Trích lục khai sinh",
+      "source": "tlks_definitive_2020"
     },
     {
       "id": "tlks-trich-luc-khai-sinh-extract-from-birth-c",

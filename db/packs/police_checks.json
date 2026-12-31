@@ -1640,6 +1640,40 @@
       "source": "translation_algorithm.md; sample:ic_print_ready"
     },
     {
+      "id": "lltp2-khu-vuc-number-area-number",
+      "vi": "Khu vực {number}",
+      "en": "Area {number}",
+      "doc_types": [
+        "LLTP2"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu số 07/2026/LLTP",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "LLTP2"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu số 07/2026/LLTP",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "lltp2_cantho_2026",
+          "notes": "Đơn vị Khu vực đánh số (Cần Thơ)"
+        }
+      ],
+      "notes": "Đơn vị Khu vực đánh số (Cần Thơ)",
+      "source": "lltp2_cantho_2026"
+    },
+    {
       "id": "lltp2-ma-qr-qr-code",
       "vi": "(Mã QR)",
       "en": "(QR Code)",
