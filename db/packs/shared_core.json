@@ -265,6 +265,40 @@
       "source": "definitive_samples_multi"
     },
     {
+      "id": "bank-con-quoc-lo-number-national-route-numbe",
+      "vi": "Quốc lộ {number}",
+      "en": "National Route {number}",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "bank_balance_2026",
+          "notes": "Địa chỉ mặt tiền quốc lộ (VD: Quốc lộ 14 -> National Route 14)"
+        }
+      ],
+      "notes": "Địa chỉ mặt tiền quốc lộ (VD: Quốc lộ 14 -> National Route 14)",
+      "source": "bank_balance_2026"
+    },
+    {
       "id": "bank-con-thi-tran-place-place-town",
       "vi": "Thị trấn {place}",
       "en": "{place} Town",
@@ -628,6 +662,44 @@
       ],
       "notes": "Dân tộc (xác minh trong Chung nhan ket hon_definitive sample & GKS Bản sao)",
       "source": "gckh_definitive_2015_gks_bs_2022"
+    },
+    {
+      "id": "bc-khom-place-place-hamlet",
+      "vi": "Khóm {place}",
+      "en": "{place} Hamlet",
+      "doc_types": [
+        "BC",
+        "GBCO",
+        "PHIEU_THU"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GBCO",
+            "PHIEU_THU"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gbco_pt_2025_2026",
+          "notes": "Đơn vị địa chỉ cấp khóm (miền Tây, VD: Khóm Hòa Phú 4 -> Hoa Phu 4 Hamlet)"
+        }
+      ],
+      "notes": "Đơn vị địa chỉ cấp khóm (miền Tây, VD: Khóm Hòa Phú 4 -> Hoa Phu 4 Hamlet)",
+      "source": "gbco_pt_2025_2026"
     },
     {
       "id": "bc-kinh-kinh",
@@ -1073,6 +1145,44 @@
       "source": "hkd_scan_verified"
     },
     {
+      "id": "bc-thon-number-hamlet-number",
+      "vi": "Thôn {number}",
+      "en": "Hamlet {number}",
+      "doc_types": [
+        "BC",
+        "GCKH",
+        "GIAY_CHO_TANG"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GCKH",
+            "GIAY_CHO_TANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Đơn vị địa chỉ cấp thôn đánh số (VD: Thôn 3 -> Hamlet 3)"
+        }
+      ],
+      "notes": "Đơn vị địa chỉ cấp thôn đánh số (VD: Thôn 3 -> Hamlet 3)",
+      "source": "giay_cho_tang_2026"
+    },
+    {
       "id": "bc-tm-uy-ban-nhan-dan-on-behalf-of-the-peo",
       "vi": "TM. UỶ BAN NHÂN DÂN",
       "en": "ON BEHALF OF THE PEOPLE'S COMMITTEE",
@@ -1118,6 +1228,44 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bc-to-dan-pho-place-place-residential-gr",
+      "vi": "Tổ dân phố {place}",
+      "en": "{place} Residential Group",
+      "doc_types": [
+        "BC",
+        "GCKH",
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GCKH",
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Đơn vị tổ dân phố theo tên (VD: Tổ dân phố Tân An -> Tan An Residential Group)"
+        }
+      ],
+      "notes": "Đơn vị tổ dân phố theo tên (VD: Tổ dân phố Tân An -> Tan An Residential Group)",
+      "source": "hdmbn_2026_verified"
     },
     {
       "id": "bc-viet-nam-vietnamese",
@@ -1725,6 +1873,44 @@
       ],
       "notes": "Khu phố đánh số (chuẩn definitive samples)",
       "source": "definitive_samples_2026"
+    },
+    {
+      "id": "gbco-khu-pho-place-place-quarter",
+      "vi": "Khu phố {place}",
+      "en": "{place} Quarter",
+      "doc_types": [
+        "GBCO",
+        "GCKH",
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GBCO",
+            "GCKH",
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gks_2026_gbco_2026",
+          "notes": "Đơn vị khu phố theo tên chữ (VD: Khu phố Hương Giang -> Huong Giang Quarter)"
+        }
+      ],
+      "notes": "Đơn vị khu phố theo tên chữ (VD: Khu phố Hương Giang -> Huong Giang Quarter)",
+      "source": "gks_2026_gbco_2026"
     },
     {
       "id": "gbco-nha-so-number-house-no-number",
@@ -2584,6 +2770,43 @@
       "source": "dec17_civil_status_2026"
     },
     {
+      "id": "giay-cho-dong-chan-dong-only",
+      "vi": "đồng chẵn",
+      "en": "dong only",
+      "doc_types": [
+        "GIAY_CHO_TANG",
+        "NSNN_RECEIPT",
+        "QDXN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "field-value",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG",
+            "NSNN_RECEIPT",
+            "QDXN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "nsnn_giay_cho_tang_2026",
+          "notes": "Đuôi số tiền viết bằng chữ (VD: Bảy trăm triệu đồng chẵn -> Seven hundred million dong only)"
+        }
+      ],
+      "notes": "Đuôi số tiền viết bằng chữ (VD: Bảy trăm triệu đồng chẵn -> Seven hundred million dong only)",
+      "source": "nsnn_giay_cho_tang_2026"
+    },
+    {
       "id": "gksdd-chung-cu-org-org-apartment",
       "vi": "Chung cư {org}",
       "en": "{org} Apartment",
@@ -2650,6 +2873,40 @@
       ],
       "notes": "Đường đánh số (VD: Street No. 48)",
       "source": "gksdd_definitive_2026"
+    },
+    {
+      "id": "gksdd-lo-number-block-number",
+      "vi": "Lô {number}",
+      "en": "Block {number}",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gksdd_2026_scan",
+          "notes": "Địa chỉ lô đất/khu quy hoạch (VD: Lô 20, Võ Nguyên Giáp -> Block 20, Vo Nguyen Giap)"
+        }
+      ],
+      "notes": "Địa chỉ lô đất/khu quy hoạch (VD: Lô 20, Võ Nguyên Giáp -> Block 20, Vo Nguyen Giap)",
+      "source": "gksdd_2026_scan"
     },
     {
       "id": "gksdđ-ban-sao-the-copy",
@@ -3102,6 +3359,386 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "hdmbn-bang-chuyen-khoan-bank-transfer",
+      "vi": "bằng chuyển khoản",
+      "en": "Bank transfer",
+      "doc_types": [
+        "HDMBN",
+        "NSNN_RECEIPT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "enum",
+        "field-value",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN",
+            "NSNN_RECEIPT"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Giá trị điền mục Phương thức thanh toán (DB hiện có 'Chuyển khoản' <-> 'Transfer' trong BCTC/Thuế)"
+        }
+      ],
+      "notes": "Giá trị điền mục Phương thức thanh toán (DB hiện có 'Chuyển khoản' <-> 'Transfer' trong BCTC/Thuế)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-can-cuoc-cong-dan-so-number-cap-ngay-date-citizen-identity-car",
+      "vi": "Căn cước công dân số {number}, cấp ngày {date}",
+      "en": "Citizen identity card No. {number}, issued on {date}",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "field-value",
+        "hop-dong",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Mẫu ghi CCCD trong hợp đồng công chứng"
+        }
+      ],
+      "notes": "Mẫu ghi CCCD trong hợp đồng công chứng",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-can-cuoc-so-number-cap-ngay-date-identity-card-no-num",
+      "vi": "Căn cước số {number}, cấp ngày {date}",
+      "en": "Identity card No. {number}, issued on {date}",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "field-value",
+        "hop-dong",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Mẫu ghi thẻ Căn cước 2024+ trong hợp đồng công chứng"
+        }
+      ],
+      "notes": "Mẫu ghi thẻ Căn cước 2024+ trong hợp đồng công chứng",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-dau-giap-lai-cross-page-seal",
+      "vi": "(Dấu giáp lai)",
+      "en": "(Cross-page seal)",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "field-value",
+        "hop-dong",
+        "notarization",
+        "seal"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Chú thích dấu giáp lai giữa các trang hợp đồng công chứng"
+        }
+      ],
+      "notes": "Chú thích dấu giáp lai giữa các trang hợp đồng công chứng",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-hop-dong-uy-quyen-authorization-contra",
+      "vi": "Hợp đồng ủy quyền",
+      "en": "Authorization contract",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "field-value",
+        "hop-dong",
+        "notarization"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Chứng từ đại diện ký kết hợp đồng công chứng (biến thể khác tùy ngữ cảnh: Power of Attorney)"
+        }
+      ],
+      "notes": "Chứng từ đại diện ký kết hợp đồng công chứng (biến thể khác tùy ngữ cảnh: Power of Attorney)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-khoi-nha-code-code-building",
+      "vi": "Khối nhà {code}",
+      "en": "{code} Building",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Khối nhà/Block trong khu phức hợp (VD: Khối Nhà Jasmine 1 -> Jasmine 1 Building)"
+        }
+      ],
+      "notes": "Khối nhà/Block trong khu phức hợp (VD: Khối Nhà Jasmine 1 -> Jasmine 1 Building)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-khu-phuc-hop-org-org-complex",
+      "vi": "Khu phức hợp {org}",
+      "en": "{org} Complex",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Khu phức hợp (VD: Khu Phức Hợp Hado Centrosa -> Hado Centrosa Complex)"
+        }
+      ],
+      "notes": "Khu phức hợp (VD: Khu Phức Hợp Hado Centrosa -> Hado Centrosa Complex)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-nay-la-address-now-address",
+      "vi": "(nay là {address})",
+      "en": "(now {address})",
+      "doc_types": [
+        "HDMBN",
+        "NSNN_RECEIPT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN",
+            "NSNN_RECEIPT"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_nsnn_2026_verified",
+          "notes": "Mẫu ghi chú sáp nhập địa giới hành chính 2025–2026 (VD: Phường 13, Quận 10, TP.HCM (nay là phường Hòa Hưng, TP.HCM))"
+        }
+      ],
+      "notes": "Mẫu ghi chú sáp nhập địa giới hành chính 2025–2026 (VD: Phường 13, Quận 10, TP.HCM (nay là phường Hòa Hưng, TP.HCM))",
+      "source": "hdmbn_nsnn_2026_verified"
+    },
+    {
+      "id": "hdmbn-tang-lung-mezzanine",
+      "vi": "tầng lửng",
+      "en": "mezzanine",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Xác minh trong lời chứng công chứng (ground floor, mezzanine, fifth floor)"
+        }
+      ],
+      "notes": "Xác minh trong lời chứng công chứng (ground floor, mezzanine, fifth floor)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-tang-tret-ground-floor",
+      "vi": "tầng trệt",
+      "en": "ground floor",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "address",
+        "common",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Xác minh trong lời chứng công chứng (tầng trệt, tầng lửng, tầng 5)"
+        }
+      ],
+      "notes": "Xác minh trong lời chứng công chứng (tầng trệt, tầng lửng, tầng 5)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-toi-da-doc-va-dong-y-i-have-read-and-agre",
+      "vi": "Tôi đã đọc và đồng ý",
+      "en": "I have read and agree",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "field-value",
+        "hop-dong",
+        "notarization",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Dòng viết tay xác nhận của các bên phía trên chữ ký trong hợp đồng công chứng"
+        }
+      ],
+      "notes": "Dòng viết tay xác nhận của các bên phía trên chữ ký trong hợp đồng công chứng",
+      "source": "hdmbn_2026_verified"
     },
     {
       "id": "ks08-que-quan-hometown",
@@ -4042,6 +4679,43 @@
       ],
       "notes": "",
       "source": "media_1796625275145_bf2c7e35.docx; translation_algorithm.md"
+    },
+    {
+      "id": "us-death-da-ket-hon-married",
+      "vi": "Đã kết hôn",
+      "en": "Married",
+      "doc_types": [
+        "US_DEATH_IL",
+        "XNTTHN"
+      ],
+      "doc_year": "2022",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "bidirectional",
+      "status": "verified_sample",
+      "tags": [
+        "common",
+        "enum",
+        "field-value",
+        "marriage",
+        "personal-info"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL",
+            "XNTTHN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "us_death_cert_il_2022",
+          "notes": "Giá trị điền mục Tình trạng hôn nhân (Marital status: MARRIED)"
+        }
+      ],
+      "notes": "Giá trị điền mục Tình trạng hôn nhân (Marital status: MARRIED)",
+      "source": "us_death_cert_il_2022"
     }
   ]
 }

@@ -207,6 +207,44 @@
       "source": "tlks_2018_verified"
     },
     {
+      "id": "bc-benh-vien-da-khoa-khu-vuc-place-place-regional-gener",
+      "vi": "Bệnh viện Đa khoa Khu vực {place}",
+      "en": "{place} Regional General Hospital",
+      "doc_types": [
+        "BC",
+        "GKSDĐ",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2016",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "field-value",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BC",
+            "GKSDĐ",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2016",
+          "status": "verified_sample",
+          "source": "gks_2016_verified",
+          "notes": "Mẫu nơi sinh tại bệnh viện đa khoa khu vực (VD: BVĐK Khu vực Triệu Hải)"
+        }
+      ],
+      "notes": "Mẫu nơi sinh tại bệnh viện đa khoa khu vực (VD: BVĐK Khu vực Triệu Hải)",
+      "source": "gks_2016_verified"
+    },
+    {
       "id": "bc-benh-vien-da-khoa-org-org-general-hospital",
       "vi": "Bệnh viện đa khoa {org}",
       "en": "{org} General Hospital",
@@ -3374,6 +3412,40 @@
       ],
       "notes": "Tên quốc gia mục Quê quán (Homeland: Thailand)",
       "source": "gksdd_definitive_2026"
+    },
+    {
+      "id": "gksdd-the-can-cuoc-cong-dan-so-number-cuc-canh-sat-dkq-citizen-id-card-no-n",
+      "vi": "Thẻ căn cước công dân số {number}, Cục Cảnh sát ĐKQL cư trú và DLQG về dân cư cấp ngày {date}",
+      "en": "Citizen ID Card No. {number}, issued by Police Department for Registration and Management of Residence and National Population Database on {date}",
+      "doc_types": [
+        "GKSDĐ"
+      ],
+      "doc_year": "2018",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "civil-status",
+        "field-value",
+        "identity",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2018",
+          "status": "verified_sample",
+          "source": "gksdd_2018_sample",
+          "notes": "Cơ quan cấp CCCD mã vạch giai đoạn 2016–2018 (trước C06)"
+        }
+      ],
+      "notes": "Cơ quan cấp CCCD mã vạch giai đoạn 2016–2018 (trước C06)",
+      "source": "gksdd_2018_sample"
     },
     {
       "id": "gksdd-the-can-cuoc-cong-dan-so-number-cuc-canh-sat-qua-citizen-identity-car",

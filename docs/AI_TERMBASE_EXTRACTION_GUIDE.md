@@ -136,11 +136,11 @@ Reuse existing tags to keep UI Tag filtering clean (combine 1 domain tag + 1–2
 | `marriage_certificates` | Marriage & marital status | `DKKH`, `GCKH`, `TLKH`, `TP/HT6`, `XNTTHN` |
 | `civil_status_corrections` | Civil status corrections | `GCT`, `QDCC`, `TLCC` |
 | `police_checks` | Criminal record / Police Check #2 | `LLTP2`, `BAN_AN_HSST` |
-| `education_military_finance_land` | Education, military, bank notices, land, household | `BANG`, `BANG_PHAT_HOC`, `BTT`, `GBCO`, `HKD`, `QDXN`, `QSDĐ`, `SOA_FSA`, `SO_HO_KHAU`, `SO_TIET_KIEM`, `TON_GIAO` |
-| `financial_statements_and_tax` | Financial statements & tax receipts | `BCTC`, `THUE_MON_BAI`, `THUE_TNDN` |
+| `education_military_finance_land` | Education, military, bank notices, land, household | `BANG`, `BANG_PHAT_HOC`, `BTT`, `GBCO`, `GIAY_CHO_TANG`, `HDMBN`, `HKD`, `QDXN`, `QSDĐ`, `SOA_FSA`, `SO_HO_KHAU`, `SO_TIET_KIEM`, `TON_GIAO` |
+| `financial_statements_and_tax` | Financial statements & tax receipts | `BCTC`, `NSNN_RECEIPT`, `THUE_MON_BAI`, `THUE_TNDN` |
 | `cards_and_certificates` | Health insurance, student cards, transcripts | `BHYT`, `GCN`, `HOC_BA_THCS`, `THE_HS` |
 | `corporate_and_passports` | Corporate certs (BVI/HK), Apostille, passports, bank confirm | `BANKRUPTCY`, `BANK_CONFIRM`, `CAN_CUOC`, `CORP_CERT`, `PASSPORT`, `REG_DIRECTORS`, `REG_MEMBERS` |
-| `us_legal_and_medical` | US court/marriage/death & MoH medical facilities | `HEALTH_FACILITY`, `US_COURT_TX`, `US_DEATH_IL`, `US_MARRIAGE_CA`, `US_MARRIAGE_MD`, `US_MARRIAGE_UT` |
+| `us_legal_and_medical` | US court/marriage/death & MoH medical facilities | `HEALTH_FACILITY`, `MED_DEVICE`, `US_COURT_TX`, `US_DEATH_IL`, `US_MARRIAGE_CA`, `US_MARRIAGE_MD`, `US_MARRIAGE_UT` |
 
 **When to create a new pack**: Only when adding a substantial new document domain (typically 20+ entries) that does not fit any existing pack. Register the new pack in `db/manifest.json` (matching `^[a-z0-9][a-z0-9_-]{0,63}$`) before ingesting, or pass `target_pack` after registering it.
 

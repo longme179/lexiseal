@@ -77,7 +77,7 @@ Copy that folder (or export/import `pack=user` JSON) to migrate your personal di
 
 ## Modular Database (`db/`)
 
-`db/manifest.json` (`schema_version: "2.0"`) indexes **10 packs** (**1,342 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
+`db/manifest.json` (`schema_version: "2.0"`) indexes **10 packs** (**1,407 unique deduplicated entries**) with `tags[]`, `occurrences[]`, `doc_year`, and `form_code` provenance:
 
 | Pack ID | Name | Document Types |
 |---|---|---|
@@ -86,11 +86,11 @@ Copy that folder (or export/import `pack=user` JSON) to migrate your personal di
 | `marriage_certificates` | Kết hôn & Tình trạng Hôn nhân | `DKKH`, `GCKH`, `TLKH`, `TP/HT6`, `XNTTHN` |
 | `civil_status_corrections` | Cải chính Hộ tịch | `QDCC`, `TLCC` |
 | `police_checks` | Lý lịch Tư pháp số 2 | `LLTP2` |
-| `education_military_finance_land` | Giáo dục, Quân đội, Tài chính & Đất đai | `BANG`, `BTT`, `GBCO`, `QDXN`, `QSDD`, `QSDĐ` |
-| `financial_statements_and_tax` | Báo cáo Tài chính & Thuế | `BCTC`, `THUE_MON_BAI`, `THUE_TNDN` |
+| `education_military_finance_land` | Giáo dục, Quân đội, Tài chính & Đất đai | `BANG`, `BTT`, `GBCO`, `GIAY_CHO_TANG`, `HDMBN`, `HKD`, `PHIEU_THU`, `QDXN`, `QSDD`, `QSDĐ`, `SO_TIET_KIEM` |
+| `financial_statements_and_tax` | Báo cáo Tài chính & Thuế | `BCTC`, `NSNN_RECEIPT`, `THUE_MON_BAI`, `THUE_TNDN` |
 | `cards_and_certificates` | Thẻ, Chứng nhận & Học bạ | `BHYT`, `GCN`, `HOC_BA_THCS`, `THE_HS` |
 | `corporate_and_passports` | Hồ sơ Doanh nghiệp & Hộ chiếu | `CORP_CERT`, `PASSPORT`, `REG_DIRECTORS` |
-| `us_legal_and_medical` | Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE) | `BC`, `GKSDĐ`, `HEALTH_FACILITY`, `TLKS`, `US_COURT_TX`, `US_DEATH_IL`, `US_MARRIAGE_CA`, `US_MARRIAGE_MD`, `US_MARRIAGE_UT` |
+| `us_legal_and_medical` | Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE) | `BC`, `GKSDĐ`, `HEALTH_FACILITY`, `MED_DEVICE`, `TLKS`, `US_COURT_TX`, `US_DEATH_IL`, `US_MARRIAGE_CA`, `US_MARRIAGE_MD`, `US_MARRIAGE_UT` |
 
 ## Documentation
 

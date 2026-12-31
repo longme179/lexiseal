@@ -726,6 +726,38 @@
       "source": "translation_algorithm.md"
     },
     {
+      "id": "bang-thac-si-quan-tri-kinh-doanh-master-of-business-a",
+      "vi": "Thạc sĩ Quản trị Kinh doanh",
+      "en": "Master of Business Administration",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2024",
+      "form_code": "MBA Diploma",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "education",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "",
+          "form_code": "MBA Diploma",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "mba_diploma_2024",
+          "notes": "Tên học vị điền trên Bằng Thạc sĩ (Westcliff University MBA)"
+        }
+      ],
+      "notes": "Tên học vị điền trên Bằng Thạc sĩ (Westcliff University MBA)",
+      "source": "mba_diploma_2024"
+    },
+    {
       "id": "bang-thuong-ta-dai-ta-colonel",
       "vi": "Thượng tá/Đại tá",
       "en": "Colonel",
@@ -756,6 +788,40 @@
       ],
       "notes": "",
       "source": "translation_algorithm.md"
+    },
+    {
+      "id": "bang-tien-si-giao-duc-ed-d-doctor-of-education",
+      "vi": "Tiến sĩ Giáo dục (Ed.D)",
+      "en": "Doctor of Education (Ed.D)",
+      "doc_types": [
+        "BANG"
+      ],
+      "doc_year": "2024",
+      "form_code": "MBA Diploma",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "education",
+        "field-value",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANG"
+          ],
+          "form_variant": "",
+          "form_code": "MBA Diploma",
+          "doc_year": "2024",
+          "status": "verified_sample",
+          "source": "mba_diploma_2024",
+          "notes": "Học vị người ký trên bằng đại học/sau đại học Hoa Kỳ"
+        }
+      ],
+      "notes": "Học vị người ký trên bằng đại học/sau đại học Hoa Kỳ",
+      "source": "mba_diploma_2024"
     },
     {
       "id": "bang-trung-binh-average",
@@ -5750,6 +5816,490 @@
       "source": "sample:gbco_2025_2026"
     },
     {
+      "id": "giay-cho-ben-cho-tang-donor",
+      "vi": "BÊN CHO TẶNG",
+      "en": "DONOR",
+      "doc_types": [
+        "GIAY_CHO_TANG"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "finance",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Bên tặng cho tài sản (kèm mục ký tên)"
+        }
+      ],
+      "notes": "Bên tặng cho tài sản (kèm mục ký tên)",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "giay-cho-ben-nhan-cho-tang-donee",
+      "vi": "BÊN NHẬN CHO TẶNG",
+      "en": "DONEE",
+      "doc_types": [
+        "GIAY_CHO_TANG"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-label",
+        "finance",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Bên nhận tặng cho tài sản (kèm mục ký tên)"
+        }
+      ],
+      "notes": "Bên nhận tặng cho tài sản (kèm mục ký tên)",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "giay-cho-dang-hoat-dong-active",
+      "vi": "Đang hoạt động",
+      "en": "Active",
+      "doc_types": [
+        "GIAY_CHO_TANG",
+        "SO_TIET_KIEM"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "field-value",
+        "finance",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG",
+            "SO_TIET_KIEM"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Giá trị điền cột Tình trạng sổ tiết kiệm (Status: Active)"
+        }
+      ],
+      "notes": "Giá trị điền cột Tình trạng sổ tiết kiệm (Status: Active)",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "giay-cho-giay-phep-lao-dong-dien-c11-dau-tu-c11-investor-work-pe",
+      "vi": "giấy phép lao động diện C11 đầu tư",
+      "en": "C11 investor work permit",
+      "doc_types": [
+        "GIAY_CHO_TANG"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "corporate",
+        "field-value",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Cụm điền điều kiện giải ngân hồ sơ đầu tư Canada (diện C11)"
+        }
+      ],
+      "notes": "Cụm điền điều kiện giải ngân hồ sơ đầu tư Canada (diện C11)",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "giay-cho-giay-xac-nhan-cho-tang-tai-san-confirmation-of-gift",
+      "vi": "GIẤY XÁC NHẬN CHO TẶNG TÀI SẢN",
+      "en": "CONFIRMATION OF GIFT OF ASSETS",
+      "doc_types": [
+        "GIAY_CHO_TANG"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance",
+        "header",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Tiêu đề Giấy xác nhận cho tặng sổ tiết kiệm/tài sản"
+        }
+      ],
+      "notes": "Tiêu đề Giấy xác nhận cho tặng sổ tiết kiệm/tài sản",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "giay-cho-period-tu-dong-tai-tuc-period-automatic-ren",
+      "vi": "{period} (Tự động tái tục)",
+      "en": "{period} (Automatic renewal)",
+      "doc_types": [
+        "GIAY_CHO_TANG",
+        "SO_TIET_KIEM"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "field-value",
+        "ngan-hang",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG",
+            "SO_TIET_KIEM"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Giá trị điền cột Kỳ hạn sổ tiết kiệm (VD: 6 tháng (Tự động tái tục) -> 6 months (Automatic renewal))"
+        }
+      ],
+      "notes": "Giá trị điền cột Kỳ hạn sổ tiết kiệm (VD: 6 tháng (Tự động tái tục) -> 6 months (Automatic renewal))",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "giay-cho-so-tiet-kiem-co-ky-han-fixed-term-savings-b",
+      "vi": "Sổ tiết kiệm có kỳ hạn",
+      "en": "Fixed-term savings book",
+      "doc_types": [
+        "GIAY_CHO_TANG",
+        "SO_TIET_KIEM"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "field-value",
+        "finance",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG",
+            "SO_TIET_KIEM"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Giá trị điền mục Loại tài sản (Type of asset: Fixed-term savings book)"
+        }
+      ],
+      "notes": "Giá trị điền mục Loại tài sản (Type of asset: Fixed-term savings book)",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "giay-cho-tu-dong-tai-tuc-automatic-renewal",
+      "vi": "Tự động tái tục",
+      "en": "Automatic renewal",
+      "doc_types": [
+        "GIAY_CHO_TANG",
+        "SO_TIET_KIEM"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "field-value",
+        "finance",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GIAY_CHO_TANG",
+            "SO_TIET_KIEM"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Trạng thái gia hạn sổ tiết kiệm"
+        }
+      ],
+      "notes": "Trạng thái gia hạn sổ tiết kiệm",
+      "source": "giay_cho_tang_2026"
+    },
+    {
+      "id": "hdmbn-ben-ban-chuyen-nhuong-goi-tat-la-ben-a-sellers-transferors",
+      "vi": "BÊN BÁN, CHUYỂN NHƯỢNG (Gọi tắt là Bên A)",
+      "en": "SELLERS, TRANSFERORS (hereinafter referred to as Party A)",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "dat-dai",
+        "header",
+        "hop-dong"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Tiêu đề bên bán trong Hợp đồng mua bán nhà ở & chuyển nhượng QSDĐ"
+        }
+      ],
+      "notes": "Tiêu đề bên bán trong Hợp đồng mua bán nhà ở & chuyển nhượng QSDĐ",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-ben-mua-nhan-chuyen-nhuong-goi-tat-la-ben-b-buyer-transferee-her",
+      "vi": "BÊN MUA, NHẬN CHUYỂN NHƯỢNG (Gọi tắt là Bên B)",
+      "en": "BUYER, TRANSFEREE (hereinafter referred to as Party B)",
+      "doc_types": [
+        "HDMBN"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "dat-dai",
+        "header",
+        "hop-dong"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Tiêu đề bên mua trong Hợp đồng mua bán nhà ở & chuyển nhượng QSDĐ"
+        }
+      ],
+      "notes": "Tiêu đề bên mua trong Hợp đồng mua bán nhà ở & chuyển nhượng QSDĐ",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-dat-o-tai-do-thi-urban-residential-la",
+      "vi": "Đất ở tại đô thị",
+      "en": "Urban residential land",
+      "doc_types": [
+        "HDMBN",
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN",
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Giá trị điền mục Mục đích sử dụng đất (ODT — xác minh song ngữ ở HĐ mua bán nhà 2026)"
+        }
+      ],
+      "notes": "Giá trị điền mục Mục đích sử dụng đất (ODT — xác minh song ngữ ở HĐ mua bán nhà 2026)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-nha-o-rieng-le-individual-house",
+      "vi": "Nhà ở riêng lẻ",
+      "en": "Individual house",
+      "doc_types": [
+        "HDMBN",
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value",
+        "hop-dong"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN",
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Giá trị điền mục Loại nhà ở (Type of house: Individual house)"
+        }
+      ],
+      "notes": "Giá trị điền mục Loại nhà ở (Type of house: Individual house)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-nhan-chuyen-nhuong-dat-duoc-cong-nhan-qsdd-nhu-g-acquired-by-transfer",
+      "vi": "Nhận chuyển nhượng đất được công nhận QSDĐ như giao đất có thu tiền sử dụng đất",
+      "en": "Acquired by transfer of land with land use rights recognized as for land allocated subject to payment of land use levy",
+      "doc_types": [
+        "HDMBN",
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "dat-dai",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN",
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Giá trị mục Nguồn gốc sử dụng đất (xác minh song ngữ 100% ở HĐMBN 2026 — giải quyết Ghi chú người dịch #5)"
+        }
+      ],
+      "notes": "Giá trị mục Nguồn gốc sử dụng đất (xác minh song ngữ 100% ở HĐMBN 2026 — giải quyết Ghi chú người dịch #5)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
+      "id": "hdmbn-so-huu-rieng-exclusive-ownership",
+      "vi": "Sở hữu riêng",
+      "en": "Exclusive ownership",
+      "doc_types": [
+        "HDMBN",
+        "QSDĐ"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value",
+        "hop-dong"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "HDMBN",
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "hdmbn_2026_verified",
+          "notes": "Giá trị điền mục Hình thức sở hữu nhà ở (Form of ownership: Exclusive ownership)"
+        }
+      ],
+      "notes": "Giá trị điền mục Hình thức sở hữu nhà ở (Form of ownership: Exclusive ownership)",
+      "source": "hdmbn_2026_verified"
+    },
+    {
       "id": "hkd-ban-buon-nong-lam-san-nguyen-lieu-tru-go-tre-nua-wholesale-of-agricul",
       "vi": "Bán buôn nông, lâm sản nguyên liệu (trừ gỗ, tre, nứa) và động vật sống",
       "en": "Wholesale of agricultural, forestry raw materials (excluding wood, bamboo, rattan), and live animals",
@@ -8892,6 +9442,72 @@
       "source": "sample:qsdd_yenly_2016_2023"
     },
     {
+      "id": "qsdd-dat-nong-nghiep-agricultural-land",
+      "vi": "Đất nông nghiệp",
+      "en": "Agricultural land",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2022",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "session_verified",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2022",
+          "status": "session_verified",
+          "source": "qsdd_translator_notes_2022",
+          "notes": "Giá trị điền mục Biến động thu hồi đất (nêu tại Ghi chú người dịch #1)"
+        }
+      ],
+      "notes": "Giá trị điền mục Biến động thu hồi đất (nêu tại Ghi chú người dịch #1)",
+      "source": "qsdd_translator_notes_2022"
+    },
+    {
+      "id": "qsdd-dat-o-nong-thon-rural-residential-la",
+      "vi": "Đất ở nông thôn",
+      "en": "Rural residential land",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2018",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "session_verified",
+      "tags": [
+        "dat-dai",
+        "enum",
+        "field-value"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2018",
+          "status": "session_verified",
+          "source": "qsdd_translator_notes_2018",
+          "notes": "Dạng rút gọn của 'Đất ở tại nông thôn' (thiếu trong kho — nêu tại Ghi chú người dịch #3)"
+        }
+      ],
+      "notes": "Dạng rút gọn của 'Đất ở tại nông thôn' (thiếu trong kho — nêu tại Ghi chú người dịch #3)",
+      "source": "qsdd_translator_notes_2018"
+    },
+    {
       "id": "qsdd-dat-o-tai-nong-thon-residential-land-in-",
       "vi": "Đất ở tại nông thôn",
       "en": "Residential land in rural area",
@@ -8954,6 +9570,40 @@
       ],
       "notes": "Mục đích sử dụng đất",
       "source": "qsdd_definitive_sample"
+    },
+    {
+      "id": "qsdd-den-nam-year-until-year",
+      "vi": "Đến năm {year}",
+      "en": "Until {year}",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2018",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "session_verified",
+      "tags": [
+        "dat-dai",
+        "date-time",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2018",
+          "status": "session_verified",
+          "source": "qsdd_translator_notes_2018",
+          "notes": "Giá trị mục Thời hạn sử dụng đất có thời hạn (nêu tại Ghi chú người dịch #4)"
+        }
+      ],
+      "notes": "Giá trị mục Thời hạn sử dụng đất có thời hạn (nêu tại Ghi chú người dịch #4)",
+      "source": "qsdd_translator_notes_2018"
     },
     {
       "id": "qsdd-dia-chi-thuong-tru-place-of-permanent-r",
@@ -9384,6 +10034,41 @@
       "source": "GIAY CHUNG NHAN QUYEN SU DUNG DAT_definitive sample.docx"
     },
     {
+      "id": "qsdd-so-tai-nguyen-va-moi-truong-tinh-place-department-of-natura",
+      "vi": "SỞ TÀI NGUYÊN VÀ MÔI TRƯỜNG TỈNH {place}",
+      "en": "DEPARTMENT OF NATURAL RESOURCES AND ENVIRONMENT OF {place} PROVINCE",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2018",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "session_verified",
+      "tags": [
+        "co-quan",
+        "dat-dai",
+        "field-value",
+        "placeholder",
+        "signature"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2018",
+          "status": "session_verified",
+          "source": "qsdd_translator_notes_2018",
+          "notes": "Cơ quan cấp GCNQSDĐ cấp tỉnh (giải quyết Ghi chú người dịch #7)"
+        }
+      ],
+      "notes": "Cơ quan cấp GCNQSDĐ cấp tỉnh (giải quyết Ghi chú người dịch #7)",
+      "source": "qsdd_translator_notes_2018"
+    },
+    {
       "id": "qsdd-so-vao-so-cap-gcn-ref-no-in-the-certif",
       "vi": "Số vào sổ cấp GCN:",
       "en": "Ref. No. in the Certificate Issuance Book:",
@@ -9620,6 +10305,39 @@
       ],
       "notes": "Số hiệu tờ bản đồ địa chính.",
       "source": "sample:qsdd_yenly_2016_2023"
+    },
+    {
+      "id": "qsdd-ty-le-1-number-scale-1-number",
+      "vi": "Tỷ lệ 1/{number}",
+      "en": "Scale 1/{number}",
+      "doc_types": [
+        "QSDĐ"
+      ],
+      "doc_year": "2018",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "session_verified",
+      "tags": [
+        "dat-dai",
+        "field-value",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QSDĐ"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2018",
+          "status": "session_verified",
+          "source": "qsdd_translator_notes_2018",
+          "notes": "Tỷ lệ sơ đồ thửa đất mục III (VD: Tỷ lệ 1/500 -> Scale 1/500 — giải quyết Ghi chú #8)"
+        }
+      ],
+      "notes": "Tỷ lệ sơ đồ thửa đất mục III (VD: Tỷ lệ 1/500 -> Scale 1/500 — giải quyết Ghi chú #8)",
+      "source": "qsdd_translator_notes_2018"
     },
     {
       "id": "qsdd-xac-nhan-cua-co-quan-co-tham-quyen-authentication-of-th",

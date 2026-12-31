@@ -121,6 +121,42 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "dkkh-ho-chieu-so-number-cuc-quan-ly-xuat-nhap-canh-ca-passport-no-number-i",
+      "vi": "Hộ chiếu số {number}, Cục Quản lý xuất nhập cảnh cấp ngày {date}",
+      "en": "Passport No. {number}, issued by the Immigration Department on {date}",
+      "doc_types": [
+        "DKKH",
+        "GCKH"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "identity",
+        "marriage",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gkh_2026_verified",
+          "notes": "Mẫu điền mục Giấy tờ tùy thân khi dùng Hộ chiếu Việt Nam"
+        }
+      ],
+      "notes": "Mẫu điền mục Giấy tờ tùy thân khi dùng Hộ chiếu Việt Nam",
+      "source": "gkh_2026_verified"
+    },
+    {
       "id": "dkkh-ho-chieu-so-number-do-hoa-ky-cap-ngay-date-passport-no-number-t",
       "vi": "Hộ chiếu số {number}, do Hoa Kỳ cấp ngày {date}",
       "en": "Passport No. {number}, the United States of America issued on {date}",
@@ -1688,6 +1724,40 @@
       "source": "dec17_qd_ly_hon_2013"
     },
     {
+      "id": "qd-ly-ho-bien-ban-hoa-giai-thanh-minutes-of-successfu",
+      "vi": "Biên bản hòa giải thành",
+      "en": "Minutes of Successful Mediation",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2009",
+      "form_code": "QĐST-HNGĐ",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-value",
+        "legal-basis",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "",
+          "form_code": "QĐST-HNGĐ",
+          "doc_year": "2009",
+          "status": "verified_sample",
+          "source": "qd_hngd_2009_verified",
+          "notes": "Chứng từ căn cứ phổ biến trong Quyết định HNGĐ"
+        }
+      ],
+      "notes": "Chứng từ căn cứ phổ biến trong Quyết định HNGĐ",
+      "source": "qd_hngd_2009_verified"
+    },
+    {
       "id": "qd-ly-ho-bien-lai-thu-tam-ung-an-phi-le-phi-toa-an-receipt-for-advance",
       "vi": "Biên lai thu tạm ứng án phí, lệ phí Tòa án",
       "en": "Receipt for Advance Payment of Court Fees and Charges",
@@ -2052,6 +2122,40 @@
       ],
       "notes": "Rectangular ink stamp in left margin of court decision.",
       "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-cong-nhan-su-thoa-thuan-cua-cac-duong-su-on-recognition-of-th",
+      "vi": "CÔNG NHẬN SỰ THỎA THUẬN CỦA CÁC ĐƯƠNG SỰ",
+      "en": "ON RECOGNITION OF THE AGREEMENT OF THE INVOLVED PARTIES",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2009",
+      "form_code": "QĐST-HNGĐ",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "header",
+        "marriage",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "",
+          "form_code": "QĐST-HNGĐ",
+          "doc_year": "2009",
+          "status": "verified_sample",
+          "source": "qd_hngd_2009_verified",
+          "notes": "Tiêu đề phụ Quyết định dân sự/HNGĐ sơ thẩm"
+        }
+      ],
+      "notes": "Tiêu đề phụ Quyết định dân sự/HNGĐ sơ thẩm",
+      "source": "qd_hngd_2009_verified"
     },
     {
       "id": "qd-ly-ho-da-het-thoi-han-bay-ngay-ke-tu-ngay-lap-bien-ban-after-the-period-of",
@@ -2685,6 +2789,40 @@
       "source": "dec17_qd_ly_hon_2013"
     },
     {
+      "id": "qd-ly-ho-tam-nop-an-phi-court-fee-advance",
+      "vi": "tạm nộp án phí",
+      "en": "court fee advance",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2009",
+      "form_code": "QĐST-HNGĐ",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-value",
+        "finance",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "",
+          "form_code": "QĐST-HNGĐ",
+          "doc_year": "2009",
+          "status": "verified_sample",
+          "source": "qd_hngd_2009_verified",
+          "notes": "Thuật ngữ khoản tạm ứng án phí trong Quyết định Tòa án"
+        }
+      ],
+      "notes": "Thuật ngữ khoản tạm ứng án phí trong Quyết định Tòa án",
+      "source": "qd_hngd_2009_verified"
+    },
+    {
       "id": "qd-ly-ho-tham-phan-judge",
       "vi": "Thẩm phán",
       "en": "JUDGE",
@@ -3149,6 +3287,40 @@
       ],
       "notes": "",
       "source": "dec17_qd_ly_hon_2013"
+    },
+    {
+      "id": "qd-ly-ho-xin-thay-doi-nguoi-truc-tiep-nuoi-con-request-for-change-o",
+      "vi": "Xin thay đổi người trực tiếp nuôi con",
+      "en": "Request for change of the person directly raising the child",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2009",
+      "form_code": "QĐST-HNGĐ",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-value",
+        "marriage",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "",
+          "form_code": "QĐST-HNGĐ",
+          "doc_year": "2009",
+          "status": "verified_sample",
+          "source": "qd_hngd_2009_verified",
+          "notes": "Tên loại vụ án điền trong Quyết định công nhận thỏa thuận HNGĐ"
+        }
+      ],
+      "notes": "Tên loại vụ án điền trong Quyết định công nhận thỏa thuận HNGĐ",
+      "source": "qd_hngd_2009_verified"
     },
     {
       "id": "tlkh-dang-ky-ket-hon-tai-place-of-marriage-re",

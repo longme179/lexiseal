@@ -105,6 +105,39 @@
       "source": "agribank_sample_2025"
     },
     {
+      "id": "bank-con-ngay-dao-han-maturity-date",
+      "vi": "Ngày đáo hạn:",
+      "en": "Maturity date:",
+      "doc_types": [
+        "BANK_CONFIRM"
+      ],
+      "doc_year": "2026",
+      "form_code": "Agribank Sample",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "date-time",
+        "field-label",
+        "ngan-hang"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM"
+          ],
+          "form_variant": "",
+          "form_code": "Agribank Sample",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "agribank_sample_2026",
+          "notes": "Trường ngày đáo hạn trên Xác nhận số dư tiền gửi có kỳ hạn"
+        }
+      ],
+      "notes": "Trường ngày đáo hạn trên Xác nhận số dư tiền gửi có kỳ hạn",
+      "source": "agribank_sample_2026"
+    },
+    {
       "id": "bank-con-ngay-mo-tai-khoan-account-opening-date",
       "vi": "Ngày mở tài khoản:",
       "en": "Account opening date:",
@@ -136,6 +169,44 @@
       ],
       "notes": "Trường ngày mở tài khoản trên Xác nhận số dư Agribank",
       "source": "agribank_sample_2025"
+    },
+    {
+      "id": "bank-con-phong-giao-dich-place-place-transaction-of",
+      "vi": "Phòng giao dịch {place}",
+      "en": "{place} Transaction Office",
+      "doc_types": [
+        "BANK_CONFIRM",
+        "GIAY_CHO_TANG",
+        "SO_TIET_KIEM"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "finance",
+        "ngan-hang",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BANK_CONFIRM",
+            "GIAY_CHO_TANG",
+            "SO_TIET_KIEM"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "giay_cho_tang_2026",
+          "notes": "Tên phòng giao dịch ngân hàng (viết tắt trên mẫu Việt: PGD {place})"
+        }
+      ],
+      "notes": "Tên phòng giao dịch ngân hàng (viết tắt trên mẫu Việt: PGD {place})",
+      "source": "giay_cho_tang_2026"
     },
     {
       "id": "bank-con-so-du-bang-chu-balance-in-words",
@@ -2890,6 +2961,44 @@
           "notes": "Giấy chứng nhận đăng ký giao dịch bảo đảm."
         }
       ]
+    },
+    {
+      "id": "dkkh-cuc-quan-ly-xuat-nhap-canh-immigration-departme",
+      "vi": "Cục Quản lý xuất nhập cảnh",
+      "en": "Immigration Department",
+      "doc_types": [
+        "DKKH",
+        "GCKH",
+        "PASSPORT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "co-quan",
+        "field-value",
+        "identity",
+        "passport"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "DKKH",
+            "GCKH",
+            "PASSPORT"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gkh_2026_verified",
+          "notes": "Cơ quan cấp hộ chiếu Việt Nam (khác với cơ quan Hồng Kông đã có trong DB)"
+        }
+      ],
+      "notes": "Cơ quan cấp hộ chiếu Việt Nam (khác với cơ quan Hồng Kông đã có trong DB)",
+      "source": "gkh_2026_verified"
     },
     {
       "id": "passport-co-quan-cap-authority",

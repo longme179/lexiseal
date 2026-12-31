@@ -23,10 +23,13 @@
         "GBCO",
         "GCKH",
         "GCN",
+        "GIAY_CHO_TANG",
         "GKSDĐ",
         "GKS_1991",
+        "HDMBN",
         "HKD",
         "LLTP2",
+        "NSNN_RECEIPT",
         "PASSPORT",
         "PHIEU_THU",
         "QDCC",
@@ -44,7 +47,8 @@
         "TLKS",
         "TP/HT 3",
         "TP/HT6",
-        "US_DEATH_IL"
+        "US_DEATH_IL",
+        "XNTTHN"
       ]
     },
     {
@@ -107,7 +111,9 @@
       "file": "packs/police_checks.json",
       "doc_types": [
         "BAN_AN_HSST",
-        "LLTP2"
+        "LLTP2",
+        "NSNN_RECEIPT",
+        "QD_LY_HON"
       ]
     },
     {
@@ -121,6 +127,8 @@
         "BANKRUPTCY",
         "BTT",
         "GBCO",
+        "GIAY_CHO_TANG",
+        "HDMBN",
         "HKD",
         "PHIEU_THU",
         "QDXN",
@@ -139,6 +147,7 @@
       "file": "packs/financial_statements_and_tax.json",
       "doc_types": [
         "BCTC",
+        "NSNN_RECEIPT",
         "THUE_MON_BAI",
         "THUE_TNDN"
       ]
@@ -165,10 +174,14 @@
         "BANK_CONFIRM",
         "CAN_CUOC",
         "CORP_CERT",
+        "DKKH",
+        "GCKH",
+        "GIAY_CHO_TANG",
         "PASSPORT",
         "REG_DIRECTORS",
         "REG_MEMBERS",
-        "SO_HO_KHAU"
+        "SO_HO_KHAU",
+        "SO_TIET_KIEM"
       ]
     },
     {
@@ -178,8 +191,10 @@
       "file": "packs/us_legal_and_medical.json",
       "doc_types": [
         "BC",
+        "BHYT",
         "GKSDĐ",
         "HEALTH_FACILITY",
+        "MED_DEVICE",
         "TLKS",
         "US_COURT_TX",
         "US_DEATH_IL",

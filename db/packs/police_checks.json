@@ -2242,6 +2242,43 @@
       "source": "sample:ic_print_ready"
     },
     {
+      "id": "nsnn-rec-thi-hanh-an-dan-su-place-civil-judgment-enfor",
+      "vi": "Thi hành án dân sự {place}",
+      "en": "Civil Judgment Enforcement Agency of {place}",
+      "doc_types": [
+        "NSNN_RECEIPT",
+        "QD_LY_HON"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "co-quan",
+        "court",
+        "field-value",
+        "placeholder",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "NSNN_RECEIPT",
+            "QD_LY_HON"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "qd_hngd_2009_nsnn_2026",
+          "notes": "Cơ quan thi hành án dân sự (cũng xuất hiện trên Biên lai nộp NSNN 2026)"
+        }
+      ],
+      "notes": "Cơ quan thi hành án dân sự (cũng xuất hiện trên Biên lai nộp NSNN 2026)",
+      "source": "qd_hngd_2009_nsnn_2026"
+    },
+    {
       "id": "poli-an-phi-hinh-su-so-tham",
       "vi": "án phí hình sự sơ thẩm",
       "en": "first-instance criminal court fees",
@@ -3008,6 +3045,76 @@
           "notes": "Mục tuyên mức hình phạt trong phần Quyết định."
         }
       ]
+    },
+    {
+      "id": "qd-ly-ho-pho-chanh-an-deputy-chief-justice",
+      "vi": "PHÓ CHÁNH ÁN",
+      "en": "DEPUTY CHIEF JUSTICE",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "chuc-danh",
+        "court",
+        "field-value",
+        "signature",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "qd_hngd_copy_2026_verified",
+          "notes": "Chức danh người ký sao y bản chính tại Tòa án nhân dân Khu vực"
+        }
+      ],
+      "notes": "Chức danh người ký sao y bản chính tại Tòa án nhân dân Khu vực",
+      "source": "qd_hngd_copy_2026_verified"
+    },
+    {
+      "id": "qd-ly-ho-toa-an-nhan-dan-khu-vuc-number-place-people-s-court-of-re",
+      "vi": "TÒA ÁN NHÂN DÂN KHU VỰC {number} - {place}",
+      "en": "PEOPLE'S COURT OF REGION {number} - {place}",
+      "doc_types": [
+        "QD_LY_HON"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-value",
+        "placeholder",
+        "seal",
+        "toa-an"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "QD_LY_HON"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "qd_hngd_copy_2026_verified",
+          "notes": "Tên cơ quan tòa án theo cải cách TAND Khu vực năm 2025–2026 (dấu sao y bản chính)"
+        }
+      ],
+      "notes": "Tên cơ quan tòa án theo cải cách TAND Khu vực năm 2025–2026 (dấu sao y bản chính)",
+      "source": "qd_hngd_copy_2026_verified"
     }
   ]
 }

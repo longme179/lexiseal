@@ -5837,6 +5837,142 @@
       "source": "sample:bctc_2024_2025"
     },
     {
+      "id": "nsnn-rec-bien-lai-thu-tien-nop-nsnn-receipt-for-payment",
+      "vi": "BIÊN LAI THU TIỀN NỘP NSNN",
+      "en": "RECEIPT FOR PAYMENT INTO THE STATE BUDGET",
+      "doc_types": [
+        "NSNN_RECEIPT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu C18-THADS",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "finance",
+        "header",
+        "tax"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "NSNN_RECEIPT"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu C18-THADS",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "nsnn_receipt_2026_verified",
+          "notes": "Tiêu đề Biên lai thu tiền nộp NSNN theo Thông tư 06/2026/TT-BTP"
+        }
+      ],
+      "notes": "Tiêu đề Biên lai thu tiền nộp NSNN theo Thông tư 06/2026/TT-BTP",
+      "source": "nsnn_receipt_2026_verified"
+    },
+    {
+      "id": "nsnn-rec-name-nop-thay-name-paying-on-his-h",
+      "vi": "({name} nộp thay)",
+      "en": "({name} paying on his/her behalf)",
+      "doc_types": [
+        "NSNN_RECEIPT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu C18-THADS",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "court",
+        "field-value",
+        "finance",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "NSNN_RECEIPT"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu C18-THADS",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "nsnn_receipt_2026_verified",
+          "notes": "Ghi chú người nộp thay điền trong mục Họ và tên người nộp tiền (bản gốc cụ thể dùng his behalf)"
+        }
+      ],
+      "notes": "Ghi chú người nộp thay điền trong mục Họ và tên người nộp tiền (bản gốc cụ thể dùng his behalf)",
+      "source": "nsnn_receipt_2026_verified"
+    },
+    {
+      "id": "nsnn-rec-theo-quyet-dinh-thi-hanh-an-so-number-ngay-date--pursuant-to-judgment",
+      "vi": "Theo Quyết định thi hành án số {number} ngày {date} của {authority}",
+      "en": "Pursuant to Judgment Enforcement Decision No. {number} dated {date} of {authority}",
+      "doc_types": [
+        "NSNN_RECEIPT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu C18-THADS",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "field-value",
+        "finance",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "NSNN_RECEIPT"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu C18-THADS",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "nsnn_receipt_2026_verified",
+          "notes": "Mẫu dẫn chiếu Quyết định thi hành án điền trên Biên lai NSNN"
+        }
+      ],
+      "notes": "Mẫu dẫn chiếu Quyết định thi hành án điền trên Biên lai NSNN",
+      "source": "nsnn_receipt_2026_verified"
+    },
+    {
+      "id": "nsnn-rec-thu-tien-phat-bo-sung-tien-thu-loi-bat-chinh-va--collection-of-additi",
+      "vi": "Thu tiền phạt bổ sung, tiền thu lợi bất chính và tiền đưa vào đánh bạc để sung công quỹ nhà nước",
+      "en": "Collection of additional fines, unlawful proceeds and money used for gambling for forfeiture to the State treasury",
+      "doc_types": [
+        "NSNN_RECEIPT"
+      ],
+      "doc_year": "2026",
+      "form_code": "Mẫu C18-THADS",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "clause",
+        "court",
+        "field-value",
+        "finance"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "NSNN_RECEIPT"
+          ],
+          "form_variant": "",
+          "form_code": "Mẫu C18-THADS",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "nsnn_receipt_2026_verified",
+          "notes": "Giá trị điền mục Nội dung trên Biên lai thu tiền nộp NSNN"
+        }
+      ],
+      "notes": "Giá trị điền mục Nội dung trên Biên lai thu tiền nộp NSNN",
+      "source": "nsnn_receipt_2026_verified"
+    },
+    {
       "id": "thue-mon-le-phi-mon-bai-muc-bac-2-level-2-business-lic",
       "vi": "Lệ phí môn bài mức (bậc) 2.",
       "en": "Level 2 Business license fee.",

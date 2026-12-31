@@ -3,6 +3,175 @@
   "name": "Tư pháp Hoa Kỳ & Cơ sở Y tế (ENG ↔ VIE)",
   "entries": [
     {
+      "id": "bhyt-benh-vien-quan-number-district-number-hosp",
+      "vi": "Bệnh viện Quận {number}",
+      "en": "District {number} Hospital",
+      "doc_types": [
+        "BHYT",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2019",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "session_verified",
+      "tags": [
+        "field-value",
+        "medical",
+        "placeholder"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "BHYT",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2019",
+          "status": "session_verified",
+          "source": "bhyt_scan_2019",
+          "notes": "Lưu ý: mẫu cũ dịch nhầm sang 'Health Center of District 5'; tên chính xác cho 'Bệnh viện Quận' là 'District {number} Hospital'"
+        }
+      ],
+      "notes": "Lưu ý: mẫu cũ dịch nhầm sang 'Health Center of District 5'; tên chính xác cho 'Bệnh viện Quận' là 'District {number} Hospital'",
+      "source": "bhyt_scan_2019"
+    },
+    {
+      "id": "gksdd-benh-vien-quoc-te-my-american-internation",
+      "vi": "Bệnh viện Quốc tế Mỹ",
+      "en": "American International Hospital",
+      "doc_types": [
+        "GKSDĐ",
+        "HEALTH_FACILITY"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "vi->en",
+      "status": "verified_sample",
+      "tags": [
+        "birth",
+        "field-value",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "GKSDĐ",
+            "HEALTH_FACILITY"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "gks_2026_sample",
+          "notes": "Tên tiếng Anh chuẩn của Bệnh viện Quốc tế Mỹ (AIH, TP.HCM)"
+        }
+      ],
+      "notes": "Tên tiếng Anh chuẩn của Bệnh viện Quốc tế Mỹ (AIH, TP.HCM)",
+      "source": "gks_2026_sample"
+    },
+    {
+      "id": "med-devi-luc-giac-hexagonal",
+      "vi": "Lục giác",
+      "en": "Hexagonal",
+      "doc_types": [
+        "MED_DEVICE"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "field-value",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "MED_DEVICE"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "med_device_catalog_2026",
+          "notes": "[Tùy chọn — kỹ thuật y tế] Giá trị cột Head Socket/Hình đầu vít"
+        }
+      ],
+      "notes": "[Tùy chọn — kỹ thuật y tế] Giá trị cột Head Socket/Hình đầu vít",
+      "source": "med_device_catalog_2026"
+    },
+    {
+      "id": "med-devi-mot-phan-ren-partially-threaded",
+      "vi": "Một phần ren",
+      "en": "Partially Threaded",
+      "doc_types": [
+        "MED_DEVICE"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "field-value",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "MED_DEVICE"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "med_device_catalog_2026",
+          "notes": "[Tùy chọn — kỹ thuật y tế] Giá trị cột Specification/Đặc điểm vít xương"
+        }
+      ],
+      "notes": "[Tùy chọn — kỹ thuật y tế] Giá trị cột Specification/Đặc điểm vít xương",
+      "source": "med_device_catalog_2026"
+    },
+    {
+      "id": "med-devi-tuy-chinh-customized",
+      "vi": "Tùy chỉnh",
+      "en": "Customized",
+      "doc_types": [
+        "MED_DEVICE"
+      ],
+      "doc_year": "2026",
+      "form_code": "Standard",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "enum",
+        "field-value",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "MED_DEVICE"
+          ],
+          "form_variant": "",
+          "form_code": "Standard",
+          "doc_year": "2026",
+          "status": "verified_sample",
+          "source": "med_device_catalog_2026",
+          "notes": "[Tùy chọn — kỹ thuật y tế] Giá trị cột Remarks/Mô tả trong bảng thông số thiết bị y tế"
+        }
+      ],
+      "notes": "[Tùy chọn — kỹ thuật y tế] Giá trị cột Remarks/Mô tả trong bảng thông số thiết bị y tế",
+      "source": "med_device_catalog_2026"
+    },
+    {
       "id": "us-death-bac-si-physician",
       "vi": "BÁC SĨ",
       "en": "PHYSICIAN",
@@ -371,6 +540,39 @@
       "source": "us_death_cert_il_sample"
     },
     {
+      "id": "us-death-ngung-tim-vo-tam-thu-asystole-cardiac-arr",
+      "vi": "NGỪNG TIM VÔ TÂM THU",
+      "en": "ASYSTOLE CARDIAC ARREST",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2022",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "us_death_cert_il_2022",
+          "notes": "Giá trị điền mục Nguyên nhân tử vong trực tiếp"
+        }
+      ],
+      "notes": "Giá trị điền mục Nguyên nhân tử vong trực tiếp",
+      "source": "us_death_cert_il_2022"
+    },
+    {
       "id": "us-death-soc-nhiem-khuan-nang-severe-septic-shock",
       "vi": "SỐC NHIỄM KHUẨN NẶNG",
       "en": "SEVERE SEPTIC SHOCK",
@@ -437,6 +639,39 @@
       "source": "us_death_cert_il_sample"
     },
     {
+      "id": "us-death-thieu-mau-do-mat-mau-blood-loss-anemia",
+      "vi": "THIẾU MÁU DO MẤT MÁU",
+      "en": "BLOOD LOSS ANEMIA",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2022",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "us_death_cert_il_2022",
+          "notes": "Giá trị điền mục Nguyên nhân tử vong"
+        }
+      ],
+      "notes": "Giá trị điền mục Nguyên nhân tử vong",
+      "source": "us_death_cert_il_2022"
+    },
+    {
       "id": "us-death-tu-vong-tu-nhien-natural",
       "vi": "TỬ VONG TỰ NHIÊN",
       "en": "NATURAL",
@@ -469,6 +704,39 @@
       ],
       "notes": "Cách thức tử vong",
       "source": "us_death_cert_il_sample"
+    },
+    {
+      "id": "us-death-viem-phoi-do-covid-19-yeu-to-gop-phan-covid-19-pneumonia-c",
+      "vi": "VIÊM PHỔI DO COVID-19 (YẾU TỐ GÓP PHẦN)",
+      "en": "COVID-19 PNEUMONIA (CONTRIBUTING)",
+      "doc_types": [
+        "US_DEATH_IL"
+      ],
+      "doc_year": "2022",
+      "form_code": "Illinois Death Record",
+      "form_variant": "",
+      "direction_origin": "en->vi",
+      "status": "verified_sample",
+      "tags": [
+        "field-value",
+        "khai-tu",
+        "medical"
+      ],
+      "occurrences": [
+        {
+          "doc_types": [
+            "US_DEATH_IL"
+          ],
+          "form_variant": "",
+          "form_code": "Illinois Death Record",
+          "doc_year": "2022",
+          "status": "verified_sample",
+          "source": "us_death_cert_il_2022",
+          "notes": "Giá trị điền mục Nguyên nhân tử vong"
+        }
+      ],
+      "notes": "Giá trị điền mục Nguyên nhân tử vong",
+      "source": "us_death_cert_il_2022"
     },
     {
       "id": "us-marri-ban-sao-chung-thuc-ho-so-ho-tich-certified-copy-of-vi",
